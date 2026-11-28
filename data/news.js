@@ -1,6 +1,6 @@
 window.NEWS_DATA = {
   "date": "2026年11月29日 (日)",
-  "updatedAt": "2026-11-29 02:57",
+  "updatedAt": "2026-11-29 03:49",
   "title": "TREND NEWS",
   "keywords": [
     "Yakult1000",
@@ -13,57 +13,57 @@ window.NEWS_DATA = {
     {
       "name": "札幌",
       "region": "北海道",
-      "temp": 2,
+      "temp": 1,
       "code": 2,
-      "wind": 19,
+      "wind": 20,
       "maxTemp": 3,
       "minTemp": -2,
       "pop": 80,
       "hourly": [
         {
-          "time": "02:00",
+          "time": "03:00",
           "code": 71,
           "temp": 2,
-          "pop": 80
+          "pop": 76
         },
         {
-          "time": "05:00",
+          "time": "06:00",
           "code": 2,
           "temp": 0,
-          "pop": 24
+          "pop": 6
         },
         {
-          "time": "08:00",
+          "time": "09:00",
           "code": 2,
           "temp": 0,
-          "pop": 32
+          "pop": 49
         },
         {
-          "time": "11:00",
-          "code": 85,
+          "time": "12:00",
+          "code": 71,
           "temp": 0,
-          "pop": 68
+          "pop": 69
         },
         {
-          "time": "14:00",
+          "time": "15:00",
+          "code": 0,
+          "temp": -1,
+          "pop": 18
+        },
+        {
+          "time": "18:00",
           "code": 1,
-          "temp": 0,
-          "pop": 35
-        },
-        {
-          "time": "17:00",
-          "code": 1,
-          "temp": -2,
-          "pop": 3
-        },
-        {
-          "time": "20:00",
-          "code": 2,
           "temp": -2,
           "pop": 0
         },
         {
-          "time": "23:00",
+          "time": "21:00",
+          "code": 1,
+          "temp": -2,
+          "pop": 0
+        },
+        {
+          "time": "00:00",
           "code": 2,
           "temp": -2,
           "pop": 2
@@ -132,58 +132,58 @@ window.NEWS_DATA = {
       "name": "仙台",
       "region": "東北",
       "temp": 8,
-      "code": 2,
+      "code": 3,
       "wind": 7,
-      "maxTemp": 8,
+      "maxTemp": 9,
       "minTemp": 3,
       "pop": 96,
       "hourly": [
         {
-          "time": "02:00",
+          "time": "03:00",
           "code": 2,
           "temp": 8,
-          "pop": 81
+          "pop": 73
         },
         {
-          "time": "05:00",
-          "code": 0,
+          "time": "06:00",
+          "code": 1,
+          "temp": 7,
+          "pop": 53
+        },
+        {
+          "time": "09:00",
+          "code": 51,
           "temp": 6,
-          "pop": 58
+          "pop": 53
         },
         {
-          "time": "08:00",
-          "code": 53,
+          "time": "12:00",
+          "code": 51,
+          "temp": 6,
+          "pop": 76
+        },
+        {
+          "time": "15:00",
+          "code": 51,
           "temp": 5,
-          "pop": 51
+          "pop": 55
         },
         {
-          "time": "11:00",
-          "code": 51,
-          "temp": 6,
-          "pop": 71
+          "time": "18:00",
+          "code": 1,
+          "temp": 4,
+          "pop": 25
         },
         {
-          "time": "14:00",
-          "code": 51,
-          "temp": 6,
-          "pop": 64
-        },
-        {
-          "time": "17:00",
+          "time": "21:00",
           "code": 0,
           "temp": 4,
-          "pop": 35
+          "pop": 2
         },
         {
-          "time": "20:00",
-          "code": 0,
-          "temp": 4,
-          "pop": 8
-        },
-        {
-          "time": "23:00",
-          "code": 0,
-          "temp": 4,
+          "time": "00:00",
+          "code": 1,
+          "temp": 3,
           "pop": 0
         }
       ],
@@ -191,8 +191,8 @@ window.NEWS_DATA = {
         {
           "date": "11/29",
           "dow": "今日",
-          "code": 53,
-          "maxTemp": 8,
+          "code": 51,
+          "maxTemp": 9,
           "minTemp": 3,
           "pop": 96
         },
@@ -200,8 +200,8 @@ window.NEWS_DATA = {
           "date": "11/30",
           "dow": "明日",
           "code": 1,
-          "maxTemp": 14,
-          "minTemp": 2,
+          "maxTemp": 15,
+          "minTemp": 3,
           "pop": 0
         },
         {
@@ -249,57 +249,57 @@ window.NEWS_DATA = {
     {
       "name": "新潟",
       "region": "北陸",
-      "temp": 10,
+      "temp": 9,
       "code": 2,
-      "wind": 24,
+      "wind": 23,
       "maxTemp": 10,
       "minTemp": 6,
       "pop": 100,
       "hourly": [
         {
-          "time": "02:00",
+          "time": "03:00",
           "code": 51,
-          "temp": 10,
+          "temp": 9,
           "pop": 100
         },
         {
-          "time": "05:00",
-          "code": 2,
-          "temp": 9,
-          "pop": 67
-        },
-        {
-          "time": "08:00",
+          "time": "06:00",
           "code": 51,
           "temp": 8,
-          "pop": 65
+          "pop": 55
         },
         {
-          "time": "11:00",
+          "time": "09:00",
+          "code": 51,
+          "temp": 8,
+          "pop": 71
+        },
+        {
+          "time": "12:00",
           "code": 51,
           "temp": 7,
-          "pop": 66
+          "pop": 63
         },
         {
-          "time": "14:00",
+          "time": "15:00",
           "code": 51,
-          "temp": 6,
+          "temp": 7,
           "pop": 57
         },
         {
-          "time": "17:00",
+          "time": "18:00",
           "code": 51,
           "temp": 7,
-          "pop": 69
+          "pop": 71
         },
         {
-          "time": "20:00",
+          "time": "21:00",
           "code": 2,
-          "temp": 7,
-          "pop": 50
+          "temp": 8,
+          "pop": 39
         },
         {
-          "time": "23:00",
+          "time": "00:00",
           "code": 1,
           "temp": 8,
           "pop": 20
@@ -318,7 +318,7 @@ window.NEWS_DATA = {
           "date": "11/30",
           "dow": "明日",
           "code": 3,
-          "maxTemp": 15,
+          "maxTemp": 14,
           "minTemp": 6,
           "pop": 75
         },
@@ -367,57 +367,57 @@ window.NEWS_DATA = {
     {
       "name": "金沢",
       "region": "北陸",
-      "temp": 7,
-      "code": 51,
-      "wind": 6,
-      "maxTemp": 9,
-      "minTemp": 3,
+      "temp": 8,
+      "code": 63,
+      "wind": 11,
+      "maxTemp": 8,
+      "minTemp": 4,
       "pop": 100,
       "hourly": [
         {
-          "time": "02:00",
+          "time": "03:00",
           "code": 63,
-          "temp": 9,
+          "temp": 8,
           "pop": 100
         },
         {
-          "time": "05:00",
+          "time": "06:00",
           "code": 63,
           "temp": 5,
           "pop": 100
         },
         {
-          "time": "08:00",
-          "code": 61,
+          "time": "09:00",
+          "code": 53,
           "temp": 5,
           "pop": 100
         },
         {
-          "time": "11:00",
+          "time": "12:00",
           "code": 51,
           "temp": 7,
           "pop": 100
         },
         {
-          "time": "14:00",
+          "time": "15:00",
           "code": 51,
-          "temp": 8,
+          "temp": 7,
           "pop": 100
         },
         {
-          "time": "17:00",
-          "code": 1,
+          "time": "18:00",
+          "code": 2,
           "temp": 8,
-          "pop": 69
+          "pop": 51
         },
         {
-          "time": "20:00",
+          "time": "21:00",
           "code": 2,
           "temp": 7,
-          "pop": 15
+          "pop": 2
         },
         {
-          "time": "23:00",
+          "time": "00:00",
           "code": 1,
           "temp": 6,
           "pop": 0
@@ -427,9 +427,9 @@ window.NEWS_DATA = {
         {
           "date": "11/29",
           "dow": "今日",
-          "code": 65,
-          "maxTemp": 9,
-          "minTemp": 3,
+          "code": 63,
+          "maxTemp": 8,
+          "minTemp": 4,
           "pop": 100
         },
         {
@@ -487,57 +487,57 @@ window.NEWS_DATA = {
       "region": "関東",
       "temp": 12,
       "code": 2,
-      "wind": 10,
-      "maxTemp": 13,
+      "wind": 12,
+      "maxTemp": 14,
       "minTemp": 7,
       "pop": 35,
       "hourly": [
         {
-          "time": "02:00",
-          "code": 2,
+          "time": "03:00",
+          "code": 3,
           "temp": 12,
-          "pop": 22
+          "pop": 20
         },
         {
-          "time": "05:00",
-          "code": 2,
-          "temp": 11,
-          "pop": 33
+          "time": "06:00",
+          "code": 0,
+          "temp": 10,
+          "pop": 35
         },
         {
-          "time": "08:00",
+          "time": "09:00",
           "code": 2,
           "temp": 10,
-          "pop": 11
-        },
-        {
-          "time": "11:00",
-          "code": 1,
-          "temp": 12,
           "pop": 0
         },
         {
-          "time": "14:00",
+          "time": "12:00",
+          "code": 0,
+          "temp": 12,
+          "pop": 2
+        },
+        {
+          "time": "15:00",
           "code": 0,
           "temp": 13,
-          "pop": 1
-        },
-        {
-          "time": "17:00",
-          "code": 0,
-          "temp": 11,
           "pop": 0
         },
         {
-          "time": "20:00",
+          "time": "18:00",
           "code": 0,
-          "temp": 9,
+          "temp": 10,
           "pop": 0
         },
         {
-          "time": "23:00",
+          "time": "21:00",
           "code": 0,
           "temp": 8,
+          "pop": 0
+        },
+        {
+          "time": "00:00",
+          "code": 0,
+          "temp": 7,
           "pop": 0
         }
       ],
@@ -546,7 +546,7 @@ window.NEWS_DATA = {
           "date": "11/29",
           "dow": "今日",
           "code": 3,
-          "maxTemp": 13,
+          "maxTemp": 14,
           "minTemp": 7,
           "pop": 35
         },
@@ -554,7 +554,7 @@ window.NEWS_DATA = {
           "date": "11/30",
           "dow": "明日",
           "code": 1,
-          "maxTemp": 14,
+          "maxTemp": 15,
           "minTemp": 5,
           "pop": 0
         },
@@ -603,58 +603,58 @@ window.NEWS_DATA = {
     {
       "name": "名古屋",
       "region": "東海",
-      "temp": 9,
+      "temp": 8,
       "code": 1,
-      "wind": 6,
+      "wind": 5,
       "maxTemp": 11,
       "minTemp": 6,
       "pop": 71,
       "hourly": [
         {
-          "time": "02:00",
-          "code": 1,
-          "temp": 9,
-          "pop": 25
+          "time": "03:00",
+          "code": 51,
+          "temp": 8,
+          "pop": 39
         },
         {
-          "time": "05:00",
+          "time": "06:00",
+          "code": 1,
+          "temp": 7,
+          "pop": 61
+        },
+        {
+          "time": "09:00",
           "code": 1,
           "temp": 8,
-          "pop": 55
+          "pop": 67
         },
         {
-          "time": "08:00",
-          "code": 3,
-          "temp": 7,
-          "pop": 71
-        },
-        {
-          "time": "11:00",
+          "time": "12:00",
           "code": 0,
-          "temp": 10,
-          "pop": 23
+          "temp": 11,
+          "pop": 4
         },
         {
-          "time": "14:00",
-          "code": 1,
+          "time": "15:00",
+          "code": 0,
           "temp": 11,
           "pop": 0
         },
         {
-          "time": "17:00",
+          "time": "18:00",
           "code": 1,
           "temp": 9,
           "pop": 0
         },
         {
-          "time": "20:00",
+          "time": "21:00",
           "code": 0,
-          "temp": 8,
+          "temp": 7,
           "pop": 0
         },
         {
-          "time": "23:00",
-          "code": 1,
+          "time": "00:00",
+          "code": 0,
           "temp": 6,
           "pop": 0
         }
@@ -663,7 +663,7 @@ window.NEWS_DATA = {
         {
           "date": "11/29",
           "dow": "今日",
-          "code": 53,
+          "code": 51,
           "maxTemp": 11,
           "minTemp": 6,
           "pop": 71
@@ -671,7 +671,7 @@ window.NEWS_DATA = {
         {
           "date": "11/30",
           "dow": "明日",
-          "code": 1,
+          "code": 0,
           "maxTemp": 14,
           "minTemp": 3,
           "pop": 0
@@ -723,55 +723,55 @@ window.NEWS_DATA = {
       "region": "近畿",
       "temp": 9,
       "code": 1,
-      "wind": 9,
-      "maxTemp": 13,
+      "wind": 10,
+      "maxTemp": 12,
       "minTemp": 8,
       "pop": 20,
       "hourly": [
         {
-          "time": "02:00",
+          "time": "03:00",
           "code": 1,
-          "temp": 10,
-          "pop": 1
+          "temp": 9,
+          "pop": 0
         },
         {
-          "time": "05:00",
+          "time": "06:00",
           "code": 0,
           "temp": 9,
           "pop": 0
         },
         {
-          "time": "08:00",
+          "time": "09:00",
           "code": 1,
           "temp": 9,
           "pop": 0
         },
         {
-          "time": "11:00",
+          "time": "12:00",
           "code": 1,
           "temp": 12,
-          "pop": 16
+          "pop": 20
         },
         {
-          "time": "14:00",
-          "code": 2,
-          "temp": 12,
-          "pop": 7
+          "time": "15:00",
+          "code": 1,
+          "temp": 11,
+          "pop": 0
         },
         {
-          "time": "17:00",
+          "time": "18:00",
           "code": 1,
           "temp": 10,
           "pop": 0
         },
         {
-          "time": "20:00",
+          "time": "21:00",
           "code": 1,
           "temp": 9,
           "pop": 0
         },
         {
-          "time": "23:00",
+          "time": "00:00",
           "code": 0,
           "temp": 8,
           "pop": 0
@@ -781,8 +781,8 @@ window.NEWS_DATA = {
         {
           "date": "11/29",
           "dow": "今日",
-          "code": 2,
-          "maxTemp": 13,
+          "code": 51,
+          "maxTemp": 12,
           "minTemp": 8,
           "pop": 20
         },
@@ -791,7 +791,7 @@ window.NEWS_DATA = {
           "dow": "明日",
           "code": 1,
           "maxTemp": 15,
-          "minTemp": 6,
+          "minTemp": 5,
           "pop": 0
         },
         {
@@ -839,7 +839,7 @@ window.NEWS_DATA = {
     {
       "name": "広島",
       "region": "中国",
-      "temp": 7,
+      "temp": 6,
       "code": 0,
       "wind": 9,
       "maxTemp": 12,
@@ -847,51 +847,51 @@ window.NEWS_DATA = {
       "pop": 100,
       "hourly": [
         {
-          "time": "02:00",
+          "time": "03:00",
           "code": 0,
           "temp": 7,
-          "pop": 100
+          "pop": 98
         },
         {
-          "time": "05:00",
-          "code": 0,
-          "temp": 6,
-          "pop": 68
-        },
-        {
-          "time": "08:00",
+          "time": "06:00",
           "code": 1,
-          "temp": 7,
-          "pop": 18
+          "temp": 6,
+          "pop": 51
         },
         {
-          "time": "11:00",
+          "time": "09:00",
+          "code": 1,
+          "temp": 8,
+          "pop": 6
+        },
+        {
+          "time": "12:00",
           "code": 0,
-          "temp": 10,
+          "temp": 11,
           "pop": 2
         },
         {
-          "time": "14:00",
+          "time": "15:00",
           "code": 0,
           "temp": 11,
           "pop": 0
         },
         {
-          "time": "17:00",
+          "time": "18:00",
           "code": 0,
-          "temp": 10,
+          "temp": 8,
           "pop": 0
         },
         {
-          "time": "20:00",
+          "time": "21:00",
           "code": 0,
-          "temp": 7,
+          "temp": 6,
           "pop": 0
         },
         {
-          "time": "23:00",
+          "time": "00:00",
           "code": 0,
-          "temp": 5,
+          "temp": 4,
           "pop": 0
         }
       ],
@@ -965,49 +965,49 @@ window.NEWS_DATA = {
       "pop": 92,
       "hourly": [
         {
-          "time": "02:00",
+          "time": "03:00",
           "code": 0,
-          "temp": 8,
-          "pop": 64
+          "temp": 9,
+          "pop": 43
         },
         {
-          "time": "05:00",
-          "code": 0,
-          "temp": 7,
-          "pop": 11
-        },
-        {
-          "time": "08:00",
+          "time": "06:00",
           "code": 0,
           "temp": 8,
           "pop": 0
         },
         {
-          "time": "11:00",
+          "time": "09:00",
+          "code": 0,
+          "temp": 10,
+          "pop": 0
+        },
+        {
+          "time": "12:00",
           "code": 0,
           "temp": 12,
           "pop": 0
         },
         {
-          "time": "14:00",
+          "time": "15:00",
           "code": 0,
           "temp": 13,
           "pop": 0
         },
         {
-          "time": "17:00",
+          "time": "18:00",
           "code": 0,
-          "temp": 11,
+          "temp": 9,
           "pop": 0
         },
         {
-          "time": "20:00",
+          "time": "21:00",
           "code": 0,
           "temp": 7,
           "pop": 0
         },
         {
-          "time": "23:00",
+          "time": "00:00",
           "code": 0,
           "temp": 6,
           "pop": 0
@@ -1077,57 +1077,57 @@ window.NEWS_DATA = {
       "region": "九州",
       "temp": 10,
       "code": 2,
-      "wind": 36,
+      "wind": 35,
       "maxTemp": 10,
       "minTemp": 7,
       "pop": 98,
       "hourly": [
         {
-          "time": "02:00",
+          "time": "03:00",
           "code": 2,
           "temp": 10,
-          "pop": 62
+          "pop": 43
         },
         {
-          "time": "05:00",
-          "code": 2,
-          "temp": 10,
-          "pop": 11
-        },
-        {
-          "time": "08:00",
+          "time": "06:00",
           "code": 1,
           "temp": 10,
           "pop": 0
         },
         {
-          "time": "11:00",
+          "time": "09:00",
+          "code": 1,
+          "temp": 10,
+          "pop": 0
+        },
+        {
+          "time": "12:00",
           "code": 0,
           "temp": 10,
           "pop": 0
         },
         {
-          "time": "14:00",
+          "time": "15:00",
           "code": 0,
           "temp": 10,
           "pop": 0
         },
         {
-          "time": "17:00",
+          "time": "18:00",
           "code": 0,
           "temp": 10,
           "pop": 0
         },
         {
-          "time": "20:00",
-          "code": 0,
-          "temp": 9,
-          "pop": 0
-        },
-        {
-          "time": "23:00",
+          "time": "21:00",
           "code": 0,
           "temp": 8,
+          "pop": 0
+        },
+        {
+          "time": "00:00",
+          "code": 0,
+          "temp": 7,
           "pop": 0
         }
       ],
@@ -1193,7 +1193,7 @@ window.NEWS_DATA = {
     {
       "name": "那覇",
       "region": "沖縄",
-      "temp": 18,
+      "temp": 17,
       "code": 3,
       "wind": 28,
       "maxTemp": 19,
@@ -1201,49 +1201,49 @@ window.NEWS_DATA = {
       "pop": 0,
       "hourly": [
         {
-          "time": "02:00",
+          "time": "03:00",
           "code": 3,
           "temp": 18,
           "pop": 0
         },
         {
-          "time": "05:00",
-          "code": 3,
+          "time": "06:00",
+          "code": 2,
           "temp": 17,
           "pop": 0
         },
         {
-          "time": "08:00",
+          "time": "09:00",
           "code": 3,
-          "temp": 17,
+          "temp": 18,
           "pop": 0
         },
         {
-          "time": "11:00",
+          "time": "12:00",
           "code": 3,
           "temp": 19,
           "pop": 0
         },
         {
-          "time": "14:00",
-          "code": 2,
+          "time": "15:00",
+          "code": 3,
           "temp": 19,
           "pop": 0
         },
         {
-          "time": "17:00",
+          "time": "18:00",
           "code": 3,
           "temp": 18,
           "pop": 0
         },
         {
-          "time": "20:00",
-          "code": 2,
-          "temp": 18,
+          "time": "21:00",
+          "code": 3,
+          "temp": 17,
           "pop": 0
         },
         {
-          "time": "23:00",
+          "time": "00:00",
           "code": 3,
           "temp": 17,
           "pop": 0
@@ -2830,24 +2830,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "subculture",
-      "title": "読切漫画『ヒミツの遊びは煙の中で』。シーシャ屋で描かれる癒やし",
-      "source": "tonarinoyj.jp",
-      "publishedAt": "2026-11-28 12:01",
-      "publishedTs": 1795834902,
-      "image": "https://cdn-img.tonarinoyj.jp/public/series-thumbnail/12207421984544055929-575c816d3b42ccd03564bd3b49d48975?1795172524",
-      "summary": "山本まと氏による新作読切。長男としての重圧に疲れた主人公・鉱太が、シーシャ屋のお姉さんに愚痴をこぼす中で提案された誘いとは。煙の中で揺れる大人な関係と癒やしの時間を見事に描く。",
+      "title": "歌手のLiSAと声優の鈴木達央が離婚を発表",
+      "source": "oricon.co.jp",
+      "publishedAt": "2026-11-28 18:46",
+      "publishedTs": 1795859206,
+      "image": "https://contents.oricon.co.jp/upimg/news/2496000/2495941/20261128_183037_p_o_71849652.jpg",
+      "summary": "歌手のLiSAさんと声優の鈴木達央さんが連名で離婚を発表。お互いを尊重し話し合いを重ねた結果、6年の結婚生活に幕を下ろし、今後は親として協力して子どもを育てていくとしています。",
       "points": [
-        "山本まと氏の新作読み切り作品",
-        "シーシャ屋を舞台にした交流を描く",
-        "疲れた男性を癒やす「お姉さん」"
+        "歌手のLiSAと声優の鈴木達央が離婚を公表",
+        "十分な話し合いを重ねた上での円満な結論であることを強調",
+        "今後は親として協力し子育てにあたる方針を示す"
       ],
-      "impact": "シーシャという現代的なモチーフを通じ、癒やしを求める読者層に響く作品として注目される。",
+      "impact": "著名人夫婦のライフスタイルの変化としてファンやエンタメ業界に大きな驚きと影響を与えています。",
       "tags": [
-        "漫画",
-        "となりのヤングジャンプ",
-        "シーシャ"
+        "芸能",
+        "LiSA",
+        "鈴木達央"
       ],
-      "url": "https://tonarinoyj.jp/episode/12207421984544056515",
+      "url": "https://www.oricon.co.jp/news/2495941/full/",
       "isAiEnriched": true
     },
     {
@@ -3160,24 +3160,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "subculture",
-      "title": "歌手のLiSAと声優の鈴木達央が離婚を発表",
-      "source": "oricon.co.jp",
-      "publishedAt": "2026-11-28 18:46",
-      "publishedTs": 1795859206,
-      "image": "https://contents.oricon.co.jp/upimg/news/2496000/2495941/20261128_183037_p_o_71849652.jpg",
-      "summary": "歌手のLiSAさんと声優の鈴木達央さんが連名で離婚を発表。お互いを尊重し話し合いを重ねた結果、6年の結婚生活に幕を下ろし、今後は親として協力して子どもを育てていくとしています。",
+      "title": "読切漫画『ヒミツの遊びは煙の中で』。シーシャ屋で描かれる癒やし",
+      "source": "tonarinoyj.jp",
+      "publishedAt": "2026-11-28 12:01",
+      "publishedTs": 1795834902,
+      "image": "https://cdn-img.tonarinoyj.jp/public/series-thumbnail/12207421984544055929-575c816d3b42ccd03564bd3b49d48975?1795172524",
+      "summary": "山本まと氏による新作読切。長男としての重圧に疲れた主人公・鉱太が、シーシャ屋のお姉さんに愚痴をこぼす中で提案された誘いとは。煙の中で揺れる大人な関係と癒やしの時間を見事に描く。",
       "points": [
-        "歌手のLiSAと声優の鈴木達央が離婚を公表",
-        "十分な話し合いを重ねた上での円満な結論であることを強調",
-        "今後は親として協力し子育てにあたる方針を示す"
+        "山本まと氏の新作読み切り作品",
+        "シーシャ屋を舞台にした交流を描く",
+        "疲れた男性を癒やす「お姉さん」"
       ],
-      "impact": "著名人夫婦のライフスタイルの変化としてファンやエンタメ業界に大きな驚きと影響を与えています。",
+      "impact": "シーシャという現代的なモチーフを通じ、癒やしを求める読者層に響く作品として注目される。",
       "tags": [
-        "芸能",
-        "LiSA",
-        "鈴木達央"
+        "漫画",
+        "となりのヤングジャンプ",
+        "シーシャ"
       ],
-      "url": "https://www.oricon.co.jp/news/2495941/full/",
+      "url": "https://tonarinoyj.jp/episode/12207421984544056515",
       "isAiEnriched": true
     },
     {
@@ -3490,24 +3490,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "subculture",
-      "title": "TVアニメ『チー付与』実写版暗殺の母「料理」",
-      "source": "youtube.com",
-      "publishedAt": "2026-11-28 12:03",
-      "publishedTs": 1795834995,
-      "image": "https://b.hatena.ne.jp/entry/image/https://www.youtube.com/watch?v=U1TdIcsA8Rw",
-      "summary": "累計発行部数180万部を突破した人気異世界ファンタジー『チー付与』がP.A.WORKSによりアニメ化。中毒性の高いギャグと魅力的なキャラクターが話題です。",
+      "title": "『アークナイツ：エンドフィールド』新キャラの精細なグラフィックが話題",
+      "source": "AUTOMATON",
+      "publishedAt": "2026-11-28 09:50",
+      "publishedTs": 1795827027,
+      "image": "https://automaton-media.com/wp-content/uploads/2026/11/20261128-481434-header.jpg",
+      "summary": "人気ゲーム『アークナイツ：エンドフィールド』に新登場したオペレーター「ケーちゃん」について、濡れ感や透け感などを表現した高度なグラフィック技術が注目を集めています。",
       "points": [
-        "原作は累計180万部突破の月マガ発の人気作",
-        "P.A.WORKSが圧倒的クオリティでアニメ化",
-        "カオスなギャグとキャラクターが熱狂的支持を獲得"
+        "新オペレーター「ケーちゃん」のグラフィック表現が話題",
+        "濡れ感・透け感・肉感など細部の質感をリアルに再現",
+        "開発元のマニアックな技術力の高さに熱い視線"
       ],
-      "impact": "アニメ化による原作ファンの拡大や、SNSでの関連コンテンツの盛り上がりに注目が集まります。",
+      "impact": "ゲームのキャラクター表現における技術水準のさらなる向上が期待されます。",
       "tags": [
-        "アニメ",
-        "チー付与",
-        "サブカルチャー"
+        "ゲーム",
+        "グラフィック",
+        "アークナイツ"
       ],
-      "url": "https://www.youtube.com/watch?v=U1TdIcsA8Rw",
+      "url": "https://automaton-media.com/articles/newsjp/20261128-481434/",
       "isAiEnriched": true
     },
     {
@@ -3600,24 +3600,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "subculture",
-      "title": "『アークナイツ：エンドフィールド』新キャラの精細なグラフィックが話題",
-      "source": "AUTOMATON",
-      "publishedAt": "2026-11-28 09:50",
-      "publishedTs": 1795827027,
-      "image": "https://automaton-media.com/wp-content/uploads/2026/11/20261128-481434-header.jpg",
-      "summary": "人気ゲーム『アークナイツ：エンドフィールド』に新登場したオペレーター「ケーちゃん」について、濡れ感や透け感などを表現した高度なグラフィック技術が注目を集めています。",
+      "title": "『FE 聖魔の光石』ルネス騎士団を束ねる若き将軍・ゼトを紹介",
+      "source": "leohoshikawa.hatenablog.com",
+      "publishedAt": "2026-11-28 09:48",
+      "publishedTs": 1795826919,
+      "image": "https://cdn.image.st-hatena.com/image/scale/fa3b5d7dba631f598426c783c606c134aac57341/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fl%2Fleohoshikawa%2F20261110%2F20261110100127.png",
+      "summary": "ゲーム『ファイアーエムブレム 聖魔の光石』に登場するキャラクター、ゼトを紹介する記事です。ルネス騎士団を束ね、「不可能を可能にする」と評される若き将軍の魅力や特徴について解説しています。",
       "points": [
-        "新オペレーター「ケーちゃん」のグラフィック表現が話題",
-        "濡れ感・透け感・肉感など細部の質感をリアルに再現",
-        "開発元のマニアックな技術力の高さに熱い視線"
+        "『ファイアーエムブレム 聖魔の光石』が題材",
+        "ルネス騎士団を束ねる若き将軍ゼトを解説",
+        "作品のキャラクター研究・紹介ブログ記事"
       ],
-      "impact": "ゲームのキャラクター表現における技術水準のさらなる向上が期待されます。",
+      "impact": "名作シミュレーションRPGのキャラクター再評価や、シリーズファン同士の考察・交流が活発になるきっかけとして注目されます。",
       "tags": [
         "ゲーム",
-        "グラフィック",
-        "アークナイツ"
+        "ファイアーエムブレム",
+        "キャラクター"
       ],
-      "url": "https://automaton-media.com/articles/newsjp/20261128-481434/",
+      "url": "https://leohoshikawa.hatenablog.com/entry/2026/11/28/060000",
       "isAiEnriched": true
     },
     {
@@ -3710,24 +3710,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "subculture",
-      "title": "『FE 聖魔の光石』ルネス騎士団を束ねる若き将軍・ゼトを紹介",
-      "source": "leohoshikawa.hatenablog.com",
-      "publishedAt": "2026-11-28 09:48",
-      "publishedTs": 1795826919,
-      "image": "https://cdn.image.st-hatena.com/image/scale/fa3b5d7dba631f598426c783c606c134aac57341/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fl%2Fleohoshikawa%2F20261110%2F20261110100127.png",
-      "summary": "ゲーム『ファイアーエムブレム 聖魔の光石』に登場するキャラクター、ゼトを紹介する記事です。ルネス騎士団を束ね、「不可能を可能にする」と評される若き将軍の魅力や特徴について解説しています。",
+      "title": "TVアニメ『チー付与』実写版暗殺の母「料理」",
+      "source": "youtube.com",
+      "publishedAt": "2026-11-28 12:03",
+      "publishedTs": 1795834995,
+      "image": "https://b.hatena.ne.jp/entry/image/https://www.youtube.com/watch?v=U1TdIcsA8Rw",
+      "summary": "累計発行部数180万部を突破した人気異世界ファンタジー『チー付与』がP.A.WORKSによりアニメ化。中毒性の高いギャグと魅力的なキャラクターが話題です。",
       "points": [
-        "『ファイアーエムブレム 聖魔の光石』が題材",
-        "ルネス騎士団を束ねる若き将軍ゼトを解説",
-        "作品のキャラクター研究・紹介ブログ記事"
+        "原作は累計180万部突破の月マガ発の人気作",
+        "P.A.WORKSが圧倒的クオリティでアニメ化",
+        "カオスなギャグとキャラクターが熱狂的支持を獲得"
       ],
-      "impact": "名作シミュレーションRPGのキャラクター再評価や、シリーズファン同士の考察・交流が活発になるきっかけとして注目されます。",
+      "impact": "アニメ化による原作ファンの拡大や、SNSでの関連コンテンツの盛り上がりに注目が集まります。",
       "tags": [
-        "ゲーム",
-        "ファイアーエムブレム",
-        "キャラクター"
+        "アニメ",
+        "チー付与",
+        "サブカルチャー"
       ],
-      "url": "https://leohoshikawa.hatenablog.com/entry/2026/11/28/060000",
+      "url": "https://www.youtube.com/watch?v=U1TdIcsA8Rw",
       "isAiEnriched": true
     },
     {
