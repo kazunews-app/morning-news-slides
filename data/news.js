@@ -1,13 +1,13 @@
 window.NEWS_DATA = {
   "date": "2026年11月29日 (日)",
-  "updatedAt": "2026-11-29 03:49",
+  "updatedAt": "2026-11-29 04:40",
   "title": "TREND NEWS",
   "keywords": [
-    "Yakult1000",
-    "ヤクルトレディ",
-    "バズ",
-    "品薄",
-    "SNS"
+    "Endless SHOCK",
+    "堂本光一",
+    "timelesz",
+    "ふぉ～ゆ～",
+    "舞台開幕"
   ],
   "weatherCities": [
     {
@@ -17,54 +17,54 @@ window.NEWS_DATA = {
       "code": 2,
       "wind": 20,
       "maxTemp": 3,
-      "minTemp": -2,
+      "minTemp": -3,
       "pop": 80,
       "hourly": [
         {
-          "time": "03:00",
+          "time": "04:00",
           "code": 71,
-          "temp": 2,
-          "pop": 76
+          "temp": 1,
+          "pop": 54
         },
         {
-          "time": "06:00",
+          "time": "07:00",
           "code": 2,
           "temp": 0,
-          "pop": 6
+          "pop": 13
         },
         {
-          "time": "09:00",
-          "code": 2,
+          "time": "10:00",
+          "code": 1,
           "temp": 0,
-          "pop": 49
+          "pop": 60
         },
         {
-          "time": "12:00",
-          "code": 71,
+          "time": "13:00",
+          "code": 85,
           "temp": 0,
-          "pop": 69
+          "pop": 56
         },
         {
-          "time": "15:00",
+          "time": "16:00",
           "code": 0,
+          "temp": -2,
+          "pop": 9
+        },
+        {
+          "time": "19:00",
+          "code": 1,
+          "temp": -3,
+          "pop": 0
+        },
+        {
+          "time": "22:00",
+          "code": 1,
           "temp": -1,
-          "pop": 18
+          "pop": 1
         },
         {
-          "time": "18:00",
-          "code": 1,
-          "temp": -2,
-          "pop": 0
-        },
-        {
-          "time": "21:00",
-          "code": 1,
-          "temp": -2,
-          "pop": 0
-        },
-        {
-          "time": "00:00",
-          "code": 2,
+          "time": "01:00",
+          "code": 3,
           "temp": -2,
           "pop": 2
         }
@@ -75,13 +75,13 @@ window.NEWS_DATA = {
           "dow": "今日",
           "code": 85,
           "maxTemp": 3,
-          "minTemp": -2,
+          "minTemp": -3,
           "pop": 80
         },
         {
           "date": "11/30",
           "dow": "明日",
-          "code": 55,
+          "code": 51,
           "maxTemp": 7,
           "minTemp": -2,
           "pop": 71
@@ -89,40 +89,40 @@ window.NEWS_DATA = {
         {
           "date": "12/1",
           "dow": "火",
-          "code": 80,
-          "maxTemp": 10,
-          "minTemp": 2,
+          "code": 71,
+          "maxTemp": 9,
+          "minTemp": 1,
           "pop": 99
         },
         {
           "date": "12/2",
           "dow": "水",
           "code": 3,
-          "maxTemp": 4,
-          "minTemp": -1,
+          "maxTemp": 5,
+          "minTemp": 0,
           "pop": 53
         },
         {
           "date": "12/3",
           "dow": "木",
-          "code": 73,
+          "code": 86,
           "maxTemp": 2,
-          "minTemp": -2,
+          "minTemp": -1,
           "pop": 85
         },
         {
           "date": "12/4",
           "dow": "金",
-          "code": 73,
+          "code": 85,
           "maxTemp": 2,
-          "minTemp": -2,
+          "minTemp": -3,
           "pop": 45
         },
         {
           "date": "12/5",
           "dow": "土",
-          "code": 73,
-          "maxTemp": 3,
+          "code": 85,
+          "maxTemp": 4,
           "minTemp": -3,
           "pop": 82
         }
@@ -133,55 +133,55 @@ window.NEWS_DATA = {
       "region": "東北",
       "temp": 8,
       "code": 3,
-      "wind": 7,
+      "wind": 6,
       "maxTemp": 9,
       "minTemp": 3,
       "pop": 96,
       "hourly": [
         {
-          "time": "03:00",
-          "code": 2,
+          "time": "04:00",
+          "code": 3,
           "temp": 8,
+          "pop": 65
+        },
+        {
+          "time": "07:00",
+          "code": 51,
+          "temp": 6,
+          "pop": 51
+        },
+        {
+          "time": "10:00",
+          "code": 51,
+          "temp": 6,
+          "pop": 61
+        },
+        {
+          "time": "13:00",
+          "code": 51,
+          "temp": 6,
           "pop": 73
         },
         {
-          "time": "06:00",
-          "code": 1,
-          "temp": 7,
-          "pop": 53
-        },
-        {
-          "time": "09:00",
+          "time": "16:00",
           "code": 51,
-          "temp": 6,
-          "pop": 53
+          "temp": 4,
+          "pop": 45
         },
         {
-          "time": "12:00",
-          "code": 51,
-          "temp": 6,
-          "pop": 76
-        },
-        {
-          "time": "15:00",
-          "code": 51,
-          "temp": 5,
-          "pop": 55
-        },
-        {
-          "time": "18:00",
+          "time": "19:00",
           "code": 1,
           "temp": 4,
-          "pop": 25
+          "pop": 16
         },
         {
-          "time": "21:00",
+          "time": "22:00",
           "code": 0,
           "temp": 4,
-          "pop": 2
+          "pop": 0
         },
         {
-          "time": "00:00",
+          "time": "01:00",
           "code": 1,
           "temp": 3,
           "pop": 0
@@ -224,16 +224,16 @@ window.NEWS_DATA = {
           "date": "12/3",
           "dow": "木",
           "code": 53,
-          "maxTemp": 15,
-          "minTemp": 4,
+          "maxTemp": 16,
+          "minTemp": 3,
           "pop": 63
         },
         {
           "date": "12/4",
           "dow": "金",
           "code": 53,
-          "maxTemp": 12,
-          "minTemp": 2,
+          "maxTemp": 11,
+          "minTemp": 1,
           "pop": 63
         },
         {
@@ -241,7 +241,7 @@ window.NEWS_DATA = {
           "dow": "土",
           "code": 3,
           "maxTemp": 15,
-          "minTemp": 2,
+          "minTemp": 1,
           "pop": 18
         }
       ]
@@ -251,58 +251,58 @@ window.NEWS_DATA = {
       "region": "北陸",
       "temp": 9,
       "code": 2,
-      "wind": 23,
+      "wind": 22,
       "maxTemp": 10,
       "minTemp": 6,
       "pop": 100,
       "hourly": [
         {
-          "time": "03:00",
+          "time": "04:00",
           "code": 51,
           "temp": 9,
-          "pop": 100
+          "pop": 86
         },
         {
-          "time": "06:00",
-          "code": 51,
+          "time": "07:00",
+          "code": 53,
           "temp": 8,
-          "pop": 55
+          "pop": 57
         },
         {
-          "time": "09:00",
-          "code": 51,
+          "time": "10:00",
+          "code": 1,
           "temp": 8,
-          "pop": 71
+          "pop": 70
         },
         {
-          "time": "12:00",
+          "time": "13:00",
+          "code": 51,
+          "temp": 7,
+          "pop": 60
+        },
+        {
+          "time": "16:00",
+          "code": 51,
+          "temp": 7,
+          "pop": 62
+        },
+        {
+          "time": "19:00",
           "code": 51,
           "temp": 7,
           "pop": 63
         },
         {
-          "time": "15:00",
-          "code": 51,
-          "temp": 7,
-          "pop": 57
-        },
-        {
-          "time": "18:00",
-          "code": 51,
-          "temp": 7,
-          "pop": 71
-        },
-        {
-          "time": "21:00",
-          "code": 2,
-          "temp": 8,
-          "pop": 39
-        },
-        {
-          "time": "00:00",
+          "time": "22:00",
           "code": 1,
           "temp": 8,
-          "pop": 20
+          "pop": 29
+        },
+        {
+          "time": "01:00",
+          "code": 2,
+          "temp": 9,
+          "pop": 37
         }
       ],
       "daily": [
@@ -335,14 +335,14 @@ window.NEWS_DATA = {
           "dow": "水",
           "code": 3,
           "maxTemp": 13,
-          "minTemp": 8,
+          "minTemp": 7,
           "pop": 12
         },
         {
           "date": "12/3",
           "dow": "木",
           "code": 95,
-          "maxTemp": 18,
+          "maxTemp": 19,
           "minTemp": 5,
           "pop": 94
         },
@@ -350,16 +350,16 @@ window.NEWS_DATA = {
           "date": "12/4",
           "dow": "金",
           "code": 95,
-          "maxTemp": 12,
-          "minTemp": 7,
+          "maxTemp": 13,
+          "minTemp": 5,
           "pop": 80
         },
         {
           "date": "12/5",
           "dow": "土",
-          "code": 53,
-          "maxTemp": 14,
-          "minTemp": 7,
+          "code": 51,
+          "maxTemp": 16,
+          "minTemp": 5,
           "pop": 63
         }
       ]
@@ -368,56 +368,56 @@ window.NEWS_DATA = {
       "name": "金沢",
       "region": "北陸",
       "temp": 8,
-      "code": 63,
-      "wind": 11,
+      "code": 61,
+      "wind": 14,
       "maxTemp": 8,
       "minTemp": 4,
       "pop": 100,
       "hourly": [
         {
-          "time": "03:00",
+          "time": "04:00",
           "code": 63,
           "temp": 8,
           "pop": 100
         },
         {
-          "time": "06:00",
+          "time": "07:00",
           "code": 63,
-          "temp": 5,
+          "temp": 4,
           "pop": 100
         },
         {
-          "time": "09:00",
-          "code": 53,
-          "temp": 5,
+          "time": "10:00",
+          "code": 51,
+          "temp": 6,
           "pop": 100
         },
         {
-          "time": "12:00",
+          "time": "13:00",
           "code": 51,
           "temp": 7,
           "pop": 100
         },
         {
-          "time": "15:00",
+          "time": "16:00",
           "code": 51,
-          "temp": 7,
-          "pop": 100
-        },
-        {
-          "time": "18:00",
-          "code": 2,
           "temp": 8,
-          "pop": 51
+          "pop": 87
         },
         {
-          "time": "21:00",
+          "time": "19:00",
           "code": 2,
           "temp": 7,
-          "pop": 2
+          "pop": 33
         },
         {
-          "time": "00:00",
+          "time": "22:00",
+          "code": 1,
+          "temp": 6,
+          "pop": 0
+        },
+        {
+          "time": "01:00",
           "code": 1,
           "temp": 6,
           "pop": 0
@@ -461,23 +461,23 @@ window.NEWS_DATA = {
           "dow": "木",
           "code": 95,
           "maxTemp": 20,
-          "minTemp": 4,
+          "minTemp": 5,
           "pop": 95
         },
         {
           "date": "12/4",
           "dow": "金",
-          "code": 95,
-          "maxTemp": 15,
-          "minTemp": 8,
+          "code": 80,
+          "maxTemp": 13,
+          "minTemp": 3,
           "pop": 90
         },
         {
           "date": "12/5",
           "dow": "土",
           "code": 51,
-          "maxTemp": 18,
-          "minTemp": 8,
+          "maxTemp": 17,
+          "minTemp": 3,
           "pop": 63
         }
       ]
@@ -485,7 +485,7 @@ window.NEWS_DATA = {
     {
       "name": "東京",
       "region": "関東",
-      "temp": 12,
+      "temp": 11,
       "code": 2,
       "wind": 12,
       "maxTemp": 14,
@@ -493,49 +493,49 @@ window.NEWS_DATA = {
       "pop": 35,
       "hourly": [
         {
-          "time": "03:00",
-          "code": 3,
+          "time": "04:00",
+          "code": 2,
           "temp": 12,
-          "pop": 20
+          "pop": 25
         },
         {
-          "time": "06:00",
+          "time": "07:00",
           "code": 0,
           "temp": 10,
-          "pop": 35
+          "pop": 26
         },
         {
-          "time": "09:00",
-          "code": 2,
-          "temp": 10,
+          "time": "10:00",
+          "code": 1,
+          "temp": 11,
           "pop": 0
         },
         {
-          "time": "12:00",
+          "time": "13:00",
           "code": 0,
-          "temp": 12,
+          "temp": 13,
           "pop": 2
         },
         {
-          "time": "15:00",
+          "time": "16:00",
           "code": 0,
-          "temp": 13,
+          "temp": 12,
           "pop": 0
         },
         {
-          "time": "18:00",
+          "time": "19:00",
           "code": 0,
-          "temp": 10,
+          "temp": 9,
           "pop": 0
         },
         {
-          "time": "21:00",
+          "time": "22:00",
           "code": 0,
           "temp": 8,
           "pop": 0
         },
         {
-          "time": "00:00",
+          "time": "01:00",
           "code": 0,
           "temp": 7,
           "pop": 0
@@ -569,8 +569,8 @@ window.NEWS_DATA = {
         {
           "date": "12/2",
           "dow": "水",
-          "code": 3,
-          "maxTemp": 15,
+          "code": 51,
+          "maxTemp": 14,
           "minTemp": 8,
           "pop": 18
         },
@@ -578,16 +578,16 @@ window.NEWS_DATA = {
           "date": "12/3",
           "dow": "木",
           "code": 3,
-          "maxTemp": 17,
-          "minTemp": 10,
+          "maxTemp": 18,
+          "minTemp": 9,
           "pop": 14
         },
         {
           "date": "12/4",
           "dow": "金",
-          "code": 45,
-          "maxTemp": 16,
-          "minTemp": 9,
+          "code": 3,
+          "maxTemp": 15,
+          "minTemp": 12,
           "pop": 0
         },
         {
@@ -611,51 +611,51 @@ window.NEWS_DATA = {
       "pop": 71,
       "hourly": [
         {
-          "time": "03:00",
-          "code": 51,
+          "time": "04:00",
+          "code": 1,
           "temp": 8,
-          "pop": 39
+          "pop": 48
         },
         {
-          "time": "06:00",
-          "code": 1,
-          "temp": 7,
-          "pop": 61
-        },
-        {
-          "time": "09:00",
-          "code": 1,
+          "time": "07:00",
+          "code": 2,
           "temp": 8,
           "pop": 67
         },
         {
-          "time": "12:00",
+          "time": "10:00",
           "code": 0,
-          "temp": 11,
-          "pop": 4
-        },
-        {
-          "time": "15:00",
-          "code": 0,
-          "temp": 11,
-          "pop": 0
-        },
-        {
-          "time": "18:00",
-          "code": 1,
           "temp": 9,
+          "pop": 49
+        },
+        {
+          "time": "13:00",
+          "code": 1,
+          "temp": 11,
           "pop": 0
         },
         {
-          "time": "21:00",
+          "time": "16:00",
+          "code": 1,
+          "temp": 10,
+          "pop": 0
+        },
+        {
+          "time": "19:00",
+          "code": 1,
+          "temp": 8,
+          "pop": 0
+        },
+        {
+          "time": "22:00",
           "code": 0,
           "temp": 7,
           "pop": 0
         },
         {
-          "time": "00:00",
+          "time": "01:00",
           "code": 0,
-          "temp": 6,
+          "temp": 5,
           "pop": 0
         }
       ],
@@ -687,16 +687,16 @@ window.NEWS_DATA = {
         {
           "date": "12/2",
           "dow": "水",
-          "code": 0,
-          "maxTemp": 18,
-          "minTemp": 7,
+          "code": 1,
+          "maxTemp": 17,
+          "minTemp": 6,
           "pop": 0
         },
         {
           "date": "12/3",
           "dow": "木",
-          "code": 51,
-          "maxTemp": 16,
+          "code": 53,
+          "maxTemp": 17,
           "minTemp": 6,
           "pop": 40
         },
@@ -704,7 +704,7 @@ window.NEWS_DATA = {
           "date": "12/4",
           "dow": "金",
           "code": 51,
-          "maxTemp": 17,
+          "maxTemp": 16,
           "minTemp": 8,
           "pop": 33
         },
@@ -712,7 +712,7 @@ window.NEWS_DATA = {
           "date": "12/5",
           "dow": "土",
           "code": 3,
-          "maxTemp": 18,
+          "maxTemp": 17,
           "minTemp": 8,
           "pop": 53
         }
@@ -722,58 +722,58 @@ window.NEWS_DATA = {
       "name": "大阪",
       "region": "近畿",
       "temp": 9,
-      "code": 1,
+      "code": 0,
       "wind": 10,
       "maxTemp": 12,
       "minTemp": 8,
       "pop": 20,
       "hourly": [
         {
-          "time": "03:00",
+          "time": "04:00",
           "code": 1,
           "temp": 9,
           "pop": 0
         },
         {
-          "time": "06:00",
+          "time": "07:00",
           "code": 0,
-          "temp": 9,
+          "temp": 8,
           "pop": 0
         },
         {
-          "time": "09:00",
+          "time": "10:00",
           "code": 1,
           "temp": 9,
-          "pop": 0
+          "pop": 7
         },
         {
-          "time": "12:00",
-          "code": 1,
+          "time": "13:00",
+          "code": 3,
           "temp": 12,
-          "pop": 20
+          "pop": 16
         },
         {
-          "time": "15:00",
+          "time": "16:00",
           "code": 1,
           "temp": 11,
           "pop": 0
         },
         {
-          "time": "18:00",
-          "code": 1,
-          "temp": 10,
-          "pop": 0
-        },
-        {
-          "time": "21:00",
+          "time": "19:00",
           "code": 1,
           "temp": 9,
           "pop": 0
         },
         {
-          "time": "00:00",
-          "code": 0,
+          "time": "22:00",
+          "code": 1,
           "temp": 8,
+          "pop": 0
+        },
+        {
+          "time": "01:00",
+          "code": 0,
+          "temp": 7,
           "pop": 0
         }
       ],
@@ -807,31 +807,31 @@ window.NEWS_DATA = {
           "dow": "水",
           "code": 45,
           "maxTemp": 18,
-          "minTemp": 7,
+          "minTemp": 8,
           "pop": 0
         },
         {
           "date": "12/3",
           "dow": "木",
-          "code": 51,
-          "maxTemp": 18,
-          "minTemp": 8,
+          "code": 53,
+          "maxTemp": 19,
+          "minTemp": 9,
           "pop": 40
         },
         {
           "date": "12/4",
           "dow": "金",
-          "code": 3,
-          "maxTemp": 17,
-          "minTemp": 9,
+          "code": 45,
+          "maxTemp": 16,
+          "minTemp": 7,
           "pop": 16
         },
         {
           "date": "12/5",
           "dow": "土",
-          "code": 55,
-          "maxTemp": 18,
-          "minTemp": 9,
+          "code": 51,
+          "maxTemp": 16,
+          "minTemp": 7,
           "pop": 74
         }
       ]
@@ -847,49 +847,49 @@ window.NEWS_DATA = {
       "pop": 100,
       "hourly": [
         {
-          "time": "03:00",
+          "time": "04:00",
           "code": 0,
-          "temp": 7,
-          "pop": 98
-        },
-        {
-          "time": "06:00",
-          "code": 1,
           "temp": 6,
-          "pop": 51
+          "pop": 86
         },
         {
-          "time": "09:00",
+          "time": "07:00",
           "code": 1,
-          "temp": 8,
-          "pop": 6
+          "temp": 7,
+          "pop": 34
         },
         {
-          "time": "12:00",
-          "code": 0,
-          "temp": 11,
+          "time": "10:00",
+          "code": 1,
+          "temp": 10,
           "pop": 2
         },
         {
-          "time": "15:00",
+          "time": "13:00",
+          "code": 0,
+          "temp": 11,
+          "pop": 1
+        },
+        {
+          "time": "16:00",
           "code": 0,
           "temp": 11,
           "pop": 0
         },
         {
-          "time": "18:00",
+          "time": "19:00",
           "code": 0,
           "temp": 8,
           "pop": 0
         },
         {
-          "time": "21:00",
+          "time": "22:00",
           "code": 0,
-          "temp": 6,
+          "temp": 5,
           "pop": 0
         },
         {
-          "time": "00:00",
+          "time": "01:00",
           "code": 0,
           "temp": 4,
           "pop": 0
@@ -923,33 +923,33 @@ window.NEWS_DATA = {
         {
           "date": "12/2",
           "dow": "水",
-          "code": 45,
+          "code": 51,
           "maxTemp": 17,
-          "minTemp": 5,
+          "minTemp": 6,
           "pop": 2
         },
         {
           "date": "12/3",
           "dow": "木",
-          "code": 51,
-          "maxTemp": 17,
-          "minTemp": 8,
+          "code": 81,
+          "maxTemp": 16,
+          "minTemp": 10,
           "pop": 61
         },
         {
           "date": "12/4",
           "dow": "金",
           "code": 45,
-          "maxTemp": 17,
-          "minTemp": 10,
+          "maxTemp": 16,
+          "minTemp": 6,
           "pop": 4
         },
         {
           "date": "12/5",
           "dow": "土",
           "code": 80,
-          "maxTemp": 16,
-          "minTemp": 10,
+          "maxTemp": 17,
+          "minTemp": 6,
           "pop": 87
         }
       ]
@@ -965,49 +965,49 @@ window.NEWS_DATA = {
       "pop": 92,
       "hourly": [
         {
-          "time": "03:00",
+          "time": "04:00",
           "code": 0,
-          "temp": 9,
-          "pop": 43
+          "temp": 8,
+          "pop": 27
         },
         {
-          "time": "06:00",
+          "time": "07:00",
           "code": 0,
           "temp": 8,
           "pop": 0
         },
         {
-          "time": "09:00",
+          "time": "10:00",
           "code": 0,
-          "temp": 10,
+          "temp": 11,
           "pop": 0
         },
         {
-          "time": "12:00",
-          "code": 0,
-          "temp": 12,
-          "pop": 0
-        },
-        {
-          "time": "15:00",
+          "time": "13:00",
           "code": 0,
           "temp": 13,
           "pop": 0
         },
         {
-          "time": "18:00",
+          "time": "16:00",
           "code": 0,
-          "temp": 9,
+          "temp": 13,
           "pop": 0
         },
         {
-          "time": "21:00",
+          "time": "19:00",
+          "code": 0,
+          "temp": 8,
+          "pop": 0
+        },
+        {
+          "time": "22:00",
           "code": 0,
           "temp": 7,
           "pop": 0
         },
         {
-          "time": "00:00",
+          "time": "01:00",
           "code": 0,
           "temp": 6,
           "pop": 0
@@ -1051,13 +1051,13 @@ window.NEWS_DATA = {
           "dow": "木",
           "code": 51,
           "maxTemp": 20,
-          "minTemp": 11,
+          "minTemp": 12,
           "pop": 45
         },
         {
           "date": "12/4",
           "dow": "金",
-          "code": 51,
+          "code": 45,
           "maxTemp": 19,
           "minTemp": 11,
           "pop": 14
@@ -1065,9 +1065,9 @@ window.NEWS_DATA = {
         {
           "date": "12/5",
           "dow": "土",
-          "code": 53,
-          "maxTemp": 18,
-          "minTemp": 13,
+          "code": 61,
+          "maxTemp": 20,
+          "minTemp": 10,
           "pop": 79
         }
       ]
@@ -1077,55 +1077,55 @@ window.NEWS_DATA = {
       "region": "九州",
       "temp": 10,
       "code": 2,
-      "wind": 35,
+      "wind": 34,
       "maxTemp": 10,
       "minTemp": 7,
       "pop": 98,
       "hourly": [
         {
-          "time": "03:00",
+          "time": "04:00",
           "code": 2,
           "temp": 10,
-          "pop": 43
+          "pop": 26
         },
         {
-          "time": "06:00",
+          "time": "07:00",
           "code": 1,
           "temp": 10,
           "pop": 0
         },
         {
-          "time": "09:00",
+          "time": "10:00",
           "code": 1,
           "temp": 10,
           "pop": 0
         },
         {
-          "time": "12:00",
+          "time": "13:00",
           "code": 0,
           "temp": 10,
           "pop": 0
         },
         {
-          "time": "15:00",
+          "time": "16:00",
           "code": 0,
           "temp": 10,
           "pop": 0
         },
         {
-          "time": "18:00",
+          "time": "19:00",
           "code": 0,
           "temp": 10,
           "pop": 0
         },
         {
-          "time": "21:00",
+          "time": "22:00",
           "code": 0,
           "temp": 8,
           "pop": 0
         },
         {
-          "time": "00:00",
+          "time": "01:00",
           "code": 0,
           "temp": 7,
           "pop": 0
@@ -1167,8 +1167,8 @@ window.NEWS_DATA = {
         {
           "date": "12/3",
           "dow": "木",
-          "code": 51,
-          "maxTemp": 22,
+          "code": 55,
+          "maxTemp": 19,
           "minTemp": 13,
           "pop": 75
         },
@@ -1176,16 +1176,16 @@ window.NEWS_DATA = {
           "date": "12/4",
           "dow": "金",
           "code": 51,
-          "maxTemp": 19,
-          "minTemp": 12,
+          "maxTemp": 18,
+          "minTemp": 10,
           "pop": 11
         },
         {
           "date": "12/5",
           "dow": "土",
-          "code": 95,
-          "maxTemp": 18,
-          "minTemp": 12,
+          "code": 81,
+          "maxTemp": 16,
+          "minTemp": 10,
           "pop": 92
         }
       ]
@@ -1194,56 +1194,56 @@ window.NEWS_DATA = {
       "name": "那覇",
       "region": "沖縄",
       "temp": 17,
-      "code": 3,
-      "wind": 28,
+      "code": 2,
+      "wind": 27,
       "maxTemp": 19,
       "minTemp": 17,
       "pop": 0,
       "hourly": [
         {
-          "time": "03:00",
-          "code": 3,
-          "temp": 18,
+          "time": "04:00",
+          "code": 1,
+          "temp": 17,
           "pop": 0
         },
         {
-          "time": "06:00",
+          "time": "07:00",
+          "code": 3,
+          "temp": 17,
+          "pop": 0
+        },
+        {
+          "time": "10:00",
+          "code": 3,
+          "temp": 19,
+          "pop": 0
+        },
+        {
+          "time": "13:00",
           "code": 2,
-          "temp": 17,
+          "temp": 19,
           "pop": 0
         },
         {
-          "time": "09:00",
-          "code": 3,
-          "temp": 18,
-          "pop": 0
-        },
-        {
-          "time": "12:00",
+          "time": "16:00",
           "code": 3,
           "temp": 19,
           "pop": 0
         },
         {
-          "time": "15:00",
-          "code": 3,
-          "temp": 19,
-          "pop": 0
-        },
-        {
-          "time": "18:00",
-          "code": 3,
+          "time": "19:00",
+          "code": 0,
           "temp": 18,
           "pop": 0
         },
         {
-          "time": "21:00",
+          "time": "22:00",
           "code": 3,
           "temp": 17,
           "pop": 0
         },
         {
-          "time": "00:00",
+          "time": "01:00",
           "code": 3,
           "temp": 17,
           "pop": 0
@@ -1269,15 +1269,15 @@ window.NEWS_DATA = {
         {
           "date": "12/1",
           "dow": "火",
-          "code": 51,
+          "code": 3,
           "maxTemp": 24,
-          "minTemp": 18,
+          "minTemp": 19,
           "pop": 4
         },
         {
           "date": "12/2",
           "dow": "水",
-          "code": 55,
+          "code": 51,
           "maxTemp": 25,
           "minTemp": 22,
           "pop": 77
@@ -1285,23 +1285,23 @@ window.NEWS_DATA = {
         {
           "date": "12/3",
           "dow": "木",
-          "code": 51,
+          "code": 53,
           "maxTemp": 26,
-          "minTemp": 21,
+          "minTemp": 23,
           "pop": 74
         },
         {
           "date": "12/4",
           "dow": "金",
-          "code": 3,
+          "code": 51,
           "maxTemp": 26,
-          "minTemp": 21,
+          "minTemp": 22,
           "pop": 38
         },
         {
           "date": "12/5",
           "dow": "土",
-          "code": 2,
+          "code": 51,
           "maxTemp": 26,
           "minTemp": 23,
           "pop": 18
@@ -2038,24 +2038,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "玉城ティナ、『デューン』完結編イベントでポールの政略結婚に言及",
+      "title": "timelesz寺西・原が約2年ぶり「SHOCK」再集結",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-11-29 00:54",
-      "publishedTs": 1795881268,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261129-00000352-oric-000-1-view.jpg?exp=10800",
-      "summary": "12月18日に日米同時公開される映画『デューン 砂の惑星PART3』に先駆け、TOHOシネマズ日本橋でイベントが開催。登壇した玉城ティナさんが主人公ポールの政略結婚について語りました。",
+      "publishedAt": "2026-11-29 04:23",
+      "publishedTs": 1795893837,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261129-04884732-mdpr-000-2-view.jpg?exp=10800",
+      "summary": "約2年ぶりの再集結となった「SHOCK」公演で、timeleszの寺西拓人と原嘉孝が喜びを語りました。佐藤勝利も「SHOCK細胞がある」と熱い思いを明かしています。",
       "points": [
-        "『デューン 砂の惑星PART3』が12月18日に日米同時公開",
-        "公開に先駆けTOHOシネマズ日本橋で関連イベントを実施",
-        "玉城ティナさんがポールの政略結婚の行方に注目するコメント"
+        "寺西拓人と原嘉孝が約2年ぶりに「SHOCK」へ出演",
+        "佐藤勝利が「SHOCK細胞がある」と実感を語る",
+        "豪華キャストが東京ガーデンシアターの会見に集結"
       ],
-      "impact": "大作SF映画の完結編に向けたプロモーションが本格化しており、年末の映画興行市場での大きな集客が見込まれます。",
+      "impact": "人気舞台の同窓会公演に対する出演者たちの強い絆と熱量がファンやエンタメ市場の注目を集めています。",
       "tags": [
-        "デューン",
-        "玉城ティナ",
-        "映画"
+        "timelesz",
+        "寺西拓人",
+        "原嘉孝"
       ],
-      "url": "https://news.yahoo.co.jp/articles/b013d9a471e621c310748e6884c3d38b3aa560b6?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/2c390da88cc167dfa33f3943de36e9199729349d?source=rss",
       "isAiEnriched": true
     },
     {
@@ -2148,24 +2148,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "引退から21年、佐々木主浩さんの近影に「身体デカい」と反響",
+      "title": "堂本光一「思い出共有したい」SHOCK特別公演開幕",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-11-29 00:30",
-      "publishedTs": 1795879802,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261129-00010003-nishispo-000-1-view.jpg?exp=10800",
-      "summary": "大リーグやプロ野球で活躍した〝大魔神〟こと佐々木主浩さんの近影が話題となっています。通話中もフォークの握りを披露する姿に、ファンから懐かしさや驚きの声が寄せられました。",
+      "publishedAt": "2026-11-29 04:01",
+      "publishedTs": 1795892513,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261129-00000001-chuspo-000-1-view.jpg?exp=10800",
+      "summary": "堂本光一が座長を務める「Endless SHOCK Memories-CONTINUE-」が開幕しました。全国9都市を巡り、名場面をパフォーマンスとトークで振り返ります。",
       "points": [
-        "引退から21年を迎えた佐々木主浩さんの近影が公開",
-        "通話中も代名詞であるフォークの握りを見せる様子が話題",
-        "「身体デカい」「安心感が懐かしい」などSNS等で大きな反響"
+        "東京ガーデンシアターで初日を迎えた記念会見",
+        "全国9都市10会場で名場面をパフォーマンスとトークでたどる",
+        "堂本光一が思い出を共有する楽しさを語る"
       ],
-      "impact": "往年のスター選手の変わらない存在感がSNSで話題となり、スポーツファンや野球界への関心を高めるきっかけとなっています。",
+      "impact": "25年の軌跡をたどる全国ツアーのスタートとなり、多くのファンにとって感動的なイベントとなっています。",
       "tags": [
-        "佐々木主浩",
-        "大魔神",
-        "プロ野球"
+        "堂本光一",
+        "Endless SHOCK",
+        "舞台開幕"
       ],
-      "url": "https://news.yahoo.co.jp/articles/5cd50f2637b70102c280d2ef08e36d19771d0db9?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/032a3bade28c9d94dbab1265ee1d3ee9dd36868c?source=rss",
       "isAiEnriched": true
     },
     {
@@ -2258,24 +2258,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "人気コスプレイヤー・えなこ、TV出演時の雰囲気が激変し話題に",
+      "title": "堂本光一、2年ぶりフライングで筋肉に異変！？",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-11-29 00:20",
-      "publishedTs": 1795879201,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261129-00010002-nishispo-000-1-view.jpg?exp=10800",
-      "summary": "人気コスプレイヤーのえなこさんがテレビ出演した際の近影が、これまでの印象と大きく異なるとしてSNSなどで話題を集めています。視聴者からは驚きの声が相次いで寄せられています。",
+      "publishedAt": "2026-11-29 04:00",
+      "publishedTs": 1795892442,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261129-00380714-fujitv-000-1-view.jpg?exp=10800",
+      "summary": "約2年ぶりにフライングを披露した堂本光一が“フライング筋”の異変を告白しました。また、ふぉ〜ゆ〜の松崎祐介が後継者に全力で立候補し会場を沸かせました。",
       "points": [
-        "コスプレイヤーのえなこさんの近影が話題に",
-        "テレビ出演時の雰囲気が普段と大きく変化",
-        "視聴者から驚きの声や反響が相次ぐ"
+        "堂本光一が約2年ぶりのフライングを披露",
+        "自分だけ発達している“フライング筋”に異変を感じたとコメント",
+        "ふぉ〜ゆ〜・松崎祐介が後継者に全力立候補"
       ],
-      "impact": "人気タレントやインフルエンサーのメディア露出におけるイメージチェンジは、SNSでの話題拡散やファンの関心を大きく左右します。",
+      "impact": "名作舞台の継承やキャストのユーモアあふれるやり取りが、今後の公演の大きな見どころとなっています。",
       "tags": [
-        "えなこ",
-        "エンタメ",
-        "テレビ出演"
+        "堂本光一",
+        "松崎祐介",
+        "ふぉ〜ゆ〜"
       ],
-      "url": "https://news.yahoo.co.jp/articles/4d5b43e57d0132098689a1cb20c58253e031993f?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/ac375fef3388e7ca6b032d651f8578f78cbf6db2?source=rss",
       "isAiEnriched": true
     },
     {
@@ -2368,24 +2368,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "『ゴジラ-0.0』英国アカデミー賞の12部門でエントリー",
+      "title": "堂本光一「このメンバーでまた集まれるってエモい！」",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-11-29 00:11",
-      "publishedTs": 1795878697,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261129-00015000-thrjapan-000-1-view.jpg?exp=10800",
-      "summary": "山崎貴監督のヒット作『ゴジラ-0.0』が、第80回英国アカデミー賞のエントリーリストに選出された。作品賞や視覚効果賞など計12部門でのノミネートに期待が高まる。",
+      "publishedAt": "2026-11-29 04:00",
+      "publishedTs": 1795892440,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261129-00380568-fujitv-000-1-view.jpg?exp=10800",
+      "summary": "「Endless SHOCK Memories -CONTINUE-」の開幕を迎え、堂本光一が“SHOCK細胞”を持つ後輩たちとの再会に感慨深い心境を語りました。",
       "points": [
-        "第80回英国アカデミー賞（BAFTA）にエントリー",
-        "作品賞、監督賞、視覚効果賞など計12部門が対象",
-        "神木隆之介や浜辺美波らの出演作として海外でも注目"
+        "“同窓会”公演の幕開けに堂本光一が感激",
+        "“SHOCK細胞”をもつ後輩たちとの再会を喜ぶ",
+        "2128回上演の歴史を引き継ぐ特別ステージが開幕"
       ],
-      "impact": "日本映画のVFX技術とストーリーテリングの高さが、国際的な映画賞で再び高く評価される契機となります。",
+      "impact": "長年愛されてきた舞台の歴史と、出演者たちの強い絆を感じさせるエピソードとして話題を呼んでいます。",
       "tags": [
-        "映画",
-        "ゴジラ-0.0",
-        "エンタメ"
+        "堂本光一",
+        "Endless SHOCK",
+        "同窓会"
       ],
-      "url": "https://news.yahoo.co.jp/articles/bc8f54f13b2ca0e8545d6e4f55e6c40c503c8936?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/fdf495fa0056e8c1018e979a5c06674803a45251?source=rss",
       "isAiEnriched": true
     },
     {
@@ -2478,24 +2478,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "声優・鬼頭明里の大胆なロングヘアイメチェンに反響",
+      "title": "堂本光一、timeleszらの躍進に「登竜門に？」",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-11-29 00:10",
-      "publishedTs": 1795878602,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261129-00010001-nishispo-000-1-view.jpg?exp=10800",
-      "summary": "人気声優の鬼頭明里が自身のSNSなどで公開した近影が話題となっている。前日までロングヘアだった髪型を大きく変えた雰囲気に、ファンから絶賛の声が相次いだ。",
+      "publishedAt": "2026-11-29 04:00",
+      "publishedTs": 1795892411,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261129-00000002-natalien-000-1-view.jpg?exp=10800",
+      "summary": "「SHOCK」の世界を届ける堂本光一が、timeleszやふぉ～ゆ～の近年の躍進に笑顔を見せました。「いつからデビューの登竜門に？」とユーモアを交えて語っています。",
       "points": [
-        "人気声優・鬼頭明里が大胆なイメチェンを披露",
-        "ロングヘアから一変した新鮮なスタイルに注目",
-        "ファンからは絶賛や驚きのコメントが続出"
+        "パフォーマンスとトークで「SHOCK」の歴史を振り返る公演",
+        "timeleszやふぉ～ゆ～の躍進に堂本光一が笑顔",
+        "グループの成長とこれまでの歩みを温かく見守る姿勢を披露"
       ],
-      "impact": "SNSを通じたファンとのコミュニケーションや、人気タレントのビジュアル変化が大きな話題を生む好例です。",
+      "impact": "育成と舞台の歴史がリンクする様子が、事務所のタレントたちの活躍を改めて印象付けています。",
       "tags": [
-        "声優",
-        "エンタメ",
-        "SNS"
+        "堂本光一",
+        "timelesz",
+        "ふぉ～ゆ～"
       ],
-      "url": "https://news.yahoo.co.jp/articles/9e8023149dd6a1c496c1510e81c97d83be8fb8c8?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/5c49951c1df0e30ec65018349bf7466e518b7691?source=rss",
       "isAiEnriched": true
     },
     {
@@ -2588,24 +2588,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "アニメ『#ゾンビさがしてます』新キャラ役に乾夏寧",
+      "title": "堂本光一、デビュー前から「すごい」と思った後輩",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-11-29 00:00",
-      "publishedTs": 1795878011,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261129-00000001-nataliec-000-1-view.jpg?exp=10800",
-      "summary": "カツヲ原作によるTVアニメ『#ゾンビさがしてます』の追加キャストが発表された。旅の新たな仲間であるゾンビのゾン子役として、声優の乾夏寧が出演する。",
+      "publishedAt": "2026-11-29 04:00",
+      "publishedTs": 1795892403,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261129-04884881-mdpr-000-1-view.jpg?exp=10800",
+      "summary": "「Endless SHOCK」開幕会見で、DOMOTOの堂本光一がデビュー前から「絶対にすごい」と感じていたSTARTOタレントについて明かしました。",
       "points": [
-        "カツヲ原作の人気TVアニメ化企画",
-        "新キャラクター・ゾン子のキャストに乾夏寧が決定",
-        "キャラクタービジュアルおよびメインPVも公開"
+        "会見でSTARTOタレントの才能について言及",
+        "デビュー前からの印象的なエピソードを披露",
+        "後輩たちの高いポテンシャルを絶賛"
       ],
-      "impact": "放送に向けた情報解禁が続くことで、原作ファンおよびアニメファンの期待感が高まっています。",
+      "impact": "トップアーティストである堂本光一の視点から語られる後輩評は、ファンや業界関係者の間で注目を集めています。",
       "tags": [
-        "アニメ",
-        "エンタメ",
-        "声優"
+        "堂本光一",
+        "DOMOTO",
+        "STARTO"
       ],
-      "url": "https://news.yahoo.co.jp/articles/9098a47903dda36989655f601c8f0a20a14b5722?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/bac63706d688b20d8e9063d47a23c5ef6d88215d?source=rss",
       "isAiEnriched": true
     },
     {
@@ -2698,24 +2698,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "『明石家サンタ』クリスマスイブに2年ぶり生放送決定",
+      "title": "堂本光一「SHOCK」本編継承の可能性に言及",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-11-29 00:00",
-      "publishedTs": 1795878005,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261129-00010000-tvlife-000-1-view.jpg?exp=10800",
-      "summary": "名物特番『明石家サンタの史上最大のクリスマスプレゼントショー』が12月24日深夜に生放送されることが決定した。司会の八木亜希子も出演し、2年ぶりの復活となる。",
+      "publishedAt": "2026-11-29 04:00",
+      "publishedTs": 1795892403,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261129-04884872-mdpr-000-1-view.jpg?exp=10800",
+      "summary": "「Endless SHOCK Memories」の開幕会見で、堂本光一が本編継承の可能性について言及しました。後継者に名乗りを上げる人物も現れ、会場を盛り上げました。",
       "points": [
-        "フジテレビ系の恒例特番が2年ぶりに復活",
-        "12月24日深夜0時25分から2時間の生放送",
-        "明石家さんまと八木亜希子のコンビが復活"
+        "「SHOCK」本編の継承について堂本光一が言及",
+        "後継者に名乗りを上げるキャストが登場",
+        "作品の未来に向けた前向きな発言が飛び出す"
       ],
-      "impact": "年末の風物詩である人気番組の復活により、クリスマスイブの夜のエンタメシーンが一層盛り上がります。",
+      "impact": "伝説的なミュージカルの今後の展開や後継者問題に、ファンの期待と関心がさらに高まっています。",
       "tags": [
-        "テレビ",
-        "バラエティ",
-        "明石家サンタ"
+        "堂本光一",
+        "SHOCK",
+        "後継者"
       ],
-      "url": "https://news.yahoo.co.jp/articles/0e1c063406ed8df2cdeac11673bbdbc0c7cbfe5e?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/092cfa5d2499e9aea3d655dd572733d3d82e6da7?source=rss",
       "isAiEnriched": true
     },
     {
@@ -2808,46 +2808,46 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "布袋寅泰、88歳伝説の写真家との再会2ショットに反響",
+      "title": "堂本光一の25年間軌跡をたどる舞台が開幕",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-11-29 00:00",
-      "publishedTs": 1795878001,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261129-00010000-nishispo-000-1-view.jpg?exp=10800",
-      "summary": "ギタリストの布袋寅泰が自身のSNSを更新し、世界的な伝説の写真家との再会を果たした2ショット写真を披露。ファンからは温かい称賛と元気な姿を喜ぶ声が寄せられた。",
+      "publishedAt": "2026-11-29 04:00",
+      "publishedTs": 1795892403,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261129-41281790-nksports-000-2-view.jpg?exp=10800",
+      "summary": "堂本光一の主演ミュージカルの軌跡をたどる特別公演が東京ガーデンシアターで開幕しました。終わりなき「SHOCK」の物語を新たに紡いでいきます。",
       "points": [
-        "ギタリストの布袋寅泰が最新の2ショットを公開",
-        "88歳の世界的カメラマンとの世代を超えた交流",
-        "ファンから「いつまでもお元気で」と温かい声援"
+        "2000年の上演から続く25年間の軌跡をたどる舞台",
+        "東京ガーデンシアターでの開幕記念会見を実施",
+        "終わりなき物語を未来へと繋ぐ公演がスタート"
       ],
-      "impact": "音楽界と写真界を代表するレジェンド同士の親交が、ファンやメディアの間で大きな話題となっています。",
+      "impact": "日本演劇界を牽引してきた大人気シリーズの新たな挑戦として、メディアや市場で大きく取り上げられています。",
       "tags": [
-        "音楽",
-        "芸能",
-        "布袋寅泰"
+        "堂本光一",
+        "Endless SHOCK",
+        "25周年"
       ],
-      "url": "https://news.yahoo.co.jp/articles/705002bed9d3d8bb3b398959eb9425ee740f50e0?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/f5c592bd44888db92b28b8682f8d9bee4152683b?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "subculture",
-      "title": "歌手のLiSAと声優の鈴木達央が離婚を発表",
-      "source": "oricon.co.jp",
-      "publishedAt": "2026-11-28 18:46",
-      "publishedTs": 1795859206,
-      "image": "https://contents.oricon.co.jp/upimg/news/2496000/2495941/20261128_183037_p_o_71849652.jpg",
-      "summary": "歌手のLiSAさんと声優の鈴木達央さんが連名で離婚を発表。お互いを尊重し話し合いを重ねた結果、6年の結婚生活に幕を下ろし、今後は親として協力して子どもを育てていくとしています。",
+      "title": "読切漫画『ヒミツの遊びは煙の中で』。シーシャ屋で描かれる癒やし",
+      "source": "tonarinoyj.jp",
+      "publishedAt": "2026-11-28 12:01",
+      "publishedTs": 1795834902,
+      "image": "https://cdn-img.tonarinoyj.jp/public/series-thumbnail/12207421984544055929-575c816d3b42ccd03564bd3b49d48975?1795172524",
+      "summary": "山本まと氏による新作読切。長男としての重圧に疲れた主人公・鉱太が、シーシャ屋のお姉さんに愚痴をこぼす中で提案された誘いとは。煙の中で揺れる大人な関係と癒やしの時間を見事に描く。",
       "points": [
-        "歌手のLiSAと声優の鈴木達央が離婚を公表",
-        "十分な話し合いを重ねた上での円満な結論であることを強調",
-        "今後は親として協力し子育てにあたる方針を示す"
+        "山本まと氏の新作読み切り作品",
+        "シーシャ屋を舞台にした交流を描く",
+        "疲れた男性を癒やす「お姉さん」"
       ],
-      "impact": "著名人夫婦のライフスタイルの変化としてファンやエンタメ業界に大きな驚きと影響を与えています。",
+      "impact": "シーシャという現代的なモチーフを通じ、癒やしを求める読者層に響く作品として注目される。",
       "tags": [
-        "芸能",
-        "LiSA",
-        "鈴木達央"
+        "漫画",
+        "となりのヤングジャンプ",
+        "シーシャ"
       ],
-      "url": "https://www.oricon.co.jp/news/2495941/full/",
+      "url": "https://tonarinoyj.jp/episode/12207421984544056515",
       "isAiEnriched": true
     },
     {
@@ -2918,24 +2918,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "『明石家サンタ』聖夜に放送決定、2年ぶりコンビ復活",
+      "title": "堂本光一、2年ぶりSHOCKは「エモい」",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-11-29 00:00",
-      "publishedTs": 1795878000,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261129-00000322-oric-000-1-view.jpg?exp=10800",
-      "summary": "1990年開始の長寿番組『明石家サンタの史上最大のクリスマスプレゼントショー』が、24日深夜24時25分より放送決定。さんま×八木コンビの復活に喜びの声が出ています。",
+      "publishedAt": "2026-11-29 04:00",
+      "publishedTs": 1795892403,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261129-11281361-sph-000-1-view.jpg?exp=10800",
+      "summary": "全10会場49公演を予定する「Endless SHOCK Memories-CONTINUE-」が28日に開幕。堂本光一が2年ぶりの世界観を「エモい」と表現しました。",
       "points": [
-        "12月24日深夜24時25分より放送開始",
-        "1990年開始の歴史あるクリスマス特番",
-        "八木アナも「油断してました」とコメント"
+        "全10会場49公演の大規模なメモリアル公演が開幕",
+        "寺西拓人や原嘉孝、ふぉ～ゆ～のデビューを祝福",
+        "堂本光一が久々のカンパニー結集に感慨深げな表情"
       ],
-      "impact": "年末の風物詩ともいえる特別番組の復活は、多くの視聴者にとって嬉しいサプライズとなりました。",
+      "impact": "全国のファン待望のツアーがスタートし、各地での盛り上がりと経済効果が期待されます。",
       "tags": [
-        "テレビ",
-        "バラエティ",
-        "特番"
+        "堂本光一",
+        "SHOCK",
+        "寺西拓人"
       ],
-      "url": "https://news.yahoo.co.jp/articles/10efbbdb79257dd3f3bda1167bd2a069ee8703fc?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/797de19d06c4c0da958647aa867cffc5459ea122?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3028,24 +3028,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "タカラトミーアーツ「ベイマックス」新作フィギュア発売",
+      "title": "“ポスト光一”はふぉ～ゆ～松崎？光一の反応は",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-11-29 00:00",
-      "publishedTs": 1795878000,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261129-00000005-imphbw-000-1-view.jpg?exp=10800",
-      "summary": "タカラトミーアーツは、人気キャラクターの新作フィギュア「PERIHAPI! ベイマックス -コスチュームコレクション-」を12月に発売することを発表した。",
+      "publishedAt": "2026-11-29 04:00",
+      "publishedTs": 1795892402,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261129-41281984-nksports-000-1-view.jpg?exp=10800",
+      "summary": "舞台開幕会見で、ふぉ～ゆ～の松崎祐介が“ポスト光一”に名乗りを上げました。堂本光一がまさかのあっさりOKを出し、メンバーが驚く一幕がありました。",
       "points": [
-        "タカラトミーアーツの新作カプセルトイ・フィギュア",
-        "シークレット1種を含む全8種のラインナップ",
-        "ベイマックスの多様なコスチュームを楽しめる仕様"
+        "ふぉ～ゆ～が舞台への熱い思いと意気込みを語る",
+        "松崎祐介が“ポスト光一”に立候補",
+        "堂本光一のあっさりとした快諾にメンバーが驚愕"
       ],
-      "impact": "ディズニーの人気キャラクターグッズとして、幅広いコレクター層やファンからの需要が見込まれます。",
+      "impact": "和やかな記者会見の様子がエンタメニュースで広く取り上げられ、カンパニーの仲の良さが話題になっています。",
       "tags": [
-        "ホビー",
-        "ディズニー",
-        "グッズ"
+        "ふぉ～ゆ～",
+        "松崎祐介",
+        "堂本光一"
       ],
-      "url": "https://news.yahoo.co.jp/articles/0b48e7b1e61c0753d7974b6ed981dcb440d97304?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/958774da609a80838d41fc793c2607041756678e?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3138,46 +3138,46 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "劇場版Gレコ「G-セルフ」パーフェクトパックが販売中",
+      "title": "堂本光一「死ぬかと思いました」2年ぶりフライング",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-11-29 00:00",
-      "publishedTs": 1795878000,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261129-00000004-imphbw-000-1-view.jpg?exp=10800",
-      "summary": "劇場版『Gのレコンギスタ』の最終決戦仕様を再現したガンプラ「HG 1/144 ガンダムベース限定 G-セルフ (パーフェクトパック装備型)」が店頭で販売中。",
+      "publishedAt": "2026-11-29 04:00",
+      "publishedTs": 1795892402,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261129-00010000-theadline-000-1-view.jpg?exp=10800",
+      "summary": "開幕記念会見に出席した堂本光一が、2年ぶりのフライング披露について「死ぬかと思った」とジョークを交えつつ、“フライング筋”の発達ぶりを語りました。",
       "points": [
-        "劇場版『Gのレコンギスタ』の最終決戦仕様を立体化",
-        "ガンダムベース限定のHG 1/144スケールプラモデル",
-        "パーフェクトパックの複雑な形状と武装を精密に再現"
+        "有明・東京ガーデンシアターでの開幕記念会見を開催",
+        "佐藤勝利ら主要キャストが一同に集結",
+        "久々のフライングにまつわるユーモア満載のエピソードを披露"
       ],
-      "impact": "ガンダムファンや熱心なプラモデル愛好家にとって、限定アイテムとして高いコレクション価値を持っています。",
+      "impact": "過酷なフライングに挑む座長の変わらぬプロ意識とユーモアが、多くのファンの笑いと感心を誘っています。",
       "tags": [
-        "ガンダム",
-        "ホビー",
-        "プラモデル"
+        "堂本光一",
+        "佐藤勝利",
+        "フライング"
       ],
-      "url": "https://news.yahoo.co.jp/articles/88442160e4db3f48d3cac61a906df8585b9348fb?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/7ba1cbed8aff71970e36c4908f19afb3455e65a8?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "subculture",
-      "title": "読切漫画『ヒミツの遊びは煙の中で』。シーシャ屋で描かれる癒やし",
-      "source": "tonarinoyj.jp",
-      "publishedAt": "2026-11-28 12:01",
-      "publishedTs": 1795834902,
-      "image": "https://cdn-img.tonarinoyj.jp/public/series-thumbnail/12207421984544055929-575c816d3b42ccd03564bd3b49d48975?1795172524",
-      "summary": "山本まと氏による新作読切。長男としての重圧に疲れた主人公・鉱太が、シーシャ屋のお姉さんに愚痴をこぼす中で提案された誘いとは。煙の中で揺れる大人な関係と癒やしの時間を見事に描く。",
+      "title": "歌手のLiSAと声優の鈴木達央が離婚を発表",
+      "source": "oricon.co.jp",
+      "publishedAt": "2026-11-28 18:46",
+      "publishedTs": 1795859206,
+      "image": "https://contents.oricon.co.jp/upimg/news/2496000/2495941/20261128_183037_p_o_71849652.jpg",
+      "summary": "歌手のLiSAさんと声優の鈴木達央さんが連名で離婚を発表。お互いを尊重し話し合いを重ねた結果、6年の結婚生活に幕を下ろし、今後は親として協力して子どもを育てていくとしています。",
       "points": [
-        "山本まと氏の新作読み切り作品",
-        "シーシャ屋を舞台にした交流を描く",
-        "疲れた男性を癒やす「お姉さん」"
+        "歌手のLiSAと声優の鈴木達央が離婚を公表",
+        "十分な話し合いを重ねた上での円満な結論であることを強調",
+        "今後は親として協力し子育てにあたる方針を示す"
       ],
-      "impact": "シーシャという現代的なモチーフを通じ、癒やしを求める読者層に響く作品として注目される。",
+      "impact": "著名人夫婦のライフスタイルの変化としてファンやエンタメ業界に大きな驚きと影響を与えています。",
       "tags": [
-        "漫画",
-        "となりのヤングジャンプ",
-        "シーシャ"
+        "芸能",
+        "LiSA",
+        "鈴木達央"
       ],
-      "url": "https://tonarinoyj.jp/episode/12207421984544056515",
+      "url": "https://www.oricon.co.jp/news/2495941/full/",
       "isAiEnriched": true
     },
     {
@@ -3248,24 +3248,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "RG Hi-νガンダムのチタニウムフィニッシュが販売中",
+      "title": "堂本光一『SHOCK』継承熱望「作品が残ると嬉しい」",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-11-29 00:00",
-      "publishedTs": 1795878000,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261129-00000003-imphbw-000-1-view.jpg?exp=10800",
-      "summary": "「機動戦士ガンダム 逆襲のシャア ベルトーチカ・チルドレン」に登場するHi-νガンダムのガンダムベース限定豪華仕様キットが現在販売中。美しい光沢コーティングが魅力です。",
+      "publishedAt": "2026-11-29 04:00",
+      "publishedTs": 1795892400,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261129-00000055-spnannex-000-2-view.jpg?exp=10800",
+      "summary": "堂本光一が主演する舞台のメモリアル公演が開幕。2年前に終幕した主演作について、誰かに受け継がれ作品自体が今後も残り続けてほしいと強い願いを語りました。",
       "points": [
-        "RG 1/144スケールでの立体化",
-        "チタニウムフィニッシュによる美しい光沢コーティング",
-        "ガンダムベース各店での限定販売アイテム"
+        "東京ガーデンシアターでメモリアル公演が開幕",
+        "シリーズ終幕から2年を経て作品の未来に言及",
+        "後輩などへ作品が継承されて残ることを熱望"
       ],
-      "impact": "ガンプラファンやコレクターの間で、高い質感を持つ限定キットとして注目を集めています。",
+      "impact": "長年愛された大型舞台作品の存続や後継者の登場にファンの期待が高まっています。",
       "tags": [
-        "ガンプラ",
-        "ガンダム",
-        "ホビー"
+        "堂本光一",
+        "舞台",
+        "Endless SHOCK"
       ],
-      "url": "https://news.yahoo.co.jp/articles/7518148afdfecad8489a7dd165c4615c483fc26e?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/4ca549515af547f27dd9e64f7377638ef04db118?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3358,24 +3358,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "METAL BUILD ガンダムデュナメス2次抽選本日締切",
+      "title": "堂本光一『SHOCK』豪華キャスト再集結 フライングも復活",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-11-29 00:00",
-      "publishedTs": 1795878000,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261129-00000002-imphbw-000-1-view.jpg?exp=10800",
-      "summary": "「機動戦士ガンダム00」に登場する「METAL BUILD ガンダムデュナメス」2次発送分の抽選申込が、本日11月29日23時まで受付中です。価格は33,000円。",
+      "publishedAt": "2026-11-29 04:00",
+      "publishedTs": 1795892400,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261129-00000002-sanspo-000-1-view.jpg?exp=10800",
+      "summary": "堂本光一が豪華共演陣とともに新公演の初日を迎えました。名物であるフライング演出も復活し、「死ぬかと思いました」と過酷さを振り返りつつ笑顔を見せました。",
       "points": [
-        "対象商品は「METAL BUILD ガンダムデュナメス」",
-        "2次発送分の抽選申込の締切は本日夜",
-        "価格は税込み33,000円で2027年2月発送予定"
+        "全国10会場を巡る豪華キャストによる新公演が開幕",
+        "ファン待望の名物フライング演出を2年ぶりに披露",
+        "過酷な挑戦をユーモア交じりに振り返り会場を沸かす"
       ],
-      "impact": "人気シリーズの高価格帯フィギュアとあって、ファンの間で最後の申込みに駆け込みが起きています。",
+      "impact": "迫力あるフライング演出の復活が舞台エンタメ市場を大きく盛り上げています。",
       "tags": [
-        "ガンダム",
-        "フィギュア",
-        "限定商品"
+        "堂本光一",
+        "フライング",
+        "エンタメ"
       ],
-      "url": "https://news.yahoo.co.jp/articles/9c01fb36d09768bf0f72917a84f85231c6350897?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/51752120bd1b7728c56e5d4a668d490809e6c9a3?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3468,24 +3468,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "METAL ROBOT魂カルラ本日予約締切",
+      "title": "堂本光一『SHOCK』継承に前向き ふぉ〜ゆ〜松崎が名乗り",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-11-29 00:00",
-      "publishedTs": 1795878000,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261129-00000001-imphbw-000-1-view.jpg?exp=10800",
-      "summary": "「機動戦士ガンダムSEED FREEDOM」より、「METAL ROBOT魂 ＜SIDE MS＞ ブラックナイトスコード カルラ」などの予約受付が本日で終了します。",
+      "publishedAt": "2026-11-29 04:00",
+      "publishedTs": 1795892400,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261129-01106193-encount-000-1-view.jpg?exp=10800",
+      "summary": "開幕記念会見にて堂本光一が作品継承への前向きな姿勢を明かしました。会見中には長年共演してきた「ふぉ〜ゆ〜」の松崎祐介が後継者に立候補する場面もありました。",
       "points": [
-        "「機動戦士ガンダムSEED FREEDOM」の人気機体を立体化",
-        "METAL ROBOT魂シリーズの高品質な可動フィギュア",
-        "本日が予約申込の最終締め切り日"
+        "堂本光一が誰かへの作品継承を肯定的に語る",
+        "会見でふぉ〜ゆ〜の松崎祐介が後継者に名乗り出る",
+        "長年築き上げたキャスト同士の深い信頼関係を披露"
       ],
-      "impact": "映画のヒットに伴い関連アイテムの需要が高まっており、ファン必見の予約案件となっています。",
+      "impact": "キャスト間の絆やユーモアが伝わり、今後のキャスティング展開にも注目です。",
       "tags": [
-        "ガンダムSEED",
-        "フィギュア",
-        "予約"
+        "堂本光一",
+        "ふぉ〜ゆ〜",
+        "会見"
       ],
-      "url": "https://news.yahoo.co.jp/articles/861786258e91bfc181aa85945c24658940aba680?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/44be0ad4065c6102fce48ac923daab8c206b4350?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3578,24 +3578,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "『明石家サンタ』2年ぶり復活、八木アナ「油断してました」",
+      "title": "堂本光一、2年ぶりフライングに自虐 本編再開の可能性も？",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-11-29 00:00",
-      "publishedTs": 1795878000,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261129-01106129-encount-000-1-view.jpg?exp=10800",
-      "summary": "明石家さんまと八木亜希子アナのコンビでおなじみの生放送バラエティー『明石家サンタ史上最大のクリスマスプレゼントショー』が、2年ぶりに復活することが発表されました。",
+      "publishedAt": "2026-11-29 04:00",
+      "publishedTs": 1795892400,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261129-00195076-crankinn-000-1-view.jpg?exp=10800",
+      "summary": "取材会見に登壇した堂本光一は、2年ぶりのフライングに自虐を交えて言及。さらに今後の『SHOCK』本編再演の可能性についても含みを持たせ、ファンを期待させました。",
       "points": [
-        "名物クリスマス生放送番組が2年ぶりに復活",
-        "明石家さんまと八木亜希子アナのコンビが再び実現",
-        "出演者からも驚きと喜びの声が寄せられる"
+        "豪華キャストが揃い踏みした開幕記念会見を開催",
+        "久しぶりのフライングに「死ぬかと思いました」と本音",
+        "将来的な舞台本編の展開や可能性にも言及"
       ],
-      "impact": "クリスマスイブの恒例番組の復活に、多くのテレビファンやネットユーザーから歓喜の声が上がっています。",
+      "impact": "将来的な本編復活の可能性が示唆され、演劇界内外で話題を呼んでいます。",
       "tags": [
-        "テレビ",
-        "バラエティ",
-        "明石家さんま"
+        "堂本光一",
+        "佐藤勝利",
+        "舞台"
       ],
-      "url": "https://news.yahoo.co.jp/articles/57e07757c09e276fdc3bc1ccbae64c8f39451a63?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/f8207f6dc059656450b229d82b92e06fdeb29d43?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3688,24 +3688,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "TDSインディ・ジョーンズ明日より運営再開",
+      "title": "堂本光一、2年ぶり宙舞いに苦笑い 公演回数にも言及",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-11-29 00:00",
-      "publishedTs": 1795878000,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261129-00000002-impgmw-000-1-view.jpg?exp=10800",
-      "summary": "東京ディズニーシーの人気アトラクション「インディ・ジョーンズ・アドベンチャー：クリスタルスカルの魔宮」が、休止期間を経て明日11月30日より運営を再開します。",
+      "publishedAt": "2026-11-29 04:00",
+      "publishedTs": 1795892400,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261129-01106516-encount-000-1-view.jpg?exp=10800",
+      "summary": "名物のリボンフライングを2年ぶりに披露した堂本光一が、体への負担をユーモラスに語りました。公演スケジュールに触れつつも、完走に向けて力強く意気込みました。",
       "points": [
-        "東京ディズニーシーの代表的なアトラクション",
-        "明日11月30日より通常通りの運営を再開",
-        "パークの混雑状況や体験への期待が高まる"
+        "名物演出のリボンフライングを2年ぶりに再演",
+        "過酷なアクロバットに「死ぬかと思いました」と自虐",
+        "ハードな日程に対しても全力で挑む姿勢を強調"
       ],
-      "impact": "週末や今後のパーク来園者にとって、人気アトラクションの復活は大きな朗報となります。",
+      "impact": "40代後半でも妥協しないプロ意識の高さが多くのファンに勇気を与えています。",
       "tags": [
-        "ディズニー",
-        "テーマパーク",
-        "お出かけ"
+        "堂本光一",
+        "アクロバット",
+        "舞台"
       ],
-      "url": "https://news.yahoo.co.jp/articles/482eae22f285697fa3734c7b8dca2e0ec8e71e3a?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/b958fd853e5b3505f7f938bafebd834365b21ddb?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3798,24 +3798,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "「ファイナルファンタジーXV」が発売10周年を迎える",
+      "title": "佐藤勝利・寺西拓人・原嘉孝『SHOCK』出演に喜び語る",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-11-29 00:00",
-      "publishedTs": 1795878000,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261129-00000001-impgmw-000-1-view.jpg?exp=10800",
-      "summary": "大作RPG「ファイナルファンタジーXV」が記念すべき10周年を迎えました。広大な世界観やキャラクターたちとの旅の思い出が、多くのファンやプレイヤーの間で振り返られています。",
+      "publishedAt": "2026-11-29 04:00",
+      "publishedTs": 1795892400,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261129-00000351-oric-000-1-view.jpg?exp=10800",
+      "summary": "佐藤勝利、寺西拓人、原嘉孝が新公演に出演。新体制での共演となる中、音楽が鳴れば自然と体が動くなど、体に染み付いた作品への愛着と出演の喜びを語りました。",
       "points": [
-        "「ファイナルファンタジーXV」が記念すべき10周年に",
-        "独特な世界観やストーリーが今なお愛され続ける",
-        "プレイヤーの間で思い出話や祝福の声がSNSで広がる"
+        "佐藤勝利、寺西拓人、原嘉孝が揃って会見に登場",
+        "「音がかかると身体が覚えている」と強い結束を実感",
+        "歴史あるステージに再び立てる喜びを語る"
       ],
-      "impact": "シリーズタイトルの歴史と、ファンコミュニティにおける根強い人気を再確認させる契機となりました。",
+      "impact": "若手・中堅キャストの成長とグループを超えた絆がファンの熱視線を集めています。",
       "tags": [
-        "ゲーム",
-        "FF15",
-        "記念"
+        "佐藤勝利",
+        "寺西拓人",
+        "原嘉孝"
       ],
-      "url": "https://news.yahoo.co.jp/articles/34b4781e19f31f387ebcaa707b799363afc40229?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/1b80aca69a9e0b7cc623cc382cf98b7b7237376d?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3908,24 +3908,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "「明石家サンタ」復活、不幸話を笑いに変えるクリスマス",
+      "title": "堂本光一、ふぉ〜ゆ〜のデビューに感慨「エモくないですか」",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-11-29 00:00",
-      "publishedTs": 1795878000,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261129-00000001-tvguidew-000-1-view.jpg?exp=10800",
-      "summary": "12月24日深夜に放送されるフジテレビ系のクリスマス生放送バラエティー「明石家サンタ」が2年ぶりに復活。名コンビが視聴者の寄せた不幸話を笑いへと昇華させます。",
+      "publishedAt": "2026-11-29 04:00",
+      "publishedTs": 1795892400,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261129-00000350-oric-000-1-view.jpg?exp=10800",
+      "summary": "堂本光一が、長年ステージを共にしてきた「ふぉ〜ゆ〜」のCDデビューについて言及。苦楽を共にしてきた後輩たちの新たな門出を「エモい」と心から祝福しました。",
       "points": [
-        "12月24日深夜0時25分からの生放送が決定",
-        "明石家さんまと八木亜希子の絶妙な掛け合いが復活",
-        "視聴者の不幸話を引き出す恒例の企画を実施"
+        "長年『SHOCK』を支えてきたふぉ〜ゆ〜との共演",
+        "後輩グループの悲願のCDデビューに堂本が感慨を吐露",
+        "「エモくないですか」と率直な祝福の言葉を贈る"
       ],
-      "impact": "クリスマスイブの深夜を彩る名物番組の復活により、年末のエンタメムードが一層盛り上がります。",
+      "impact": "苦労を重ねたユニットの飛躍が、応援する多くのファンに大きな感動を届けています。",
       "tags": [
-        "テレビ",
-        "明石家サンタ",
-        "クリスマス"
+        "堂本光一",
+        "ふぉ〜ゆ〜",
+        "デビュー"
       ],
-      "url": "https://news.yahoo.co.jp/articles/f40be3fa6a456b5659746a546deffce4eb9d692a?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/88c41201a7f1b7dd2a94c057f049bc097223da61?source=rss",
       "isAiEnriched": true
     },
     {
@@ -4018,24 +4018,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "フジ「明石家サンタ」2年ぶり復活、イブ深夜に放送",
+      "title": "47歳・堂本光一、2年ぶりフライングに「死ぬかと思った」",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-11-29 00:00",
-      "publishedTs": 1795878000,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261129-00000008-spnannex-000-2-view.jpg?exp=10800",
-      "summary": "フジテレビは29日、明石家さんまが司会を務める2時間特番「明石家サンタの史上最大のクリスマスプレゼントショー」を、12月24日深夜零時25分から放送すると発表しました。",
+      "publishedAt": "2026-11-29 04:00",
+      "publishedTs": 1795892400,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261129-00000348-oric-000-1-view.jpg?exp=10800",
+      "summary": "47歳を迎えた堂本光一が、2年ぶりに舞台上で代名詞のフライングに挑戦。「死ぬかと思いました」と本音を漏らしつつも、完成度の高い圧巻のパフォーマンスを届けました。",
       "points": [
-        "フジテレビが12月24日深夜の放送を発表",
-        "明石家さんまが司会を務める恒例の2時間特番",
-        "八木亜希子アナも出演しおなじみのトークを展開"
+        "47歳を迎えて挑んだ2年ぶりの過酷なフライング",
+        "会見では「死ぬかと思いました」とぼやき会場を笑わせる",
+        "年齢を感じさせない圧倒的なステージパフォーマンスを披露"
       ],
-      "impact": "年末の風物詩の復活決定に、SNSなどでも大きな話題と期待を集めています。",
+      "impact": "年齢を重ねてもなおトップを走り続ける姿勢が、幅広い世代の刺激となっています。",
       "tags": [
-        "テレビ",
-        "フジテレビ",
-        "年末年始"
+        "堂本光一",
+        "エンタメ",
+        "舞台"
       ],
-      "url": "https://news.yahoo.co.jp/articles/fd1ccbd2c016b881de53fcb43dcbe78d1aea0cf0?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/743f5c60c8e6db33fa82bb66590bc0e2aa6e0f13?source=rss",
       "isAiEnriched": true
     },
     {
@@ -4128,24 +4128,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "高橋凛の7年前からの激ヤセ大変身が「別人級」と話題",
+      "title": "関西ジュニア千秋楽 嶋﨑斗亜ら15人が万感の熱狂ライブ",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-11-28 23:50",
-      "publishedTs": 1795877423,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261128-00010070-nishispo-000-1-view.jpg?exp=10800",
-      "summary": "グラビアアイドル・高橋凛の過去から現在にかけてのビフォーアフター写真が「昔と今で全く別人」とネット上で大きな話題を集め、多くのファンから驚きの声が上がっています。",
+      "publishedAt": "2026-11-29 04:00",
+      "publishedTs": 1795892400,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261129-00000339-oric-000-1-view.jpg?exp=10800",
+      "summary": "嶋﨑斗亜、大西風雅、岡﨑彪太郎ら関西ジュニア15人が大阪公演の最終日を迎えました。「粉もんちゃうで」と熱い想いを叫び、万感の思いを込めたステージを届けました。",
       "points": [
-        "グラビアアイドル・高橋凛の近影が話題に",
-        "7年前からの激ヤセによる見事な大変身を披露",
-        "ネット上では称賛や驚きのコメントが続出"
+        "関西ジュニアによるコンサートツアーが大阪で千秋楽",
+        "嶋﨑斗亜ら次世代を担う15人が迫力のパフォーマンス",
+        "関西ならではの熱気とプライドが溢れるステージを展開"
       ],
-      "impact": "美を追求する姿勢や努力の成果が注目され、美容やダイエットのモチベーションとして話題になっています。",
+      "impact": "関西発の次世代アイドルの台頭がエンタメ界の活性化を後押ししています。",
       "tags": [
-        "グラビア",
-        "美容",
-        "SNS"
+        "関西ジュニア",
+        "嶋﨑斗亜",
+        "ライブ"
       ],
-      "url": "https://news.yahoo.co.jp/articles/b98124f9401b48ac52b21457908784f498c01347?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/a8e587b09ebd1b51afad87df4a5f2901aefe7415?source=rss",
       "isAiEnriched": true
     },
     {
@@ -4238,24 +4238,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "今田美桜の壱岐でのオフショットに「顔はめ合成？」と騒然",
+      "title": "ビョン・ウソクの日本ファンミ独占放送 貴重な裏側映像も",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-11-28 23:50",
-      "publishedTs": 1795877402,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261128-00010069-nishispo-000-1-view.jpg?exp=10800",
-      "summary": "女優・今田美桜の出身地である“神々が宿る島”壱岐でのオフショットが公開されました。ユニークなゆるキャラや写真の雰囲気にネット上がざわついています。",
+      "publishedAt": "2026-11-29 03:50",
+      "publishedTs": 1795891800,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261129-00000306-oric-000-1-view.jpg?exp=10800",
+      "summary": "韓国の人気俳優ビョン・ウソクが横浜で開催したアジアファンミーティング日本公演がテレビ初放送。本編のほか、素顔が垣間見える貴重な舞台裏映像も公開されます。",
       "points": [
-        "女優・今田美桜の最新オフショットを公開",
-        "福岡県出身の彼女が訪れた壱岐での一コマ",
-        "ユニークな要素にファンから多くのコメントが寄せられる"
+        "Kアリーナ横浜での日本ファンミーティングを独占放送",
+        "CS衛星劇場にてテレビ初となるファン必見の特番",
+        "公演本編に加え貴重なビハインド映像もたっぷり収録"
       ],
-      "impact": "人気女優のプライベート感あふれるショットとして、SNSのタイムラインで広く拡散され注目を集めています。",
+      "impact": "大人気韓流スターの貴重映像の初放送は、韓流ファンや関連市場で話題必至です。",
       "tags": [
-        "今田美桜",
-        "女優",
-        "芸能"
+        "ビョン・ウソク",
+        "韓流",
+        "CS放送"
       ],
-      "url": "https://news.yahoo.co.jp/articles/f66629babaaa1968aab64c2bd89115e4b5f058af?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/fa34df8d14032a3a76bc82cf0602414910c92b19?source=rss",
       "isAiEnriched": true
     },
     {
@@ -4326,24 +4326,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "黒谷友香（50）の最新オフショットに「美魔女」と称賛",
+      "title": "玉城ティナ、『デューン』完結編イベントでポールの政略結婚に言及",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-11-28 23:45",
-      "publishedTs": 1795877133,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261128-10292528-abemav-000-1-view.jpg?exp=10800",
-      "summary": "俳優の黒谷友香が自身のInstagramで最新のオフショットを公開した。仕事現場での様子をとらえた姿に「別人級」「スタイルが素晴らしい」とファンから多くの反響が寄せられている。",
+      "publishedAt": "2026-11-29 00:54",
+      "publishedTs": 1795881268,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261129-00000352-oric-000-1-view.jpg?exp=10800",
+      "summary": "12月18日に日米同時公開される映画『デューン 砂の惑星PART3』に先駆け、TOHOシネマズ日本橋でイベントが開催。登壇した玉城ティナさんが主人公ポールの政略結婚について語りました。",
       "points": [
-        "俳優の黒谷友香が最新オフショットをInstagramで公開",
-        "「誰か分からなかった」と驚きの声があがるほどの変貌ぶり",
-        "ネット上では「美魔女」「スタイル素晴らしい」と大きな反響"
+        "『デューン 砂の惑星PART3』が12月18日に日米同時公開",
+        "公開に先駆けTOHOシネマズ日本橋で関連イベントを実施",
+        "玉城ティナさんがポールの政略結婚の行方に注目するコメント"
       ],
-      "impact": "年齢を重ねても美しさを保ち続けるライフスタイルや、日々の美容維持への関心がさらに高まりそうです。",
+      "impact": "大作SF映画の完結編に向けたプロモーションが本格化しており、年末の映画興行市場での大きな集客が見込まれます。",
       "tags": [
-        "黒谷友香",
-        "Instagram",
-        "美魔女"
+        "デューン",
+        "玉城ティナ",
+        "映画"
       ],
-      "url": "https://news.yahoo.co.jp/articles/1347b94942dac2448afd8088dd8fd223a1a71f03?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/b013d9a471e621c310748e6884c3d38b3aa560b6?source=rss",
       "isAiEnriched": true
     },
     {
@@ -4414,24 +4414,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "元テレ東アナ・青木佐知、夫との夫婦お揃いショットに反響",
+      "title": "引退から21年、佐々木主浩さんの近影に「身体デカい」と反響",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-11-28 23:40",
-      "publishedTs": 1795876823,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261128-00010068-nishispo-000-1-view.jpg?exp=10800",
-      "summary": "元テレビ東京アナウンサーでタレントの青木佐知が公開した近影が注目を集めている。日米通算2730安打を放った夫との夫婦お揃いショットに、ファンから温かいコメントが相次いでいる。",
+      "publishedAt": "2026-11-29 00:30",
+      "publishedTs": 1795879802,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261129-00010003-nishispo-000-1-view.jpg?exp=10800",
+      "summary": "大リーグやプロ野球で活躍した〝大魔神〟こと佐々木主浩さんの近影が話題となっています。通話中もフォークの握りを披露する姿に、ファンから懐かしさや驚きの声が寄せられました。",
       "points": [
-        "元テレ東アナウンサーでタレントの青木佐知が近影を公開",
-        "日米通算2730安打の大打者である夫との夫婦お揃いショットを披露",
-        "ファンからは「素敵な写真」「夫婦時間を楽しんで」と祝福の声"
+        "引退から21年を迎えた佐々木主浩さんの近影が公開",
+        "通話中も代名詞であるフォークの握りを見せる様子が話題",
+        "「身体デカい」「安心感が懐かしい」などSNS等で大きな反響"
       ],
-      "impact": "現役を引退したスポーツ選手夫妻の仲睦まじいプライベートな姿は、多くのファンの心を和ませています。",
+      "impact": "往年のスター選手の変わらない存在感がSNSで話題となり、スポーツファンや野球界への関心を高めるきっかけとなっています。",
       "tags": [
-        "青木佐知",
-        "アナウンサー",
-        "夫婦"
+        "佐々木主浩",
+        "大魔神",
+        "プロ野球"
       ],
-      "url": "https://news.yahoo.co.jp/articles/8297899eb2b2fb4fff36137b83523aceb0805d97?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/5cd50f2637b70102c280d2ef08e36d19771d0db9?source=rss",
       "isAiEnriched": true
     },
     {
@@ -4502,24 +4502,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "プロレスラー火野裕士、心不全からの奇跡のリング復帰報告",
+      "title": "人気コスプレイヤー・えなこ、TV出演時の雰囲気が激変し話題に",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-11-28 23:40",
-      "publishedTs": 1795876809,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261128-00010067-nishispo-000-1-view.jpg?exp=10800",
-      "summary": "心不全での緊急搬送と手術を乗り越えたプロレスラーの火野裕士が、1年9カ月ぶりとなるリング復帰を報告した。「一度死にかけた」壮絶な闘病を経ての復帰に、ファンから祝福と感動の声が殺到している。",
+      "publishedAt": "2026-11-29 00:20",
+      "publishedTs": 1795879201,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261129-00010002-nishispo-000-1-view.jpg?exp=10800",
+      "summary": "人気コスプレイヤーのえなこさんがテレビ出演した際の近影が、これまでの印象と大きく異なるとしてSNSなどで話題を集めています。視聴者からは驚きの声が相次いで寄せられています。",
       "points": [
-        "プロレスラーの火野裕士が1年9カ月ぶりにリング復帰を報告",
-        "過去に心不全で緊急搬送され手術を受ける大病を経験",
-        "ファンからは「生きてくれていることが嬉しい」「感動した」と反響"
+        "コスプレイヤーのえなこさんの近影が話題に",
+        "テレビ出演時の雰囲気が普段と大きく変化",
+        "視聴者から驚きの声や反響が相次ぐ"
       ],
-      "impact": "大病を乗り越えて大好きな舞台に戻ってきた姿は、多くの人々に勇気と感動を与えています。",
+      "impact": "人気タレントやインフルエンサーのメディア露出におけるイメージチェンジは、SNSでの話題拡散やファンの関心を大きく左右します。",
       "tags": [
-        "火野裕士",
-        "プロレス",
-        "復帰"
+        "えなこ",
+        "エンタメ",
+        "テレビ出演"
       ],
-      "url": "https://news.yahoo.co.jp/articles/6e1845d63b4c5b21017cf1685f328b2fc91993c2?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/4d5b43e57d0132098689a1cb20c58253e031993f?source=rss",
       "isAiEnriched": true
     }
   ]
