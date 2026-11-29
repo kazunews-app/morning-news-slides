@@ -1,72 +1,72 @@
 window.NEWS_DATA = {
   "date": "2026年11月30日 (月)",
-  "updatedAt": "2026-11-30 02:57",
+  "updatedAt": "2026-11-30 03:50",
   "title": "TREND NEWS",
   "keywords": [
-    "マクドナルド",
-    "販売再開",
-    "ザクザクジューシー",
-    "新レギュラー",
-    "チキンバーガー"
+    "少年ジャンプ＋",
+    "JUMP新世界漫画賞",
+    "広末涼子",
+    "AERA",
+    "再出発"
   ],
   "weatherCities": [
     {
       "name": "札幌",
       "region": "北海道",
       "temp": -2,
-      "code": 3,
-      "wind": 12,
+      "code": 2,
+      "wind": 11,
       "maxTemp": 7,
       "minTemp": -2,
       "pop": 75,
       "hourly": [
         {
-          "time": "02:00",
-          "code": 2,
-          "temp": -2,
-          "pop": 0
-        },
-        {
-          "time": "05:00",
+          "time": "03:00",
           "code": 3,
           "temp": -2,
           "pop": 0
         },
         {
-          "time": "08:00",
+          "time": "06:00",
           "code": 3,
-          "temp": 0,
+          "temp": -2,
           "pop": 0
         },
         {
-          "time": "11:00",
-          "code": 2,
-          "temp": 5,
-          "pop": 5
+          "time": "09:00",
+          "code": 3,
+          "temp": 2,
+          "pop": 0
         },
         {
-          "time": "14:00",
-          "code": 85,
+          "time": "12:00",
+          "code": 2,
           "temp": 6,
-          "pop": 46
+          "pop": 12
         },
         {
-          "time": "17:00",
+          "time": "15:00",
+          "code": 2,
+          "temp": 6,
+          "pop": 55
+        },
+        {
+          "time": "18:00",
+          "code": 3,
+          "temp": 4,
+          "pop": 8
+        },
+        {
+          "time": "21:00",
           "code": 3,
           "temp": 5,
-          "pop": 21
+          "pop": 39
         },
         {
-          "time": "20:00",
-          "code": 3,
-          "temp": 5,
-          "pop": 24
-        },
-        {
-          "time": "23:00",
+          "time": "00:00",
           "code": 53,
           "temp": 5,
-          "pop": 75
+          "pop": 88
         }
       ],
       "daily": [
@@ -132,58 +132,58 @@ window.NEWS_DATA = {
       "name": "仙台",
       "region": "東北",
       "temp": 3,
-      "code": 0,
-      "wind": 3,
-      "maxTemp": 14,
+      "code": 1,
+      "wind": 4,
+      "maxTemp": 15,
       "minTemp": 3,
       "pop": 0,
       "hourly": [
         {
-          "time": "02:00",
+          "time": "03:00",
           "code": 0,
           "temp": 3,
           "pop": 0
         },
         {
-          "time": "05:00",
-          "code": 1,
+          "time": "06:00",
+          "code": 0,
           "temp": 3,
           "pop": 0
         },
         {
-          "time": "08:00",
-          "code": 1,
-          "temp": 4,
-          "pop": 0
-        },
-        {
-          "time": "11:00",
+          "time": "09:00",
           "code": 0,
-          "temp": 11,
+          "temp": 6,
           "pop": 0
         },
         {
-          "time": "14:00",
+          "time": "12:00",
+          "code": 0,
+          "temp": 12,
+          "pop": 0
+        },
+        {
+          "time": "15:00",
           "code": 0,
           "temp": 14,
           "pop": 0
         },
         {
-          "time": "17:00",
+          "time": "18:00",
           "code": 0,
           "temp": 10,
           "pop": 0
         },
         {
-          "time": "20:00",
+          "time": "21:00",
           "code": 0,
-          "temp": 9,
+          "temp": 8,
           "pop": 0
         },
         {
-          "time": "23:00",
+          "time": "00:00",
           "code": 0,
-          "temp": 8,
+          "temp": 7,
           "pop": 0
         }
       ],
@@ -192,7 +192,7 @@ window.NEWS_DATA = {
           "date": "11/30",
           "dow": "今日",
           "code": 1,
-          "maxTemp": 14,
+          "maxTemp": 15,
           "minTemp": 3,
           "pop": 0
         },
@@ -200,7 +200,7 @@ window.NEWS_DATA = {
           "date": "12/1",
           "dow": "明日",
           "code": 51,
-          "maxTemp": 18,
+          "maxTemp": 19,
           "minTemp": 7,
           "pop": 73
         },
@@ -251,56 +251,56 @@ window.NEWS_DATA = {
       "region": "北陸",
       "temp": 6,
       "code": 3,
-      "wind": 12,
+      "wind": 11,
       "maxTemp": 15,
       "minTemp": 6,
       "pop": 92,
       "hourly": [
         {
-          "time": "02:00",
-          "code": 2,
-          "temp": 6,
-          "pop": 85
-        },
-        {
-          "time": "05:00",
+          "time": "03:00",
           "code": 3,
           "temp": 6,
-          "pop": 40
+          "pop": 92
         },
         {
-          "time": "08:00",
+          "time": "06:00",
           "code": 2,
-          "temp": 8,
+          "temp": 7,
+          "pop": 14
+        },
+        {
+          "time": "09:00",
+          "code": 2,
+          "temp": 9,
           "pop": 4
         },
         {
-          "time": "11:00",
-          "code": 2,
-          "temp": 12,
-          "pop": 1
-        },
-        {
-          "time": "14:00",
+          "time": "12:00",
           "code": 0,
           "temp": 14,
           "pop": 0
         },
         {
-          "time": "17:00",
+          "time": "15:00",
+          "code": 0,
+          "temp": 15,
+          "pop": 0
+        },
+        {
+          "time": "18:00",
           "code": 0,
           "temp": 12,
           "pop": 0
         },
         {
-          "time": "20:00",
+          "time": "21:00",
           "code": 0,
           "temp": 10,
           "pop": 0
         },
         {
-          "time": "23:00",
-          "code": 0,
+          "time": "00:00",
+          "code": 1,
           "temp": 9,
           "pop": 0
         }
@@ -319,7 +319,7 @@ window.NEWS_DATA = {
           "dow": "明日",
           "code": 51,
           "maxTemp": 18,
-          "minTemp": 8,
+          "minTemp": 9,
           "pop": 94
         },
         {
@@ -367,59 +367,59 @@ window.NEWS_DATA = {
     {
       "name": "金沢",
       "region": "北陸",
-      "temp": 7,
+      "temp": 8,
       "code": 2,
-      "wind": 5,
+      "wind": 7,
       "maxTemp": 15,
       "minTemp": 6,
       "pop": 0,
       "hourly": [
         {
-          "time": "02:00",
-          "code": 2,
+          "time": "03:00",
+          "code": 3,
           "temp": 7,
           "pop": 0
         },
         {
-          "time": "05:00",
-          "code": 1,
-          "temp": 9,
-          "pop": 0
-        },
-        {
-          "time": "08:00",
+          "time": "06:00",
           "code": 0,
           "temp": 9,
           "pop": 0
         },
         {
-          "time": "11:00",
+          "time": "09:00",
+          "code": 0,
+          "temp": 10,
+          "pop": 0
+        },
+        {
+          "time": "12:00",
           "code": 0,
           "temp": 14,
           "pop": 0
         },
         {
-          "time": "14:00",
+          "time": "15:00",
           "code": 0,
           "temp": 15,
           "pop": 0
         },
         {
-          "time": "17:00",
+          "time": "18:00",
+          "code": 0,
+          "temp": 11,
+          "pop": 0
+        },
+        {
+          "time": "21:00",
           "code": 0,
           "temp": 12,
           "pop": 0
         },
         {
-          "time": "20:00",
+          "time": "00:00",
           "code": 0,
-          "temp": 12,
-          "pop": 0
-        },
-        {
-          "time": "23:00",
-          "code": 0,
-          "temp": 13,
+          "temp": 14,
           "pop": 0
         }
       ],
@@ -427,7 +427,7 @@ window.NEWS_DATA = {
         {
           "date": "11/30",
           "dow": "今日",
-          "code": 2,
+          "code": 51,
           "maxTemp": 15,
           "minTemp": 6,
           "pop": 0
@@ -435,7 +435,7 @@ window.NEWS_DATA = {
         {
           "date": "12/1",
           "dow": "明日",
-          "code": 2,
+          "code": 51,
           "maxTemp": 18,
           "minTemp": 12,
           "pop": 100
@@ -487,55 +487,55 @@ window.NEWS_DATA = {
       "region": "関東",
       "temp": 6,
       "code": 0,
-      "wind": 5,
+      "wind": 4,
       "maxTemp": 13,
       "minTemp": 5,
       "pop": 0,
       "hourly": [
         {
-          "time": "02:00",
+          "time": "03:00",
           "code": 0,
           "temp": 6,
           "pop": 0
         },
         {
-          "time": "05:00",
-          "code": 0,
+          "time": "06:00",
+          "code": 1,
           "temp": 5,
           "pop": 0
         },
         {
-          "time": "08:00",
-          "code": 0,
-          "temp": 6,
+          "time": "09:00",
+          "code": 1,
+          "temp": 7,
           "pop": 0
         },
         {
-          "time": "11:00",
-          "code": 0,
-          "temp": 10,
-          "pop": 0
-        },
-        {
-          "time": "14:00",
-          "code": 0,
-          "temp": 13,
-          "pop": 0
-        },
-        {
-          "time": "17:00",
+          "time": "12:00",
           "code": 0,
           "temp": 12,
           "pop": 0
         },
         {
-          "time": "20:00",
+          "time": "15:00",
           "code": 0,
-          "temp": 10,
+          "temp": 13,
           "pop": 0
         },
         {
-          "time": "23:00",
+          "time": "18:00",
+          "code": 0,
+          "temp": 11,
+          "pop": 0
+        },
+        {
+          "time": "21:00",
+          "code": 0,
+          "temp": 8,
+          "pop": 0
+        },
+        {
+          "time": "00:00",
           "code": 0,
           "temp": 8,
           "pop": 0
@@ -545,7 +545,7 @@ window.NEWS_DATA = {
         {
           "date": "11/30",
           "dow": "今日",
-          "code": 0,
+          "code": 1,
           "maxTemp": 13,
           "minTemp": 5,
           "pop": 0
@@ -603,7 +603,7 @@ window.NEWS_DATA = {
     {
       "name": "名古屋",
       "region": "東海",
-      "temp": 6,
+      "temp": 5,
       "code": 0,
       "wind": 3,
       "maxTemp": 14,
@@ -611,50 +611,50 @@ window.NEWS_DATA = {
       "pop": 0,
       "hourly": [
         {
-          "time": "02:00",
-          "code": 1,
+          "time": "03:00",
+          "code": 0,
+          "temp": 5,
+          "pop": 0
+        },
+        {
+          "time": "06:00",
+          "code": 0,
+          "temp": 4,
+          "pop": 0
+        },
+        {
+          "time": "09:00",
+          "code": 0,
           "temp": 6,
           "pop": 0
         },
         {
-          "time": "05:00",
-          "code": 0,
-          "temp": 5,
-          "pop": 0
-        },
-        {
-          "time": "08:00",
-          "code": 0,
-          "temp": 5,
-          "pop": 0
-        },
-        {
-          "time": "11:00",
-          "code": 0,
-          "temp": 10,
-          "pop": 0
-        },
-        {
-          "time": "14:00",
-          "code": 0,
-          "temp": 14,
-          "pop": 0
-        },
-        {
-          "time": "17:00",
+          "time": "12:00",
           "code": 0,
           "temp": 12,
           "pop": 0
         },
         {
-          "time": "20:00",
+          "time": "15:00",
           "code": 0,
-          "temp": 10,
+          "temp": 14,
           "pop": 0
         },
         {
-          "time": "23:00",
+          "time": "18:00",
           "code": 0,
+          "temp": 12,
+          "pop": 0
+        },
+        {
+          "time": "21:00",
+          "code": 0,
+          "temp": 9,
+          "pop": 0
+        },
+        {
+          "time": "00:00",
+          "code": 1,
           "temp": 8,
           "pop": 0
         }
@@ -723,55 +723,55 @@ window.NEWS_DATA = {
       "region": "近畿",
       "temp": 6,
       "code": 0,
-      "wind": 2,
-      "maxTemp": 15,
+      "wind": 3,
+      "maxTemp": 14,
       "minTemp": 5,
       "pop": 0,
       "hourly": [
         {
-          "time": "02:00",
+          "time": "03:00",
           "code": 0,
           "temp": 6,
           "pop": 0
         },
         {
-          "time": "05:00",
+          "time": "06:00",
           "code": 0,
           "temp": 5,
           "pop": 0
         },
         {
-          "time": "08:00",
+          "time": "09:00",
           "code": 0,
-          "temp": 6,
+          "temp": 7,
           "pop": 0
         },
         {
-          "time": "11:00",
+          "time": "12:00",
           "code": 0,
-          "temp": 11,
+          "temp": 13,
           "pop": 0
         },
         {
-          "time": "14:00",
-          "code": 0,
-          "temp": 15,
-          "pop": 0
-        },
-        {
-          "time": "17:00",
+          "time": "15:00",
           "code": 0,
           "temp": 14,
           "pop": 0
         },
         {
-          "time": "20:00",
+          "time": "18:00",
           "code": 1,
-          "temp": 12,
+          "temp": 13,
           "pop": 0
         },
         {
-          "time": "23:00",
+          "time": "21:00",
+          "code": 0,
+          "temp": 11,
+          "pop": 0
+        },
+        {
+          "time": "00:00",
           "code": 0,
           "temp": 10,
           "pop": 0
@@ -782,7 +782,7 @@ window.NEWS_DATA = {
           "date": "11/30",
           "dow": "今日",
           "code": 1,
-          "maxTemp": 15,
+          "maxTemp": 14,
           "minTemp": 5,
           "pop": 0
         },
@@ -841,55 +841,55 @@ window.NEWS_DATA = {
       "region": "中国",
       "temp": 4,
       "code": 0,
-      "wind": 4,
-      "maxTemp": 16,
+      "wind": 5,
+      "maxTemp": 15,
       "minTemp": 4,
       "pop": 0,
       "hourly": [
         {
-          "time": "02:00",
+          "time": "03:00",
           "code": 0,
           "temp": 4,
           "pop": 0
         },
         {
-          "time": "05:00",
+          "time": "06:00",
           "code": 0,
           "temp": 4,
           "pop": 0
         },
         {
-          "time": "08:00",
+          "time": "09:00",
           "code": 0,
-          "temp": 5,
+          "temp": 7,
           "pop": 0
         },
         {
-          "time": "11:00",
-          "code": 0,
-          "temp": 12,
-          "pop": 0
-        },
-        {
-          "time": "14:00",
-          "code": 0,
-          "temp": 15,
-          "pop": 0
-        },
-        {
-          "time": "17:00",
+          "time": "12:00",
           "code": 0,
           "temp": 14,
           "pop": 0
         },
         {
-          "time": "20:00",
+          "time": "15:00",
           "code": 0,
-          "temp": 12,
+          "temp": 15,
           "pop": 0
         },
         {
-          "time": "23:00",
+          "time": "18:00",
+          "code": 0,
+          "temp": 13,
+          "pop": 0
+        },
+        {
+          "time": "21:00",
+          "code": 0,
+          "temp": 11,
+          "pop": 0
+        },
+        {
+          "time": "00:00",
           "code": 1,
           "temp": 11,
           "pop": 0
@@ -900,7 +900,7 @@ window.NEWS_DATA = {
           "date": "11/30",
           "dow": "今日",
           "code": 1,
-          "maxTemp": 16,
+          "maxTemp": 15,
           "minTemp": 4,
           "pop": 0
         },
@@ -959,57 +959,57 @@ window.NEWS_DATA = {
       "region": "四国",
       "temp": 5,
       "code": 0,
-      "wind": 5,
+      "wind": 6,
       "maxTemp": 16,
-      "minTemp": 5,
+      "minTemp": 4,
       "pop": 0,
       "hourly": [
         {
-          "time": "02:00",
+          "time": "03:00",
           "code": 0,
           "temp": 5,
           "pop": 0
         },
         {
-          "time": "05:00",
+          "time": "06:00",
           "code": 0,
           "temp": 5,
           "pop": 0
         },
         {
-          "time": "08:00",
+          "time": "09:00",
           "code": 0,
-          "temp": 6,
+          "temp": 9,
           "pop": 0
         },
         {
-          "time": "11:00",
-          "code": 1,
-          "temp": 13,
+          "time": "12:00",
+          "code": 0,
+          "temp": 15,
           "pop": 0
         },
         {
-          "time": "14:00",
+          "time": "15:00",
           "code": 0,
           "temp": 16,
           "pop": 0
         },
         {
-          "time": "17:00",
+          "time": "18:00",
           "code": 0,
-          "temp": 14,
+          "temp": 13,
           "pop": 0
         },
         {
-          "time": "20:00",
+          "time": "21:00",
           "code": 0,
           "temp": 11,
           "pop": 0
         },
         {
-          "time": "23:00",
+          "time": "00:00",
           "code": 0,
-          "temp": 10,
+          "temp": 11,
           "pop": 0
         }
       ],
@@ -1019,7 +1019,7 @@ window.NEWS_DATA = {
           "dow": "今日",
           "code": 1,
           "maxTemp": 16,
-          "minTemp": 5,
+          "minTemp": 4,
           "pop": 0
         },
         {
@@ -1077,55 +1077,55 @@ window.NEWS_DATA = {
       "region": "九州",
       "temp": 7,
       "code": 0,
-      "wind": 9,
+      "wind": 10,
       "maxTemp": 18,
       "minTemp": 7,
       "pop": 0,
       "hourly": [
         {
-          "time": "02:00",
+          "time": "03:00",
           "code": 0,
           "temp": 7,
           "pop": 0
         },
         {
-          "time": "05:00",
+          "time": "06:00",
           "code": 0,
           "temp": 8,
           "pop": 0
         },
         {
-          "time": "08:00",
+          "time": "09:00",
           "code": 0,
-          "temp": 8,
+          "temp": 10,
           "pop": 0
         },
         {
-          "time": "11:00",
+          "time": "12:00",
           "code": 0,
-          "temp": 14,
+          "temp": 16,
           "pop": 0
         },
         {
-          "time": "14:00",
-          "code": 0,
-          "temp": 17,
-          "pop": 0
-        },
-        {
-          "time": "17:00",
+          "time": "15:00",
           "code": 0,
           "temp": 17,
           "pop": 0
         },
         {
-          "time": "20:00",
+          "time": "18:00",
+          "code": 0,
+          "temp": 17,
+          "pop": 0
+        },
+        {
+          "time": "21:00",
           "code": 0,
           "temp": 15,
           "pop": 0
         },
         {
-          "time": "23:00",
+          "time": "00:00",
           "code": 0,
           "temp": 15,
           "pop": 0
@@ -1194,56 +1194,56 @@ window.NEWS_DATA = {
       "name": "那覇",
       "region": "沖縄",
       "temp": 18,
-      "code": 2,
-      "wind": 10,
+      "code": 3,
+      "wind": 11,
       "maxTemp": 22,
       "minTemp": 18,
       "pop": 0,
       "hourly": [
         {
-          "time": "02:00",
+          "time": "03:00",
           "code": 2,
           "temp": 18,
           "pop": 0
         },
         {
-          "time": "05:00",
+          "time": "06:00",
           "code": 3,
           "temp": 18,
           "pop": 0
         },
         {
-          "time": "08:00",
+          "time": "09:00",
           "code": 2,
-          "temp": 19,
+          "temp": 20,
           "pop": 0
         },
         {
-          "time": "11:00",
+          "time": "12:00",
           "code": 3,
           "temp": 21,
           "pop": 0
         },
         {
-          "time": "14:00",
+          "time": "15:00",
           "code": 3,
           "temp": 22,
           "pop": 0
         },
         {
-          "time": "17:00",
+          "time": "18:00",
           "code": 2,
-          "temp": 21,
-          "pop": 0
-        },
-        {
-          "time": "20:00",
-          "code": 1,
           "temp": 20,
           "pop": 0
         },
         {
-          "time": "23:00",
+          "time": "21:00",
+          "code": 3,
+          "temp": 20,
+          "pop": 0
+        },
+        {
+          "time": "00:00",
           "code": 1,
           "temp": 20,
           "pop": 0
@@ -1730,24 +1730,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "subculture",
-      "title": "少年ジャンプ＋で新連載『ドウグマ』がスタート、第1話配信",
+      "title": "「東河」少年ジャンプ＋で公開、剣術修業を通じた青春と嫉妬を描く",
       "source": "shonenjumpplus.com",
-      "publishedAt": "2026-11-30 00:01",
-      "publishedTs": 1795964485,
-      "image": "https://cdn-ak-img.shonenjumpplus.com/public/series-thumbnail/9253191258174106758-a8e8f19eeebcfa3ab698df63173304cb?1795664539",
-      "summary": "マンガ誌アプリ「少年ジャンプ＋」にて、ワイルドモンキーによる注目の新連載『ドウグマ』の第1話が公開され、Web上での配信が本格的に始まりました。",
+      "publishedAt": "2026-11-30 01:14",
+      "publishedTs": 1795968857,
+      "image": "https://cdn-ak-img.shonenjumpplus.com/public/series-thumbnail/9253191258174106777-5b048b8fd6b84d563a7039650b92f950?1795746642",
+      "summary": "秦矢事実による読切漫画「東河」が少年ジャンプ＋で公開された。下校中にクラスメイトの剣術修業を目撃した主人公が、彼女と仲を深める中で嫉妬する人物が現れる物語だ。",
       "points": [
-        "少年ジャンプ＋にて『ドウグマ』第1話が配信開始",
-        "作者はワイルドモンキーが担当",
-        "アプリおよびウェブサイトで閲覧可能"
+        "26年9月期JUMP新世界漫画賞の受賞・掲載作",
+        "勉強と剣術修業を交換条件に仲を深める青春ストーリー",
+        "二人の関係に嫉妬するクラスメイトの登場で展開が動く"
       ],
-      "impact": "人気Web漫画プラットフォーム発の新たなヒット作誕生となるか、コンテンツ市場や読者の注目が集まります。",
+      "impact": "新人作家の斬新な設定が漫画ファンから注目を集めており、今後の連載化や次世代のヒット作誕生への期待が高まっている。",
       "tags": [
-        "少年ジャンプ＋",
         "漫画",
-        "新連載"
+        "少年ジャンプ＋",
+        "新人賞"
       ],
-      "url": "https://shonenjumpplus.com/episode/9253191258174207173",
+      "url": "https://shonenjumpplus.com/episode/9253191258174207278",
       "isAiEnriched": true
     },
     {
@@ -2148,46 +2148,46 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "マクドナルド「ザクザクジューシー」新チキン7商品が本日販売再開",
+      "title": "広末涼子、『AERA』でロングインタビュー掲載 3年間の葛藤と再出発語る",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-11-30 02:20",
-      "publishedTs": 1795972800,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-00000306-oric-000-1-view.jpg?exp=10800",
-      "summary": "日本マクドナルドは、一時販売を休止していた「ザクザクジューシーマック」シリーズやサイドメニューを含む新レギュラーチキン対象7商品の販売を、30日午前10時30分より再開しました。",
+      "publishedAt": "2026-11-30 03:00",
+      "publishedTs": 1795975200,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-00000311-oric-000-1-view.jpg?exp=10800",
+      "summary": "俳優の広末涼子のロングインタビューが、11月30日発売の週刊誌『AERA』12月7日号に掲載された。自問自答を繰り返したという3年間の思いや、独立後の再出発について語っている。",
       "points": [
-        "一時販売休止となっていた新レギュラーチキン商品が再開",
-        "30日午前10時30分より全7商品を対象に提供",
-        "バーガーシリーズに加えサイドメニューのももチキンも復活"
+        "11月30日発売の『AERA』12月7日号にロングインタビュー掲載",
+        "「自問自答を繰り返した3年間」の心境を告白",
+        "離婚・独立を経ての新たなスタートについて言及"
       ],
-      "impact": "休止していた人気商品の再開により、ランチ需要の回復や店舗利用者の満足度向上が期待されます。",
+      "impact": "人気俳優の本格的なメディア露出再開は芸能界でも大きな話題となり、今後の活動方針や世間の反応に注目が集まる。",
       "tags": [
-        "マクドナルド",
-        "グルメ",
-        "ファストフード"
+        "広末涼子",
+        "AERA",
+        "インタビュー"
       ],
-      "url": "https://news.yahoo.co.jp/articles/e6f2c3dc2a07c16ab3e143ca82d72c1d520ace45?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/4043f5e2ab3f202e03f18e8eb2d81e98432c68f5?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "subculture",
-      "title": "漫画『ふたりバス』第54話「うかれたひ」が公開",
-      "source": "sunday-webry.com",
-      "publishedAt": "2026-11-30 00:07",
-      "publishedTs": 1795964821,
-      "image": "https://cdn-img.www.sunday-webry.com/public/series-thumbnail/2551460909779923229-c3c6f084b99943531894de73bfb97468?1762226656",
-      "summary": "サンデーうぇぶりで連載中の豊林サカネによる『ふたりバス』第54話が公開されました。人口約3000人の町を舞台に、同じバスで通学する男女の淡い日常を描くラブ未満コメディーです。",
+      "title": "ジャンプ＋『魔寄りの学校』第11話公開、単行本第1巻は1月4日発売",
+      "source": "shonenjumpplus.com",
+      "publishedAt": "2026-11-30 00:00",
+      "publishedTs": 1795964450,
+      "image": "https://cdn-ak-img.shonenjumpplus.com/public/series-thumbnail/9253191255890757173-b080c7e46a6fb1ad6747aecdae5db4f9?1795591267",
+      "summary": "少年ジャンプ＋にて村越達による『魔寄りの学校』第11話が配信開始。鬼の力を宿した「魔寄り」の主人公サグメが青春を取り戻す物語で、単行本1巻も1月4日に発売予定です。",
       "points": [
-        "サンデーうぇぶりにて第54話「うかれたひ」が配信",
-        "ど田舎の町で同じバスに通学する男女の物語",
-        "小学校以来会話がなかった二人の関係が描かれる"
+        "少年ジャンプ＋で『魔寄りの学校』最新第11話が公開",
+        "異界の力を宿す「魔寄り」である少女サグメの青春再生譚",
+        "コミックス第1巻が1月4日に発売予定"
       ],
-      "impact": "Web漫画の最新話更新により、週末のエンタメコンテンツとして読者の注目を集めています。",
+      "impact": "ジャンプ＋の注目新鋭作として読者の関心が高まっており、年明けの単行本発売に向けた販売動向や今後のメディア展開が期待されます。",
       "tags": [
-        "サブカルチャー",
+        "少年ジャンプ＋",
         "漫画",
-        "サンデーうぇぶり"
+        "魔寄りの学校"
       ],
-      "url": "https://www.sunday-webry.com/episode/12207421984580930168",
+      "url": "https://shonenjumpplus.com/episode/9253191258174207256",
       "isAiEnriched": true
     },
     {
@@ -2258,24 +2258,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "女流書道家・琉球ひめか、首里城での近影が話題に",
+      "title": "日向坂46新曲「アーカイブ」選抜発表、大野愛実が2度目のセンター就任",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-11-30 00:30",
-      "publishedTs": 1795966202,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-00010003-nishispo-000-1-view.jpg?exp=10800",
-      "summary": "女流書道家の琉球ひめかさんが、沖縄の首里城で撮影した近影を公開し話題となっています。体にフィットしたニット姿のショットに対し、SNS上ではファンから多くの反響が寄せられています。",
+      "publishedAt": "2026-11-30 02:57",
+      "publishedTs": 1795975049,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-00000363-oric-000-1-view.jpg?exp=10800",
+      "summary": "日向坂46の19thシングル「アーカイブ」の選抜メンバー14名が冠番組内で発表されました。センターには五期生の大野愛実が選ばれ、自身2度目となる大役で成長を誓いました。",
       "points": [
-        "女流書道家・琉球ひめかが沖縄の首里城で撮影",
-        "ピタピタとしたニット姿のショットを公開",
-        "SNS上で衣装やスタイルに対し様々な反応が集まる"
+        "19thシングル「アーカイブ」（1月20日発売）の選抜14名が発表",
+        "五期生の大野愛実が2度目のセンターポジションに抜擢",
+        "冠番組『日向坂で会いましょう』内でフォーメーションを公開"
       ],
-      "impact": "SNSでの話題性が高く、書道家の活動や沖縄の観光スポットへの関心を高めるきっかけとなっています。",
+      "impact": "五期生中心の新たなグループ体制が加速し、1月の新曲発売やプロモーション活動を通じて音楽市場やファンの盛り上がりが予想されます。",
       "tags": [
-        "芸能・エンタメ",
-        "琉球ひめか",
-        "SNS"
+        "日向坂46",
+        "大野愛実",
+        "アイドル"
       ],
-      "url": "https://news.yahoo.co.jp/articles/ad3e7b9773beebfaf76fb70207b40bd4f5889606?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/6b6ee389cc0b42855480b4a72e1fc9d0dc39565b?source=rss",
       "isAiEnriched": true
     },
     {
@@ -2368,24 +2368,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "「ヒロアカ」新作一番くじ、ヒロインたちのフィギュアが登場",
+      "title": "マクドナルド「ザクザクジューシー」新チキン7商品が本日販売再開",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-11-30 00:20",
-      "publishedTs": 1795965602,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-00000002-isd-000-1-view.jpg?exp=10800",
-      "summary": "BANDAI SPIRITSは、人気アニメ『僕のヒーローアカデミア』の新作一番くじを11月30日より順次発売します。今回はヒロインたちに焦点を当て、5人のフィギュアなどがラインナップされています。",
+      "publishedAt": "2026-11-30 02:20",
+      "publishedTs": 1795972800,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-00000306-oric-000-1-view.jpg?exp=10800",
+      "summary": "日本マクドナルドは、一時販売を休止していた「ザクザクジューシーマック」シリーズやサイドメニューを含む新レギュラーチキン対象7商品の販売を、30日午前10時30分より再開しました。",
       "points": [
-        "11月30日より順次発売される新作一番くじ",
-        "「彼女たちの物語」と題しヒロインに焦点",
-        "波動ねじれやトガヒミコら5人のフィギュアが登場"
+        "一時販売休止となっていた新レギュラーチキン商品が再開",
+        "30日午前10時30分より全7商品を対象に提供",
+        "バーガーシリーズに加えサイドメニューのももチキンも復活"
       ],
-      "impact": "人気作品の限定グッズ発売により、コンビニやホビーショップでの購買意欲と関連市場の活性化が期待されます。",
+      "impact": "休止していた人気商品の再開により、ランチ需要の回復や店舗利用者の満足度向上が期待されます。",
       "tags": [
-        "芸能・エンタメ",
-        "ヒロアカ",
-        "一番くじ"
+        "マクドナルド",
+        "グルメ",
+        "ファストフード"
       ],
-      "url": "https://news.yahoo.co.jp/articles/dc73b27fe27d58956a650699315c7b5d97230c55?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/e6f2c3dc2a07c16ab3e143ca82d72c1d520ace45?source=rss",
       "isAiEnriched": true
     },
     {
@@ -2478,46 +2478,46 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "「エルム街の悪夢」フレディ役ロバート・イングランドの近影",
+      "title": "女流書道家・琉球ひめか、首里城での近影が話題に",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-11-30 00:20",
-      "publishedTs": 1795965602,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-00010002-nishispo-000-1-view.jpg?exp=10800",
-      "summary": "ホラー映画の金字塔で名優として知られるロバート・イングランドの79歳の優しい近影がネット上で大きな話題に。",
+      "publishedAt": "2026-11-30 00:30",
+      "publishedTs": 1795966202,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-00010003-nishispo-000-1-view.jpg?exp=10800",
+      "summary": "女流書道家の琉球ひめかさんが、沖縄の首里城で撮影した近影を公開し話題となっています。体にフィットしたニット姿のショットに対し、SNS上ではファンから多くの反響が寄せられています。",
       "points": [
-        "映画「エルム街の悪夢」でフレディ役を演じた名優",
-        "現在79歳の穏やかな近影にSNSで驚きと称賛の声",
-        "世界を代表するホラーアイコンとして今も愛される"
+        "女流書道家・琉球ひめかが沖縄の首里城で撮影",
+        "ピタピタとしたニット姿のショットを公開",
+        "SNS上で衣装やスタイルに対し様々な反応が集まる"
       ],
-      "impact": "映画ファンやSNSユーザーの間で懐かしさと温かいメッセージが広がり、世代を超えた人気を証明しています。",
+      "impact": "SNSでの話題性が高く、書道家の活動や沖縄の観光スポットへの関心を高めるきっかけとなっています。",
       "tags": [
-        "映画",
-        "海外セレブ",
-        "エンタメ"
+        "芸能・エンタメ",
+        "琉球ひめか",
+        "SNS"
       ],
-      "url": "https://news.yahoo.co.jp/articles/9025e4e5c636d0d5ff8ee02ddaa428b8e3390cc3?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/ad3e7b9773beebfaf76fb70207b40bd4f5889606?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "subculture",
-      "title": "『ドラマクイン』第76話公開、宇宙人と人類共生描くSFドラマ",
+      "title": "少年ジャンプ＋で新連載『ドウグマ』がスタート、第1話配信",
       "source": "shonenjumpplus.com",
-      "publishedAt": "2026-11-30 00:00",
-      "publishedTs": 1795964433,
-      "image": "https://cdn-ak-img.shonenjumpplus.com/public/rppp-thumbnail_image/9253191258152633399-c7f0d5213408ab480754447434fea9ca?1795674399",
-      "summary": "少年ジャンプ＋にて『ドラマクイン』第76話が公開された。宇宙人と人類が共生する日本を舞台に、工場勤務の主人公と復讐心を抱く仲間が織りなす物語を描く。（76文字）",
+      "publishedAt": "2026-11-30 00:01",
+      "publishedTs": 1795964485,
+      "image": "https://cdn-ak-img.shonenjumpplus.com/public/series-thumbnail/9253191258174106758-a8e8f19eeebcfa3ab698df63173304cb?1795664539",
+      "summary": "マンガ誌アプリ「少年ジャンプ＋」にて、ワイルドモンキーによる注目の新連載『ドウグマ』の第1話が公開され、Web上での配信が本格的に始まりました。",
       "points": [
-        "少年ジャンプ＋で第76話が配信開始",
-        "宇宙人に支配的な扱いを受ける人間の葛藤を描く世界観",
-        "12月7日までの期間限定一挙公開キャンペーンを実施"
+        "少年ジャンプ＋にて『ドウグマ』第1話が配信開始",
+        "作者はワイルドモンキーが担当",
+        "アプリおよびウェブサイトで閲覧可能"
       ],
-      "impact": "連載を追うファンだけでなく、一挙公開キャンペーンを通じて新規読者の拡大と作品ファンダムの活性化が期待されます。",
+      "impact": "人気Web漫画プラットフォーム発の新たなヒット作誕生となるか、コンテンツ市場や読者の注目が集まります。",
       "tags": [
-        "ドラマクイン",
         "少年ジャンプ＋",
-        "漫画"
+        "漫画",
+        "新連載"
       ],
-      "url": "https://shonenjumpplus.com/episode/9253191258174207209",
+      "url": "https://shonenjumpplus.com/episode/9253191258174207173",
       "isAiEnriched": true
     },
     {
@@ -2588,46 +2588,46 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "アイドル＆声優の“Wゆな”が温泉旅行テーマで初コラボ",
+      "title": "「ヒロアカ」新作一番くじ、ヒロインたちのフィギュアが登場",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-11-30 00:15",
-      "publishedTs": 1795965300,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-00000332-oric-000-1-view.jpg?exp=10800",
-      "summary": "名前が似ている咲田ゆなと咲月ゆなが『週刊ヤングマガジン』の巻末グラビアに登場し、魅力的な姿を披露した。",
+      "publishedAt": "2026-11-30 00:20",
+      "publishedTs": 1795965602,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-00000002-isd-000-1-view.jpg?exp=10800",
+      "summary": "BANDAI SPIRITSは、人気アニメ『僕のヒーローアカデミア』の新作一番くじを11月30日より順次発売します。今回はヒロインたちに焦点を当て、5人のフィギュアなどがラインナップされています。",
       "points": [
-        "ミスマガジンOGの咲田ゆなと元フジコーズの咲月ゆな",
-        "名前が激似な“Wゆな”による初のコラボグラビア",
-        "温泉旅行をテーマにした魅力溢れるショットを公開"
+        "11月30日より順次発売される新作一番くじ",
+        "「彼女たちの物語」と題しヒロインに焦点",
+        "波動ねじれやトガヒミコら5人のフィギュアが登場"
       ],
-      "impact": "話題のアイドルと声優の初共演により、ファン層を巻き込んだ大きな反響を呼んでいます。",
+      "impact": "人気作品の限定グッズ発売により、コンビニやホビーショップでの購買意欲と関連市場の活性化が期待されます。",
       "tags": [
-        "グラビア",
-        "アイドル",
-        "エンタメ"
+        "芸能・エンタメ",
+        "ヒロアカ",
+        "一番くじ"
       ],
-      "url": "https://news.yahoo.co.jp/articles/72eb1ac5412552433a0836cff41b5b65b23083fa?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/dc73b27fe27d58956a650699315c7b5d97230c55?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "subculture",
-      "title": "『CLAYMORE』八木教広の新作剣戟ファンタジーが開幕",
-      "source": "shonenjumpplus.com",
-      "publishedAt": "2026-11-30 00:01",
-      "publishedTs": 1795964470,
-      "image": "https://cdn-ak-img.shonenjumpplus.com/public/series-thumbnail/9253191257689593180-c805b25d080d8be92ebe94f118b49a6a?1795591267",
-      "summary": "『CLAYMORE』の八木教広による新作読切『BARTLET FAIRY BASSLET』が少年ジャンプ＋で公開。王女にして騎士団長の旅を描く。",
+      "title": "『GTA6』主人公の家そっくりな1億円超えの物件が話題",
+      "source": "AUTOMATON",
+      "publishedAt": "2026-11-29 14:00",
+      "publishedTs": 1795928456,
+      "image": "https://automaton-media.com/wp-content/uploads/2026/11/gta6-20261129-481538-header.jpg",
+      "summary": "人気ゲーム『GTA6』の主人公ジェイソンの拠点に酷似した海辺の家が実際に売りに出され、リッチな雰囲気で注目を集めている。",
       "points": [
-        "『CLAYMORE』作者の八木教広による最新作",
-        "一国の王女にして騎士団長のブリュンヒルデが主人公",
-        "宿敵との戦いの帰路に謎の「光る魚」が降り注ぐ展開"
+        "『GTA6』の序盤に登場する海辺の家に似た物件が発見された",
+        "価格は1億円を超えるリッチな仕様となっている",
+        "別物ではあるもののゲームファンの間で大きな話題となった"
       ],
-      "impact": "人気作家による新作ファンタジーの連載化や今後の展開に期待が高まります。",
+      "impact": "ゲームの世界観が現実世界とリンクするユニークな話題として、ゲーマーやネットユーザーの興味を惹きつけている。",
       "tags": [
-        "少年ジャンプ＋",
-        "八木教広",
-        "マンガ"
+        "GTA6",
+        "ゲーム",
+        "サブカルチャー"
       ],
-      "url": "https://shonenjumpplus.com/episode/9253191258174207226",
+      "url": "https://automaton-media.com/articles/newsjp/gta6-20261129-481538/",
       "isAiEnriched": true
     },
     {
@@ -2698,46 +2698,46 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "ユニクロ「サンリオキャラクターズ」新作UTコレクション",
+      "title": "「エルム街の悪夢」フレディ役ロバート・イングランドの近影",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-11-30 00:10",
-      "publishedTs": 1795965003,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-00000001-isd-000-1-view.jpg?exp=10800",
-      "summary": "デコレーションシール風デザインが可愛いサンリオキャラクターズのキッズ向けユニクロUT第1弾が発売開始。",
+      "publishedAt": "2026-11-30 00:20",
+      "publishedTs": 1795965602,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-00010002-nishispo-000-1-view.jpg?exp=10800",
+      "summary": "ホラー映画の金字塔で名優として知られるロバート・イングランドの79歳の優しい近影がネット上で大きな話題に。",
       "points": [
-        "ユニクロの人気UTシリーズにサンリオが登場",
-        "デコレーションシール風のおしゃれなデザイン",
-        "キッズ向けシャツ全3種を11月30日より発売"
+        "映画「エルム街の悪夢」でフレディ役を演じた名優",
+        "現在79歳の穏やかな近影にSNSで驚きと称賛の声",
+        "世界を代表するホラーアイコンとして今も愛される"
       ],
-      "impact": "手頃な価格で人気のキャラクターグッズが手に入るとあって、ファミリー層やファンを中心に人気を集めます。",
+      "impact": "映画ファンやSNSユーザーの間で懐かしさと温かいメッセージが広がり、世代を超えた人気を証明しています。",
       "tags": [
-        "ユニクロ",
-        "サンリオ",
-        "ファッション"
+        "映画",
+        "海外セレブ",
+        "エンタメ"
       ],
-      "url": "https://news.yahoo.co.jp/articles/fadc0b350dcd43b60518c714a9989cf5a212752a?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/9025e4e5c636d0d5ff8ee02ddaa428b8e3390cc3?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "subculture",
-      "title": "『GTA6』主人公の家そっくりな1億円超えの物件が話題",
-      "source": "AUTOMATON",
-      "publishedAt": "2026-11-29 14:00",
-      "publishedTs": 1795928456,
-      "image": "https://automaton-media.com/wp-content/uploads/2026/11/gta6-20261129-481538-header.jpg",
-      "summary": "人気ゲーム『GTA6』の主人公ジェイソンの拠点に酷似した海辺の家が実際に売りに出され、リッチな雰囲気で注目を集めている。",
+      "title": "星街すいせいと「名探偵プリキュア！」がコラボ",
+      "source": "PANORA",
+      "publishedAt": "2026-11-29 18:37",
+      "publishedTs": 1795945037,
+      "image": "https://asset.panora.tokyo/wp-content/uploads/2026/11/29182129/2026112901.webp",
+      "summary": "バーチャルアイドル星街すいせいさんとアニメ「名探偵プリキュア！」のコラボが発表されました。熱烈なファンとして知られる星街さんの念願の企画が12月6日に公開されます。",
       "points": [
-        "『GTA6』の序盤に登場する海辺の家に似た物件が発見された",
-        "価格は1億円を超えるリッチな仕様となっている",
-        "別物ではあるもののゲームファンの間で大きな話題となった"
+        "星街すいせいさんとプリキュアがコラボ",
+        "ファン公言の熱烈なオファーが実現",
+        "12月6日17時にコラボ動画を公開"
       ],
-      "impact": "ゲームの世界観が現実世界とリンクするユニークな話題として、ゲーマーやネットユーザーの興味を惹きつけている。",
+      "impact": "アニメファンやVTuberファンの間で大きな話題となり、関連コンテンツの視聴増加が期待されます。",
       "tags": [
-        "GTA6",
-        "ゲーム",
-        "サブカルチャー"
+        "アニメ",
+        "VTuber",
+        "星街すいせい"
       ],
-      "url": "https://automaton-media.com/articles/newsjp/gta6-20261129-481538/",
+      "url": "https://panora.tokyo/archives/165116",
       "isAiEnriched": true
     },
     {
@@ -2808,46 +2808,46 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "和製ブルース・リー倉田保昭、実弟との2ショットに反響",
+      "title": "アイドル＆声優の“Wゆな”が温泉旅行テーマで初コラボ",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-11-30 00:10",
-      "publishedTs": 1795965002,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-00010001-nishispo-000-1-view.jpg?exp=10800",
-      "summary": "香港で撮影された俳優・倉田保昭とブルース・リーの実弟による豪華な2ショット写真がネット上で絶賛されている。",
+      "publishedAt": "2026-11-30 00:15",
+      "publishedTs": 1795965300,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-00000332-oric-000-1-view.jpg?exp=10800",
+      "summary": "名前が似ている咲田ゆなと咲月ゆなが『週刊ヤングマガジン』の巻末グラビアに登場し、魅力的な姿を披露した。",
       "points": [
-        "俳優の倉田保昭が香港での最新オフショットを公開",
-        "ブルース・リーの実弟との貴重な2ショットが実現",
-        "80歳とは思えない元気な姿にファンから歓喜の声"
+        "ミスマガジンOGの咲田ゆなと元フジコーズの咲月ゆな",
+        "名前が激似な“Wゆな”による初のコラボグラビア",
+        "温泉旅行をテーマにした魅力溢れるショットを公開"
       ],
-      "impact": "レジェンド級アクション俳優の交流に、映画ファンや当時の香港映画愛好家から熱いエールが送られています。",
+      "impact": "話題のアイドルと声優の初共演により、ファン層を巻き込んだ大きな反響を呼んでいます。",
       "tags": [
-        "俳優",
-        "香港映画",
+        "グラビア",
+        "アイドル",
         "エンタメ"
       ],
-      "url": "https://news.yahoo.co.jp/articles/7c964734397ac75a49ae8f449b73c1fd38eab185?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/72eb1ac5412552433a0836cff41b5b65b23083fa?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "subculture",
-      "title": "星街すいせいと「名探偵プリキュア！」がコラボ",
-      "source": "PANORA",
-      "publishedAt": "2026-11-29 18:37",
-      "publishedTs": 1795945037,
-      "image": "https://asset.panora.tokyo/wp-content/uploads/2026/11/29182129/2026112901.webp",
-      "summary": "バーチャルアイドル星街すいせいさんとアニメ「名探偵プリキュア！」のコラボが発表されました。熱烈なファンとして知られる星街さんの念願の企画が12月6日に公開されます。",
+      "title": "漫画『ふたりバス』第54話「うかれたひ」が公開",
+      "source": "sunday-webry.com",
+      "publishedAt": "2026-11-30 00:07",
+      "publishedTs": 1795964821,
+      "image": "https://cdn-img.www.sunday-webry.com/public/series-thumbnail/2551460909779923229-c3c6f084b99943531894de73bfb97468?1762226656",
+      "summary": "サンデーうぇぶりで連載中の豊林サカネによる『ふたりバス』第54話が公開されました。人口約3000人の町を舞台に、同じバスで通学する男女の淡い日常を描くラブ未満コメディーです。",
       "points": [
-        "星街すいせいさんとプリキュアがコラボ",
-        "ファン公言の熱烈なオファーが実現",
-        "12月6日17時にコラボ動画を公開"
+        "サンデーうぇぶりにて第54話「うかれたひ」が配信",
+        "ど田舎の町で同じバスに通学する男女の物語",
+        "小学校以来会話がなかった二人の関係が描かれる"
       ],
-      "impact": "アニメファンやVTuberファンの間で大きな話題となり、関連コンテンツの視聴増加が期待されます。",
+      "impact": "Web漫画の最新話更新により、週末のエンタメコンテンツとして読者の注目を集めています。",
       "tags": [
-        "アニメ",
-        "VTuber",
-        "星街すいせい"
+        "サブカルチャー",
+        "漫画",
+        "サンデーうぇぶり"
       ],
-      "url": "https://panora.tokyo/archives/165116",
+      "url": "https://www.sunday-webry.com/episode/12207421984580930168",
       "isAiEnriched": true
     },
     {
@@ -2918,46 +2918,46 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "丸亀製麺と『鬼滅の刃』コラボメニューの最速試食レポ",
+      "title": "ユニクロ「サンリオキャラクターズ」新作UTコレクション",
       "source": "Yahoo!ニュース",
       "publishedAt": "2026-11-30 00:10",
-      "publishedTs": 1795965000,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-00195102-crankinn-000-1-view.jpg?exp=10800",
-      "summary": "12月8日から開催される丸亀製麺と『鬼滅の刃』のコラボキャンペーンより、炭治郎のかき揚げなど注目4品を紹介。",
+      "publishedTs": 1795965003,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-00000001-isd-000-1-view.jpg?exp=10800",
+      "summary": "デコレーションシール風デザインが可愛いサンリオキャラクターズのキッズ向けユニクロUT第1弾が発売開始。",
       "points": [
-        "丸亀製麺とアニメ『鬼滅の刃』の大型コラボが実現",
-        "“炭治郎のかき揚げ”などこだわりの4品を開発",
-        "12月8日より期間限定で全国店舗にて開催"
+        "ユニクロの人気UTシリーズにサンリオが登場",
+        "デコレーションシール風のおしゃれなデザイン",
+        "キッズ向けシャツ全3種を11月30日より発売"
       ],
-      "impact": "人気アニメとのコラボにより、外食産業における集客力アップやファンの来店動機につながる話題の企画です。",
+      "impact": "手頃な価格で人気のキャラクターグッズが手に入るとあって、ファミリー層やファンを中心に人気を集めます。",
       "tags": [
-        "鬼滅の刃",
-        "丸亀製麺",
-        "グルメ"
+        "ユニクロ",
+        "サンリオ",
+        "ファッション"
       ],
-      "url": "https://news.yahoo.co.jp/articles/7dc0a75e4b3fb394ef57439bd11563a83839dda3?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/fadc0b350dcd43b60518c714a9989cf5a212752a?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "subculture",
-      "title": "星街すいせいと「名探偵プリキュア！」の夢のコラボが決定",
-      "source": "toei-anim.co.jp",
-      "publishedAt": "2026-11-29 17:36",
-      "publishedTs": 1795941374,
-      "image": "https://www.toei-anim.co.jp/tv/precure/assets/img/news/thumb2026112901.webp",
-      "summary": "プリキュアファンを公言してきたバーチャルアイドル・星街すいせいと「名探偵プリキュア！」の公式コラボ動画公開が決定しました。",
+      "title": "羽田空港でランボルギーニ・デイ開催 旅客機とSVモデルが競演",
+      "source": "AUTOMATON",
+      "publishedAt": "2026-11-29 12:41",
+      "publishedTs": 1795923673,
+      "image": "https://automaton-media.com/wp-content/uploads/2026/11/arknights-endfield-review-20261129-header.jpg",
+      "summary": "羽田空港の格納庫で「Lamborghini DAY Japan 2026」が開催。「テメラリオ スパイダー」などの最新モデルが展示され、多くのファンを魅了しました。",
       "points": [
-        "熱烈なプリキュアファンである星街すいせいの夢が実現",
-        "星街すいせい＆プリキュア公式YouTubeでコラボ動画を公開へ",
-        "SNS等での継続的なファン活動がオファーへと繋がった"
+        "羽田空港の格納庫を貸し切って開催",
+        "最新モデルや歴代SVモデルが集結",
+        "旅客機との異色の競演が実現"
       ],
-      "impact": "バーチャルアイドルとメジャーアニメIPの異色コラボとして、幅広い層のファンからの高い注目を集めています。",
+      "impact": "ラグジュアリーカー市場におけるブランドの圧倒的な世界観と発信力を示しました。",
       "tags": [
-        "サブカルチャー",
-        "星街すいせい",
-        "プリキュア"
+        "自動車",
+        "ランボルギーニ",
+        "イベント"
       ],
-      "url": "https://www.toei-anim.co.jp/tv/precure/news/2026112901.php",
+      "url": "https://automaton-media.com/articles/columnjp/ake-20261129-481524/",
       "isAiEnriched": true
     },
     {
@@ -3028,46 +3028,46 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "元乃木坂46の中村麗乃が卒業後初のグラビアに挑戦",
+      "title": "和製ブルース・リー倉田保昭、実弟との2ショットに反響",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-11-30 00:05",
-      "publishedTs": 1795964700,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-00000331-oric-000-1-view.jpg?exp=10800",
-      "summary": "昨年乃木坂46を卒業した中村麗乃が、発売中の『週刊ヤングマガジン』の巻中グラビアに登場。透明感のある美肌と抜群のスタイルを披露し、活動の幅を広げている。",
+      "publishedAt": "2026-11-30 00:10",
+      "publishedTs": 1795965002,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-00010001-nishispo-000-1-view.jpg?exp=10800",
+      "summary": "香港で撮影された俳優・倉田保昭とブルース・リーの実弟による豪華な2ショット写真がネット上で絶賛されている。",
       "points": [
-        "週刊ヤングマガジン52号の巻中グラビアに登場",
-        "グループ卒業後初となるグラビア撮影",
-        "透明感あふれる美肌と抜群のスタイルを披露"
+        "俳優の倉田保昭が香港での最新オフショットを公開",
+        "ブルース・リーの実弟との貴重な2ショットが実現",
+        "80歳とは思えない元気な姿にファンから歓喜の声"
       ],
-      "impact": "アイドル卒業後の新たな魅力を発信し、ファン層のさらなる拡大に注目が集まります。",
+      "impact": "レジェンド級アクション俳優の交流に、映画ファンや当時の香港映画愛好家から熱いエールが送られています。",
       "tags": [
-        "中村麗乃",
-        "乃木坂46",
-        "グラビア"
+        "俳優",
+        "香港映画",
+        "エンタメ"
       ],
-      "url": "https://news.yahoo.co.jp/articles/93a86f37b2fd6a92f88d2730d3bdb39fe0bc0293?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/7c964734397ac75a49ae8f449b73c1fd38eab185?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "subculture",
-      "title": "『ラーメン赤猫』第216話公開、アニメ2期は2027年1月放送へ",
-      "source": "shonenjumpplus.com",
-      "publishedAt": "2026-11-30 00:05",
-      "publishedTs": 1795964729,
-      "image": "https://cdn-ak-img.shonenjumpplus.com/public/series-thumbnail/316112896905499392-f6cccdc0e0d8fde0e0ae919fce49496b?1795773607",
-      "summary": "少年ジャンプ＋の人気作『ラーメン赤猫』第216話が公開。猫だけで営むラーメン店を描く本作は単行本16巻が発売中。TVアニメ第2期が2027年1月に放送開始予定。（80文字）",
+      "title": "VTuber「めぐ」と舟橋村がコラボ 入浴券つきデジタル湯札",
+      "source": "PANORA",
+      "publishedAt": "2026-11-29 12:04",
+      "publishedTs": 1795921471,
+      "image": "https://asset.panora.tokyo/wp-content/uploads/2026/11/29120420/91165-412-375fe8d83d51fd51f0b37cba6a607e12-1185x667-1.webp",
+      "summary": "富山県舟橋村とVTuber「めぐ」がコラボレーション。入浴券付きデジタル湯札「推し湯札」が高付加価値NFTプラットフォーム「TOKKEN」にて販売開始されました。",
       "points": [
-        "『ラーメン赤猫』最新第216話がジャンプ＋で公開",
-        "TVアニメ第2期の放送開始時期が2027年1月10日に決定",
-        "コミックス最新16巻も好評発売中"
+        "VTuberめぐと舟橋村のタイアップ",
+        "入浴券付きデジタル湯札を販売",
+        "NFTプラットフォームTOKKENを活用"
       ],
-      "impact": "アニメ続編への期待が高まることで、関連コミックスやグッズ市場の持続的な人気維持と消費拡大が見込まれます。",
+      "impact": "地域活性化における新しいデジタル施策の成功事例として注目されます。",
       "tags": [
-        "ラーメン赤猫",
-        "アニメ化",
-        "少年ジャンプ＋"
+        "VTuber",
+        "NFT",
+        "地域活性化"
       ],
-      "url": "https://shonenjumpplus.com/episode/9253191258174207195",
+      "url": "https://panora.tokyo/archives/165109",
       "isAiEnriched": true
     },
     {
@@ -3138,46 +3138,46 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "山下智久が活動30周年ライブで生田斗真と共演",
+      "title": "丸亀製麺と『鬼滅の刃』コラボメニューの最速試食レポ",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-11-30 00:00",
-      "publishedTs": 1795964453,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-00000001-chuspo-000-1-view.jpg?exp=10800",
-      "summary": "芸能活動30周年を迎えた山下智久が神奈川県でワールドツアー公演を開催。サプライズで生田斗真が登場し、ファンへ感謝を伝えるとともにデュエットを披露した。",
+      "publishedAt": "2026-11-30 00:10",
+      "publishedTs": 1795965000,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-00195102-crankinn-000-1-view.jpg?exp=10800",
+      "summary": "12月8日から開催される丸亀製麺と『鬼滅の刃』のコラボキャンペーンより、炭治郎のかき揚げなど注目4品を紹介。",
       "points": [
-        "活動30周年記念ワールドツアーの神奈川公演を開催",
-        "生田斗真がサプライズで登場しデュエットを披露",
-        "30年の絆を糧にさらなる飛躍をファンへ誓った"
+        "丸亀製麺とアニメ『鬼滅の刃』の大型コラボが実現",
+        "“炭治郎のかき揚げ”などこだわりの4品を開発",
+        "12月8日より期間限定で全国店舗にて開催"
       ],
-      "impact": "長年同期として活躍する2人の共演は、ファンの間で大きな感動と話題を呼びました。",
+      "impact": "人気アニメとのコラボにより、外食産業における集客力アップやファンの来店動機につながる話題の企画です。",
       "tags": [
-        "山下智久",
-        "生田斗真",
-        "ライブ"
+        "鬼滅の刃",
+        "丸亀製麺",
+        "グルメ"
       ],
-      "url": "https://news.yahoo.co.jp/articles/c2dab06f971e0dc589ceac3fee14193048c52fac?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/7dc0a75e4b3fb394ef57439bd11563a83839dda3?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "subculture",
-      "title": "羽田空港でランボルギーニ・デイ開催 旅客機とSVモデルが競演",
-      "source": "AUTOMATON",
-      "publishedAt": "2026-11-29 12:41",
-      "publishedTs": 1795923673,
-      "image": "https://automaton-media.com/wp-content/uploads/2026/11/arknights-endfield-review-20261129-header.jpg",
-      "summary": "羽田空港の格納庫で「Lamborghini DAY Japan 2026」が開催。「テメラリオ スパイダー」などの最新モデルが展示され、多くのファンを魅了しました。",
+      "title": "星街すいせいと「名探偵プリキュア！」の夢のコラボが決定",
+      "source": "toei-anim.co.jp",
+      "publishedAt": "2026-11-29 17:36",
+      "publishedTs": 1795941374,
+      "image": "https://www.toei-anim.co.jp/tv/precure/assets/img/news/thumb2026112901.webp",
+      "summary": "プリキュアファンを公言してきたバーチャルアイドル・星街すいせいと「名探偵プリキュア！」の公式コラボ動画公開が決定しました。",
       "points": [
-        "羽田空港の格納庫を貸し切って開催",
-        "最新モデルや歴代SVモデルが集結",
-        "旅客機との異色の競演が実現"
+        "熱烈なプリキュアファンである星街すいせいの夢が実現",
+        "星街すいせい＆プリキュア公式YouTubeでコラボ動画を公開へ",
+        "SNS等での継続的なファン活動がオファーへと繋がった"
       ],
-      "impact": "ラグジュアリーカー市場におけるブランドの圧倒的な世界観と発信力を示しました。",
+      "impact": "バーチャルアイドルとメジャーアニメIPの異色コラボとして、幅広い層のファンからの高い注目を集めています。",
       "tags": [
-        "自動車",
-        "ランボルギーニ",
-        "イベント"
+        "サブカルチャー",
+        "星街すいせい",
+        "プリキュア"
       ],
-      "url": "https://automaton-media.com/articles/columnjp/ake-20261129-481524/",
+      "url": "https://www.toei-anim.co.jp/tv/precure/news/2026112901.php",
       "isAiEnriched": true
     },
     {
@@ -3248,46 +3248,46 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "乃木坂46アンダー楽曲「編集」のMVが公開",
+      "title": "元乃木坂46の中村麗乃が卒業後初のグラビアに挑戦",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-11-30 00:00",
-      "publishedTs": 1795964412,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-00010000-bezzy-000-1-view.jpg?exp=10800",
-      "summary": "乃木坂46の43rdシングルに収録されるアンダーメンバー曲「編集」の先行配信とミュージックビデオが公開。伊藤理々杏と岩本蓮加が後輩を温かく見守る演出。",
+      "publishedAt": "2026-11-30 00:05",
+      "publishedTs": 1795964700,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-00000331-oric-000-1-view.jpg?exp=10800",
+      "summary": "昨年乃木坂46を卒業した中村麗乃が、発売中の『週刊ヤングマガジン』の巻中グラビアに登場。透明感のある美肌と抜群のスタイルを披露し、活動の幅を広げている。",
       "points": [
-        "43rdシングル『君ロス』のアンダー楽曲",
-        "伊藤理々杏と岩本蓮加が中心となり出演",
-        "雪の降る遊園地を舞台にした温かい雰囲気のMV"
+        "週刊ヤングマガジン52号の巻中グラビアに登場",
+        "グループ卒業後初となるグラビア撮影",
+        "透明感あふれる美肌と抜群のスタイルを披露"
       ],
-      "impact": "シングルの発売に向けてアンダーメンバーの魅力が再確認され、ファンの期待が高まっています。",
+      "impact": "アイドル卒業後の新たな魅力を発信し、ファン層のさらなる拡大に注目が集まります。",
       "tags": [
+        "中村麗乃",
         "乃木坂46",
-        "伊藤理々杏",
-        "岩本蓮加"
+        "グラビア"
       ],
-      "url": "https://news.yahoo.co.jp/articles/f6950397cac53a9f8ba6c5bdd8da1a1ec7728d81?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/93a86f37b2fd6a92f88d2730d3bdb39fe0bc0293?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "subculture",
-      "title": "VTuber「めぐ」と舟橋村がコラボ 入浴券つきデジタル湯札",
-      "source": "PANORA",
-      "publishedAt": "2026-11-29 12:04",
-      "publishedTs": 1795921471,
-      "image": "https://asset.panora.tokyo/wp-content/uploads/2026/11/29120420/91165-412-375fe8d83d51fd51f0b37cba6a607e12-1185x667-1.webp",
-      "summary": "富山県舟橋村とVTuber「めぐ」がコラボレーション。入浴券付きデジタル湯札「推し湯札」が高付加価値NFTプラットフォーム「TOKKEN」にて販売開始されました。",
+      "title": "『CLAYMORE』八木教広の新作剣戟ファンタジーが開幕",
+      "source": "shonenjumpplus.com",
+      "publishedAt": "2026-11-30 00:01",
+      "publishedTs": 1795964470,
+      "image": "https://cdn-ak-img.shonenjumpplus.com/public/series-thumbnail/9253191257689593180-c805b25d080d8be92ebe94f118b49a6a?1795591267",
+      "summary": "『CLAYMORE』の八木教広による新作読切『BARTLET FAIRY BASSLET』が少年ジャンプ＋で公開。王女にして騎士団長の旅を描く。",
       "points": [
-        "VTuberめぐと舟橋村のタイアップ",
-        "入浴券付きデジタル湯札を販売",
-        "NFTプラットフォームTOKKENを活用"
+        "『CLAYMORE』作者の八木教広による最新作",
+        "一国の王女にして騎士団長のブリュンヒルデが主人公",
+        "宿敵との戦いの帰路に謎の「光る魚」が降り注ぐ展開"
       ],
-      "impact": "地域活性化における新しいデジタル施策の成功事例として注目されます。",
+      "impact": "人気作家による新作ファンタジーの連載化や今後の展開に期待が高まります。",
       "tags": [
-        "VTuber",
-        "NFT",
-        "地域活性化"
+        "少年ジャンプ＋",
+        "八木教広",
+        "マンガ"
       ],
-      "url": "https://panora.tokyo/archives/165109",
+      "url": "https://shonenjumpplus.com/episode/9253191258174207226",
       "isAiEnriched": true
     },
     {
@@ -3358,24 +3358,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "乃木坂46新曲アンダー「編集」配信とMV公開",
+      "title": "山下智久が活動30周年ライブで生田斗真と共演",
       "source": "Yahoo!ニュース",
       "publishedAt": "2026-11-30 00:00",
-      "publishedTs": 1795964411,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-00000001-natalien-000-1-view.jpg?exp=10800",
-      "summary": "乃木坂46のニューシングルに収録されるアンダー楽曲「編集」の配信がスタート。伊藤理々杏と岩本蓮加が温かい眼差しで後輩を見守るMVも同時公開された。",
+      "publishedTs": 1795964453,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-00000001-chuspo-000-1-view.jpg?exp=10800",
+      "summary": "芸能活動30周年を迎えた山下智久が神奈川県でワールドツアー公演を開催。サプライズで生田斗真が登場し、ファンへ感謝を伝えるとともにデュエットを披露した。",
       "points": [
-        "12月2日発売の43rdシングル「君ロス」に収録",
-        "本日より各音楽配信サイトで先行配信を開始",
-        "メンバーの成長と絆を感じさせる映像作品"
+        "活動30周年記念ワールドツアーの神奈川公演を開催",
+        "生田斗真がサプライズで登場しデュエットを披露",
+        "30年の絆を糧にさらなる飛躍をファンへ誓った"
       ],
-      "impact": "グループ全体の層の厚さを示すアンダー楽曲として、音楽チャートでの動向に注目が集まります。",
+      "impact": "長年同期として活躍する2人の共演は、ファンの間で大きな感動と話題を呼びました。",
       "tags": [
-        "乃木坂46",
-        "新曲",
-        "ミュージックビデオ"
+        "山下智久",
+        "生田斗真",
+        "ライブ"
       ],
-      "url": "https://news.yahoo.co.jp/articles/0005afa3bd746cfb014ab17c94b5c9ef2a5009ab?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/c2dab06f971e0dc589ceac3fee14193048c52fac?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3468,46 +3468,46 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "山下智久と生田斗真がライブで「クリスマス・イブ」熱唱",
+      "title": "乃木坂46アンダー楽曲「編集」のMVが公開",
       "source": "Yahoo!ニュース",
       "publishedAt": "2026-11-30 00:00",
-      "publishedTs": 1795964408,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-41291865-nksports-000-1-view.jpg?exp=10800",
-      "summary": "活動30周年のライブツアーを開催中の山下智久の公演に、生田斗真がサプライズ出演。同期の2人で抱擁を交わし、名曲をサプライズ歌唱して会場を沸かせた。",
+      "publishedTs": 1795964412,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-00010000-bezzy-000-1-view.jpg?exp=10800",
+      "summary": "乃木坂46の43rdシングルに収録されるアンダーメンバー曲「編集」の先行配信とミュージックビデオが公開。伊藤理々杏と岩本蓮加が後輩を温かく見守る演出。",
       "points": [
-        "横浜のぴあアリーナMMで記念ツアーを開催",
-        "生田斗真がサプライズで登場し抱擁を交わす",
-        "2人で「クリスマス・イブ」を特別歌唱"
+        "43rdシングル『君ロス』のアンダー楽曲",
+        "伊藤理々杏と岩本蓮加が中心となり出演",
+        "雪の降る遊園地を舞台にした温かい雰囲気のMV"
       ],
-      "impact": "旧知の仲である2人の奇跡的なステージ共演は、メディアやSNSで大きな反響を呼んでいます。",
+      "impact": "シングルの発売に向けてアンダーメンバーの魅力が再確認され、ファンの期待が高まっています。",
       "tags": [
-        "山下智久",
-        "生田斗真",
-        "サプライズ"
+        "乃木坂46",
+        "伊藤理々杏",
+        "岩本蓮加"
       ],
-      "url": "https://news.yahoo.co.jp/articles/68fef8eb8cebeb0969d230216ff78ad351aa73ab?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/f6950397cac53a9f8ba6c5bdd8da1a1ec7728d81?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "subculture",
-      "title": "ジャンプラ新作漫画の展開に読者騒然",
-      "source": "anond.hatelabo.jp",
-      "publishedAt": "2026-11-29 08:20",
-      "publishedTs": 1795908053,
-      "image": "https://b.hatena.ne.jp/entry/image/https://anond.hatelabo.jp/20261129100138",
-      "summary": "ジャンプラ連載の「イッピツアヤル」で、作者のX発信をきっかけに新キャラのギャルを巡る人間関係の展開がネットで話題です。",
+      "title": "『ドラマクイン』第76話公開、宇宙人と人類共生描くSFドラマ",
+      "source": "shonenjumpplus.com",
+      "publishedAt": "2026-11-30 00:00",
+      "publishedTs": 1795964433,
+      "image": "https://cdn-ak-img.shonenjumpplus.com/public/rppp-thumbnail_image/9253191258152633399-c7f0d5213408ab480754447434fea9ca?1795674399",
+      "summary": "少年ジャンプ＋にて『ドラマクイン』第76話が公開された。宇宙人と人類が共生する日本を舞台に、工場勤務の主人公と復讐心を抱く仲間が織りなす物語を描く。（76文字）",
       "points": [
-        "作者がXで弱音を吐いたことで一躍注目を集める",
-        "片想い関係が不評だった中で新キャラが登場",
-        "ギャルと主人公の関係性を巡り読者間で議論に"
+        "少年ジャンプ＋で第76話が配信開始",
+        "宇宙人に支配的な扱いを受ける人間の葛藤を描く世界観",
+        "12月7日までの期間限定一挙公開キャンペーンを実施"
       ],
-      "impact": "SNSを通じた作者の発信が作品の注目度やファンの反応に直結する事例として話題です。",
+      "impact": "連載を追うファンだけでなく、一挙公開キャンペーンを通じて新規読者の拡大と作品ファンダムの活性化が期待されます。",
       "tags": [
-        "漫画",
-        "ジャンプラ",
-        "SNS"
+        "ドラマクイン",
+        "少年ジャンプ＋",
+        "漫画"
       ],
-      "url": "https://anond.hatelabo.jp/20261129081935",
+      "url": "https://shonenjumpplus.com/episode/9253191258174207209",
       "isAiEnriched": true
     },
     {
@@ -3578,46 +3578,46 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "山下智久が30周年ライブでドラマ撮影の熱量を語る",
+      "title": "乃木坂46新曲アンダー「編集」配信とMV公開",
       "source": "Yahoo!ニュース",
       "publishedAt": "2026-11-30 00:00",
-      "publishedTs": 1795964406,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-11291328-sph-000-1-view.jpg?exp=10800",
-      "summary": "ワールドツアー神奈川公演を行った山下智久が取材に応じ、出演中のドラマ撮影を通じて得た「情熱って伝染する」という気づきや、30周年への思いを語った。",
+      "publishedTs": 1795964411,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-00000001-natalien-000-1-view.jpg?exp=10800",
+      "summary": "乃木坂46のニューシングルに収録されるアンダー楽曲「編集」の配信がスタート。伊藤理々杏と岩本蓮加が温かい眼差しで後輩を見守るMVも同時公開された。",
       "points": [
-        "30周年記念ワールドツアーの横浜公演を実施",
-        "ドラマ「俺たちの箱根駅伝」の撮影裏話を明かす",
-        "長年の活動を支える情熱とファンへの感謝を表明"
+        "12月2日発売の43rdシングル「君ロス」に収録",
+        "本日より各音楽配信サイトで先行配信を開始",
+        "メンバーの成長と絆を感じさせる映像作品"
       ],
-      "impact": "俳優とアーティストの両面で精力的に活動する彼のプロ意識がファンの共感を呼んでいます。",
+      "impact": "グループ全体の層の厚さを示すアンダー楽曲として、音楽チャートでの動向に注目が集まります。",
       "tags": [
-        "山下智久",
-        "ライブ",
-        "ドラマ"
+        "乃木坂46",
+        "新曲",
+        "ミュージックビデオ"
       ],
-      "url": "https://news.yahoo.co.jp/articles/19f16332a75ca7dbc78afbb8f55b07cb6b8ebb9a?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/0005afa3bd746cfb014ab17c94b5c9ef2a5009ab?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "subculture",
-      "title": "プロ小説家が語るプレミアムライトノベル冒頭の添削意見",
-      "source": "anond.hatelabo.jp",
-      "publishedAt": "2026-11-29 16:47",
-      "publishedTs": 1795938422,
-      "image": "https://b.hatena.ne.jp/entry/image/https://anond.hatelabo.jp/20261129100138",
-      "summary": "話題となったライトノベル冒頭の添削企画について、現役のプロ小説家が疑問を呈する意見を発表。商業出版の視点から、プロならではの深い分析と添削への見解を述べています。",
+      "title": "『ラーメン赤猫』第216話公開、アニメ2期は2027年1月放送へ",
+      "source": "shonenjumpplus.com",
+      "publishedAt": "2026-11-30 00:05",
+      "publishedTs": 1795964729,
+      "image": "https://cdn-ak-img.shonenjumpplus.com/public/series-thumbnail/316112896905499392-f6cccdc0e0d8fde0e0ae919fce49496b?1795773607",
+      "summary": "少年ジャンプ＋の人気作『ラーメン赤猫』第216話が公開。猫だけで営むラーメン店を描く本作は単行本16巻が発売中。TVアニメ第2期が2027年1月に放送開始予定。（80文字）",
       "points": [
-        "プロ小説家が話題の添削企画に言及",
-        "単なる称賛とは異なる商業出版の視点",
-        "小説執筆や編集における学びを提供"
+        "『ラーメン赤猫』最新第216話がジャンプ＋で公開",
+        "TVアニメ第2期の放送開始時期が2027年1月10日に決定",
+        "コミックス最新16巻も好評発売中"
       ],
-      "impact": "物書きを目指す層や編集業界における文章指導のあり方に一石を投じる内容となっています。",
+      "impact": "アニメ続編への期待が高まることで、関連コミックスやグッズ市場の持続的な人気維持と消費拡大が見込まれます。",
       "tags": [
-        "小説",
-        "ライトノベル",
-        "創作"
+        "ラーメン赤猫",
+        "アニメ化",
+        "少年ジャンプ＋"
       ],
-      "url": "https://anond.hatelabo.jp/20261129122539",
+      "url": "https://shonenjumpplus.com/episode/9253191258174207195",
       "isAiEnriched": true
     },
     {
@@ -3688,46 +3688,46 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "山下智久が30周年ライブで「ブレずに進む」と誓う",
+      "title": "山下智久と生田斗真がライブで「クリスマス・イブ」熱唱",
       "source": "Yahoo!ニュース",
       "publishedAt": "2026-11-30 00:00",
-      "publishedTs": 1795964405,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-11291327-sph-000-1-view.jpg?exp=10800",
-      "summary": "芸能活動30周年を記念したワールドツアー神奈川公演を完遂した山下智久。長年応援してくれたファンに向け、「これからもブレずに進んでいきたい」と決意を語った。",
+      "publishedTs": 1795964408,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-41291865-nksports-000-1-view.jpg?exp=10800",
+      "summary": "活動30周年のライブツアーを開催中の山下智久の公演に、生田斗真がサプライズ出演。同期の2人で抱擁を交わし、名曲をサプライズ歌唱して会場を沸かせた。",
       "points": [
-        "ぴあアリーナMMでの記念ライブで熱唱",
-        "30年の歩みを支えたファンへ感謝を伝える",
-        "今後の活動に向けた揺るぎない決意を表明"
+        "横浜のぴあアリーナMMで記念ツアーを開催",
+        "生田斗真がサプライズで登場し抱擁を交わす",
+        "2人で「クリスマス・イブ」を特別歌唱"
       ],
-      "impact": "長年にわたり第一線で走り続けるアーティストとしての強い覚悟が示されました。",
+      "impact": "旧知の仲である2人の奇跡的なステージ共演は、メディアやSNSで大きな反響を呼んでいます。",
       "tags": [
         "山下智久",
-        "記念ライブ",
-        "インタビュー"
+        "生田斗真",
+        "サプライズ"
       ],
-      "url": "https://news.yahoo.co.jp/articles/fe4068e68c9cf6094adb344db82241ace2b5894e?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/68fef8eb8cebeb0969d230216ff78ad351aa73ab?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "subculture",
-      "title": "グレイスカルピー粘土で『ワンピース』ヤマトのフィギュアが完成",
-      "source": "catsgirl.hatenablog.com",
-      "publishedAt": "2026-11-29 10:43",
-      "publishedTs": 1795916635,
-      "image": "https://cdn.image.st-hatena.com/image/scale/9221432fa9389baa2e8a2633745022f46ced4fcc/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fc%2Fcatsgirl%2F20261128%2F20261128212934.jpg",
-      "summary": "粘土細工の制作ブログにて、グレイスカルピー粘土を使用した人気漫画『ONE PIECE』キャラクター「ヤマト」の手作りフィギュアが完成しました。",
+      "title": "ジャンプラ新作漫画の展開に読者騒然",
+      "source": "anond.hatelabo.jp",
+      "publishedAt": "2026-11-29 08:20",
+      "publishedTs": 1795908053,
+      "image": "https://b.hatena.ne.jp/entry/image/https://anond.hatelabo.jp/20261129100138",
+      "summary": "ジャンプラ連載の「イッピツアヤル」で、作者のX発信をきっかけに新キャラのギャルを巡る人間関係の展開がネットで話題です。",
       "points": [
-        "グレイスカルピー粘土を使用した自作フィギュア制作",
-        "『ONE PIECE』のキャラクター・ヤマトを独自造形",
-        "粘土人形制作シリーズ第74弾として完成を報告"
+        "作者がXで弱音を吐いたことで一躍注目を集める",
+        "片想い関係が不評だった中で新キャラが登場",
+        "ギャルと主人公の関係性を巡り読者間で議論に"
       ],
-      "impact": "個人によるクリエイティブなものづくり発信として、フィギュア制作愛好者の関心を集めています。",
+      "impact": "SNSを通じた作者の発信が作品の注目度やファンの反応に直結する事例として話題です。",
       "tags": [
-        "フィギュア",
-        "粘土",
-        "ONE PIECE"
+        "漫画",
+        "ジャンプラ",
+        "SNS"
       ],
-      "url": "https://catsgirl.hatenablog.com/entry/2026/11/29/094427",
+      "url": "https://anond.hatelabo.jp/20261129081935",
       "isAiEnriched": true
     },
     {
@@ -3798,46 +3798,46 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "山下智久＆生田斗真の共演にファン歓喜のライブ",
+      "title": "山下智久が30周年ライブでドラマ撮影の熱量を語る",
       "source": "Yahoo!ニュース",
       "publishedAt": "2026-11-30 00:00",
-      "publishedTs": 1795964402,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-11291326-sph-000-1-view.jpg?exp=10800",
-      "summary": "横浜で行われた山下智久の30周年記念ライブに生田斗真が急きょ登場。2人で名曲「クリスマス・イブ」を披露し、会場のファンを大いに熱狂させた。",
+      "publishedTs": 1795964406,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-11291328-sph-000-1-view.jpg?exp=10800",
+      "summary": "ワールドツアー神奈川公演を行った山下智久が取材に応じ、出演中のドラマ撮影を通じて得た「情熱って伝染する」という気づきや、30周年への思いを語った。",
       "points": [
-        "山下智久の30周年ライブに生田斗真がゲスト出演",
-        "名曲「クリスマス・イブ」をサプライズ歌唱",
-        "ファンからは歓喜の声と温かい拍手が送られた"
+        "30周年記念ワールドツアーの横浜公演を実施",
+        "ドラマ「俺たちの箱根駅伝」の撮影裏話を明かす",
+        "長年の活動を支える情熱とファンへの感謝を表明"
       ],
-      "impact": "長年共に関係を築いてきた2人の絆が感じられる演出となり、エンタメニュースの大きなトピックに。",
+      "impact": "俳優とアーティストの両面で精力的に活動する彼のプロ意識がファンの共感を呼んでいます。",
       "tags": [
         "山下智久",
-        "生田斗真",
-        "芸能"
+        "ライブ",
+        "ドラマ"
       ],
-      "url": "https://news.yahoo.co.jp/articles/6cfae562aa2e55ac728dc32de1dc60412f5f460a?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/19f16332a75ca7dbc78afbb8f55b07cb6b8ebb9a?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "subculture",
-      "title": "名探偵プリキュア！ 第42話のあらすじ公開",
-      "source": "nicovideo.jp",
-      "publishedAt": "2026-11-29 09:09",
-      "publishedTs": 1795910986,
-      "image": "https://img.cdn.nimg.jp/s/nicovideo/thumbnails/47086794/47086794.12811344.original/r1280x720l.webp?key=0fadfe29ccc3062cc78aa56789831d16471bf866f1ef6822fe184afbd3c1022b",
-      "summary": "アニメ「名探偵プリキュア！」第42話「輝きのスターキラリングブローチ！」の放送回。閉じこもるみくるを心配するあんなや、仲間たちの人間模様が描かれる。",
+      "title": "プロ小説家が語るプレミアムライトノベル冒頭の添削意見",
+      "source": "anond.hatelabo.jp",
+      "publishedAt": "2026-11-29 16:47",
+      "publishedTs": 1795938422,
+      "image": "https://b.hatena.ne.jp/entry/image/https://anond.hatelabo.jp/20261129100138",
+      "summary": "話題となったライトノベル冒頭の添削企画について、現役のプロ小説家が疑問を呈する意見を発表。商業出版の視点から、プロならではの深い分析と添削への見解を述べています。",
       "points": [
-        "アニメ「名探偵プリキュア！」の第42話が放送",
-        "閉じこもったみくると、心配するあんならの葛藤を描く",
-        "物語の展開やキャラクターの心情の変化に注目が集まる"
+        "プロ小説家が話題の添削企画に言及",
+        "単なる称賛とは異なる商業出版の視点",
+        "小説執筆や編集における学びを提供"
       ],
-      "impact": "ファン層の間で物語の考察やキャラクターの行動についての話題が盛り上がっています。",
+      "impact": "物書きを目指す層や編集業界における文章指導のあり方に一石を投じる内容となっています。",
       "tags": [
-        "アニメ",
-        "名探偵プリキュア",
-        "サブカルチャー"
+        "小説",
+        "ライトノベル",
+        "創作"
       ],
-      "url": "https://www.nicovideo.jp/watch/so47086794",
+      "url": "https://anond.hatelabo.jp/20261129122539",
       "isAiEnriched": true
     },
     {
@@ -3908,46 +3908,46 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "アイドル清水理子が沖縄で超レアなポケモンカードを引き当て話題",
+      "title": "山下智久が30周年ライブで「ブレずに進む」と誓う",
       "source": "Yahoo!ニュース",
       "publishedAt": "2026-11-30 00:00",
-      "publishedTs": 1795964402,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-00010000-nishispo-000-1-view.jpg?exp=10800",
-      "summary": "ポケモンカード好きで知られるアイドルの清水理子が、沖縄で購入したパックからメガウルトラレアを引き当ててファンに衝撃を与えました。",
+      "publishedTs": 1795964405,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-11291327-sph-000-1-view.jpg?exp=10800",
+      "summary": "芸能活動30周年を記念したワールドツアー神奈川公演を完遂した山下智久。長年応援してくれたファンに向け、「これからもブレずに進んでいきたい」と決意を語った。",
       "points": [
-        "アイドル・清水理子によるポケカのレアカード報告",
-        "沖縄で購入したパックでのまさかの大当たりの引き",
-        "ファンから「宝くじ級の引きの強さ」と大きな反響"
+        "ぴあアリーナMMでの記念ライブで熱唱",
+        "30年の歩みを支えたファンへ感謝を伝える",
+        "今後の活動に向けた揺るぎない決意を表明"
       ],
-      "impact": "ポケカファンの間で運の強さが話題となり、トレカ市場への関心を改めて高めています。",
+      "impact": "長年にわたり第一線で走り続けるアーティストとしての強い覚悟が示されました。",
       "tags": [
-        "ポケモンカード",
-        "清水理子",
-        "アイドル"
+        "山下智久",
+        "記念ライブ",
+        "インタビュー"
       ],
-      "url": "https://news.yahoo.co.jp/articles/c10023adca0358ac2da40ee01ccd90ef02b4eaf8?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/fe4068e68c9cf6094adb344db82241ace2b5894e?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "subculture",
-      "title": "大衆化が進むオタクコンテンツ、かつての「逃避先」としての役割に変化",
-      "source": "anond.hatelabo.jp",
-      "publishedAt": "2026-11-29 10:18",
-      "publishedTs": 1795915090,
-      "image": "https://b.hatena.ne.jp/entry/image/https://anond.hatelabo.jp/20261128222311",
-      "summary": "周囲との劣等感を紛らわせる逃避先として機能していたオタクコンテンツが、今や平均的な人々にも広く親しまれるようになり、かつての「弱者オタクの逃げ場」としての側面が失われつつあると論じられている。",
+      "title": "グレイスカルピー粘土で『ワンピース』ヤマトのフィギュアが完成",
+      "source": "catsgirl.hatenablog.com",
+      "publishedAt": "2026-11-29 10:43",
+      "publishedTs": 1795916635,
+      "image": "https://cdn.image.st-hatena.com/image/scale/9221432fa9389baa2e8a2633745022f46ced4fcc/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fc%2Fcatsgirl%2F20261128%2F20261128212934.jpg",
+      "summary": "粘土細工の制作ブログにて、グレイスカルピー粘土を使用した人気漫画『ONE PIECE』キャラクター「ヤマト」の手作りフィギュアが完成しました。",
       "points": [
-        "かつてオタクコンテンツは、生きづらさを抱える人の逃避先という側面があった",
-        "現在は一般的な人々も当たり前にオタクコンテンツを楽しむ時代になった",
-        "大衆化により、マイノリティの居場所としての機能が失われたと指摘されている"
+        "グレイスカルピー粘土を使用した自作フィギュア制作",
+        "『ONE PIECE』のキャラクター・ヤマトを独自造形",
+        "粘土人形制作シリーズ第74弾として完成を報告"
       ],
-      "impact": "サブカルチャーの主流化は市場規模を拡大させる一方で、特定の層にとっての精神的な拠り所が別の領域へシフトする可能性があります。",
+      "impact": "個人によるクリエイティブなものづくり発信として、フィギュア制作愛好者の関心を集めています。",
       "tags": [
-        "サブカルチャー",
-        "オタク文化",
-        "社会論"
+        "フィギュア",
+        "粘土",
+        "ONE PIECE"
       ],
-      "url": "https://anond.hatelabo.jp/20261129100138",
+      "url": "https://catsgirl.hatenablog.com/entry/2026/11/29/094427",
       "isAiEnriched": true
     },
     {
@@ -4018,46 +4018,46 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "伊織もえ『ヤンマガ』表紙に登場、漫画『社長と酒と星』社長を完全再現",
+      "title": "山下智久＆生田斗真の共演にファン歓喜のライブ",
       "source": "Yahoo!ニュース",
       "publishedAt": "2026-11-30 00:00",
-      "publishedTs": 1795964400,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-00000330-oric-000-1-view.jpg?exp=10800",
-      "summary": "コスプレイヤーの伊織もえが『週刊ヤングマガジン』の表紙・巻頭グラビアに登場。漫画『社長と酒と星』のヒロイン・玲奈社長のスタイルを忠実に再現し注目を集めている。（79文字）",
+      "publishedTs": 1795964402,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-11291326-sph-000-1-view.jpg?exp=10800",
+      "summary": "横浜で行われた山下智久の30周年記念ライブに生田斗真が急きょ登場。2人で名曲「クリスマス・イブ」を披露し、会場のファンを大いに熱狂させた。",
       "points": [
-        "『週刊ヤングマガジン』52号の表紙・巻頭グラビアを担当",
-        "漫画『社長と酒と星』のキャラクター「玲奈社長」を再現",
-        "抜群のスタイルと完成度の高いコスプレが話題に"
+        "山下智久の30周年ライブに生田斗真がゲスト出演",
+        "名曲「クリスマス・イブ」をサプライズ歌唱",
+        "ファンからは歓喜の声と温かい拍手が送られた"
       ],
-      "impact": "漫画作品と人気コスプレイヤーのコラボレーションにより、原作単行本の販売促進や雑誌販売の相乗効果が期待されます。",
+      "impact": "長年共に関係を築いてきた2人の絆が感じられる演出となり、エンタメニュースの大きなトピックに。",
       "tags": [
-        "伊織もえ",
-        "ヤングマガジン",
-        "グラビア"
+        "山下智久",
+        "生田斗真",
+        "芸能"
       ],
-      "url": "https://news.yahoo.co.jp/articles/6a9ca9156196aadb284e15adb3165662b407d6e6?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/6cfae562aa2e55ac728dc32de1dc60412f5f460a?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "subculture",
-      "title": "コミックDAYS「ポッピン・ポッピン・ペナルティ」第12.5話",
-      "source": "comic-days.com",
-      "publishedAt": "2026-11-29 12:59",
-      "publishedTs": 1795924762,
-      "image": "https://cdn-img.comic-days.com/public/series-thumbnail/12207421983829522259-7a68808fec1d508f8b4cf4d69a68828c?1781679426",
-      "summary": "死刑囚の主人公コンビが危険な鉱石発掘に挑む、コミックDAYSの人気連載作品のおまけエピソードが公開されました。",
+      "title": "名探偵プリキュア！ 第42話のあらすじ公開",
+      "source": "nicovideo.jp",
+      "publishedAt": "2026-11-29 09:09",
+      "publishedTs": 1795910986,
+      "image": "https://img.cdn.nimg.jp/s/nicovideo/thumbnails/47086794/47086794.12811344.original/r1280x720l.webp?key=0fadfe29ccc3062cc78aa56789831d16471bf866f1ef6822fe184afbd3c1022b",
+      "summary": "アニメ「名探偵プリキュア！」第42話「輝きのスターキラリングブローチ！」の放送回。閉じこもるみくるを心配するあんなや、仲間たちの人間模様が描かれる。",
       "points": [
-        "死刑囚が危険な鉱石発掘で刑期を延期するサバイバル設定",
-        "無法者や危険生物が巣食う巨大遺跡が舞台",
-        "緊迫した世界観を描く注目漫画のおまけ回"
+        "アニメ「名探偵プリキュア！」の第42話が放送",
+        "閉じこもったみくると、心配するあんならの葛藤を描く",
+        "物語の展開やキャラクターの心情の変化に注目が集まる"
       ],
-      "impact": "Webマンガファンやスリリングな展開を好む読者層の間で話題となっています。",
+      "impact": "ファン層の間で物語の考察やキャラクターの行動についての話題が盛り上がっています。",
       "tags": [
-        "漫画",
-        "コミックDAYS",
-        "Web連載"
+        "アニメ",
+        "名探偵プリキュア",
+        "サブカルチャー"
       ],
-      "url": "https://comic-days.com/episode/12207421984485182738",
+      "url": "https://www.nicovideo.jp/watch/so47086794",
       "isAiEnriched": true
     },
     {
@@ -4128,46 +4128,46 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "山下智久が芸能活動30周年ツアーでファンに感謝",
+      "title": "アイドル清水理子が沖縄で超レアなポケモンカードを引き当て話題",
       "source": "Yahoo!ニュース",
       "publishedAt": "2026-11-30 00:00",
-      "publishedTs": 1795964400,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-00000000-sanspo-000-1-view.jpg?exp=10800",
-      "summary": "俳優で歌手の山下智久が横浜で30周年記念ワールドツアーを開催。フライング演出やサンタ姿を披露し、生声で感謝を伝えました。",
+      "publishedTs": 1795964402,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-00010000-nishispo-000-1-view.jpg?exp=10800",
+      "summary": "ポケモンカード好きで知られるアイドルの清水理子が、沖縄で購入したパックからメガウルトラレアを引き当ててファンに衝撃を与えました。",
       "points": [
-        "芸能活動30周年記念ワールドツアーの神奈川公演",
-        "フライング演出や山Pサンタに変身してファンを魅了",
-        "生声で「30年ありがとう！」とファンへ感謝を表明"
+        "アイドル・清水理子によるポケカのレアカード報告",
+        "沖縄で購入したパックでのまさかの大当たりの引き",
+        "ファンから「宝くじ級の引きの強さ」と大きな反響"
       ],
-      "impact": "長年第一線で活躍するアーティストの節目となるライブとして、ファンや音楽業界で注目を集めています。",
+      "impact": "ポケカファンの間で運の強さが話題となり、トレカ市場への関心を改めて高めています。",
       "tags": [
-        "山下智久",
-        "ライブ",
-        "芸能30周年"
+        "ポケモンカード",
+        "清水理子",
+        "アイドル"
       ],
-      "url": "https://news.yahoo.co.jp/articles/e0a735f93fe2ef7dcb370bf67d6dc885a1c94b77?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/c10023adca0358ac2da40ee01ccd90ef02b4eaf8?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "subculture",
-      "title": "TVアニメ『チー付与』実写版の裏側",
-      "source": "youtube.com",
-      "publishedAt": "2026-11-29 13:16",
-      "publishedTs": 1795925819,
-      "image": "https://b.hatena.ne.jp/entry/image/https://www.youtube.com/watch?v=0lC_m8IJhc0",
-      "summary": "累計180万部突破の人気異世界ファンタジー『チー付与』のアニメ化情報を紹介。原作者語る魅力や見どころに迫ります。",
+      "title": "大衆化が進むオタクコンテンツ、かつての「逃避先」としての役割に変化",
+      "source": "anond.hatelabo.jp",
+      "publishedAt": "2026-11-29 10:18",
+      "publishedTs": 1795915090,
+      "image": "https://b.hatena.ne.jp/entry/image/https://anond.hatelabo.jp/20261128222311",
+      "summary": "周囲との劣等感を紛らわせる逃避先として機能していたオタクコンテンツが、今や平均的な人々にも広く親しまれるようになり、かつての「弱者オタクの逃げ場」としての側面が失われつつあると論じられている。",
       "points": [
-        "月マガ発の異世界ファンタジーが話題",
-        "P.A.WORKSによる高品質なアニメ化",
-        "小説と漫画で異なる魅力的な展開"
+        "かつてオタクコンテンツは、生きづらさを抱える人の逃避先という側面があった",
+        "現在は一般的な人々も当たり前にオタクコンテンツを楽しむ時代になった",
+        "大衆化により、マイノリティの居場所としての機能が失われたと指摘されている"
       ],
-      "impact": "アニメファンや原作ファンの間で高い注目を集めています。",
+      "impact": "サブカルチャーの主流化は市場規模を拡大させる一方で、特定の層にとっての精神的な拠り所が別の領域へシフトする可能性があります。",
       "tags": [
-        "アニメ",
-        "チー付与",
-        "サブカルチャー"
+        "サブカルチャー",
+        "オタク文化",
+        "社会論"
       ],
-      "url": "https://www.youtube.com/watch?v=0lC_m8IJhc0",
+      "url": "https://anond.hatelabo.jp/20261129100138",
       "isAiEnriched": true
     },
     {
@@ -4238,46 +4238,46 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "山下智久が芸能生活30周年を迎え若き日を回顧",
+      "title": "伊織もえ『ヤンマガ』表紙に登場、漫画『社長と酒と星』社長を完全再現",
       "source": "Yahoo!ニュース",
       "publishedAt": "2026-11-30 00:00",
       "publishedTs": 1795964400,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-01107067-encount-000-1-view.jpg?exp=10800",
-      "summary": "ワールドツアー横浜公演を行った山下智久が、若き日の「尖っていた」自身を振り返り、30周年を経て心境の変化を語りました。",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-00000330-oric-000-1-view.jpg?exp=10800",
+      "summary": "コスプレイヤーの伊織もえが『週刊ヤングマガジン』の表紙・巻頭グラビアに登場。漫画『社長と酒と星』のヒロイン・玲奈社長のスタイルを忠実に再現し注目を集めている。（79文字）",
       "points": [
-        "芸能生活30周年を経て自身の変化をしみじみ実感",
-        "若い頃は「尖っていた」と当時を回顧",
-        "「プライドも脱ぎ捨てて楽しまないと」と現在の心境を告白"
+        "『週刊ヤングマガジン』52号の表紙・巻頭グラビアを担当",
+        "漫画『社長と酒と星』のキャラクター「玲奈社長」を再現",
+        "抜群のスタイルと完成度の高いコスプレが話題に"
       ],
-      "impact": "アーティストとしての成熟や内面的な変化が、今後の活動や表現に深みを与えると期待されます。",
+      "impact": "漫画作品と人気コスプレイヤーのコラボレーションにより、原作単行本の販売促進や雑誌販売の相乗効果が期待されます。",
       "tags": [
-        "山下智久",
-        "インタビュー",
-        "心境の変化"
+        "伊織もえ",
+        "ヤングマガジン",
+        "グラビア"
       ],
-      "url": "https://news.yahoo.co.jp/articles/3335d89b281b81616b2adeaa4a8c0bf8715ce115?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/6a9ca9156196aadb284e15adb3165662b407d6e6?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "subculture",
-      "title": "押井守監督が挑む15年ぶりの新作アニメ映画",
-      "source": "mantan-web.jp",
-      "publishedAt": "2026-11-29 08:41",
-      "publishedTs": 1795909290,
-      "image": "https://storage.mantan-web.jp/w=1280,h=720,icr=0:0.1:1:1,a=2,g=2,f=webp:auto/images/2026/11/25/20261125dog00m200043000a/001.jpg",
-      "summary": "人気ロボットアニメ「装甲騎兵ボトムズ」の新作で押井守監督が描く「灰色の魔女」について、プロデューサーが制作の舞台裏を語りました。",
+      "title": "コミックDAYS「ポッピン・ポッピン・ペナルティ」第12.5話",
+      "source": "comic-days.com",
+      "publishedAt": "2026-11-29 12:59",
+      "publishedTs": 1795924762,
+      "image": "https://cdn-img.comic-days.com/public/series-thumbnail/12207421983829522259-7a68808fec1d508f8b4cf4d69a68828c?1781679426",
+      "summary": "死刑囚の主人公コンビが危険な鉱石発掘に挑む、コミックDAYSの人気連載作品のおまけエピソードが公開されました。",
       "points": [
-        "15年ぶりとなる「装甲騎兵ボトムズ」の新作アニメ",
-        "押井守監督が“戦争映画”として令和版ボトムズに挑む",
-        "小橋泰文プロデューサーが作品の魅力を語るインタビュー"
+        "死刑囚が危険な鉱石発掘で刑期を延期するサバイバル設定",
+        "無法者や危険生物が巣食う巨大遺跡が舞台",
+        "緊迫した世界観を描く注目漫画のおまけ回"
       ],
-      "impact": "名作アニメの最新作と巨匠監督のタッグに、アニメファンの期待値が高まっています。",
+      "impact": "Webマンガファンやスリリングな展開を好む読者層の間で話題となっています。",
       "tags": [
-        "装甲騎兵ボトムズ",
-        "押井守",
-        "アニメ"
+        "漫画",
+        "コミックDAYS",
+        "Web連載"
       ],
-      "url": "https://mantan-web.jp/article/20261125dog00m200043000a.html",
+      "url": "https://comic-days.com/episode/12207421984485182738",
       "isAiEnriched": true
     },
     {
@@ -4348,24 +4348,46 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "プーさんの仲間たちが可愛いぬいぐるみ風マスコットに",
+      "title": "山下智久が芸能活動30周年ツアーでファンに感謝",
       "source": "Yahoo!ニュース",
       "publishedAt": "2026-11-30 00:00",
       "publishedTs": 1795964400,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-00000004-imphbw-000-1-view.jpg?exp=10800",
-      "summary": "タカラトミーアーツから、くまのプーさんのキャラクターたちをぬいぐるみ風に再現した新作ガチャが12月上旬に発売されます。",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-00000000-sanspo-000-1-view.jpg?exp=10800",
+      "summary": "俳優で歌手の山下智久が横浜で30周年記念ワールドツアーを開催。フライング演出やサンタ姿を披露し、生声で感謝を伝えました。",
       "points": [
-        "ガチャ商品「くまのプーさん Likeぬいマスコット」",
-        "プーさんやピグレットなどの仲間たちを再現",
-        "価格は1回500円で12月上旬より発売予定"
+        "芸能活動30周年記念ワールドツアーの神奈川公演",
+        "フライング演出や山Pサンタに変身してファンを魅了",
+        "生声で「30年ありがとう！」とファンへ感謝を表明"
       ],
-      "impact": "手軽に集められるディズニーの人気キャラクターグッズとして、カプセルトイ市場で人気を集めそうです。",
+      "impact": "長年第一線で活躍するアーティストの節目となるライブとして、ファンや音楽業界で注目を集めています。",
       "tags": [
-        "くまのプーさん",
-        "ガチャ",
-        "タカラトミーアーツ"
+        "山下智久",
+        "ライブ",
+        "芸能30周年"
       ],
-      "url": "https://news.yahoo.co.jp/articles/333dff54d3e82b5d57774ee459609adb4162d9db?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/e0a735f93fe2ef7dcb370bf67d6dc885a1c94b77?source=rss",
+      "isAiEnriched": true
+    },
+    {
+      "category": "subculture",
+      "title": "TVアニメ『チー付与』実写版の裏側",
+      "source": "youtube.com",
+      "publishedAt": "2026-11-29 13:16",
+      "publishedTs": 1795925819,
+      "image": "https://b.hatena.ne.jp/entry/image/https://www.youtube.com/watch?v=0lC_m8IJhc0",
+      "summary": "累計180万部突破の人気異世界ファンタジー『チー付与』のアニメ化情報を紹介。原作者語る魅力や見どころに迫ります。",
+      "points": [
+        "月マガ発の異世界ファンタジーが話題",
+        "P.A.WORKSによる高品質なアニメ化",
+        "小説と漫画で異なる魅力的な展開"
+      ],
+      "impact": "アニメファンや原作ファンの間で高い注目を集めています。",
+      "tags": [
+        "アニメ",
+        "チー付与",
+        "サブカルチャー"
+      ],
+      "url": "https://www.youtube.com/watch?v=0lC_m8IJhc0",
       "isAiEnriched": true
     },
     {
@@ -4436,24 +4458,46 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "「超合金 ガシャポンステーションロボ」の企画者に迫る",
+      "title": "山下智久が芸能生活30周年を迎え若き日を回顧",
       "source": "Yahoo!ニュース",
       "publishedAt": "2026-11-30 00:00",
       "publishedTs": 1795964400,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-00000003-imphbw-000-1-view.jpg?exp=10800",
-      "summary": "2027年4月に発売予定のバンダイ「超合金 ガシャポンステーションロボ」について、企画の背景やこだわりを聞いたインタビュー。",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-01107067-encount-000-1-view.jpg?exp=10800",
+      "summary": "ワールドツアー横浜公演を行った山下智久が、若き日の「尖っていた」自身を振り返り、30周年を経て心境の変化を語りました。",
       "points": [
-        "BANDAI SPIRITSによる「超合金 ガシャポンステーションロボ」",
-        "2027年4月発売予定、価格は11,000円",
-        "カプセルトイ自販機をモチーフにしたユニークな超合金"
+        "芸能生活30周年を経て自身の変化をしみじみ実感",
+        "若い頃は「尖っていた」と当時を回顧",
+        "「プライドも脱ぎ捨てて楽しまないと」と現在の心境を告白"
       ],
-      "impact": "コレクターズアイテムとしての話題性が高く、ユニークな玩具企画の裏側として注目されます。",
+      "impact": "アーティストとしての成熟や内面的な変化が、今後の活動や表現に深みを与えると期待されます。",
       "tags": [
-        "超合金",
-        "ガチャ",
-        "バンダイ"
+        "山下智久",
+        "インタビュー",
+        "心境の変化"
       ],
-      "url": "https://news.yahoo.co.jp/articles/11905d79d0604b88bdd1847a456d70e466045771?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/3335d89b281b81616b2adeaa4a8c0bf8715ce115?source=rss",
+      "isAiEnriched": true
+    },
+    {
+      "category": "subculture",
+      "title": "押井守監督が挑む15年ぶりの新作アニメ映画",
+      "source": "mantan-web.jp",
+      "publishedAt": "2026-11-29 08:41",
+      "publishedTs": 1795909290,
+      "image": "https://storage.mantan-web.jp/w=1280,h=720,icr=0:0.1:1:1,a=2,g=2,f=webp:auto/images/2026/11/25/20261125dog00m200043000a/001.jpg",
+      "summary": "人気ロボットアニメ「装甲騎兵ボトムズ」の新作で押井守監督が描く「灰色の魔女」について、プロデューサーが制作の舞台裏を語りました。",
+      "points": [
+        "15年ぶりとなる「装甲騎兵ボトムズ」の新作アニメ",
+        "押井守監督が“戦争映画”として令和版ボトムズに挑む",
+        "小橋泰文プロデューサーが作品の魅力を語るインタビュー"
+      ],
+      "impact": "名作アニメの最新作と巨匠監督のタッグに、アニメファンの期待値が高まっています。",
+      "tags": [
+        "装甲騎兵ボトムズ",
+        "押井守",
+        "アニメ"
+      ],
+      "url": "https://mantan-web.jp/article/20261125dog00m200043000a.html",
       "isAiEnriched": true
     },
     {
@@ -4524,24 +4568,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "『学マス』月村手毬のフィギュア「DX版」を徹底レビュー",
+      "title": "プーさんの仲間たちが可愛いぬいぐるみ風マスコットに",
       "source": "Yahoo!ニュース",
       "publishedAt": "2026-11-30 00:00",
       "publishedTs": 1795964400,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-00000002-imphbw-000-1-view.jpg?exp=10800",
-      "summary": "コトブキヤから発売された『学園アイドルマスター』スケールフィギュア第4弾「月村手毬-Luna say maybe-」の魅力に迫る。",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-00000004-imphbw-000-1-view.jpg?exp=10800",
+      "summary": "タカラトミーアーツから、くまのプーさんのキャラクターたちをぬいぐるみ風に再現した新作ガチャが12月上旬に発売されます。",
       "points": [
-        "『学園アイドルマスター』スケールフィギュア第4弾",
-        "コトブキヤより「月村手毬-Luna say maybe-」が発売",
-        "細部までこだわり抜かれた造形やDX版の魅力を解説"
+        "ガチャ商品「くまのプーさん Likeぬいマスコット」",
+        "プーさんやピグレットなどの仲間たちを再現",
+        "価格は1回500円で12月上旬より発売予定"
       ],
-      "impact": "高いクオリティを誇るホビー製品として、アイドルマスターファンの購買意欲を刺激しています。",
+      "impact": "手軽に集められるディズニーの人気キャラクターグッズとして、カプセルトイ市場で人気を集めそうです。",
       "tags": [
-        "学園アイドルマスター",
-        "フィギュア",
-        "コトブキヤ"
+        "くまのプーさん",
+        "ガチャ",
+        "タカラトミーアーツ"
       ],
-      "url": "https://news.yahoo.co.jp/articles/9e8cddab17c5a267063c2d6003f36e26ea31ade1?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/333dff54d3e82b5d57774ee459609adb4162d9db?source=rss",
       "isAiEnriched": true
     }
   ]
