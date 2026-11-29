@@ -1,13 +1,13 @@
 window.NEWS_DATA = {
   "date": "2026年11月30日 (月)",
-  "updatedAt": "2026-11-30 01:14",
+  "updatedAt": "2026-11-30 02:09",
   "title": "TREND NEWS",
   "keywords": [
-    "OPECプラス",
-    "原油生産枠",
-    "ヒロアカ",
-    "一番くじ",
-    "琉球ひめか"
+    "ドウグマ",
+    "少年ジャンプ＋",
+    "初雪・湿雪",
+    "停電被害",
+    "セロ活"
   ],
   "weatherCities": [
     {
@@ -21,52 +21,52 @@ window.NEWS_DATA = {
       "pop": 75,
       "hourly": [
         {
-          "time": "01:00",
-          "code": 3,
-          "temp": -2,
-          "pop": 0
-        },
-        {
-          "time": "04:00",
+          "time": "02:00",
           "code": 2,
           "temp": -2,
           "pop": 0
         },
         {
-          "time": "07:00",
+          "time": "05:00",
           "code": 3,
-          "temp": -1,
+          "temp": -2,
           "pop": 0
         },
         {
-          "time": "10:00",
-          "code": 2,
-          "temp": 4,
-          "pop": 2
-        },
-        {
-          "time": "13:00",
-          "code": 2,
-          "temp": 7,
-          "pop": 27
-        },
-        {
-          "time": "16:00",
+          "time": "08:00",
           "code": 3,
+          "temp": 0,
+          "pop": 0
+        },
+        {
+          "time": "11:00",
+          "code": 2,
+          "temp": 5,
+          "pop": 5
+        },
+        {
+          "time": "14:00",
+          "code": 85,
           "temp": 6,
-          "pop": 43
+          "pop": 46
         },
         {
-          "time": "19:00",
+          "time": "17:00",
           "code": 3,
           "temp": 5,
-          "pop": 12
+          "pop": 21
         },
         {
-          "time": "22:00",
-          "code": 51,
+          "time": "20:00",
+          "code": 3,
           "temp": 5,
-          "pop": 56
+          "pop": 24
+        },
+        {
+          "time": "23:00",
+          "code": 53,
+          "temp": 5,
+          "pop": 75
         }
       ],
       "daily": [
@@ -131,57 +131,57 @@ window.NEWS_DATA = {
     {
       "name": "仙台",
       "region": "東北",
-      "temp": 4,
-      "code": 1,
+      "temp": 3,
+      "code": 0,
       "wind": 4,
       "maxTemp": 14,
       "minTemp": 3,
       "pop": 0,
       "hourly": [
         {
-          "time": "01:00",
+          "time": "02:00",
+          "code": 0,
+          "temp": 3,
+          "pop": 0
+        },
+        {
+          "time": "05:00",
+          "code": 1,
+          "temp": 3,
+          "pop": 0
+        },
+        {
+          "time": "08:00",
           "code": 1,
           "temp": 4,
           "pop": 0
         },
         {
-          "time": "04:00",
-          "code": 1,
-          "temp": 3,
+          "time": "11:00",
+          "code": 0,
+          "temp": 11,
           "pop": 0
         },
         {
-          "time": "07:00",
-          "code": 1,
-          "temp": 3,
+          "time": "14:00",
+          "code": 0,
+          "temp": 14,
           "pop": 0
         },
         {
-          "time": "10:00",
+          "time": "17:00",
+          "code": 0,
+          "temp": 10,
+          "pop": 0
+        },
+        {
+          "time": "20:00",
           "code": 0,
           "temp": 9,
           "pop": 0
         },
         {
-          "time": "13:00",
-          "code": 0,
-          "temp": 13,
-          "pop": 0
-        },
-        {
-          "time": "16:00",
-          "code": 0,
-          "temp": 12,
-          "pop": 0
-        },
-        {
-          "time": "19:00",
-          "code": 0,
-          "temp": 9,
-          "pop": 0
-        },
-        {
-          "time": "22:00",
+          "time": "23:00",
           "code": 0,
           "temp": 8,
           "pop": 0
@@ -199,7 +199,7 @@ window.NEWS_DATA = {
         {
           "date": "12/1",
           "dow": "明日",
-          "code": 1,
+          "code": 51,
           "maxTemp": 18,
           "minTemp": 7,
           "pop": 73
@@ -207,7 +207,7 @@ window.NEWS_DATA = {
         {
           "date": "12/2",
           "dow": "水",
-          "code": 3,
+          "code": 1,
           "maxTemp": 13,
           "minTemp": 5,
           "pop": 0
@@ -249,57 +249,57 @@ window.NEWS_DATA = {
     {
       "name": "新潟",
       "region": "北陸",
-      "temp": 8,
+      "temp": 6,
       "code": 2,
-      "wind": 10,
+      "wind": 11,
       "maxTemp": 15,
       "minTemp": 6,
       "pop": 92,
       "hourly": [
         {
-          "time": "01:00",
-          "code": 1,
-          "temp": 8,
-          "pop": 64
+          "time": "02:00",
+          "code": 2,
+          "temp": 6,
+          "pop": 85
         },
         {
-          "time": "04:00",
+          "time": "05:00",
           "code": 3,
           "temp": 6,
-          "pop": 73
+          "pop": 40
         },
         {
-          "time": "07:00",
+          "time": "08:00",
           "code": 2,
-          "temp": 7,
-          "pop": 5
+          "temp": 8,
+          "pop": 4
         },
         {
-          "time": "10:00",
-          "code": 1,
-          "temp": 11,
-          "pop": 2
+          "time": "11:00",
+          "code": 2,
+          "temp": 12,
+          "pop": 1
         },
         {
-          "time": "13:00",
+          "time": "14:00",
           "code": 0,
           "temp": 14,
           "pop": 0
         },
         {
-          "time": "16:00",
+          "time": "17:00",
           "code": 0,
-          "temp": 14,
+          "temp": 12,
           "pop": 0
         },
         {
-          "time": "19:00",
+          "time": "20:00",
           "code": 0,
           "temp": 10,
           "pop": 0
         },
         {
-          "time": "22:00",
+          "time": "23:00",
           "code": 0,
           "temp": 9,
           "pop": 0
@@ -317,7 +317,7 @@ window.NEWS_DATA = {
         {
           "date": "12/1",
           "dow": "明日",
-          "code": 61,
+          "code": 51,
           "maxTemp": 18,
           "minTemp": 8,
           "pop": 94
@@ -325,9 +325,9 @@ window.NEWS_DATA = {
         {
           "date": "12/2",
           "dow": "水",
-          "code": 3,
+          "code": 1,
           "maxTemp": 12,
-          "minTemp": 6,
+          "minTemp": 8,
           "pop": 4
         },
         {
@@ -335,7 +335,7 @@ window.NEWS_DATA = {
           "dow": "木",
           "code": 95,
           "maxTemp": 19,
-          "minTemp": 5,
+          "minTemp": 6,
           "pop": 100
         },
         {
@@ -367,7 +367,7 @@ window.NEWS_DATA = {
     {
       "name": "金沢",
       "region": "北陸",
-      "temp": 6,
+      "temp": 7,
       "code": 2,
       "wind": 5,
       "maxTemp": 15,
@@ -375,49 +375,49 @@ window.NEWS_DATA = {
       "pop": 0,
       "hourly": [
         {
-          "time": "01:00",
+          "time": "02:00",
           "code": 2,
-          "temp": 6,
-          "pop": 0
-        },
-        {
-          "time": "04:00",
-          "code": 1,
           "temp": 7,
           "pop": 0
         },
         {
-          "time": "07:00",
-          "code": 0,
-          "temp": 8,
+          "time": "05:00",
+          "code": 1,
+          "temp": 9,
           "pop": 0
         },
         {
-          "time": "10:00",
+          "time": "08:00",
           "code": 0,
-          "temp": 12,
+          "temp": 9,
           "pop": 0
         },
         {
-          "time": "13:00",
-          "code": 0,
-          "temp": 15,
-          "pop": 0
-        },
-        {
-          "time": "16:00",
+          "time": "11:00",
           "code": 0,
           "temp": 14,
           "pop": 0
         },
         {
-          "time": "19:00",
+          "time": "14:00",
           "code": 0,
-          "temp": 11,
+          "temp": 15,
           "pop": 0
         },
         {
-          "time": "22:00",
+          "time": "17:00",
+          "code": 0,
+          "temp": 12,
+          "pop": 0
+        },
+        {
+          "time": "20:00",
+          "code": 0,
+          "temp": 12,
+          "pop": 0
+        },
+        {
+          "time": "23:00",
           "code": 0,
           "temp": 13,
           "pop": 0
@@ -437,15 +437,15 @@ window.NEWS_DATA = {
           "dow": "明日",
           "code": 2,
           "maxTemp": 18,
-          "minTemp": 13,
+          "minTemp": 12,
           "pop": 100
         },
         {
           "date": "12/2",
           "dow": "水",
           "code": 3,
-          "maxTemp": 17,
-          "minTemp": 5,
+          "maxTemp": 16,
+          "minTemp": 9,
           "pop": 0
         },
         {
@@ -453,7 +453,7 @@ window.NEWS_DATA = {
           "dow": "木",
           "code": 95,
           "maxTemp": 20,
-          "minTemp": 6,
+          "minTemp": 8,
           "pop": 100
         },
         {
@@ -485,59 +485,59 @@ window.NEWS_DATA = {
     {
       "name": "東京",
       "region": "関東",
-      "temp": 7,
+      "temp": 6,
       "code": 0,
-      "wind": 5,
+      "wind": 6,
       "maxTemp": 13,
       "minTemp": 5,
       "pop": 0,
       "hourly": [
         {
-          "time": "01:00",
+          "time": "02:00",
           "code": 0,
-          "temp": 7,
+          "temp": 6,
           "pop": 0
         },
         {
-          "time": "04:00",
-          "code": 0,
-          "temp": 5,
-          "pop": 0
-        },
-        {
-          "time": "07:00",
+          "time": "05:00",
           "code": 0,
           "temp": 5,
           "pop": 0
         },
         {
-          "time": "10:00",
+          "time": "08:00",
           "code": 0,
-          "temp": 9,
+          "temp": 6,
           "pop": 0
         },
         {
-          "time": "13:00",
+          "time": "11:00",
           "code": 0,
-          "temp": 12,
+          "temp": 10,
           "pop": 0
         },
         {
-          "time": "16:00",
+          "time": "14:00",
           "code": 0,
           "temp": 13,
           "pop": 0
         },
         {
-          "time": "19:00",
+          "time": "17:00",
           "code": 0,
-          "temp": 11,
+          "temp": 12,
           "pop": 0
         },
         {
-          "time": "22:00",
+          "time": "20:00",
           "code": 0,
-          "temp": 9,
+          "temp": 10,
+          "pop": 0
+        },
+        {
+          "time": "23:00",
+          "code": 0,
+          "temp": 8,
           "pop": 0
         }
       ],
@@ -554,14 +554,14 @@ window.NEWS_DATA = {
           "date": "12/1",
           "dow": "明日",
           "code": 0,
-          "maxTemp": 19,
-          "minTemp": 9,
+          "maxTemp": 20,
+          "minTemp": 8,
           "pop": 0
         },
         {
           "date": "12/2",
           "dow": "水",
-          "code": 53,
+          "code": 1,
           "maxTemp": 17,
           "minTemp": 10,
           "pop": 29
@@ -569,7 +569,7 @@ window.NEWS_DATA = {
         {
           "date": "12/3",
           "dow": "木",
-          "code": 53,
+          "code": 3,
           "maxTemp": 18,
           "minTemp": 9,
           "pop": 29
@@ -605,55 +605,55 @@ window.NEWS_DATA = {
       "region": "東海",
       "temp": 6,
       "code": 1,
-      "wind": 2,
+      "wind": 3,
       "maxTemp": 14,
       "minTemp": 4,
       "pop": 0,
       "hourly": [
         {
-          "time": "01:00",
+          "time": "02:00",
           "code": 1,
           "temp": 6,
           "pop": 0
         },
         {
-          "time": "04:00",
+          "time": "05:00",
           "code": 0,
           "temp": 5,
           "pop": 0
         },
         {
-          "time": "07:00",
+          "time": "08:00",
           "code": 0,
-          "temp": 4,
+          "temp": 5,
           "pop": 0
         },
         {
-          "time": "10:00",
+          "time": "11:00",
           "code": 0,
-          "temp": 8,
+          "temp": 10,
           "pop": 0
         },
         {
-          "time": "13:00",
-          "code": 0,
-          "temp": 13,
-          "pop": 0
-        },
-        {
-          "time": "16:00",
+          "time": "14:00",
           "code": 0,
           "temp": 14,
           "pop": 0
         },
         {
-          "time": "19:00",
+          "time": "17:00",
           "code": 0,
-          "temp": 11,
+          "temp": 12,
           "pop": 0
         },
         {
-          "time": "22:00",
+          "time": "20:00",
+          "code": 0,
+          "temp": 10,
+          "pop": 0
+        },
+        {
+          "time": "23:00",
           "code": 0,
           "temp": 8,
           "pop": 0
@@ -679,9 +679,9 @@ window.NEWS_DATA = {
         {
           "date": "12/2",
           "dow": "水",
-          "code": 3,
+          "code": 1,
           "maxTemp": 18,
-          "minTemp": 8,
+          "minTemp": 7,
           "pop": 0
         },
         {
@@ -721,7 +721,7 @@ window.NEWS_DATA = {
     {
       "name": "大阪",
       "region": "近畿",
-      "temp": 7,
+      "temp": 6,
       "code": 0,
       "wind": 3,
       "maxTemp": 15,
@@ -729,51 +729,51 @@ window.NEWS_DATA = {
       "pop": 0,
       "hourly": [
         {
-          "time": "01:00",
-          "code": 0,
-          "temp": 7,
-          "pop": 0
-        },
-        {
-          "time": "04:00",
+          "time": "02:00",
           "code": 0,
           "temp": 6,
           "pop": 0
         },
         {
-          "time": "07:00",
+          "time": "05:00",
           "code": 0,
           "temp": 5,
           "pop": 0
         },
         {
-          "time": "10:00",
+          "time": "08:00",
           "code": 0,
-          "temp": 9,
+          "temp": 6,
           "pop": 0
         },
         {
-          "time": "13:00",
+          "time": "11:00",
           "code": 0,
-          "temp": 14,
+          "temp": 11,
           "pop": 0
         },
         {
-          "time": "16:00",
+          "time": "14:00",
           "code": 0,
           "temp": 15,
           "pop": 0
         },
         {
-          "time": "19:00",
-          "code": 1,
-          "temp": 13,
+          "time": "17:00",
+          "code": 0,
+          "temp": 14,
           "pop": 0
         },
         {
-          "time": "22:00",
+          "time": "20:00",
+          "code": 1,
+          "temp": 12,
+          "pop": 0
+        },
+        {
+          "time": "23:00",
           "code": 0,
-          "temp": 11,
+          "temp": 10,
           "pop": 0
         }
       ],
@@ -797,8 +797,8 @@ window.NEWS_DATA = {
         {
           "date": "12/2",
           "dow": "水",
-          "code": 3,
-          "maxTemp": 18,
+          "code": 1,
+          "maxTemp": 19,
           "minTemp": 10,
           "pop": 0
         },
@@ -847,50 +847,50 @@ window.NEWS_DATA = {
       "pop": 0,
       "hourly": [
         {
-          "time": "01:00",
+          "time": "02:00",
           "code": 0,
           "temp": 4,
           "pop": 0
         },
         {
-          "time": "04:00",
+          "time": "05:00",
           "code": 0,
           "temp": 4,
           "pop": 0
         },
         {
-          "time": "07:00",
+          "time": "08:00",
           "code": 0,
-          "temp": 4,
+          "temp": 5,
           "pop": 0
         },
         {
-          "time": "10:00",
-          "code": 0,
-          "temp": 10,
-          "pop": 0
-        },
-        {
-          "time": "13:00",
-          "code": 0,
-          "temp": 14,
-          "pop": 0
-        },
-        {
-          "time": "16:00",
-          "code": 0,
-          "temp": 15,
-          "pop": 0
-        },
-        {
-          "time": "19:00",
+          "time": "11:00",
           "code": 0,
           "temp": 12,
           "pop": 0
         },
         {
-          "time": "22:00",
+          "time": "14:00",
           "code": 0,
+          "temp": 15,
+          "pop": 0
+        },
+        {
+          "time": "17:00",
+          "code": 0,
+          "temp": 14,
+          "pop": 0
+        },
+        {
+          "time": "20:00",
+          "code": 0,
+          "temp": 12,
+          "pop": 0
+        },
+        {
+          "time": "23:00",
+          "code": 1,
           "temp": 11,
           "pop": 0
         }
@@ -915,8 +915,8 @@ window.NEWS_DATA = {
         {
           "date": "12/2",
           "dow": "水",
-          "code": 51,
-          "maxTemp": 17,
+          "code": 2,
+          "maxTemp": 18,
           "minTemp": 9,
           "pop": 5
         },
@@ -957,57 +957,57 @@ window.NEWS_DATA = {
     {
       "name": "高知",
       "region": "四国",
-      "temp": 6,
+      "temp": 5,
       "code": 0,
       "wind": 5,
       "maxTemp": 16,
-      "minTemp": 4,
+      "minTemp": 5,
       "pop": 0,
       "hourly": [
         {
-          "time": "01:00",
+          "time": "02:00",
+          "code": 0,
+          "temp": 5,
+          "pop": 0
+        },
+        {
+          "time": "05:00",
+          "code": 0,
+          "temp": 5,
+          "pop": 0
+        },
+        {
+          "time": "08:00",
           "code": 0,
           "temp": 6,
           "pop": 0
         },
         {
-          "time": "04:00",
-          "code": 0,
-          "temp": 5,
-          "pop": 0
-        },
-        {
-          "time": "07:00",
-          "code": 0,
-          "temp": 5,
-          "pop": 0
-        },
-        {
-          "time": "10:00",
+          "time": "11:00",
           "code": 1,
+          "temp": 13,
+          "pop": 0
+        },
+        {
+          "time": "14:00",
+          "code": 0,
+          "temp": 16,
+          "pop": 0
+        },
+        {
+          "time": "17:00",
+          "code": 0,
+          "temp": 14,
+          "pop": 0
+        },
+        {
+          "time": "20:00",
+          "code": 0,
           "temp": 11,
           "pop": 0
         },
         {
-          "time": "13:00",
-          "code": 0,
-          "temp": 15,
-          "pop": 0
-        },
-        {
-          "time": "16:00",
-          "code": 0,
-          "temp": 15,
-          "pop": 0
-        },
-        {
-          "time": "19:00",
-          "code": 0,
-          "temp": 12,
-          "pop": 0
-        },
-        {
-          "time": "22:00",
+          "time": "23:00",
           "code": 0,
           "temp": 10,
           "pop": 0
@@ -1019,7 +1019,7 @@ window.NEWS_DATA = {
           "dow": "今日",
           "code": 1,
           "maxTemp": 16,
-          "minTemp": 4,
+          "minTemp": 5,
           "pop": 0
         },
         {
@@ -1033,7 +1033,7 @@ window.NEWS_DATA = {
         {
           "date": "12/2",
           "dow": "水",
-          "code": 45,
+          "code": 1,
           "maxTemp": 20,
           "minTemp": 11,
           "pop": 11
@@ -1078,54 +1078,54 @@ window.NEWS_DATA = {
       "temp": 7,
       "code": 0,
       "wind": 9,
-      "maxTemp": 17,
+      "maxTemp": 18,
       "minTemp": 7,
       "pop": 0,
       "hourly": [
         {
-          "time": "01:00",
+          "time": "02:00",
           "code": 0,
           "temp": 7,
           "pop": 0
         },
         {
-          "time": "04:00",
-          "code": 0,
-          "temp": 7,
-          "pop": 0
-        },
-        {
-          "time": "07:00",
+          "time": "05:00",
           "code": 0,
           "temp": 8,
           "pop": 0
         },
         {
-          "time": "10:00",
+          "time": "08:00",
           "code": 0,
-          "temp": 12,
+          "temp": 8,
           "pop": 0
         },
         {
-          "time": "13:00",
+          "time": "11:00",
           "code": 0,
-          "temp": 16,
+          "temp": 14,
           "pop": 0
         },
         {
-          "time": "16:00",
+          "time": "14:00",
           "code": 0,
           "temp": 17,
           "pop": 0
         },
         {
-          "time": "19:00",
+          "time": "17:00",
+          "code": 0,
+          "temp": 17,
+          "pop": 0
+        },
+        {
+          "time": "20:00",
           "code": 0,
           "temp": 15,
           "pop": 0
         },
         {
-          "time": "22:00",
+          "time": "23:00",
           "code": 0,
           "temp": 15,
           "pop": 0
@@ -1136,7 +1136,7 @@ window.NEWS_DATA = {
           "date": "11/30",
           "dow": "今日",
           "code": 0,
-          "maxTemp": 17,
+          "maxTemp": 18,
           "minTemp": 7,
           "pop": 0
         },
@@ -1144,16 +1144,16 @@ window.NEWS_DATA = {
           "date": "12/1",
           "dow": "明日",
           "code": 1,
-          "maxTemp": 20,
+          "maxTemp": 21,
           "minTemp": 15,
           "pop": 25
         },
         {
           "date": "12/2",
           "dow": "水",
-          "code": 3,
+          "code": 1,
           "maxTemp": 20,
-          "minTemp": 13,
+          "minTemp": 14,
           "pop": 0
         },
         {
@@ -1161,7 +1161,7 @@ window.NEWS_DATA = {
           "dow": "木",
           "code": 53,
           "maxTemp": 19,
-          "minTemp": 13,
+          "minTemp": 14,
           "pop": 80
         },
         {
@@ -1194,57 +1194,57 @@ window.NEWS_DATA = {
       "name": "那覇",
       "region": "沖縄",
       "temp": 18,
-      "code": 3,
+      "code": 2,
       "wind": 9,
       "maxTemp": 22,
       "minTemp": 18,
       "pop": 0,
       "hourly": [
         {
-          "time": "01:00",
-          "code": 3,
-          "temp": 18,
-          "pop": 0
-        },
-        {
-          "time": "04:00",
-          "code": 3,
-          "temp": 18,
-          "pop": 0
-        },
-        {
-          "time": "07:00",
-          "code": 1,
-          "temp": 18,
-          "pop": 0
-        },
-        {
-          "time": "10:00",
+          "time": "02:00",
           "code": 2,
-          "temp": 20,
+          "temp": 18,
           "pop": 0
         },
         {
-          "time": "13:00",
+          "time": "05:00",
+          "code": 3,
+          "temp": 18,
+          "pop": 0
+        },
+        {
+          "time": "08:00",
+          "code": 2,
+          "temp": 19,
+          "pop": 0
+        },
+        {
+          "time": "11:00",
+          "code": 3,
+          "temp": 21,
+          "pop": 0
+        },
+        {
+          "time": "14:00",
           "code": 3,
           "temp": 22,
           "pop": 0
         },
         {
-          "time": "16:00",
-          "code": 1,
+          "time": "17:00",
+          "code": 2,
           "temp": 21,
           "pop": 0
         },
         {
-          "time": "19:00",
+          "time": "20:00",
           "code": 1,
-          "temp": 19,
+          "temp": 20,
           "pop": 0
         },
         {
-          "time": "22:00",
-          "code": 3,
+          "time": "23:00",
+          "code": 1,
           "temp": 20,
           "pop": 0
         }
@@ -1620,24 +1620,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "subculture",
-      "title": "打ち切られ漫画家とファンを描く『少年ジャンプ＋』新連載",
-      "source": "shonenjumpplus.com",
-      "publishedAt": "2026-11-30 00:00",
-      "publishedTs": 1795964431,
-      "image": "https://cdn-ak-img.shonenjumpplus.com/public/series-thumbnail/17107094915405001773-a4f5fef4c93c80138aad5c3a3b3f05b4?1795591267",
-      "summary": "連載を打ち切られた売れない漫画家が、自分の作品を愛する同人女の存在を知り、直接会うことを決意する心温まる物語。",
+      "title": "シンデレラガール総選挙2026結果発表、アイドルたちが歓喜",
+      "source": "idolmaster-official.jp",
+      "publishedAt": "2026-11-29 21:14",
+      "publishedTs": 1795954440,
+      "image": "https://idolmaster-official.jp/assets/img/cinderellagirls/vote2026/ogp.jpg",
+      "summary": "アイドルマスターの「シンデレラガール総選挙2026」の結果が発表され、プロデューサーへの感謝と喜びの声が寄せられています。",
       "points": [
-        "売れない漫画家・RO傍先生の連載が突然打ち切られる",
-        "SNSで自分の作品を熱狂的に応援するアカウントを発見する",
-        "読者に会うためイベントでの同人誌頒布に挑む"
+        "「シンデレラガール総選挙2026」の公式結果が発表される",
+        "ファンやプロデューサーへの感謝のメッセージが公開された",
+        "神崎蘭子などのアイドルが上位に名を連ねる"
       ],
-      "impact": "クリエイターとファンの心の交流やSNSを通じた新しい絆の形を描いた作品として注目を集めています。",
+      "impact": "ファンコミュニティの活性化や関連グッズの展開など、コンテンツ市場全体の盛り上がりに大きな影響を与えます。",
       "tags": [
-        "漫画",
-        "少年ジャンプ＋",
-        "サブカルチャー"
+        "サブカルチャー",
+        "アイドルマスター",
+        "ゲーム"
       ],
-      "url": "https://shonenjumpplus.com/episode/9253191258174207241",
+      "url": "https://idolmaster-official.jp/cinderellagirls/vote2026/result",
       "isAiEnriched": true
     },
     {
@@ -1730,24 +1730,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "subculture",
-      "title": "漫画『ふたりバス』第54話「うかれたひ」が公開",
-      "source": "sunday-webry.com",
-      "publishedAt": "2026-11-30 00:07",
-      "publishedTs": 1795964821,
-      "image": "https://cdn-img.www.sunday-webry.com/public/series-thumbnail/2551460909779923229-c3c6f084b99943531894de73bfb97468?1762226656",
-      "summary": "サンデーうぇぶりで連載中の豊林サカネによる『ふたりバス』第54話が公開されました。人口約3000人の町を舞台に、同じバスで通学する男女の淡い日常を描くラブ未満コメディーです。",
+      "title": "少年ジャンプ＋で新連載『ドウグマ』がスタート、第1話配信",
+      "source": "shonenjumpplus.com",
+      "publishedAt": "2026-11-30 00:01",
+      "publishedTs": 1795964485,
+      "image": "https://cdn-ak-img.shonenjumpplus.com/public/series-thumbnail/9253191258174106758-a8e8f19eeebcfa3ab698df63173304cb?1795664539",
+      "summary": "マンガ誌アプリ「少年ジャンプ＋」にて、ワイルドモンキーによる注目の新連載『ドウグマ』の第1話が公開され、Web上での配信が本格的に始まりました。",
       "points": [
-        "サンデーうぇぶりにて第54話「うかれたひ」が配信",
-        "ど田舎の町で同じバスに通学する男女の物語",
-        "小学校以来会話がなかった二人の関係が描かれる"
+        "少年ジャンプ＋にて『ドウグマ』第1話が配信開始",
+        "作者はワイルドモンキーが担当",
+        "アプリおよびウェブサイトで閲覧可能"
       ],
-      "impact": "Web漫画の最新話更新により、週末のエンタメコンテンツとして読者の注目を集めています。",
+      "impact": "人気Web漫画プラットフォーム発の新たなヒット作誕生となるか、コンテンツ市場や読者の注目が集まります。",
       "tags": [
-        "サブカルチャー",
+        "少年ジャンプ＋",
         "漫画",
-        "サンデーうぇぶり"
+        "新連載"
       ],
-      "url": "https://www.sunday-webry.com/episode/12207421984580930168",
+      "url": "https://shonenjumpplus.com/episode/9253191258174207173",
       "isAiEnriched": true
     },
     {
@@ -2060,24 +2060,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "subculture",
-      "title": "シンデレラガール総選挙2026結果発表、アイドルたちが歓喜",
-      "source": "idolmaster-official.jp",
-      "publishedAt": "2026-11-29 21:14",
-      "publishedTs": 1795954440,
-      "image": "https://idolmaster-official.jp/assets/img/cinderellagirls/vote2026/ogp.jpg",
-      "summary": "アイドルマスターの「シンデレラガール総選挙2026」の結果が発表され、プロデューサーへの感謝と喜びの声が寄せられています。",
+      "title": "打ち切られ漫画家とファンを描く『少年ジャンプ＋』新連載",
+      "source": "shonenjumpplus.com",
+      "publishedAt": "2026-11-30 00:00",
+      "publishedTs": 1795964431,
+      "image": "https://cdn-ak-img.shonenjumpplus.com/public/series-thumbnail/17107094915405001773-a4f5fef4c93c80138aad5c3a3b3f05b4?1795591267",
+      "summary": "連載を打ち切られた売れない漫画家が、自分の作品を愛する同人女の存在を知り、直接会うことを決意する心温まる物語。",
       "points": [
-        "「シンデレラガール総選挙2026」の公式結果が発表される",
-        "ファンやプロデューサーへの感謝のメッセージが公開された",
-        "神崎蘭子などのアイドルが上位に名を連ねる"
+        "売れない漫画家・RO傍先生の連載が突然打ち切られる",
+        "SNSで自分の作品を熱狂的に応援するアカウントを発見する",
+        "読者に会うためイベントでの同人誌頒布に挑む"
       ],
-      "impact": "ファンコミュニティの活性化や関連グッズの展開など、コンテンツ市場全体の盛り上がりに大きな影響を与えます。",
+      "impact": "クリエイターとファンの心の交流やSNSを通じた新しい絆の形を描いた作品として注目を集めています。",
       "tags": [
-        "サブカルチャー",
-        "アイドルマスター",
-        "ゲーム"
+        "漫画",
+        "少年ジャンプ＋",
+        "サブカルチャー"
       ],
-      "url": "https://idolmaster-official.jp/cinderellagirls/vote2026/result",
+      "url": "https://shonenjumpplus.com/episode/9253191258174207241",
       "isAiEnriched": true
     },
     {
@@ -2170,24 +2170,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "subculture",
-      "title": "『CLAYMORE』八木教広の新作剣戟ファンタジーが開幕",
-      "source": "shonenjumpplus.com",
-      "publishedAt": "2026-11-30 00:01",
-      "publishedTs": 1795964470,
-      "image": "https://cdn-ak-img.shonenjumpplus.com/public/series-thumbnail/9253191257689593180-c805b25d080d8be92ebe94f118b49a6a?1795591267",
-      "summary": "『CLAYMORE』の八木教広による新作読切『BARTLET FAIRY BASSLET』が少年ジャンプ＋で公開。王女にして騎士団長の旅を描く。",
+      "title": "漫画『ふたりバス』第54話「うかれたひ」が公開",
+      "source": "sunday-webry.com",
+      "publishedAt": "2026-11-30 00:07",
+      "publishedTs": 1795964821,
+      "image": "https://cdn-img.www.sunday-webry.com/public/series-thumbnail/2551460909779923229-c3c6f084b99943531894de73bfb97468?1762226656",
+      "summary": "サンデーうぇぶりで連載中の豊林サカネによる『ふたりバス』第54話が公開されました。人口約3000人の町を舞台に、同じバスで通学する男女の淡い日常を描くラブ未満コメディーです。",
       "points": [
-        "『CLAYMORE』作者の八木教広による最新作",
-        "一国の王女にして騎士団長のブリュンヒルデが主人公",
-        "宿敵との戦いの帰路に謎の「光る魚」が降り注ぐ展開"
+        "サンデーうぇぶりにて第54話「うかれたひ」が配信",
+        "ど田舎の町で同じバスに通学する男女の物語",
+        "小学校以来会話がなかった二人の関係が描かれる"
       ],
-      "impact": "人気作家による新作ファンタジーの連載化や今後の展開に期待が高まります。",
+      "impact": "Web漫画の最新話更新により、週末のエンタメコンテンツとして読者の注目を集めています。",
       "tags": [
-        "少年ジャンプ＋",
-        "八木教広",
-        "マンガ"
+        "サブカルチャー",
+        "漫画",
+        "サンデーうぇぶり"
       ],
-      "url": "https://shonenjumpplus.com/episode/9253191258174207226",
+      "url": "https://www.sunday-webry.com/episode/12207421984580930168",
       "isAiEnriched": true
     },
     {
@@ -2610,24 +2610,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "subculture",
-      "title": "『ラーメン赤猫』第216話公開、アニメ2期は2027年1月放送へ",
+      "title": "『CLAYMORE』八木教広の新作剣戟ファンタジーが開幕",
       "source": "shonenjumpplus.com",
-      "publishedAt": "2026-11-30 00:05",
-      "publishedTs": 1795964729,
-      "image": "https://cdn-ak-img.shonenjumpplus.com/public/series-thumbnail/316112896905499392-f6cccdc0e0d8fde0e0ae919fce49496b?1795773607",
-      "summary": "少年ジャンプ＋の人気作『ラーメン赤猫』第216話が公開。猫だけで営むラーメン店を描く本作は単行本16巻が発売中。TVアニメ第2期が2027年1月に放送開始予定。（80文字）",
+      "publishedAt": "2026-11-30 00:01",
+      "publishedTs": 1795964470,
+      "image": "https://cdn-ak-img.shonenjumpplus.com/public/series-thumbnail/9253191257689593180-c805b25d080d8be92ebe94f118b49a6a?1795591267",
+      "summary": "『CLAYMORE』の八木教広による新作読切『BARTLET FAIRY BASSLET』が少年ジャンプ＋で公開。王女にして騎士団長の旅を描く。",
       "points": [
-        "『ラーメン赤猫』最新第216話がジャンプ＋で公開",
-        "TVアニメ第2期の放送開始時期が2027年1月10日に決定",
-        "コミックス最新16巻も好評発売中"
+        "『CLAYMORE』作者の八木教広による最新作",
+        "一国の王女にして騎士団長のブリュンヒルデが主人公",
+        "宿敵との戦いの帰路に謎の「光る魚」が降り注ぐ展開"
       ],
-      "impact": "アニメ続編への期待が高まることで、関連コミックスやグッズ市場の持続的な人気維持と消費拡大が見込まれます。",
+      "impact": "人気作家による新作ファンタジーの連載化や今後の展開に期待が高まります。",
       "tags": [
-        "ラーメン赤猫",
-        "アニメ化",
-        "少年ジャンプ＋"
+        "少年ジャンプ＋",
+        "八木教広",
+        "マンガ"
       ],
-      "url": "https://shonenjumpplus.com/episode/9253191258174207195",
+      "url": "https://shonenjumpplus.com/episode/9253191258174207226",
       "isAiEnriched": true
     },
     {
@@ -2742,24 +2742,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "domestic",
-      "title": "宮城・山中遺体事件、逮捕の男は翌日も通常勤務　女子高生誘拐容疑",
+      "title": "北日本で重い雪による停電被害、紅葉の賑わいと「セロ活」",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-11-30 01:03",
-      "publishedTs": 1795968195,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-90205536-ann-000-1-view.jpg?exp=10800",
-      "summary": "宮城の山中で2人の遺体が見つかった事件で、高1女子を誘拐した疑いで33歳男が逮捕された。容疑者は事件翌日も勤務先で通常通り仕事をしていた実態が明らかになった。（79文字）",
+      "publishedAt": "2026-11-30 01:36",
+      "publishedTs": 1795970177,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-90205535-ann-000-1-view.jpg?exp=10800",
+      "summary": "北日本で重く湿った雪の影響による停電が発生し飼育施設等に被害が出た一方、都内ではイチョウ並木の紅葉狩りや疲労を癒やす「セロ活」が関心を集めています。",
       "points": [
-        "行方不明の高1女子を誘拐した容疑で33歳の男を逮捕",
-        "女子生徒が駅周辺を1人で歩く姿が防犯カメラなどで確認",
-        "容疑者は逮捕直前まで通常通り勤務先で仕事を継続"
+        "北日本を襲った湿雪で停電が発生し、絶滅危惧種の飼育にも影響",
+        "東京・神宮外苑ではイチョウ並木のライトアップに多くの人出",
+        "晩秋の行楽による疲れを癒やす「セロ活」への注目"
       ],
-      "impact": "未成年者を狙った事件に対する防犯意識の向上や、駅周辺・通学路における見守り体制の再強化が求められます。",
+      "impact": "急な降雪によるライフライン寸断への備えが求められるほか、冬に向けた体調管理やメンタルケアへの関心が高まります。",
       "tags": [
-        "事件",
-        "社会",
-        "防犯"
+        "気象",
+        "停電",
+        "セロトニン"
       ],
-      "url": "https://news.yahoo.co.jp/articles/efdce5f2f29d890b6f2cb96ff225757f646285b0?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/5299ea01d39bb29993f5a922384ba3140059239d?source=rss",
       "isAiEnriched": true
     },
     {
@@ -2852,24 +2852,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "domestic",
-      "title": "秋篠宮さまが61歳の誕生日を迎えられ会見全文公開",
+      "title": "宮城・山中遺体事件、逮捕の男は翌日も通常勤務　女子高生誘拐容疑",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-11-30 00:04",
-      "publishedTs": 1795964662,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-00015001-wordleafv-000-1-thumb.webp?fmt=jpeg&q=85&exp=10800",
-      "summary": "11月30日に61歳の誕生日を迎えられた秋篠宮さまの記者会見全文。紀子さまとのエピソードや健康管理、皇室のあり方などについて率直な思いを語られた。",
+      "publishedAt": "2026-11-30 01:03",
+      "publishedTs": 1795968195,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-90205536-ann-000-1-view.jpg?exp=10800",
+      "summary": "宮城の山中で2人の遺体が見つかった事件で、高1女子を誘拐した疑いで33歳男が逮捕された。容疑者は事件翌日も勤務先で通常通り仕事をしていた実態が明らかになった。（79文字）",
       "points": [
-        "11月30日に61歳の誕生日を迎えられた",
-        "紀子さまとのエピソードや近況を語る",
-        "改正皇室典範などについても言及"
+        "行方不明の高1女子を誘拐した容疑で33歳の男を逮捕",
+        "女子生徒が駅周辺を1人で歩く姿が防犯カメラなどで確認",
+        "容疑者は逮捕直前まで通常通り勤務先で仕事を継続"
       ],
-      "impact": "皇室の今後の活動や高齢化に対する具体的な考え方が示され、国民の関心が集まっています。",
+      "impact": "未成年者を狙った事件に対する防犯意識の向上や、駅周辺・通学路における見守り体制の再強化が求められます。",
       "tags": [
-        "秋篠宮さま",
-        "皇室",
-        "誕生日会見"
+        "事件",
+        "社会",
+        "防犯"
       ],
-      "url": "https://news.yahoo.co.jp/articles/b3c817f9b464d894554aa4ae02a173f062d0444f?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/efdce5f2f29d890b6f2cb96ff225757f646285b0?source=rss",
       "isAiEnriched": true
     },
     {
@@ -2962,24 +2962,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "domestic",
-      "title": "秋篠宮さまが61歳に、紀子さまと防災用品を点検",
+      "title": "秋篠宮さまが61歳の誕生日を迎えられ会見全文公開",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-11-30 00:02",
-      "publishedTs": 1795964557,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-00015000-wordleafv-000-1-thumb.webp?fmt=jpeg&q=85&exp=10800",
-      "summary": "61歳の誕生日を迎えた秋篠宮さまが記者会見で、還暦を迎えた紀子さまとのエピソードを披露。日頃から夫婦で防災用品を点検するなどの日常が明かされた。",
+      "publishedAt": "2026-11-30 00:04",
+      "publishedTs": 1795964662,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-00015001-wordleafv-000-1-thumb.webp?fmt=jpeg&q=85&exp=10800",
+      "summary": "11月30日に61歳の誕生日を迎えられた秋篠宮さまの記者会見全文。紀子さまとのエピソードや健康管理、皇室のあり方などについて率直な思いを語られた。",
       "points": [
-        "紀子さまが還暦を迎えた節目の年について言及",
-        "夫婦で防災用品を点検するエピソードを披露",
-        "自身の健康管理についても近況を語る"
+        "11月30日に61歳の誕生日を迎えられた",
+        "紀子さまとのエピソードや近況を語る",
+        "改正皇室典範などについても言及"
       ],
-      "impact": "皇族ご夫妻の日常的な防災意識の高さが伝えられ、一般家庭への模範としても注目されます。",
+      "impact": "皇室の今後の活動や高齢化に対する具体的な考え方が示され、国民の関心が集まっています。",
       "tags": [
         "秋篠宮さま",
-        "紀子さま",
-        "防災"
+        "皇室",
+        "誕生日会見"
       ],
-      "url": "https://news.yahoo.co.jp/articles/e77b2d0b904405d9e6eadf1248dd74ec3c814597?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/b3c817f9b464d894554aa4ae02a173f062d0444f?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3050,46 +3050,46 @@ window.NEWS_DATA = {
     },
     {
       "category": "subculture",
-      "title": "羽田空港でランボルギーニ・デイ開催 旅客機とSVモデルが競演",
-      "source": "AUTOMATON",
-      "publishedAt": "2026-11-29 12:41",
-      "publishedTs": 1795923673,
-      "image": "https://automaton-media.com/wp-content/uploads/2026/11/arknights-endfield-review-20261129-header.jpg",
-      "summary": "羽田空港の格納庫で「Lamborghini DAY Japan 2026」が開催。「テメラリオ スパイダー」などの最新モデルが展示され、多くのファンを魅了しました。",
+      "title": "『ラーメン赤猫』第216話公開、アニメ2期は2027年1月放送へ",
+      "source": "shonenjumpplus.com",
+      "publishedAt": "2026-11-30 00:05",
+      "publishedTs": 1795964729,
+      "image": "https://cdn-ak-img.shonenjumpplus.com/public/series-thumbnail/316112896905499392-f6cccdc0e0d8fde0e0ae919fce49496b?1795773607",
+      "summary": "少年ジャンプ＋の人気作『ラーメン赤猫』第216話が公開。猫だけで営むラーメン店を描く本作は単行本16巻が発売中。TVアニメ第2期が2027年1月に放送開始予定。（80文字）",
       "points": [
-        "羽田空港の格納庫を貸し切って開催",
-        "最新モデルや歴代SVモデルが集結",
-        "旅客機との異色の競演が実現"
+        "『ラーメン赤猫』最新第216話がジャンプ＋で公開",
+        "TVアニメ第2期の放送開始時期が2027年1月10日に決定",
+        "コミックス最新16巻も好評発売中"
       ],
-      "impact": "ラグジュアリーカー市場におけるブランドの圧倒的な世界観と発信力を示しました。",
+      "impact": "アニメ続編への期待が高まることで、関連コミックスやグッズ市場の持続的な人気維持と消費拡大が見込まれます。",
       "tags": [
-        "自動車",
-        "ランボルギーニ",
-        "イベント"
+        "ラーメン赤猫",
+        "アニメ化",
+        "少年ジャンプ＋"
       ],
-      "url": "https://automaton-media.com/articles/columnjp/ake-20261129-481524/",
+      "url": "https://shonenjumpplus.com/episode/9253191258174207195",
       "isAiEnriched": true
     },
     {
       "category": "domestic",
-      "title": "秋篠宮さまが会見で公的活動の「リタイア時期」に言及",
+      "title": "秋篠宮さまが61歳に、紀子さまと防災用品を点検",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-11-30 00:00",
-      "publishedTs": 1795964440,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-10293135-abemav-000-1-view.jpg?exp=10800",
-      "summary": "61歳の誕生日を迎えた秋篠宮さまが事前に記者会見を行い、皇室の公的な活動について「リタイアする時期が必要になる」との考えを示された。",
+      "publishedAt": "2026-11-30 00:02",
+      "publishedTs": 1795964557,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-00015000-wordleafv-000-1-thumb.webp?fmt=jpeg&q=85&exp=10800",
+      "summary": "61歳の誕生日を迎えた秋篠宮さまが記者会見で、還暦を迎えた紀子さまとのエピソードを披露。日頃から夫婦で防災用品を点検するなどの日常が明かされた。",
       "points": [
-        "健康寿命を考慮した定年制の必要性を指摘",
-        "皇室の公的活動のあり方について言及",
-        "高齢化が進む中での現実的な課題に言及"
+        "紀子さまが還暦を迎えた節目の年について言及",
+        "夫婦で防災用品を点検するエピソードを披露",
+        "自身の健康管理についても近況を語る"
       ],
-      "impact": "今後の皇族数の減少や高齢化における公務の担い手問題について議論を呼ぶ発言となりました。",
+      "impact": "皇族ご夫妻の日常的な防災意識の高さが伝えられ、一般家庭への模範としても注目されます。",
       "tags": [
         "秋篠宮さま",
-        "皇室",
-        "公務"
+        "紀子さま",
+        "防災"
       ],
-      "url": "https://news.yahoo.co.jp/articles/04f5b4212a9bea5d003c704d907555783cbaa0a1?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/e77b2d0b904405d9e6eadf1248dd74ec3c814597?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3160,46 +3160,46 @@ window.NEWS_DATA = {
     },
     {
       "category": "subculture",
-      "title": "VTuber「めぐ」と舟橋村がコラボ 入浴券つきデジタル湯札",
-      "source": "PANORA",
-      "publishedAt": "2026-11-29 12:04",
-      "publishedTs": 1795921471,
-      "image": "https://asset.panora.tokyo/wp-content/uploads/2026/11/29120420/91165-412-375fe8d83d51fd51f0b37cba6a607e12-1185x667-1.webp",
-      "summary": "富山県舟橋村とVTuber「めぐ」がコラボレーション。入浴券付きデジタル湯札「推し湯札」が高付加価値NFTプラットフォーム「TOKKEN」にて販売開始されました。",
+      "title": "羽田空港でランボルギーニ・デイ開催 旅客機とSVモデルが競演",
+      "source": "AUTOMATON",
+      "publishedAt": "2026-11-29 12:41",
+      "publishedTs": 1795923673,
+      "image": "https://automaton-media.com/wp-content/uploads/2026/11/arknights-endfield-review-20261129-header.jpg",
+      "summary": "羽田空港の格納庫で「Lamborghini DAY Japan 2026」が開催。「テメラリオ スパイダー」などの最新モデルが展示され、多くのファンを魅了しました。",
       "points": [
-        "VTuberめぐと舟橋村のタイアップ",
-        "入浴券付きデジタル湯札を販売",
-        "NFTプラットフォームTOKKENを活用"
+        "羽田空港の格納庫を貸し切って開催",
+        "最新モデルや歴代SVモデルが集結",
+        "旅客機との異色の競演が実現"
       ],
-      "impact": "地域活性化における新しいデジタル施策の成功事例として注目されます。",
+      "impact": "ラグジュアリーカー市場におけるブランドの圧倒的な世界観と発信力を示しました。",
       "tags": [
-        "VTuber",
-        "NFT",
-        "地域活性化"
+        "自動車",
+        "ランボルギーニ",
+        "イベント"
       ],
-      "url": "https://panora.tokyo/archives/165109",
+      "url": "https://automaton-media.com/articles/columnjp/ake-20261129-481524/",
       "isAiEnriched": true
     },
     {
       "category": "domestic",
-      "title": "秋篠宮さま「リタイアする時期必要」と会見で述べる",
+      "title": "秋篠宮さまが会見で公的活動の「リタイア時期」に言及",
       "source": "Yahoo!ニュース",
       "publishedAt": "2026-11-30 00:00",
-      "publishedTs": 1795964425,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-00000000-ann-000-3-thumb.jpg?exp=10800",
-      "summary": "61歳の誕生日を迎えられた秋篠宮さまが記者会見に臨み、今後の皇室の公的な活動について、一定の年齢でのリタイア時期が必要になるとの見解を示された。",
+      "publishedTs": 1795964440,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-10293135-abemav-000-1-view.jpg?exp=10800",
+      "summary": "61歳の誕生日を迎えた秋篠宮さまが事前に記者会見を行い、皇室の公的な活動について「リタイアする時期が必要になる」との考えを示された。",
       "points": [
-        "公的活動における年齢制限や定年の必要性に言及",
-        "自身の健康状態や今後の活動方針を語る",
-        "持続可能な皇室の運営に向けた率直な思い"
+        "健康寿命を考慮した定年制の必要性を指摘",
+        "皇室の公的活動のあり方について言及",
+        "高齢化が進む中での現実的な課題に言及"
       ],
-      "impact": "皇室制度の持続可能性や今後の制度改革に関する議論に大きな影響を与える発言です。",
+      "impact": "今後の皇族数の減少や高齢化における公務の担い手問題について議論を呼ぶ発言となりました。",
       "tags": [
         "秋篠宮さま",
-        "記者会見",
-        "皇室典範"
+        "皇室",
+        "公務"
       ],
-      "url": "https://news.yahoo.co.jp/articles/28afd61a3533e82eb6b8dde330ce489fdbb8ee40?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/04f5b4212a9bea5d003c704d907555783cbaa0a1?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3270,46 +3270,46 @@ window.NEWS_DATA = {
     },
     {
       "category": "subculture",
-      "title": "ジャンプラ新作漫画の展開に読者騒然",
-      "source": "anond.hatelabo.jp",
-      "publishedAt": "2026-11-29 08:20",
-      "publishedTs": 1795908053,
-      "image": "https://b.hatena.ne.jp/entry/image/https://anond.hatelabo.jp/20261129100138",
-      "summary": "ジャンプラ連載の「イッピツアヤル」で、作者のX発信をきっかけに新キャラのギャルを巡る人間関係の展開がネットで話題です。",
+      "title": "VTuber「めぐ」と舟橋村がコラボ 入浴券つきデジタル湯札",
+      "source": "PANORA",
+      "publishedAt": "2026-11-29 12:04",
+      "publishedTs": 1795921471,
+      "image": "https://asset.panora.tokyo/wp-content/uploads/2026/11/29120420/91165-412-375fe8d83d51fd51f0b37cba6a607e12-1185x667-1.webp",
+      "summary": "富山県舟橋村とVTuber「めぐ」がコラボレーション。入浴券付きデジタル湯札「推し湯札」が高付加価値NFTプラットフォーム「TOKKEN」にて販売開始されました。",
       "points": [
-        "作者がXで弱音を吐いたことで一躍注目を集める",
-        "片想い関係が不評だった中で新キャラが登場",
-        "ギャルと主人公の関係性を巡り読者間で議論に"
+        "VTuberめぐと舟橋村のタイアップ",
+        "入浴券付きデジタル湯札を販売",
+        "NFTプラットフォームTOKKENを活用"
       ],
-      "impact": "SNSを通じた作者の発信が作品の注目度やファンの反応に直結する事例として話題です。",
+      "impact": "地域活性化における新しいデジタル施策の成功事例として注目されます。",
       "tags": [
-        "漫画",
-        "ジャンプラ",
-        "SNS"
+        "VTuber",
+        "NFT",
+        "地域活性化"
       ],
-      "url": "https://anond.hatelabo.jp/20261129081935",
+      "url": "https://panora.tokyo/archives/165109",
       "isAiEnriched": true
     },
     {
       "category": "domestic",
-      "title": "秋篠宮さま「健康寿命72歳」ふまえ活動リタイアに言及",
+      "title": "秋篠宮さま「リタイアする時期必要」と会見で述べる",
       "source": "Yahoo!ニュース",
       "publishedAt": "2026-11-30 00:00",
-      "publishedTs": 1795964400,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-00000001-kyodonews-000-2-view.jpg?exp=10800",
-      "summary": "61歳の誕生日会見で、秋篠宮さまは公務のあり方について質問され「健康寿命は72歳ぐらい」と述べ、一定の年齢での定年やリタイアの必要性を語った。",
+      "publishedTs": 1795964425,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-00000000-ann-000-3-thumb.jpg?exp=10800",
+      "summary": "61歳の誕生日を迎えられた秋篠宮さまが記者会見に臨み、今後の皇室の公的な活動について、一定の年齢でのリタイア時期が必要になるとの見解を示された。",
       "points": [
-        "赤坂東邸での記者会見で公務について言及",
-        "自身の残り約10年の健康寿命を意識",
-        "今後の皇室の持続可能な体制について考察"
+        "公的活動における年齢制限や定年の必要性に言及",
+        "自身の健康状態や今後の活動方針を語る",
+        "持続可能な皇室の運営に向けた率直な思い"
       ],
-      "impact": "皇族の高齢化という構造的な課題に対し、当事者としての現実的な視点が提示されました。",
+      "impact": "皇室制度の持続可能性や今後の制度改革に関する議論に大きな影響を与える発言です。",
       "tags": [
         "秋篠宮さま",
-        "健康寿命",
-        "皇室"
+        "記者会見",
+        "皇室典範"
       ],
-      "url": "https://news.yahoo.co.jp/articles/ace4602d1b28f764a0f45478bc9c1a9b7945eb5d?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/28afd61a3533e82eb6b8dde330ce489fdbb8ee40?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3402,24 +3402,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "domestic",
-      "title": "三軒茶屋の路上で男性殴打され死亡、福岡の男を逮捕",
+      "title": "秋篠宮さま「健康寿命72歳」ふまえ活動リタイアに言及",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-11-29 23:44",
-      "publishedTs": 1795963490,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261129-00000041-ann-000-1-thumb.jpg?exp=10800",
-      "summary": "東京・世田谷区の三軒茶屋駅近くで、会社員の男性が頭などを殴られて死亡した事件で、福岡市に住む32歳の男が傷害致死などの疑いで逮捕された。",
+      "publishedAt": "2026-11-30 00:00",
+      "publishedTs": 1795964400,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-00000001-kyodonews-000-2-view.jpg?exp=10800",
+      "summary": "61歳の誕生日会見で、秋篠宮さまは公務のあり方について質問され「健康寿命は72歳ぐらい」と述べ、一定の年齢での定年やリタイアの必要性を語った。",
       "points": [
-        "世田谷区三軒茶屋の駅近くで発生した暴行事件",
-        "被害者は会社員の佐藤圭さん（56）",
-        "福岡市在住の会社員・重盛貴興容疑者を逮捕"
+        "赤坂東邸での記者会見で公務について言及",
+        "自身の残り約10年の健康寿命を意識",
+        "今後の皇室の持続可能な体制について考察"
       ],
-      "impact": "繁華街の深夜における突然の暴力事件として、周辺の治安や安全確保への警戒感が高まっています。",
+      "impact": "皇族の高齢化という構造的な課題に対し、当事者としての現実的な視点が提示されました。",
       "tags": [
-        "事件",
-        "三軒茶屋",
-        "逮捕"
+        "秋篠宮さま",
+        "健康寿命",
+        "皇室"
       ],
-      "url": "https://news.yahoo.co.jp/articles/40a93d1b21a698ea5fa57a776e7d16da761fc47d?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/ace4602d1b28f764a0f45478bc9c1a9b7945eb5d?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3490,46 +3490,46 @@ window.NEWS_DATA = {
     },
     {
       "category": "subculture",
-      "title": "プロ小説家が語るプレミアムライトノベル冒頭の添削意見",
+      "title": "ジャンプラ新作漫画の展開に読者騒然",
       "source": "anond.hatelabo.jp",
-      "publishedAt": "2026-11-29 16:47",
-      "publishedTs": 1795938422,
+      "publishedAt": "2026-11-29 08:20",
+      "publishedTs": 1795908053,
       "image": "https://b.hatena.ne.jp/entry/image/https://anond.hatelabo.jp/20261129100138",
-      "summary": "話題となったライトノベル冒頭の添削企画について、現役のプロ小説家が疑問を呈する意見を発表。商業出版の視点から、プロならではの深い分析と添削への見解を述べています。",
+      "summary": "ジャンプラ連載の「イッピツアヤル」で、作者のX発信をきっかけに新キャラのギャルを巡る人間関係の展開がネットで話題です。",
       "points": [
-        "プロ小説家が話題の添削企画に言及",
-        "単なる称賛とは異なる商業出版の視点",
-        "小説執筆や編集における学びを提供"
+        "作者がXで弱音を吐いたことで一躍注目を集める",
+        "片想い関係が不評だった中で新キャラが登場",
+        "ギャルと主人公の関係性を巡り読者間で議論に"
       ],
-      "impact": "物書きを目指す層や編集業界における文章指導のあり方に一石を投じる内容となっています。",
+      "impact": "SNSを通じた作者の発信が作品の注目度やファンの反応に直結する事例として話題です。",
       "tags": [
-        "小説",
-        "ライトノベル",
-        "創作"
+        "漫画",
+        "ジャンプラ",
+        "SNS"
       ],
-      "url": "https://anond.hatelabo.jp/20261129122539",
+      "url": "https://anond.hatelabo.jp/20261129081935",
       "isAiEnriched": true
     },
     {
       "category": "domestic",
-      "title": "警視庁と東京地検が初の合同職業体験イベント開催",
+      "title": "三軒茶屋の路上で男性殴打され死亡、福岡の男を逮捕",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-11-29 23:42",
-      "publishedTs": 1795963371,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261129-00000040-ann-000-1-thumb.jpg?exp=10800",
-      "summary": "小中学生を対象に警察官や検察官の仕事を楽しく学んでもらおうと、警視庁と東京地検が初めてタッグを組み、新橋庁舎で合同の職業体験イベントを開催した。",
+      "publishedAt": "2026-11-29 23:44",
+      "publishedTs": 1795963490,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261129-00000041-ann-000-1-thumb.jpg?exp=10800",
+      "summary": "東京・世田谷区の三軒茶屋駅近くで、会社員の男性が頭などを殴られて死亡した事件で、福岡市に住む32歳の男が傷害致死などの疑いで逮捕された。",
       "points": [
-        "警視庁と東京地検による初の合同イベント",
-        "小中学生約100人が参加して仕事を体験",
-        "窃盗事件の捜査などを模擬体験し理解を深める"
+        "世田谷区三軒茶屋の駅近くで発生した暴行事件",
+        "被害者は会社員の佐藤圭さん（56）",
+        "福岡市在住の会社員・重盛貴興容疑者を逮捕"
       ],
-      "impact": "子どもたちの司法・警察業務への関心を高め、将来の職業選択の幅を広げる貴重な機会となりました。",
+      "impact": "繁華街の深夜における突然の暴力事件として、周辺の治安や安全確保への警戒感が高まっています。",
       "tags": [
-        "警視庁",
-        "東京地検",
-        "職業体験"
+        "事件",
+        "三軒茶屋",
+        "逮捕"
       ],
-      "url": "https://news.yahoo.co.jp/articles/b6c54bd942f2bbf80a3bd23861523589579e345d?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/40a93d1b21a698ea5fa57a776e7d16da761fc47d?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3600,46 +3600,46 @@ window.NEWS_DATA = {
     },
     {
       "category": "subculture",
-      "title": "大衆化が進むオタクコンテンツ、かつての「逃避先」としての役割に変化",
+      "title": "プロ小説家が語るプレミアムライトノベル冒頭の添削意見",
       "source": "anond.hatelabo.jp",
-      "publishedAt": "2026-11-29 10:18",
-      "publishedTs": 1795915090,
-      "image": "https://b.hatena.ne.jp/entry/image/https://anond.hatelabo.jp/20261128222311",
-      "summary": "周囲との劣等感を紛らわせる逃避先として機能していたオタクコンテンツが、今や平均的な人々にも広く親しまれるようになり、かつての「弱者オタクの逃げ場」としての側面が失われつつあると論じられている。",
+      "publishedAt": "2026-11-29 16:47",
+      "publishedTs": 1795938422,
+      "image": "https://b.hatena.ne.jp/entry/image/https://anond.hatelabo.jp/20261129100138",
+      "summary": "話題となったライトノベル冒頭の添削企画について、現役のプロ小説家が疑問を呈する意見を発表。商業出版の視点から、プロならではの深い分析と添削への見解を述べています。",
       "points": [
-        "かつてオタクコンテンツは、生きづらさを抱える人の逃避先という側面があった",
-        "現在は一般的な人々も当たり前にオタクコンテンツを楽しむ時代になった",
-        "大衆化により、マイノリティの居場所としての機能が失われたと指摘されている"
+        "プロ小説家が話題の添削企画に言及",
+        "単なる称賛とは異なる商業出版の視点",
+        "小説執筆や編集における学びを提供"
       ],
-      "impact": "サブカルチャーの主流化は市場規模を拡大させる一方で、特定の層にとっての精神的な拠り所が別の領域へシフトする可能性があります。",
+      "impact": "物書きを目指す層や編集業界における文章指導のあり方に一石を投じる内容となっています。",
       "tags": [
-        "サブカルチャー",
-        "オタク文化",
-        "社会論"
+        "小説",
+        "ライトノベル",
+        "創作"
       ],
-      "url": "https://anond.hatelabo.jp/20261129100138",
+      "url": "https://anond.hatelabo.jp/20261129122539",
       "isAiEnriched": true
     },
     {
       "category": "domestic",
-      "title": "警視庁と検察庁が初の合同職業体験イベントを開催",
+      "title": "警視庁と東京地検が初の合同職業体験イベント開催",
       "source": "Yahoo!ニュース",
       "publishedAt": "2026-11-29 23:42",
-      "publishedTs": 1795963336,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261129-10293176-abemav-000-1-view.jpg?exp=10800",
-      "summary": "小中学生を対象に警察官や検察官の仕事を知ってもらうため、警視庁と東京地検が初めて合同の職業体験イベントを実施しました。",
+      "publishedTs": 1795963371,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261129-00000040-ann-000-1-thumb.jpg?exp=10800",
+      "summary": "小中学生を対象に警察官や検察官の仕事を楽しく学んでもらおうと、警視庁と東京地検が初めてタッグを組み、新橋庁舎で合同の職業体験イベントを開催した。",
       "points": [
-        "小中学生向けの初の合同職業体験イベント",
-        "指紋の採取や防犯カメラの捜査などを体験",
-        "警察官や検察官の仕事への理解を深める内容"
+        "警視庁と東京地検による初の合同イベント",
+        "小中学生約100人が参加して仕事を体験",
+        "窃盗事件の捜査などを模擬体験し理解を深める"
       ],
-      "impact": "子供たちのキャリア教育や治安維持組織への関心を高める取り組みとして注目されます。",
+      "impact": "子どもたちの司法・警察業務への関心を高め、将来の職業選択の幅を広げる貴重な機会となりました。",
       "tags": [
         "警視庁",
         "東京地検",
         "職業体験"
       ],
-      "url": "https://news.yahoo.co.jp/articles/34f48b61fd1d11704b4b33c7a1885fb1b951017e?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/b6c54bd942f2bbf80a3bd23861523589579e345d?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3732,24 +3732,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "domestic",
-      "title": "静岡市街地でイノシシ襲撃7人負傷、千葉では豪雨影響で出没急増",
+      "title": "警視庁と検察庁が初の合同職業体験イベントを開催",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-11-29 23:30",
-      "publishedTs": 1795962656,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261129-00000042-ann-000-1-thumb.jpg?exp=10800",
-      "summary": "静岡市の市街地でイノシシが出没し7人が負傷した。全国で目撃が相次ぐ中、千葉県でも豪雨による生息環境の変化が一因とみられ、過去最悪ペースで被害が拡大している。（79文字）",
+      "publishedAt": "2026-11-29 23:42",
+      "publishedTs": 1795963336,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261129-10293176-abemav-000-1-view.jpg?exp=10800",
+      "summary": "小中学生を対象に警察官や検察官の仕事を知ってもらうため、警視庁と東京地検が初めて合同の職業体験イベントを実施しました。",
       "points": [
-        "静岡市の市街地でイノシシにより男女7人が負傷、1人重傷",
-        "千葉県など全国各地でイノシシの出没被害が過去最悪ペース",
-        "夏の豪雨による環境変化が大量出没の背景として指摘"
+        "小中学生向けの初の合同職業体験イベント",
+        "指紋の採取や防犯カメラの捜査などを体験",
+        "警察官や検察官の仕事への理解を深める内容"
       ],
-      "impact": "都市部周辺でも野生動物による人的被害リスクが高まっており、住民の安全対策や自治体による駆除体制の強化が急務です。",
+      "impact": "子供たちのキャリア教育や治安維持組織への関心を高める取り組みとして注目されます。",
       "tags": [
-        "イノシシ",
-        "獣害対策",
-        "地域安全"
+        "警視庁",
+        "東京地検",
+        "職業体験"
       ],
-      "url": "https://news.yahoo.co.jp/articles/5d898996ead83e99d12d854cc93ea9c6c6d2bacd?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/34f48b61fd1d11704b4b33c7a1885fb1b951017e?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3820,46 +3820,46 @@ window.NEWS_DATA = {
     },
     {
       "category": "subculture",
-      "title": "名探偵プリキュア！ 第42話のあらすじ公開",
-      "source": "nicovideo.jp",
-      "publishedAt": "2026-11-29 09:09",
-      "publishedTs": 1795910986,
-      "image": "https://img.cdn.nimg.jp/s/nicovideo/thumbnails/47086794/47086794.12811344.original/r1280x720l.webp?key=0fadfe29ccc3062cc78aa56789831d16471bf866f1ef6822fe184afbd3c1022b",
-      "summary": "アニメ「名探偵プリキュア！」第42話「輝きのスターキラリングブローチ！」の放送回。閉じこもるみくるを心配するあんなや、仲間たちの人間模様が描かれる。",
+      "title": "大衆化が進むオタクコンテンツ、かつての「逃避先」としての役割に変化",
+      "source": "anond.hatelabo.jp",
+      "publishedAt": "2026-11-29 10:18",
+      "publishedTs": 1795915090,
+      "image": "https://b.hatena.ne.jp/entry/image/https://anond.hatelabo.jp/20261128222311",
+      "summary": "周囲との劣等感を紛らわせる逃避先として機能していたオタクコンテンツが、今や平均的な人々にも広く親しまれるようになり、かつての「弱者オタクの逃げ場」としての側面が失われつつあると論じられている。",
       "points": [
-        "アニメ「名探偵プリキュア！」の第42話が放送",
-        "閉じこもったみくると、心配するあんならの葛藤を描く",
-        "物語の展開やキャラクターの心情の変化に注目が集まる"
+        "かつてオタクコンテンツは、生きづらさを抱える人の逃避先という側面があった",
+        "現在は一般的な人々も当たり前にオタクコンテンツを楽しむ時代になった",
+        "大衆化により、マイノリティの居場所としての機能が失われたと指摘されている"
       ],
-      "impact": "ファン層の間で物語の考察やキャラクターの行動についての話題が盛り上がっています。",
+      "impact": "サブカルチャーの主流化は市場規模を拡大させる一方で、特定の層にとっての精神的な拠り所が別の領域へシフトする可能性があります。",
       "tags": [
-        "アニメ",
-        "名探偵プリキュア",
-        "サブカルチャー"
+        "サブカルチャー",
+        "オタク文化",
+        "社会論"
       ],
-      "url": "https://www.nicovideo.jp/watch/so47086794",
+      "url": "https://anond.hatelabo.jp/20261129100138",
       "isAiEnriched": true
     },
     {
       "category": "domestic",
-      "title": "岐阜の自動車販売店に車が突っ込む、客と従業員2人負傷",
+      "title": "静岡市街地でイノシシ襲撃7人負傷、千葉では豪雨影響で出没急増",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-11-29 23:28",
-      "publishedTs": 1795962493,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261129-23120103-cbcv-000-1-view.jpg?exp=10800",
-      "summary": "岐阜県北方町の自動車販売店に乗用車が突っ込む事故が発生し、客と従業員の計2人がけがをしました。アクセルとブレーキの踏み間違いが原因とみられています。",
+      "publishedAt": "2026-11-29 23:30",
+      "publishedTs": 1795962656,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261129-00000042-ann-000-1-thumb.jpg?exp=10800",
+      "summary": "静岡市の市街地でイノシシが出没し7人が負傷した。全国で目撃が相次ぐ中、千葉県でも豪雨による生息環境の変化が一因とみられ、過去最悪ペースで被害が拡大している。（79文字）",
       "points": [
-        "岐阜県北方町の自動車販売店で事故が発生",
-        "客と従業員の2人が負傷して手当てを受ける",
-        "アクセルとブレーキの踏み間違いが原因の可能性"
+        "静岡市の市街地でイノシシにより男女7人が負傷、1人重傷",
+        "千葉県など全国各地でイノシシの出没被害が過去最悪ペース",
+        "夏の豪雨による環境変化が大量出没の背景として指摘"
       ],
-      "impact": "店舗周辺や駐車場でのアクセル・ブレーキの踏み間違い事故への警戒と安全対策が求められます。",
+      "impact": "都市部周辺でも野生動物による人的被害リスクが高まっており、住民の安全対策や自治体による駆除体制の強化が急務です。",
       "tags": [
-        "事故",
-        "岐阜県",
-        "自動車販売店"
+        "イノシシ",
+        "獣害対策",
+        "地域安全"
       ],
-      "url": "https://news.yahoo.co.jp/articles/1bd37fc8c51db195846f692cb1ee265ccddad4c7?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/5d898996ead83e99d12d854cc93ea9c6c6d2bacd?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3930,46 +3930,46 @@ window.NEWS_DATA = {
     },
     {
       "category": "subculture",
-      "title": "コミックDAYS「ポッピン・ポッピン・ペナルティ」第12.5話",
-      "source": "comic-days.com",
-      "publishedAt": "2026-11-29 12:59",
-      "publishedTs": 1795924762,
-      "image": "https://cdn-img.comic-days.com/public/series-thumbnail/12207421983829522259-7a68808fec1d508f8b4cf4d69a68828c?1781679426",
-      "summary": "死刑囚の主人公コンビが危険な鉱石発掘に挑む、コミックDAYSの人気連載作品のおまけエピソードが公開されました。",
+      "title": "名探偵プリキュア！ 第42話のあらすじ公開",
+      "source": "nicovideo.jp",
+      "publishedAt": "2026-11-29 09:09",
+      "publishedTs": 1795910986,
+      "image": "https://img.cdn.nimg.jp/s/nicovideo/thumbnails/47086794/47086794.12811344.original/r1280x720l.webp?key=0fadfe29ccc3062cc78aa56789831d16471bf866f1ef6822fe184afbd3c1022b",
+      "summary": "アニメ「名探偵プリキュア！」第42話「輝きのスターキラリングブローチ！」の放送回。閉じこもるみくるを心配するあんなや、仲間たちの人間模様が描かれる。",
       "points": [
-        "死刑囚が危険な鉱石発掘で刑期を延期するサバイバル設定",
-        "無法者や危険生物が巣食う巨大遺跡が舞台",
-        "緊迫した世界観を描く注目漫画のおまけ回"
+        "アニメ「名探偵プリキュア！」の第42話が放送",
+        "閉じこもったみくると、心配するあんならの葛藤を描く",
+        "物語の展開やキャラクターの心情の変化に注目が集まる"
       ],
-      "impact": "Webマンガファンやスリリングな展開を好む読者層の間で話題となっています。",
+      "impact": "ファン層の間で物語の考察やキャラクターの行動についての話題が盛り上がっています。",
       "tags": [
-        "漫画",
-        "コミックDAYS",
-        "Web連載"
+        "アニメ",
+        "名探偵プリキュア",
+        "サブカルチャー"
       ],
-      "url": "https://comic-days.com/episode/12207421984485182738",
+      "url": "https://www.nicovideo.jp/watch/so47086794",
       "isAiEnriched": true
     },
     {
       "category": "domestic",
-      "title": "群馬・藤岡市のスーパー駐車場、車が女児に衝突し重傷",
+      "title": "岐阜の自動車販売店に車が突っ込む、客と従業員2人負傷",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-11-29 23:22",
-      "publishedTs": 1795962161,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261129-00000038-ann-000-1-view.jpg?exp=10800",
-      "summary": "群馬県藤岡市のスーパーマーケットの駐車場で、軽乗用車が小学生の女の子に衝突する事故がありました。女の子は足の骨を折る大けがを負いました。",
+      "publishedAt": "2026-11-29 23:28",
+      "publishedTs": 1795962493,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261129-23120103-cbcv-000-1-view.jpg?exp=10800",
+      "summary": "岐阜県北方町の自動車販売店に乗用車が突っ込む事故が発生し、客と従業員の計2人がけがをしました。アクセルとブレーキの踏み間違いが原因とみられています。",
       "points": [
-        "群馬県藤岡市のスーパー駐車場で事故が発生",
-        "軽乗用車が9歳の女児に衝突",
-        "女児は足の骨を折る重傷を負って治療中"
+        "岐阜県北方町の自動車販売店で事故が発生",
+        "客と従業員の2人が負傷して手当てを受ける",
+        "アクセルとブレーキの踏み間違いが原因の可能性"
       ],
-      "impact": "商業施設の駐車場における歩行者の安全確保やドライバーの注意喚起の重要性が再認識されます。",
+      "impact": "店舗周辺や駐車場でのアクセル・ブレーキの踏み間違い事故への警戒と安全対策が求められます。",
       "tags": [
         "事故",
-        "群馬県",
-        "駐車場"
+        "岐阜県",
+        "自動車販売店"
       ],
-      "url": "https://news.yahoo.co.jp/articles/59bd5f9215034d0366901e8e00832b817afd31d1?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/1bd37fc8c51db195846f692cb1ee265ccddad4c7?source=rss",
       "isAiEnriched": true
     },
     {
@@ -4040,46 +4040,46 @@ window.NEWS_DATA = {
     },
     {
       "category": "subculture",
-      "title": "TVアニメ『チー付与』実写版の裏側",
-      "source": "youtube.com",
-      "publishedAt": "2026-11-29 13:16",
-      "publishedTs": 1795925819,
-      "image": "https://b.hatena.ne.jp/entry/image/https://www.youtube.com/watch?v=0lC_m8IJhc0",
-      "summary": "累計180万部突破の人気異世界ファンタジー『チー付与』のアニメ化情報を紹介。原作者語る魅力や見どころに迫ります。",
+      "title": "コミックDAYS「ポッピン・ポッピン・ペナルティ」第12.5話",
+      "source": "comic-days.com",
+      "publishedAt": "2026-11-29 12:59",
+      "publishedTs": 1795924762,
+      "image": "https://cdn-img.comic-days.com/public/series-thumbnail/12207421983829522259-7a68808fec1d508f8b4cf4d69a68828c?1781679426",
+      "summary": "死刑囚の主人公コンビが危険な鉱石発掘に挑む、コミックDAYSの人気連載作品のおまけエピソードが公開されました。",
       "points": [
-        "月マガ発の異世界ファンタジーが話題",
-        "P.A.WORKSによる高品質なアニメ化",
-        "小説と漫画で異なる魅力的な展開"
+        "死刑囚が危険な鉱石発掘で刑期を延期するサバイバル設定",
+        "無法者や危険生物が巣食う巨大遺跡が舞台",
+        "緊迫した世界観を描く注目漫画のおまけ回"
       ],
-      "impact": "アニメファンや原作ファンの間で高い注目を集めています。",
+      "impact": "Webマンガファンやスリリングな展開を好む読者層の間で話題となっています。",
       "tags": [
-        "アニメ",
-        "チー付与",
-        "サブカルチャー"
+        "漫画",
+        "コミックDAYS",
+        "Web連載"
       ],
-      "url": "https://www.youtube.com/watch?v=0lC_m8IJhc0",
+      "url": "https://comic-days.com/episode/12207421984485182738",
       "isAiEnriched": true
     },
     {
       "category": "domestic",
-      "title": "島根で無免許の死亡事故、身代わりの知人も含め2人逮捕",
+      "title": "群馬・藤岡市のスーパー駐車場、車が女児に衝突し重傷",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-11-29 23:21",
-      "publishedTs": 1795962080,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261129-00000037-ann-000-1-view.jpg?exp=10800",
-      "summary": "島根県出雲市で無免許運転による死亡事故を起こしたとして20歳の男が逮捕されました。さらに、無免許を隠すために身代わりとなった知人の男も逮捕されています。",
+      "publishedAt": "2026-11-29 23:22",
+      "publishedTs": 1795962161,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261129-00000038-ann-000-1-view.jpg?exp=10800",
+      "summary": "群馬県藤岡市のスーパーマーケットの駐車場で、軽乗用車が小学生の女の子に衝突する事故がありました。女の子は足の骨を折る大けがを負いました。",
       "points": [
-        "島根県出雲市で無免許運転による死亡事故が発生",
-        "運転していた20歳の男が逮捕される",
-        "無免許を隠すため身代わりになった22歳の男も逮捕"
+        "群馬県藤岡市のスーパー駐車場で事故が発生",
+        "軽乗用車が9歳の女児に衝突",
+        "女児は足の骨を折る重傷を負って治療中"
       ],
-      "impact": "悪質な無免許運転および身代わり工作に対する警察の厳しい取り締まりが示されています。",
+      "impact": "商業施設の駐車場における歩行者の安全確保やドライバーの注意喚起の重要性が再認識されます。",
       "tags": [
-        "事件",
-        "島根県",
-        "無免許運転"
+        "事故",
+        "群馬県",
+        "駐車場"
       ],
-      "url": "https://news.yahoo.co.jp/articles/848a496dcb4a81b03590ddb2ccc85a70509ec825?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/59bd5f9215034d0366901e8e00832b817afd31d1?source=rss",
       "isAiEnriched": true
     },
     {
@@ -4150,46 +4150,46 @@ window.NEWS_DATA = {
     },
     {
       "category": "subculture",
-      "title": "押井守監督が挑む15年ぶりの新作アニメ映画",
-      "source": "mantan-web.jp",
-      "publishedAt": "2026-11-29 08:41",
-      "publishedTs": 1795909290,
-      "image": "https://storage.mantan-web.jp/w=1280,h=720,icr=0:0.1:1:1,a=2,g=2,f=webp:auto/images/2026/11/25/20261125dog00m200043000a/001.jpg",
-      "summary": "人気ロボットアニメ「装甲騎兵ボトムズ」の新作で押井守監督が描く「灰色の魔女」について、プロデューサーが制作の舞台裏を語りました。",
+      "title": "TVアニメ『チー付与』実写版の裏側",
+      "source": "youtube.com",
+      "publishedAt": "2026-11-29 13:16",
+      "publishedTs": 1795925819,
+      "image": "https://b.hatena.ne.jp/entry/image/https://www.youtube.com/watch?v=0lC_m8IJhc0",
+      "summary": "累計180万部突破の人気異世界ファンタジー『チー付与』のアニメ化情報を紹介。原作者語る魅力や見どころに迫ります。",
       "points": [
-        "15年ぶりとなる「装甲騎兵ボトムズ」の新作アニメ",
-        "押井守監督が“戦争映画”として令和版ボトムズに挑む",
-        "小橋泰文プロデューサーが作品の魅力を語るインタビュー"
+        "月マガ発の異世界ファンタジーが話題",
+        "P.A.WORKSによる高品質なアニメ化",
+        "小説と漫画で異なる魅力的な展開"
       ],
-      "impact": "名作アニメの最新作と巨匠監督のタッグに、アニメファンの期待値が高まっています。",
+      "impact": "アニメファンや原作ファンの間で高い注目を集めています。",
       "tags": [
-        "装甲騎兵ボトムズ",
-        "押井守",
-        "アニメ"
+        "アニメ",
+        "チー付与",
+        "サブカルチャー"
       ],
-      "url": "https://mantan-web.jp/article/20261125dog00m200043000a.html",
+      "url": "https://www.youtube.com/watch?v=0lC_m8IJhc0",
       "isAiEnriched": true
     },
     {
       "category": "domestic",
-      "title": "高市首相側の支出業者をめぐる朝日新聞の記事が公開停止",
+      "title": "島根で無免許の死亡事故、身代わりの知人も含め2人逮捕",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-11-29 22:19",
-      "publishedTs": 1795958374,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261129-00000177-san-000-1-view.jpg?exp=10800",
-      "summary": "朝日新聞社が29日に公開を停止した高市首相のスピーチ指導業者に関する記事について、その詳細や背景を伝えています。",
+      "publishedAt": "2026-11-29 23:21",
+      "publishedTs": 1795962080,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261129-00000037-ann-000-1-view.jpg?exp=10800",
+      "summary": "島根県出雲市で無免許運転による死亡事故を起こしたとして20歳の男が逮捕されました。さらに、無免許を隠すために身代わりとなった知人の男も逮捕されています。",
       "points": [
-        "高市首相側のスピーチ指導業者を取り上げた記事",
-        "朝日新聞社が29日付で記事を公開停止",
-        "業者側の評価や取材内容が話題に"
+        "島根県出雲市で無免許運転による死亡事故が発生",
+        "運転していた20歳の男が逮捕される",
+        "無免許を隠すため身代わりになった22歳の男も逮捕"
       ],
-      "impact": "政治家の広報戦略やメディアの報道姿勢に関する議論に影響を与えています。",
+      "impact": "悪質な無免許運転および身代わり工作に対する警察の厳しい取り締まりが示されています。",
       "tags": [
-        "政治",
-        "メディア",
-        "高市早苗"
+        "事件",
+        "島根県",
+        "無免許運転"
       ],
-      "url": "https://news.yahoo.co.jp/articles/cc015b72e9fac7cf8e59107ff589f880f52abe09?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/848a496dcb4a81b03590ddb2ccc85a70509ec825?source=rss",
       "isAiEnriched": true
     },
     {
@@ -4259,25 +4259,47 @@ window.NEWS_DATA = {
       "isAiEnriched": true
     },
     {
-      "category": "domestic",
-      "title": "アムールヒョウの「スク」が死亡、繁殖同居の直後にかまれる",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-11-29 22:07",
-      "publishedTs": 1795957642,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261129-00000099-kyodonews-000-10-view.jpg?pri=l&w=513&h=640&exp=10800",
-      "summary": "広島市の安佐動物公園で、絶滅危惧種のアムールヒョウの雌「スク」が、繁殖のための同居直後に雄にかまれ死亡しました。",
+      "category": "subculture",
+      "title": "押井守監督が挑む15年ぶりの新作アニメ映画",
+      "source": "mantan-web.jp",
+      "publishedAt": "2026-11-29 08:41",
+      "publishedTs": 1795909290,
+      "image": "https://storage.mantan-web.jp/w=1280,h=720,icr=0:0.1:1:1,a=2,g=2,f=webp:auto/images/2026/11/25/20261125dog00m200043000a/001.jpg",
+      "summary": "人気ロボットアニメ「装甲騎兵ボトムズ」の新作で押井守監督が描く「灰色の魔女」について、プロデューサーが制作の舞台裏を語りました。",
       "points": [
-        "絶滅危惧種のアムールヒョウ「スク」（7歳）が死亡",
-        "繁殖に向けて雄「デン」と同居させた直後の事故",
-        "死因は首をかまれたことによる頸椎損傷"
+        "15年ぶりとなる「装甲騎兵ボトムズ」の新作アニメ",
+        "押井守監督が“戦争映画”として令和版ボトムズに挑む",
+        "小橋泰文プロデューサーが作品の魅力を語るインタビュー"
       ],
-      "impact": "貴重な動物の繁殖に向けた取り組みにおける安全管理の難しさと課題を浮き彫りにしています。",
+      "impact": "名作アニメの最新作と巨匠監督のタッグに、アニメファンの期待値が高まっています。",
       "tags": [
-        "動物園",
-        "アムールヒョウ",
-        "広島"
+        "装甲騎兵ボトムズ",
+        "押井守",
+        "アニメ"
       ],
-      "url": "https://news.yahoo.co.jp/articles/96f4e80372ff902195be47262ec87971ab237b3d?source=rss",
+      "url": "https://mantan-web.jp/article/20261125dog00m200043000a.html",
+      "isAiEnriched": true
+    },
+    {
+      "category": "domestic",
+      "title": "高市首相側の支出業者をめぐる朝日新聞の記事が公開停止",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-11-29 22:19",
+      "publishedTs": 1795958374,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261129-00000177-san-000-1-view.jpg?exp=10800",
+      "summary": "朝日新聞社が29日に公開を停止した高市首相のスピーチ指導業者に関する記事について、その詳細や背景を伝えています。",
+      "points": [
+        "高市首相側のスピーチ指導業者を取り上げた記事",
+        "朝日新聞社が29日付で記事を公開停止",
+        "業者側の評価や取材内容が話題に"
+      ],
+      "impact": "政治家の広報戦略やメディアの報道姿勢に関する議論に影響を与えています。",
+      "tags": [
+        "政治",
+        "メディア",
+        "高市早苗"
+      ],
+      "url": "https://news.yahoo.co.jp/articles/cc015b72e9fac7cf8e59107ff589f880f52abe09?source=rss",
       "isAiEnriched": true
     },
     {
@@ -4348,24 +4370,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "domestic",
-      "title": "中国の高市首相冷遇、榛葉氏「日本分断の心理戦」と指摘",
+      "title": "アムールヒョウの「スク」が死亡、繁殖同居の直後にかまれる",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-11-29 21:44",
-      "publishedTs": 1795956281,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261129-00000173-san-000-1-view.jpg?exp=10800",
-      "summary": "国民民主党の榛葉賀津也幹事長がテレビ番組で、APEC首脳会議における中国側の高市首相への冷遇は国内の分断を狙った情報戦だと指摘しました。",
+      "publishedAt": "2026-11-29 22:07",
+      "publishedTs": 1795957642,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261129-00000099-kyodonews-000-10-view.jpg?pri=l&w=513&h=640&exp=10800",
+      "summary": "広島市の安佐動物公園で、絶滅危惧種のアムールヒョウの雌「スク」が、繁殖のための同居直後に雄にかまれ死亡しました。",
       "points": [
-        "APECでの高市首相に対する中国の対応を議論",
-        "国民民主・榛葉幹事長が情報戦・心理戦と分析",
-        "日本国内の分断を図る狙いがあると指摘"
+        "絶滅危惧種のアムールヒョウ「スク」（7歳）が死亡",
+        "繁殖に向けて雄「デン」と同居させた直後の事故",
+        "死因は首をかまれたことによる頸椎損傷"
       ],
-      "impact": "緊迫する外交関係や、国内の政治的な受け止め方に一石を投じる発言として注目されています。",
+      "impact": "貴重な動物の繁殖に向けた取り組みにおける安全管理の難しさと課題を浮き彫りにしています。",
       "tags": [
-        "政治",
-        "外交",
-        "榛葉賀津也"
+        "動物園",
+        "アムールヒョウ",
+        "広島"
       ],
-      "url": "https://news.yahoo.co.jp/articles/8a44b0d0edaf5e9463f107ad2a98b1eff3f60029?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/96f4e80372ff902195be47262ec87971ab237b3d?source=rss",
       "isAiEnriched": true
     },
     {
@@ -4436,24 +4458,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "domestic",
-      "title": "近鉄奈良線の人身事故で運転再開、ダイヤ乱れ",
+      "title": "中国の高市首相冷遇、榛葉氏「日本分断の心理戦」と指摘",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-11-29 21:15",
-      "publishedTs": 1795954500,
-      "image": "https://tse2.mm.bing.net/th?q=%E8%BF%91%E9%89%84%E5%A5%88%E8%89%AF%E7%B7%9A%E3%81%A7%E4%BA%BA%E8%BA%AB%E4%BA%8B%E6%95%85%20%E9%81%8B%E8%BB%A2%E5%86%8D%E9%96%8B&w=800&h=450&c=7&rs=1&p=0",
-      "summary": "額田～石切駅間で発生した人身事故により一時運転見合わせとなっていた近鉄奈良線は、21時2分頃に運転を再開した。現在もダイヤに乱れが生じている。",
+      "publishedAt": "2026-11-29 21:44",
+      "publishedTs": 1795956281,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261129-00000173-san-000-1-view.jpg?exp=10800",
+      "summary": "国民民主党の榛葉賀津也幹事長がテレビ番組で、APEC首脳会議における中国側の高市首相への冷遇は国内の分断を狙った情報戦だと指摘しました。",
       "points": [
-        "額田～石切駅間で人身事故が発生",
-        "瓢箪山～石切駅間の運転が一時見合わせに",
-        "21時2分頃に運転再開したがダイヤに乱れが続く"
+        "APECでの高市首相に対する中国の対応を議論",
+        "国民民主・榛葉幹事長が情報戦・心理戦と分析",
+        "日本国内の分断を図る狙いがあると指摘"
       ],
-      "impact": "帰宅ラッシュや夜間の移動に大きな影響が出ており、利用者は最新の運行情報の確認が必要です。",
+      "impact": "緊迫する外交関係や、国内の政治的な受け止め方に一石を投じる発言として注目されています。",
       "tags": [
-        "近鉄奈良線",
-        "人身事故",
-        "交通情報"
+        "政治",
+        "外交",
+        "榛葉賀津也"
       ],
-      "url": "https://news.yahoo.co.jp/articles/bcbc9e0988366830ea2905ab7cd06bacb9587d4b?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/8a44b0d0edaf5e9463f107ad2a98b1eff3f60029?source=rss",
       "isAiEnriched": true
     },
     {
