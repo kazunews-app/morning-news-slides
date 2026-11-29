@@ -1,20 +1,20 @@
 window.NEWS_DATA = {
   "date": "2026年11月30日 (月)",
-  "updatedAt": "2026-11-30 02:09",
+  "updatedAt": "2026-11-30 02:57",
   "title": "TREND NEWS",
   "keywords": [
-    "ドウグマ",
-    "少年ジャンプ＋",
-    "初雪・湿雪",
-    "停電被害",
-    "セロ活"
+    "マクドナルド",
+    "販売再開",
+    "ザクザクジューシー",
+    "新レギュラー",
+    "チキンバーガー"
   ],
   "weatherCities": [
     {
       "name": "札幌",
       "region": "北海道",
       "temp": -2,
-      "code": 2,
+      "code": 3,
       "wind": 12,
       "maxTemp": 7,
       "minTemp": -2,
@@ -133,7 +133,7 @@ window.NEWS_DATA = {
       "region": "東北",
       "temp": 3,
       "code": 0,
-      "wind": 4,
+      "wind": 3,
       "maxTemp": 14,
       "minTemp": 3,
       "pop": 0,
@@ -250,8 +250,8 @@ window.NEWS_DATA = {
       "name": "新潟",
       "region": "北陸",
       "temp": 6,
-      "code": 2,
-      "wind": 11,
+      "code": 3,
+      "wind": 12,
       "maxTemp": 15,
       "minTemp": 6,
       "pop": 92,
@@ -487,7 +487,7 @@ window.NEWS_DATA = {
       "region": "関東",
       "temp": 6,
       "code": 0,
-      "wind": 6,
+      "wind": 5,
       "maxTemp": 13,
       "minTemp": 5,
       "pop": 0,
@@ -604,7 +604,7 @@ window.NEWS_DATA = {
       "name": "名古屋",
       "region": "東海",
       "temp": 6,
-      "code": 1,
+      "code": 0,
       "wind": 3,
       "maxTemp": 14,
       "minTemp": 4,
@@ -723,7 +723,7 @@ window.NEWS_DATA = {
       "region": "近畿",
       "temp": 6,
       "code": 0,
-      "wind": 3,
+      "wind": 2,
       "maxTemp": 15,
       "minTemp": 5,
       "pop": 0,
@@ -1195,7 +1195,7 @@ window.NEWS_DATA = {
       "region": "沖縄",
       "temp": 18,
       "code": 2,
-      "wind": 9,
+      "wind": 10,
       "maxTemp": 22,
       "minTemp": 18,
       "pop": 0,
@@ -1620,24 +1620,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "subculture",
-      "title": "シンデレラガール総選挙2026結果発表、アイドルたちが歓喜",
-      "source": "idolmaster-official.jp",
-      "publishedAt": "2026-11-29 21:14",
-      "publishedTs": 1795954440,
-      "image": "https://idolmaster-official.jp/assets/img/cinderellagirls/vote2026/ogp.jpg",
-      "summary": "アイドルマスターの「シンデレラガール総選挙2026」の結果が発表され、プロデューサーへの感謝と喜びの声が寄せられています。",
+      "title": "打ち切られ漫画家とファンを描く『少年ジャンプ＋』新連載",
+      "source": "shonenjumpplus.com",
+      "publishedAt": "2026-11-30 00:00",
+      "publishedTs": 1795964431,
+      "image": "https://cdn-ak-img.shonenjumpplus.com/public/series-thumbnail/17107094915405001773-a4f5fef4c93c80138aad5c3a3b3f05b4?1795591267",
+      "summary": "連載を打ち切られた売れない漫画家が、自分の作品を愛する同人女の存在を知り、直接会うことを決意する心温まる物語。",
       "points": [
-        "「シンデレラガール総選挙2026」の公式結果が発表される",
-        "ファンやプロデューサーへの感謝のメッセージが公開された",
-        "神崎蘭子などのアイドルが上位に名を連ねる"
+        "売れない漫画家・RO傍先生の連載が突然打ち切られる",
+        "SNSで自分の作品を熱狂的に応援するアカウントを発見する",
+        "読者に会うためイベントでの同人誌頒布に挑む"
       ],
-      "impact": "ファンコミュニティの活性化や関連グッズの展開など、コンテンツ市場全体の盛り上がりに大きな影響を与えます。",
+      "impact": "クリエイターとファンの心の交流やSNSを通じた新しい絆の形を描いた作品として注目を集めています。",
       "tags": [
-        "サブカルチャー",
-        "アイドルマスター",
-        "ゲーム"
+        "漫画",
+        "少年ジャンプ＋",
+        "サブカルチャー"
       ],
-      "url": "https://idolmaster-official.jp/cinderellagirls/vote2026/result",
+      "url": "https://shonenjumpplus.com/episode/9253191258174207241",
       "isAiEnriched": true
     },
     {
@@ -2060,24 +2060,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "subculture",
-      "title": "打ち切られ漫画家とファンを描く『少年ジャンプ＋』新連載",
-      "source": "shonenjumpplus.com",
-      "publishedAt": "2026-11-30 00:00",
-      "publishedTs": 1795964431,
-      "image": "https://cdn-ak-img.shonenjumpplus.com/public/series-thumbnail/17107094915405001773-a4f5fef4c93c80138aad5c3a3b3f05b4?1795591267",
-      "summary": "連載を打ち切られた売れない漫画家が、自分の作品を愛する同人女の存在を知り、直接会うことを決意する心温まる物語。",
+      "title": "シンデレラガール総選挙2026結果発表、アイドルたちが歓喜",
+      "source": "idolmaster-official.jp",
+      "publishedAt": "2026-11-29 21:14",
+      "publishedTs": 1795954440,
+      "image": "https://idolmaster-official.jp/assets/img/cinderellagirls/vote2026/ogp.jpg",
+      "summary": "アイドルマスターの「シンデレラガール総選挙2026」の結果が発表され、プロデューサーへの感謝と喜びの声が寄せられています。",
       "points": [
-        "売れない漫画家・RO傍先生の連載が突然打ち切られる",
-        "SNSで自分の作品を熱狂的に応援するアカウントを発見する",
-        "読者に会うためイベントでの同人誌頒布に挑む"
+        "「シンデレラガール総選挙2026」の公式結果が発表される",
+        "ファンやプロデューサーへの感謝のメッセージが公開された",
+        "神崎蘭子などのアイドルが上位に名を連ねる"
       ],
-      "impact": "クリエイターとファンの心の交流やSNSを通じた新しい絆の形を描いた作品として注目を集めています。",
+      "impact": "ファンコミュニティの活性化や関連グッズの展開など、コンテンツ市場全体の盛り上がりに大きな影響を与えます。",
       "tags": [
-        "漫画",
-        "少年ジャンプ＋",
-        "サブカルチャー"
+        "サブカルチャー",
+        "アイドルマスター",
+        "ゲーム"
       ],
-      "url": "https://shonenjumpplus.com/episode/9253191258174207241",
+      "url": "https://idolmaster-official.jp/cinderellagirls/vote2026/result",
       "isAiEnriched": true
     },
     {
@@ -2148,24 +2148,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "女流書道家・琉球ひめか、首里城での近影が話題に",
+      "title": "マクドナルド「ザクザクジューシー」新チキン7商品が本日販売再開",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-11-30 00:30",
-      "publishedTs": 1795966202,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-00010003-nishispo-000-1-view.jpg?exp=10800",
-      "summary": "女流書道家の琉球ひめかさんが、沖縄の首里城で撮影した近影を公開し話題となっています。体にフィットしたニット姿のショットに対し、SNS上ではファンから多くの反響が寄せられています。",
+      "publishedAt": "2026-11-30 02:20",
+      "publishedTs": 1795972800,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-00000306-oric-000-1-view.jpg?exp=10800",
+      "summary": "日本マクドナルドは、一時販売を休止していた「ザクザクジューシーマック」シリーズやサイドメニューを含む新レギュラーチキン対象7商品の販売を、30日午前10時30分より再開しました。",
       "points": [
-        "女流書道家・琉球ひめかが沖縄の首里城で撮影",
-        "ピタピタとしたニット姿のショットを公開",
-        "SNS上で衣装やスタイルに対し様々な反応が集まる"
+        "一時販売休止となっていた新レギュラーチキン商品が再開",
+        "30日午前10時30分より全7商品を対象に提供",
+        "バーガーシリーズに加えサイドメニューのももチキンも復活"
       ],
-      "impact": "SNSでの話題性が高く、書道家の活動や沖縄の観光スポットへの関心を高めるきっかけとなっています。",
+      "impact": "休止していた人気商品の再開により、ランチ需要の回復や店舗利用者の満足度向上が期待されます。",
       "tags": [
-        "芸能・エンタメ",
-        "琉球ひめか",
-        "SNS"
+        "マクドナルド",
+        "グルメ",
+        "ファストフード"
       ],
-      "url": "https://news.yahoo.co.jp/articles/ad3e7b9773beebfaf76fb70207b40bd4f5889606?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/e6f2c3dc2a07c16ab3e143ca82d72c1d520ace45?source=rss",
       "isAiEnriched": true
     },
     {
@@ -2258,24 +2258,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "「ヒロアカ」新作一番くじ、ヒロインたちのフィギュアが登場",
+      "title": "女流書道家・琉球ひめか、首里城での近影が話題に",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-11-30 00:20",
-      "publishedTs": 1795965602,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-00000002-isd-000-1-view.jpg?exp=10800",
-      "summary": "BANDAI SPIRITSは、人気アニメ『僕のヒーローアカデミア』の新作一番くじを11月30日より順次発売します。今回はヒロインたちに焦点を当て、5人のフィギュアなどがラインナップされています。",
+      "publishedAt": "2026-11-30 00:30",
+      "publishedTs": 1795966202,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-00010003-nishispo-000-1-view.jpg?exp=10800",
+      "summary": "女流書道家の琉球ひめかさんが、沖縄の首里城で撮影した近影を公開し話題となっています。体にフィットしたニット姿のショットに対し、SNS上ではファンから多くの反響が寄せられています。",
       "points": [
-        "11月30日より順次発売される新作一番くじ",
-        "「彼女たちの物語」と題しヒロインに焦点",
-        "波動ねじれやトガヒミコら5人のフィギュアが登場"
+        "女流書道家・琉球ひめかが沖縄の首里城で撮影",
+        "ピタピタとしたニット姿のショットを公開",
+        "SNS上で衣装やスタイルに対し様々な反応が集まる"
       ],
-      "impact": "人気作品の限定グッズ発売により、コンビニやホビーショップでの購買意欲と関連市場の活性化が期待されます。",
+      "impact": "SNSでの話題性が高く、書道家の活動や沖縄の観光スポットへの関心を高めるきっかけとなっています。",
       "tags": [
         "芸能・エンタメ",
-        "ヒロアカ",
-        "一番くじ"
+        "琉球ひめか",
+        "SNS"
       ],
-      "url": "https://news.yahoo.co.jp/articles/dc73b27fe27d58956a650699315c7b5d97230c55?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/ad3e7b9773beebfaf76fb70207b40bd4f5889606?source=rss",
       "isAiEnriched": true
     },
     {
@@ -2368,24 +2368,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "「エルム街の悪夢」フレディ役ロバート・イングランドの近影",
+      "title": "「ヒロアカ」新作一番くじ、ヒロインたちのフィギュアが登場",
       "source": "Yahoo!ニュース",
       "publishedAt": "2026-11-30 00:20",
       "publishedTs": 1795965602,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-00010002-nishispo-000-1-view.jpg?exp=10800",
-      "summary": "ホラー映画の金字塔で名優として知られるロバート・イングランドの79歳の優しい近影がネット上で大きな話題に。",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-00000002-isd-000-1-view.jpg?exp=10800",
+      "summary": "BANDAI SPIRITSは、人気アニメ『僕のヒーローアカデミア』の新作一番くじを11月30日より順次発売します。今回はヒロインたちに焦点を当て、5人のフィギュアなどがラインナップされています。",
       "points": [
-        "映画「エルム街の悪夢」でフレディ役を演じた名優",
-        "現在79歳の穏やかな近影にSNSで驚きと称賛の声",
-        "世界を代表するホラーアイコンとして今も愛される"
+        "11月30日より順次発売される新作一番くじ",
+        "「彼女たちの物語」と題しヒロインに焦点",
+        "波動ねじれやトガヒミコら5人のフィギュアが登場"
       ],
-      "impact": "映画ファンやSNSユーザーの間で懐かしさと温かいメッセージが広がり、世代を超えた人気を証明しています。",
+      "impact": "人気作品の限定グッズ発売により、コンビニやホビーショップでの購買意欲と関連市場の活性化が期待されます。",
       "tags": [
-        "映画",
-        "海外セレブ",
-        "エンタメ"
+        "芸能・エンタメ",
+        "ヒロアカ",
+        "一番くじ"
       ],
-      "url": "https://news.yahoo.co.jp/articles/9025e4e5c636d0d5ff8ee02ddaa428b8e3390cc3?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/dc73b27fe27d58956a650699315c7b5d97230c55?source=rss",
       "isAiEnriched": true
     },
     {
@@ -2478,24 +2478,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "アイドル＆声優の“Wゆな”が温泉旅行テーマで初コラボ",
+      "title": "「エルム街の悪夢」フレディ役ロバート・イングランドの近影",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-11-30 00:15",
-      "publishedTs": 1795965300,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-00000332-oric-000-1-view.jpg?exp=10800",
-      "summary": "名前が似ている咲田ゆなと咲月ゆなが『週刊ヤングマガジン』の巻末グラビアに登場し、魅力的な姿を披露した。",
+      "publishedAt": "2026-11-30 00:20",
+      "publishedTs": 1795965602,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-00010002-nishispo-000-1-view.jpg?exp=10800",
+      "summary": "ホラー映画の金字塔で名優として知られるロバート・イングランドの79歳の優しい近影がネット上で大きな話題に。",
       "points": [
-        "ミスマガジンOGの咲田ゆなと元フジコーズの咲月ゆな",
-        "名前が激似な“Wゆな”による初のコラボグラビア",
-        "温泉旅行をテーマにした魅力溢れるショットを公開"
+        "映画「エルム街の悪夢」でフレディ役を演じた名優",
+        "現在79歳の穏やかな近影にSNSで驚きと称賛の声",
+        "世界を代表するホラーアイコンとして今も愛される"
       ],
-      "impact": "話題のアイドルと声優の初共演により、ファン層を巻き込んだ大きな反響を呼んでいます。",
+      "impact": "映画ファンやSNSユーザーの間で懐かしさと温かいメッセージが広がり、世代を超えた人気を証明しています。",
       "tags": [
-        "グラビア",
-        "アイドル",
+        "映画",
+        "海外セレブ",
         "エンタメ"
       ],
-      "url": "https://news.yahoo.co.jp/articles/72eb1ac5412552433a0836cff41b5b65b23083fa?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/9025e4e5c636d0d5ff8ee02ddaa428b8e3390cc3?source=rss",
       "isAiEnriched": true
     },
     {
@@ -2588,24 +2588,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "ユニクロ「サンリオキャラクターズ」新作UTコレクション",
+      "title": "アイドル＆声優の“Wゆな”が温泉旅行テーマで初コラボ",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-11-30 00:10",
-      "publishedTs": 1795965003,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-00000001-isd-000-1-view.jpg?exp=10800",
-      "summary": "デコレーションシール風デザインが可愛いサンリオキャラクターズのキッズ向けユニクロUT第1弾が発売開始。",
+      "publishedAt": "2026-11-30 00:15",
+      "publishedTs": 1795965300,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-00000332-oric-000-1-view.jpg?exp=10800",
+      "summary": "名前が似ている咲田ゆなと咲月ゆなが『週刊ヤングマガジン』の巻末グラビアに登場し、魅力的な姿を披露した。",
       "points": [
-        "ユニクロの人気UTシリーズにサンリオが登場",
-        "デコレーションシール風のおしゃれなデザイン",
-        "キッズ向けシャツ全3種を11月30日より発売"
+        "ミスマガジンOGの咲田ゆなと元フジコーズの咲月ゆな",
+        "名前が激似な“Wゆな”による初のコラボグラビア",
+        "温泉旅行をテーマにした魅力溢れるショットを公開"
       ],
-      "impact": "手頃な価格で人気のキャラクターグッズが手に入るとあって、ファミリー層やファンを中心に人気を集めます。",
+      "impact": "話題のアイドルと声優の初共演により、ファン層を巻き込んだ大きな反響を呼んでいます。",
       "tags": [
-        "ユニクロ",
-        "サンリオ",
-        "ファッション"
+        "グラビア",
+        "アイドル",
+        "エンタメ"
       ],
-      "url": "https://news.yahoo.co.jp/articles/fadc0b350dcd43b60518c714a9989cf5a212752a?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/72eb1ac5412552433a0836cff41b5b65b23083fa?source=rss",
       "isAiEnriched": true
     },
     {
@@ -2698,24 +2698,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "和製ブルース・リー倉田保昭、実弟との2ショットに反響",
+      "title": "ユニクロ「サンリオキャラクターズ」新作UTコレクション",
       "source": "Yahoo!ニュース",
       "publishedAt": "2026-11-30 00:10",
-      "publishedTs": 1795965002,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-00010001-nishispo-000-1-view.jpg?exp=10800",
-      "summary": "香港で撮影された俳優・倉田保昭とブルース・リーの実弟による豪華な2ショット写真がネット上で絶賛されている。",
+      "publishedTs": 1795965003,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-00000001-isd-000-1-view.jpg?exp=10800",
+      "summary": "デコレーションシール風デザインが可愛いサンリオキャラクターズのキッズ向けユニクロUT第1弾が発売開始。",
       "points": [
-        "俳優の倉田保昭が香港での最新オフショットを公開",
-        "ブルース・リーの実弟との貴重な2ショットが実現",
-        "80歳とは思えない元気な姿にファンから歓喜の声"
+        "ユニクロの人気UTシリーズにサンリオが登場",
+        "デコレーションシール風のおしゃれなデザイン",
+        "キッズ向けシャツ全3種を11月30日より発売"
       ],
-      "impact": "レジェンド級アクション俳優の交流に、映画ファンや当時の香港映画愛好家から熱いエールが送られています。",
+      "impact": "手頃な価格で人気のキャラクターグッズが手に入るとあって、ファミリー層やファンを中心に人気を集めます。",
       "tags": [
-        "俳優",
-        "香港映画",
-        "エンタメ"
+        "ユニクロ",
+        "サンリオ",
+        "ファッション"
       ],
-      "url": "https://news.yahoo.co.jp/articles/7c964734397ac75a49ae8f449b73c1fd38eab185?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/fadc0b350dcd43b60518c714a9989cf5a212752a?source=rss",
       "isAiEnriched": true
     },
     {
@@ -2808,24 +2808,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "丸亀製麺と『鬼滅の刃』コラボメニューの最速試食レポ",
+      "title": "和製ブルース・リー倉田保昭、実弟との2ショットに反響",
       "source": "Yahoo!ニュース",
       "publishedAt": "2026-11-30 00:10",
-      "publishedTs": 1795965000,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-00195102-crankinn-000-1-view.jpg?exp=10800",
-      "summary": "12月8日から開催される丸亀製麺と『鬼滅の刃』のコラボキャンペーンより、炭治郎のかき揚げなど注目4品を紹介。",
+      "publishedTs": 1795965002,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-00010001-nishispo-000-1-view.jpg?exp=10800",
+      "summary": "香港で撮影された俳優・倉田保昭とブルース・リーの実弟による豪華な2ショット写真がネット上で絶賛されている。",
       "points": [
-        "丸亀製麺とアニメ『鬼滅の刃』の大型コラボが実現",
-        "“炭治郎のかき揚げ”などこだわりの4品を開発",
-        "12月8日より期間限定で全国店舗にて開催"
+        "俳優の倉田保昭が香港での最新オフショットを公開",
+        "ブルース・リーの実弟との貴重な2ショットが実現",
+        "80歳とは思えない元気な姿にファンから歓喜の声"
       ],
-      "impact": "人気アニメとのコラボにより、外食産業における集客力アップやファンの来店動機につながる話題の企画です。",
+      "impact": "レジェンド級アクション俳優の交流に、映画ファンや当時の香港映画愛好家から熱いエールが送られています。",
       "tags": [
-        "鬼滅の刃",
-        "丸亀製麺",
-        "グルメ"
+        "俳優",
+        "香港映画",
+        "エンタメ"
       ],
-      "url": "https://news.yahoo.co.jp/articles/7dc0a75e4b3fb394ef57439bd11563a83839dda3?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/7c964734397ac75a49ae8f449b73c1fd38eab185?source=rss",
       "isAiEnriched": true
     },
     {
@@ -2918,24 +2918,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "元乃木坂46の中村麗乃が卒業後初のグラビアに挑戦",
+      "title": "丸亀製麺と『鬼滅の刃』コラボメニューの最速試食レポ",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-11-30 00:05",
-      "publishedTs": 1795964700,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-00000331-oric-000-1-view.jpg?exp=10800",
-      "summary": "昨年乃木坂46を卒業した中村麗乃が、発売中の『週刊ヤングマガジン』の巻中グラビアに登場。透明感のある美肌と抜群のスタイルを披露し、活動の幅を広げている。",
+      "publishedAt": "2026-11-30 00:10",
+      "publishedTs": 1795965000,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-00195102-crankinn-000-1-view.jpg?exp=10800",
+      "summary": "12月8日から開催される丸亀製麺と『鬼滅の刃』のコラボキャンペーンより、炭治郎のかき揚げなど注目4品を紹介。",
       "points": [
-        "週刊ヤングマガジン52号の巻中グラビアに登場",
-        "グループ卒業後初となるグラビア撮影",
-        "透明感あふれる美肌と抜群のスタイルを披露"
+        "丸亀製麺とアニメ『鬼滅の刃』の大型コラボが実現",
+        "“炭治郎のかき揚げ”などこだわりの4品を開発",
+        "12月8日より期間限定で全国店舗にて開催"
       ],
-      "impact": "アイドル卒業後の新たな魅力を発信し、ファン層のさらなる拡大に注目が集まります。",
+      "impact": "人気アニメとのコラボにより、外食産業における集客力アップやファンの来店動機につながる話題の企画です。",
       "tags": [
-        "中村麗乃",
-        "乃木坂46",
-        "グラビア"
+        "鬼滅の刃",
+        "丸亀製麺",
+        "グルメ"
       ],
-      "url": "https://news.yahoo.co.jp/articles/93a86f37b2fd6a92f88d2730d3bdb39fe0bc0293?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/7dc0a75e4b3fb394ef57439bd11563a83839dda3?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3028,24 +3028,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "山下智久が活動30周年ライブで生田斗真と共演",
+      "title": "元乃木坂46の中村麗乃が卒業後初のグラビアに挑戦",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-11-30 00:00",
-      "publishedTs": 1795964453,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-00000001-chuspo-000-1-view.jpg?exp=10800",
-      "summary": "芸能活動30周年を迎えた山下智久が神奈川県でワールドツアー公演を開催。サプライズで生田斗真が登場し、ファンへ感謝を伝えるとともにデュエットを披露した。",
+      "publishedAt": "2026-11-30 00:05",
+      "publishedTs": 1795964700,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-00000331-oric-000-1-view.jpg?exp=10800",
+      "summary": "昨年乃木坂46を卒業した中村麗乃が、発売中の『週刊ヤングマガジン』の巻中グラビアに登場。透明感のある美肌と抜群のスタイルを披露し、活動の幅を広げている。",
       "points": [
-        "活動30周年記念ワールドツアーの神奈川公演を開催",
-        "生田斗真がサプライズで登場しデュエットを披露",
-        "30年の絆を糧にさらなる飛躍をファンへ誓った"
+        "週刊ヤングマガジン52号の巻中グラビアに登場",
+        "グループ卒業後初となるグラビア撮影",
+        "透明感あふれる美肌と抜群のスタイルを披露"
       ],
-      "impact": "長年同期として活躍する2人の共演は、ファンの間で大きな感動と話題を呼びました。",
+      "impact": "アイドル卒業後の新たな魅力を発信し、ファン層のさらなる拡大に注目が集まります。",
       "tags": [
-        "山下智久",
-        "生田斗真",
-        "ライブ"
+        "中村麗乃",
+        "乃木坂46",
+        "グラビア"
       ],
-      "url": "https://news.yahoo.co.jp/articles/c2dab06f971e0dc589ceac3fee14193048c52fac?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/93a86f37b2fd6a92f88d2730d3bdb39fe0bc0293?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3138,24 +3138,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "乃木坂46アンダー楽曲「編集」のMVが公開",
+      "title": "山下智久が活動30周年ライブで生田斗真と共演",
       "source": "Yahoo!ニュース",
       "publishedAt": "2026-11-30 00:00",
-      "publishedTs": 1795964412,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-00010000-bezzy-000-1-view.jpg?exp=10800",
-      "summary": "乃木坂46の43rdシングルに収録されるアンダーメンバー曲「編集」の先行配信とミュージックビデオが公開。伊藤理々杏と岩本蓮加が後輩を温かく見守る演出。",
+      "publishedTs": 1795964453,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-00000001-chuspo-000-1-view.jpg?exp=10800",
+      "summary": "芸能活動30周年を迎えた山下智久が神奈川県でワールドツアー公演を開催。サプライズで生田斗真が登場し、ファンへ感謝を伝えるとともにデュエットを披露した。",
       "points": [
-        "43rdシングル『君ロス』のアンダー楽曲",
-        "伊藤理々杏と岩本蓮加が中心となり出演",
-        "雪の降る遊園地を舞台にした温かい雰囲気のMV"
+        "活動30周年記念ワールドツアーの神奈川公演を開催",
+        "生田斗真がサプライズで登場しデュエットを披露",
+        "30年の絆を糧にさらなる飛躍をファンへ誓った"
       ],
-      "impact": "シングルの発売に向けてアンダーメンバーの魅力が再確認され、ファンの期待が高まっています。",
+      "impact": "長年同期として活躍する2人の共演は、ファンの間で大きな感動と話題を呼びました。",
       "tags": [
-        "乃木坂46",
-        "伊藤理々杏",
-        "岩本蓮加"
+        "山下智久",
+        "生田斗真",
+        "ライブ"
       ],
-      "url": "https://news.yahoo.co.jp/articles/f6950397cac53a9f8ba6c5bdd8da1a1ec7728d81?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/c2dab06f971e0dc589ceac3fee14193048c52fac?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3248,24 +3248,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "乃木坂46新曲アンダー「編集」配信とMV公開",
+      "title": "乃木坂46アンダー楽曲「編集」のMVが公開",
       "source": "Yahoo!ニュース",
       "publishedAt": "2026-11-30 00:00",
-      "publishedTs": 1795964411,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-00000001-natalien-000-1-view.jpg?exp=10800",
-      "summary": "乃木坂46のニューシングルに収録されるアンダー楽曲「編集」の配信がスタート。伊藤理々杏と岩本蓮加が温かい眼差しで後輩を見守るMVも同時公開された。",
+      "publishedTs": 1795964412,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-00010000-bezzy-000-1-view.jpg?exp=10800",
+      "summary": "乃木坂46の43rdシングルに収録されるアンダーメンバー曲「編集」の先行配信とミュージックビデオが公開。伊藤理々杏と岩本蓮加が後輩を温かく見守る演出。",
       "points": [
-        "12月2日発売の43rdシングル「君ロス」に収録",
-        "本日より各音楽配信サイトで先行配信を開始",
-        "メンバーの成長と絆を感じさせる映像作品"
+        "43rdシングル『君ロス』のアンダー楽曲",
+        "伊藤理々杏と岩本蓮加が中心となり出演",
+        "雪の降る遊園地を舞台にした温かい雰囲気のMV"
       ],
-      "impact": "グループ全体の層の厚さを示すアンダー楽曲として、音楽チャートでの動向に注目が集まります。",
+      "impact": "シングルの発売に向けてアンダーメンバーの魅力が再確認され、ファンの期待が高まっています。",
       "tags": [
         "乃木坂46",
-        "新曲",
-        "ミュージックビデオ"
+        "伊藤理々杏",
+        "岩本蓮加"
       ],
-      "url": "https://news.yahoo.co.jp/articles/0005afa3bd746cfb014ab17c94b5c9ef2a5009ab?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/f6950397cac53a9f8ba6c5bdd8da1a1ec7728d81?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3358,24 +3358,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "山下智久と生田斗真がライブで「クリスマス・イブ」熱唱",
+      "title": "乃木坂46新曲アンダー「編集」配信とMV公開",
       "source": "Yahoo!ニュース",
       "publishedAt": "2026-11-30 00:00",
-      "publishedTs": 1795964408,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-41291865-nksports-000-1-view.jpg?exp=10800",
-      "summary": "活動30周年のライブツアーを開催中の山下智久の公演に、生田斗真がサプライズ出演。同期の2人で抱擁を交わし、名曲をサプライズ歌唱して会場を沸かせた。",
+      "publishedTs": 1795964411,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-00000001-natalien-000-1-view.jpg?exp=10800",
+      "summary": "乃木坂46のニューシングルに収録されるアンダー楽曲「編集」の配信がスタート。伊藤理々杏と岩本蓮加が温かい眼差しで後輩を見守るMVも同時公開された。",
       "points": [
-        "横浜のぴあアリーナMMで記念ツアーを開催",
-        "生田斗真がサプライズで登場し抱擁を交わす",
-        "2人で「クリスマス・イブ」を特別歌唱"
+        "12月2日発売の43rdシングル「君ロス」に収録",
+        "本日より各音楽配信サイトで先行配信を開始",
+        "メンバーの成長と絆を感じさせる映像作品"
       ],
-      "impact": "旧知の仲である2人の奇跡的なステージ共演は、メディアやSNSで大きな反響を呼んでいます。",
+      "impact": "グループ全体の層の厚さを示すアンダー楽曲として、音楽チャートでの動向に注目が集まります。",
       "tags": [
-        "山下智久",
-        "生田斗真",
-        "サプライズ"
+        "乃木坂46",
+        "新曲",
+        "ミュージックビデオ"
       ],
-      "url": "https://news.yahoo.co.jp/articles/68fef8eb8cebeb0969d230216ff78ad351aa73ab?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/0005afa3bd746cfb014ab17c94b5c9ef2a5009ab?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3468,24 +3468,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "山下智久が30周年ライブでドラマ撮影の熱量を語る",
+      "title": "山下智久と生田斗真がライブで「クリスマス・イブ」熱唱",
       "source": "Yahoo!ニュース",
       "publishedAt": "2026-11-30 00:00",
-      "publishedTs": 1795964406,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-11291328-sph-000-1-view.jpg?exp=10800",
-      "summary": "ワールドツアー神奈川公演を行った山下智久が取材に応じ、出演中のドラマ撮影を通じて得た「情熱って伝染する」という気づきや、30周年への思いを語った。",
+      "publishedTs": 1795964408,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-41291865-nksports-000-1-view.jpg?exp=10800",
+      "summary": "活動30周年のライブツアーを開催中の山下智久の公演に、生田斗真がサプライズ出演。同期の2人で抱擁を交わし、名曲をサプライズ歌唱して会場を沸かせた。",
       "points": [
-        "30周年記念ワールドツアーの横浜公演を実施",
-        "ドラマ「俺たちの箱根駅伝」の撮影裏話を明かす",
-        "長年の活動を支える情熱とファンへの感謝を表明"
+        "横浜のぴあアリーナMMで記念ツアーを開催",
+        "生田斗真がサプライズで登場し抱擁を交わす",
+        "2人で「クリスマス・イブ」を特別歌唱"
       ],
-      "impact": "俳優とアーティストの両面で精力的に活動する彼のプロ意識がファンの共感を呼んでいます。",
+      "impact": "旧知の仲である2人の奇跡的なステージ共演は、メディアやSNSで大きな反響を呼んでいます。",
       "tags": [
         "山下智久",
-        "ライブ",
-        "ドラマ"
+        "生田斗真",
+        "サプライズ"
       ],
-      "url": "https://news.yahoo.co.jp/articles/19f16332a75ca7dbc78afbb8f55b07cb6b8ebb9a?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/68fef8eb8cebeb0969d230216ff78ad351aa73ab?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3578,24 +3578,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "山下智久が30周年ライブで「ブレずに進む」と誓う",
+      "title": "山下智久が30周年ライブでドラマ撮影の熱量を語る",
       "source": "Yahoo!ニュース",
       "publishedAt": "2026-11-30 00:00",
-      "publishedTs": 1795964405,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-11291327-sph-000-1-view.jpg?exp=10800",
-      "summary": "芸能活動30周年を記念したワールドツアー神奈川公演を完遂した山下智久。長年応援してくれたファンに向け、「これからもブレずに進んでいきたい」と決意を語った。",
+      "publishedTs": 1795964406,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-11291328-sph-000-1-view.jpg?exp=10800",
+      "summary": "ワールドツアー神奈川公演を行った山下智久が取材に応じ、出演中のドラマ撮影を通じて得た「情熱って伝染する」という気づきや、30周年への思いを語った。",
       "points": [
-        "ぴあアリーナMMでの記念ライブで熱唱",
-        "30年の歩みを支えたファンへ感謝を伝える",
-        "今後の活動に向けた揺るぎない決意を表明"
+        "30周年記念ワールドツアーの横浜公演を実施",
+        "ドラマ「俺たちの箱根駅伝」の撮影裏話を明かす",
+        "長年の活動を支える情熱とファンへの感謝を表明"
       ],
-      "impact": "長年にわたり第一線で走り続けるアーティストとしての強い覚悟が示されました。",
+      "impact": "俳優とアーティストの両面で精力的に活動する彼のプロ意識がファンの共感を呼んでいます。",
       "tags": [
         "山下智久",
-        "記念ライブ",
-        "インタビュー"
+        "ライブ",
+        "ドラマ"
       ],
-      "url": "https://news.yahoo.co.jp/articles/fe4068e68c9cf6094adb344db82241ace2b5894e?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/19f16332a75ca7dbc78afbb8f55b07cb6b8ebb9a?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3688,24 +3688,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "山下智久＆生田斗真の共演にファン歓喜のライブ",
+      "title": "山下智久が30周年ライブで「ブレずに進む」と誓う",
       "source": "Yahoo!ニュース",
       "publishedAt": "2026-11-30 00:00",
-      "publishedTs": 1795964402,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-11291326-sph-000-1-view.jpg?exp=10800",
-      "summary": "横浜で行われた山下智久の30周年記念ライブに生田斗真が急きょ登場。2人で名曲「クリスマス・イブ」を披露し、会場のファンを大いに熱狂させた。",
+      "publishedTs": 1795964405,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-11291327-sph-000-1-view.jpg?exp=10800",
+      "summary": "芸能活動30周年を記念したワールドツアー神奈川公演を完遂した山下智久。長年応援してくれたファンに向け、「これからもブレずに進んでいきたい」と決意を語った。",
       "points": [
-        "山下智久の30周年ライブに生田斗真がゲスト出演",
-        "名曲「クリスマス・イブ」をサプライズ歌唱",
-        "ファンからは歓喜の声と温かい拍手が送られた"
+        "ぴあアリーナMMでの記念ライブで熱唱",
+        "30年の歩みを支えたファンへ感謝を伝える",
+        "今後の活動に向けた揺るぎない決意を表明"
       ],
-      "impact": "長年共に関係を築いてきた2人の絆が感じられる演出となり、エンタメニュースの大きなトピックに。",
+      "impact": "長年にわたり第一線で走り続けるアーティストとしての強い覚悟が示されました。",
       "tags": [
         "山下智久",
-        "生田斗真",
-        "芸能"
+        "記念ライブ",
+        "インタビュー"
       ],
-      "url": "https://news.yahoo.co.jp/articles/6cfae562aa2e55ac728dc32de1dc60412f5f460a?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/fe4068e68c9cf6094adb344db82241ace2b5894e?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3798,46 +3798,46 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "アイドル清水理子が沖縄で超レアなポケモンカードを引き当て話題",
+      "title": "山下智久＆生田斗真の共演にファン歓喜のライブ",
       "source": "Yahoo!ニュース",
       "publishedAt": "2026-11-30 00:00",
       "publishedTs": 1795964402,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-00010000-nishispo-000-1-view.jpg?exp=10800",
-      "summary": "ポケモンカード好きで知られるアイドルの清水理子が、沖縄で購入したパックからメガウルトラレアを引き当ててファンに衝撃を与えました。",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-11291326-sph-000-1-view.jpg?exp=10800",
+      "summary": "横浜で行われた山下智久の30周年記念ライブに生田斗真が急きょ登場。2人で名曲「クリスマス・イブ」を披露し、会場のファンを大いに熱狂させた。",
       "points": [
-        "アイドル・清水理子によるポケカのレアカード報告",
-        "沖縄で購入したパックでのまさかの大当たりの引き",
-        "ファンから「宝くじ級の引きの強さ」と大きな反響"
+        "山下智久の30周年ライブに生田斗真がゲスト出演",
+        "名曲「クリスマス・イブ」をサプライズ歌唱",
+        "ファンからは歓喜の声と温かい拍手が送られた"
       ],
-      "impact": "ポケカファンの間で運の強さが話題となり、トレカ市場への関心を改めて高めています。",
+      "impact": "長年共に関係を築いてきた2人の絆が感じられる演出となり、エンタメニュースの大きなトピックに。",
       "tags": [
-        "ポケモンカード",
-        "清水理子",
-        "アイドル"
+        "山下智久",
+        "生田斗真",
+        "芸能"
       ],
-      "url": "https://news.yahoo.co.jp/articles/c10023adca0358ac2da40ee01ccd90ef02b4eaf8?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/6cfae562aa2e55ac728dc32de1dc60412f5f460a?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "subculture",
-      "title": "大衆化が進むオタクコンテンツ、かつての「逃避先」としての役割に変化",
-      "source": "anond.hatelabo.jp",
-      "publishedAt": "2026-11-29 10:18",
-      "publishedTs": 1795915090,
-      "image": "https://b.hatena.ne.jp/entry/image/https://anond.hatelabo.jp/20261128222311",
-      "summary": "周囲との劣等感を紛らわせる逃避先として機能していたオタクコンテンツが、今や平均的な人々にも広く親しまれるようになり、かつての「弱者オタクの逃げ場」としての側面が失われつつあると論じられている。",
+      "title": "名探偵プリキュア！ 第42話のあらすじ公開",
+      "source": "nicovideo.jp",
+      "publishedAt": "2026-11-29 09:09",
+      "publishedTs": 1795910986,
+      "image": "https://img.cdn.nimg.jp/s/nicovideo/thumbnails/47086794/47086794.12811344.original/r1280x720l.webp?key=0fadfe29ccc3062cc78aa56789831d16471bf866f1ef6822fe184afbd3c1022b",
+      "summary": "アニメ「名探偵プリキュア！」第42話「輝きのスターキラリングブローチ！」の放送回。閉じこもるみくるを心配するあんなや、仲間たちの人間模様が描かれる。",
       "points": [
-        "かつてオタクコンテンツは、生きづらさを抱える人の逃避先という側面があった",
-        "現在は一般的な人々も当たり前にオタクコンテンツを楽しむ時代になった",
-        "大衆化により、マイノリティの居場所としての機能が失われたと指摘されている"
+        "アニメ「名探偵プリキュア！」の第42話が放送",
+        "閉じこもったみくると、心配するあんならの葛藤を描く",
+        "物語の展開やキャラクターの心情の変化に注目が集まる"
       ],
-      "impact": "サブカルチャーの主流化は市場規模を拡大させる一方で、特定の層にとっての精神的な拠り所が別の領域へシフトする可能性があります。",
+      "impact": "ファン層の間で物語の考察やキャラクターの行動についての話題が盛り上がっています。",
       "tags": [
-        "サブカルチャー",
-        "オタク文化",
-        "社会論"
+        "アニメ",
+        "名探偵プリキュア",
+        "サブカルチャー"
       ],
-      "url": "https://anond.hatelabo.jp/20261129100138",
+      "url": "https://www.nicovideo.jp/watch/so47086794",
       "isAiEnriched": true
     },
     {
@@ -3908,46 +3908,46 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "伊織もえ『ヤンマガ』表紙に登場、漫画『社長と酒と星』社長を完全再現",
+      "title": "アイドル清水理子が沖縄で超レアなポケモンカードを引き当て話題",
       "source": "Yahoo!ニュース",
       "publishedAt": "2026-11-30 00:00",
-      "publishedTs": 1795964400,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-00000330-oric-000-1-view.jpg?exp=10800",
-      "summary": "コスプレイヤーの伊織もえが『週刊ヤングマガジン』の表紙・巻頭グラビアに登場。漫画『社長と酒と星』のヒロイン・玲奈社長のスタイルを忠実に再現し注目を集めている。（79文字）",
+      "publishedTs": 1795964402,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-00010000-nishispo-000-1-view.jpg?exp=10800",
+      "summary": "ポケモンカード好きで知られるアイドルの清水理子が、沖縄で購入したパックからメガウルトラレアを引き当ててファンに衝撃を与えました。",
       "points": [
-        "『週刊ヤングマガジン』52号の表紙・巻頭グラビアを担当",
-        "漫画『社長と酒と星』のキャラクター「玲奈社長」を再現",
-        "抜群のスタイルと完成度の高いコスプレが話題に"
+        "アイドル・清水理子によるポケカのレアカード報告",
+        "沖縄で購入したパックでのまさかの大当たりの引き",
+        "ファンから「宝くじ級の引きの強さ」と大きな反響"
       ],
-      "impact": "漫画作品と人気コスプレイヤーのコラボレーションにより、原作単行本の販売促進や雑誌販売の相乗効果が期待されます。",
+      "impact": "ポケカファンの間で運の強さが話題となり、トレカ市場への関心を改めて高めています。",
       "tags": [
-        "伊織もえ",
-        "ヤングマガジン",
-        "グラビア"
+        "ポケモンカード",
+        "清水理子",
+        "アイドル"
       ],
-      "url": "https://news.yahoo.co.jp/articles/6a9ca9156196aadb284e15adb3165662b407d6e6?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/c10023adca0358ac2da40ee01ccd90ef02b4eaf8?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "subculture",
-      "title": "名探偵プリキュア！ 第42話のあらすじ公開",
-      "source": "nicovideo.jp",
-      "publishedAt": "2026-11-29 09:09",
-      "publishedTs": 1795910986,
-      "image": "https://img.cdn.nimg.jp/s/nicovideo/thumbnails/47086794/47086794.12811344.original/r1280x720l.webp?key=0fadfe29ccc3062cc78aa56789831d16471bf866f1ef6822fe184afbd3c1022b",
-      "summary": "アニメ「名探偵プリキュア！」第42話「輝きのスターキラリングブローチ！」の放送回。閉じこもるみくるを心配するあんなや、仲間たちの人間模様が描かれる。",
+      "title": "大衆化が進むオタクコンテンツ、かつての「逃避先」としての役割に変化",
+      "source": "anond.hatelabo.jp",
+      "publishedAt": "2026-11-29 10:18",
+      "publishedTs": 1795915090,
+      "image": "https://b.hatena.ne.jp/entry/image/https://anond.hatelabo.jp/20261128222311",
+      "summary": "周囲との劣等感を紛らわせる逃避先として機能していたオタクコンテンツが、今や平均的な人々にも広く親しまれるようになり、かつての「弱者オタクの逃げ場」としての側面が失われつつあると論じられている。",
       "points": [
-        "アニメ「名探偵プリキュア！」の第42話が放送",
-        "閉じこもったみくると、心配するあんならの葛藤を描く",
-        "物語の展開やキャラクターの心情の変化に注目が集まる"
+        "かつてオタクコンテンツは、生きづらさを抱える人の逃避先という側面があった",
+        "現在は一般的な人々も当たり前にオタクコンテンツを楽しむ時代になった",
+        "大衆化により、マイノリティの居場所としての機能が失われたと指摘されている"
       ],
-      "impact": "ファン層の間で物語の考察やキャラクターの行動についての話題が盛り上がっています。",
+      "impact": "サブカルチャーの主流化は市場規模を拡大させる一方で、特定の層にとっての精神的な拠り所が別の領域へシフトする可能性があります。",
       "tags": [
-        "アニメ",
-        "名探偵プリキュア",
-        "サブカルチャー"
+        "サブカルチャー",
+        "オタク文化",
+        "社会論"
       ],
-      "url": "https://www.nicovideo.jp/watch/so47086794",
+      "url": "https://anond.hatelabo.jp/20261129100138",
       "isAiEnriched": true
     },
     {
@@ -4018,24 +4018,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "山下智久が芸能活動30周年ツアーでファンに感謝",
+      "title": "伊織もえ『ヤンマガ』表紙に登場、漫画『社長と酒と星』社長を完全再現",
       "source": "Yahoo!ニュース",
       "publishedAt": "2026-11-30 00:00",
       "publishedTs": 1795964400,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-00000000-sanspo-000-1-view.jpg?exp=10800",
-      "summary": "俳優で歌手の山下智久が横浜で30周年記念ワールドツアーを開催。フライング演出やサンタ姿を披露し、生声で感謝を伝えました。",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-00000330-oric-000-1-view.jpg?exp=10800",
+      "summary": "コスプレイヤーの伊織もえが『週刊ヤングマガジン』の表紙・巻頭グラビアに登場。漫画『社長と酒と星』のヒロイン・玲奈社長のスタイルを忠実に再現し注目を集めている。（79文字）",
       "points": [
-        "芸能活動30周年記念ワールドツアーの神奈川公演",
-        "フライング演出や山Pサンタに変身してファンを魅了",
-        "生声で「30年ありがとう！」とファンへ感謝を表明"
+        "『週刊ヤングマガジン』52号の表紙・巻頭グラビアを担当",
+        "漫画『社長と酒と星』のキャラクター「玲奈社長」を再現",
+        "抜群のスタイルと完成度の高いコスプレが話題に"
       ],
-      "impact": "長年第一線で活躍するアーティストの節目となるライブとして、ファンや音楽業界で注目を集めています。",
+      "impact": "漫画作品と人気コスプレイヤーのコラボレーションにより、原作単行本の販売促進や雑誌販売の相乗効果が期待されます。",
       "tags": [
-        "山下智久",
-        "ライブ",
-        "芸能30周年"
+        "伊織もえ",
+        "ヤングマガジン",
+        "グラビア"
       ],
-      "url": "https://news.yahoo.co.jp/articles/e0a735f93fe2ef7dcb370bf67d6dc885a1c94b77?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/6a9ca9156196aadb284e15adb3165662b407d6e6?source=rss",
       "isAiEnriched": true
     },
     {
@@ -4128,24 +4128,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "山下智久が芸能生活30周年を迎え若き日を回顧",
+      "title": "山下智久が芸能活動30周年ツアーでファンに感謝",
       "source": "Yahoo!ニュース",
       "publishedAt": "2026-11-30 00:00",
       "publishedTs": 1795964400,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-01107067-encount-000-1-view.jpg?exp=10800",
-      "summary": "ワールドツアー横浜公演を行った山下智久が、若き日の「尖っていた」自身を振り返り、30周年を経て心境の変化を語りました。",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-00000000-sanspo-000-1-view.jpg?exp=10800",
+      "summary": "俳優で歌手の山下智久が横浜で30周年記念ワールドツアーを開催。フライング演出やサンタ姿を披露し、生声で感謝を伝えました。",
       "points": [
-        "芸能生活30周年を経て自身の変化をしみじみ実感",
-        "若い頃は「尖っていた」と当時を回顧",
-        "「プライドも脱ぎ捨てて楽しまないと」と現在の心境を告白"
+        "芸能活動30周年記念ワールドツアーの神奈川公演",
+        "フライング演出や山Pサンタに変身してファンを魅了",
+        "生声で「30年ありがとう！」とファンへ感謝を表明"
       ],
-      "impact": "アーティストとしての成熟や内面的な変化が、今後の活動や表現に深みを与えると期待されます。",
+      "impact": "長年第一線で活躍するアーティストの節目となるライブとして、ファンや音楽業界で注目を集めています。",
       "tags": [
         "山下智久",
-        "インタビュー",
-        "心境の変化"
+        "ライブ",
+        "芸能30周年"
       ],
-      "url": "https://news.yahoo.co.jp/articles/3335d89b281b81616b2adeaa4a8c0bf8715ce115?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/e0a735f93fe2ef7dcb370bf67d6dc885a1c94b77?source=rss",
       "isAiEnriched": true
     },
     {
@@ -4238,24 +4238,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "プーさんの仲間たちが可愛いぬいぐるみ風マスコットに",
+      "title": "山下智久が芸能生活30周年を迎え若き日を回顧",
       "source": "Yahoo!ニュース",
       "publishedAt": "2026-11-30 00:00",
       "publishedTs": 1795964400,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-00000004-imphbw-000-1-view.jpg?exp=10800",
-      "summary": "タカラトミーアーツから、くまのプーさんのキャラクターたちをぬいぐるみ風に再現した新作ガチャが12月上旬に発売されます。",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-01107067-encount-000-1-view.jpg?exp=10800",
+      "summary": "ワールドツアー横浜公演を行った山下智久が、若き日の「尖っていた」自身を振り返り、30周年を経て心境の変化を語りました。",
       "points": [
-        "ガチャ商品「くまのプーさん Likeぬいマスコット」",
-        "プーさんやピグレットなどの仲間たちを再現",
-        "価格は1回500円で12月上旬より発売予定"
+        "芸能生活30周年を経て自身の変化をしみじみ実感",
+        "若い頃は「尖っていた」と当時を回顧",
+        "「プライドも脱ぎ捨てて楽しまないと」と現在の心境を告白"
       ],
-      "impact": "手軽に集められるディズニーの人気キャラクターグッズとして、カプセルトイ市場で人気を集めそうです。",
+      "impact": "アーティストとしての成熟や内面的な変化が、今後の活動や表現に深みを与えると期待されます。",
       "tags": [
-        "くまのプーさん",
-        "ガチャ",
-        "タカラトミーアーツ"
+        "山下智久",
+        "インタビュー",
+        "心境の変化"
       ],
-      "url": "https://news.yahoo.co.jp/articles/333dff54d3e82b5d57774ee459609adb4162d9db?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/3335d89b281b81616b2adeaa4a8c0bf8715ce115?source=rss",
       "isAiEnriched": true
     },
     {
@@ -4348,24 +4348,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "「超合金 ガシャポンステーションロボ」の企画者に迫る",
+      "title": "プーさんの仲間たちが可愛いぬいぐるみ風マスコットに",
       "source": "Yahoo!ニュース",
       "publishedAt": "2026-11-30 00:00",
       "publishedTs": 1795964400,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-00000003-imphbw-000-1-view.jpg?exp=10800",
-      "summary": "2027年4月に発売予定のバンダイ「超合金 ガシャポンステーションロボ」について、企画の背景やこだわりを聞いたインタビュー。",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-00000004-imphbw-000-1-view.jpg?exp=10800",
+      "summary": "タカラトミーアーツから、くまのプーさんのキャラクターたちをぬいぐるみ風に再現した新作ガチャが12月上旬に発売されます。",
       "points": [
-        "BANDAI SPIRITSによる「超合金 ガシャポンステーションロボ」",
-        "2027年4月発売予定、価格は11,000円",
-        "カプセルトイ自販機をモチーフにしたユニークな超合金"
+        "ガチャ商品「くまのプーさん Likeぬいマスコット」",
+        "プーさんやピグレットなどの仲間たちを再現",
+        "価格は1回500円で12月上旬より発売予定"
       ],
-      "impact": "コレクターズアイテムとしての話題性が高く、ユニークな玩具企画の裏側として注目されます。",
+      "impact": "手軽に集められるディズニーの人気キャラクターグッズとして、カプセルトイ市場で人気を集めそうです。",
       "tags": [
-        "超合金",
+        "くまのプーさん",
         "ガチャ",
-        "バンダイ"
+        "タカラトミーアーツ"
       ],
-      "url": "https://news.yahoo.co.jp/articles/11905d79d0604b88bdd1847a456d70e466045771?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/333dff54d3e82b5d57774ee459609adb4162d9db?source=rss",
       "isAiEnriched": true
     },
     {
@@ -4436,24 +4436,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "『学マス』月村手毬のフィギュア「DX版」を徹底レビュー",
+      "title": "「超合金 ガシャポンステーションロボ」の企画者に迫る",
       "source": "Yahoo!ニュース",
       "publishedAt": "2026-11-30 00:00",
       "publishedTs": 1795964400,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-00000002-imphbw-000-1-view.jpg?exp=10800",
-      "summary": "コトブキヤから発売された『学園アイドルマスター』スケールフィギュア第4弾「月村手毬-Luna say maybe-」の魅力に迫る。",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-00000003-imphbw-000-1-view.jpg?exp=10800",
+      "summary": "2027年4月に発売予定のバンダイ「超合金 ガシャポンステーションロボ」について、企画の背景やこだわりを聞いたインタビュー。",
       "points": [
-        "『学園アイドルマスター』スケールフィギュア第4弾",
-        "コトブキヤより「月村手毬-Luna say maybe-」が発売",
-        "細部までこだわり抜かれた造形やDX版の魅力を解説"
+        "BANDAI SPIRITSによる「超合金 ガシャポンステーションロボ」",
+        "2027年4月発売予定、価格は11,000円",
+        "カプセルトイ自販機をモチーフにしたユニークな超合金"
       ],
-      "impact": "高いクオリティを誇るホビー製品として、アイドルマスターファンの購買意欲を刺激しています。",
+      "impact": "コレクターズアイテムとしての話題性が高く、ユニークな玩具企画の裏側として注目されます。",
       "tags": [
-        "学園アイドルマスター",
-        "フィギュア",
-        "コトブキヤ"
+        "超合金",
+        "ガチャ",
+        "バンダイ"
       ],
-      "url": "https://news.yahoo.co.jp/articles/9e8cddab17c5a267063c2d6003f36e26ea31ade1?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/11905d79d0604b88bdd1847a456d70e466045771?source=rss",
       "isAiEnriched": true
     },
     {
@@ -4524,24 +4524,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "山下智久のライブに生田斗真がサプライズ登場でハグ",
+      "title": "『学マス』月村手毬のフィギュア「DX版」を徹底レビュー",
       "source": "Yahoo!ニュース",
       "publishedAt": "2026-11-30 00:00",
       "publishedTs": 1795964400,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-01106700-encount-000-1-view.jpg?exp=10800",
-      "summary": "山下智久のワールドツアー横浜公演に生田斗真がサプライズ出演。開始30分前に決まった共演でジュニア時代を振り返りました。",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-00000002-imphbw-000-1-view.jpg?exp=10800",
+      "summary": "コトブキヤから発売された『学園アイドルマスター』スケールフィギュア第4弾「月村手毬-Luna say maybe-」の魅力に迫る。",
       "points": [
-        "横浜公演に生田斗真がサプライズゲストとして登場",
-        "出演決定はライブ開始のわずか30分前",
-        "ファン前で熱いハグを交わしジュニア時代を回顧"
+        "『学園アイドルマスター』スケールフィギュア第4弾",
+        "コトブキヤより「月村手毬-Luna say maybe-」が発売",
+        "細部までこだわり抜かれた造形やDX版の魅力を解説"
       ],
-      "impact": "長年のファンにとって歓喜のサプライズとなり、SNSを中心に大きなトレンドとなりました。",
+      "impact": "高いクオリティを誇るホビー製品として、アイドルマスターファンの購買意欲を刺激しています。",
       "tags": [
-        "山下智久",
-        "生田斗真",
-        "ライブ"
+        "学園アイドルマスター",
+        "フィギュア",
+        "コトブキヤ"
       ],
-      "url": "https://news.yahoo.co.jp/articles/3c04c72ca48edd3c142daf74563f9fb62e6dfd8d?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/9e8cddab17c5a267063c2d6003f36e26ea31ade1?source=rss",
       "isAiEnriched": true
     }
   ]
