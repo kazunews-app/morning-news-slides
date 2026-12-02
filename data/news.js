@@ -1,72 +1,72 @@
 window.NEWS_DATA = {
   "date": "2026年12月3日 (木)",
-  "updatedAt": "2026-12-03 01:35",
+  "updatedAt": "2026-12-03 03:33",
   "title": "TREND NEWS",
   "keywords": [
-    "アイアンマン",
-    "コン・リー",
-    "日米財務相会談",
-    "ちいかわ",
-    "ゴジラ"
+    "テイラー・スウィフト",
+    "渡辺直美",
+    "為替相場",
+    "WITCHRIV",
+    "アンソニー・チェン"
   ],
   "weatherCities": [
     {
       "name": "札幌",
       "region": "北海道",
-      "temp": -2,
+      "temp": 0,
       "code": 3,
-      "wind": 7,
+      "wind": 8,
       "maxTemp": 2,
       "minTemp": -2,
       "pop": 100,
       "hourly": [
         {
-          "time": "01:00",
+          "time": "03:00",
           "code": 3,
-          "temp": -2,
+          "temp": -1,
           "pop": 0
         },
         {
-          "time": "04:00",
+          "time": "06:00",
           "code": 3,
           "temp": 0,
-          "pop": 2
+          "pop": 18
         },
         {
-          "time": "07:00",
-          "code": 3,
-          "temp": 0,
-          "pop": 42
-        },
-        {
-          "time": "10:00",
+          "time": "09:00",
           "code": 73,
           "temp": 0,
-          "pop": 100
+          "pop": 96
         },
         {
-          "time": "13:00",
-          "code": 73,
-          "temp": 0,
-          "pop": 100
-        },
-        {
-          "time": "16:00",
-          "code": 75,
-          "temp": -1,
-          "pop": 100
-        },
-        {
-          "time": "19:00",
+          "time": "12:00",
           "code": 75,
           "temp": 0,
           "pop": 100
         },
         {
-          "time": "22:00",
-          "code": 85,
+          "time": "15:00",
+          "code": 75,
+          "temp": 0,
+          "pop": 100
+        },
+        {
+          "time": "18:00",
+          "code": 75,
+          "temp": 1,
+          "pop": 100
+        },
+        {
+          "time": "21:00",
+          "code": 51,
           "temp": 2,
           "pop": 100
+        },
+        {
+          "time": "00:00",
+          "code": 85,
+          "temp": 1,
+          "pop": 98
         }
       ],
       "daily": [
@@ -139,52 +139,52 @@ window.NEWS_DATA = {
       "pop": 100,
       "hourly": [
         {
-          "time": "01:00",
-          "code": 1,
-          "temp": 6,
-          "pop": 0
-        },
-        {
-          "time": "04:00",
+          "time": "03:00",
           "code": 1,
           "temp": 5,
           "pop": 0
         },
         {
-          "time": "07:00",
+          "time": "06:00",
           "code": 1,
           "temp": 4,
           "pop": 0
         },
         {
-          "time": "10:00",
+          "time": "09:00",
           "code": 1,
-          "temp": 9,
+          "temp": 7,
           "pop": 0
         },
         {
-          "time": "13:00",
+          "time": "12:00",
+          "code": 0,
+          "temp": 12,
+          "pop": 0
+        },
+        {
+          "time": "15:00",
           "code": 0,
           "temp": 13,
           "pop": 0
         },
         {
-          "time": "16:00",
-          "code": 0,
-          "temp": 12,
-          "pop": 5
-        },
-        {
-          "time": "19:00",
-          "code": 2,
-          "temp": 12,
-          "pop": 49
-        },
-        {
-          "time": "22:00",
-          "code": 51,
+          "time": "18:00",
+          "code": 1,
           "temp": 11,
-          "pop": 100
+          "pop": 25
+        },
+        {
+          "time": "21:00",
+          "code": 51,
+          "temp": 13,
+          "pop": 98
+        },
+        {
+          "time": "00:00",
+          "code": 1,
+          "temp": 9,
+          "pop": 82
         }
       ],
       "daily": [
@@ -251,58 +251,58 @@ window.NEWS_DATA = {
       "region": "北陸",
       "temp": 8,
       "code": 1,
-      "wind": 8,
+      "wind": 9,
       "maxTemp": 19,
       "minTemp": 8,
       "pop": 100,
       "hourly": [
         {
-          "time": "01:00",
+          "time": "03:00",
           "code": 1,
           "temp": 8,
           "pop": 0
         },
         {
-          "time": "04:00",
-          "code": 2,
-          "temp": 8,
-          "pop": 0
-        },
-        {
-          "time": "07:00",
+          "time": "06:00",
           "code": 1,
           "temp": 9,
           "pop": 0
         },
         {
-          "time": "10:00",
+          "time": "09:00",
           "code": 0,
-          "temp": 14,
+          "temp": 12,
           "pop": 0
         },
         {
-          "time": "13:00",
+          "time": "12:00",
           "code": 1,
           "temp": 18,
           "pop": 0
         },
         {
-          "time": "16:00",
-          "code": 51,
-          "temp": 17,
-          "pop": 39
+          "time": "15:00",
+          "code": 2,
+          "temp": 18,
+          "pop": 12
         },
         {
-          "time": "19:00",
-          "code": 63,
-          "temp": 16,
+          "time": "18:00",
+          "code": 53,
+          "temp": 15,
           "pop": 100
         },
         {
-          "time": "22:00",
-          "code": 51,
-          "temp": 11,
-          "pop": 99
+          "time": "21:00",
+          "code": 3,
+          "temp": 13,
+          "pop": 100
+        },
+        {
+          "time": "00:00",
+          "code": 2,
+          "temp": 10,
+          "pop": 92
         }
       ],
       "daily": [
@@ -368,58 +368,58 @@ window.NEWS_DATA = {
       "name": "金沢",
       "region": "北陸",
       "temp": 12,
-      "code": 1,
+      "code": 0,
       "wind": 7,
       "maxTemp": 20,
       "minTemp": 11,
       "pop": 100,
       "hourly": [
         {
-          "time": "01:00",
-          "code": 1,
-          "temp": 12,
-          "pop": 0
-        },
-        {
-          "time": "04:00",
+          "time": "03:00",
           "code": 0,
           "temp": 12,
           "pop": 0
         },
         {
-          "time": "07:00",
+          "time": "06:00",
           "code": 0,
           "temp": 14,
           "pop": 0
         },
         {
-          "time": "10:00",
-          "code": 1,
-          "temp": 19,
+          "time": "09:00",
+          "code": 0,
+          "temp": 17,
           "pop": 2
         },
         {
-          "time": "13:00",
+          "time": "12:00",
           "code": 1,
           "temp": 20,
-          "pop": 30
+          "pop": 10
         },
         {
-          "time": "16:00",
+          "time": "15:00",
           "code": 2,
-          "temp": 19,
-          "pop": 90
+          "temp": 20,
+          "pop": 78
         },
         {
-          "time": "19:00",
-          "code": 63,
-          "temp": 16,
+          "time": "18:00",
+          "code": 53,
+          "temp": 17,
           "pop": 100
         },
         {
-          "time": "22:00",
+          "time": "21:00",
+          "code": 51,
+          "temp": 13,
+          "pop": 100
+        },
+        {
+          "time": "00:00",
           "code": 3,
-          "temp": 12,
+          "temp": 11,
           "pop": 100
         }
       ],
@@ -487,58 +487,58 @@ window.NEWS_DATA = {
       "region": "関東",
       "temp": 11,
       "code": 1,
-      "wind": 5,
+      "wind": 3,
       "maxTemp": 20,
       "minTemp": 10,
       "pop": 6,
       "hourly": [
         {
-          "time": "01:00",
-          "code": 1,
-          "temp": 12,
-          "pop": 1
-        },
-        {
-          "time": "04:00",
+          "time": "03:00",
           "code": 1,
           "temp": 11,
           "pop": 0
         },
         {
-          "time": "07:00",
+          "time": "06:00",
           "code": 2,
           "temp": 10,
           "pop": 0
         },
         {
-          "time": "10:00",
-          "code": 1,
-          "temp": 13,
+          "time": "09:00",
+          "code": 2,
+          "temp": 12,
           "pop": 0
         },
         {
-          "time": "13:00",
+          "time": "12:00",
           "code": 0,
+          "temp": 17,
+          "pop": 0
+        },
+        {
+          "time": "15:00",
+          "code": 1,
           "temp": 19,
           "pop": 0
         },
         {
-          "time": "16:00",
-          "code": 3,
-          "temp": 18,
-          "pop": 2
-        },
-        {
-          "time": "19:00",
+          "time": "18:00",
           "code": 3,
           "temp": 18,
           "pop": 6
         },
         {
-          "time": "22:00",
+          "time": "21:00",
           "code": 3,
           "temp": 18,
-          "pop": 3
+          "pop": 4
+        },
+        {
+          "time": "00:00",
+          "code": 0,
+          "temp": 16,
+          "pop": 0
         }
       ],
       "daily": [
@@ -605,58 +605,58 @@ window.NEWS_DATA = {
       "region": "東海",
       "temp": 10,
       "code": 1,
-      "wind": 3,
+      "wind": 2,
       "maxTemp": 16,
       "minTemp": 9,
       "pop": 98,
       "hourly": [
         {
-          "time": "01:00",
+          "time": "03:00",
           "code": 1,
           "temp": 10,
           "pop": 0
         },
         {
-          "time": "04:00",
-          "code": 1,
-          "temp": 10,
-          "pop": 0
-        },
-        {
-          "time": "07:00",
+          "time": "06:00",
           "code": 1,
           "temp": 9,
           "pop": 0
         },
         {
-          "time": "10:00",
+          "time": "09:00",
+          "code": 1,
+          "temp": 11,
+          "pop": 2
+        },
+        {
+          "time": "12:00",
+          "code": 1,
+          "temp": 14,
+          "pop": 37
+        },
+        {
+          "time": "15:00",
+          "code": 1,
+          "temp": 16,
+          "pop": 75
+        },
+        {
+          "time": "18:00",
+          "code": 53,
+          "temp": 13,
+          "pop": 98
+        },
+        {
+          "time": "21:00",
           "code": 2,
           "temp": 12,
-          "pop": 11
+          "pop": 71
         },
         {
-          "time": "13:00",
-          "code": 2,
-          "temp": 15,
-          "pop": 50
-        },
-        {
-          "time": "16:00",
-          "code": 51,
-          "temp": 15,
-          "pop": 86
-        },
-        {
-          "time": "19:00",
-          "code": 51,
-          "temp": 13,
-          "pop": 94
-        },
-        {
-          "time": "22:00",
+          "time": "00:00",
           "code": 1,
           "temp": 13,
-          "pop": 51
+          "pop": 8
         }
       ],
       "daily": [
@@ -722,59 +722,59 @@ window.NEWS_DATA = {
       "name": "大阪",
       "region": "近畿",
       "temp": 11,
-      "code": 1,
-      "wind": 4,
+      "code": 2,
+      "wind": 3,
       "maxTemp": 18,
       "minTemp": 11,
       "pop": 92,
       "hourly": [
         {
-          "time": "01:00",
-          "code": 1,
-          "temp": 11,
-          "pop": 1
-        },
-        {
-          "time": "04:00",
+          "time": "03:00",
           "code": 2,
           "temp": 11,
-          "pop": 3
+          "pop": 2
         },
         {
-          "time": "07:00",
+          "time": "06:00",
           "code": 1,
           "temp": 11,
           "pop": 4
         },
         {
-          "time": "10:00",
+          "time": "09:00",
           "code": 1,
-          "temp": 14,
-          "pop": 16
+          "temp": 13,
+          "pop": 8
         },
         {
-          "time": "13:00",
+          "time": "12:00",
           "code": 2,
-          "temp": 17,
-          "pop": 59
+          "temp": 16,
+          "pop": 41
         },
         {
-          "time": "16:00",
-          "code": 53,
+          "time": "15:00",
+          "code": 3,
           "temp": 18,
-          "pop": 90
+          "pop": 92
         },
         {
-          "time": "19:00",
+          "time": "18:00",
           "code": 3,
           "temp": 16,
-          "pop": 54
+          "pop": 67
         },
         {
-          "time": "22:00",
-          "code": 51,
-          "temp": 15,
-          "pop": 25
+          "time": "21:00",
+          "code": 2,
+          "temp": 16,
+          "pop": 29
+        },
+        {
+          "time": "00:00",
+          "code": 1,
+          "temp": 14,
+          "pop": 22
         }
       ],
       "daily": [
@@ -847,52 +847,52 @@ window.NEWS_DATA = {
       "pop": 89,
       "hourly": [
         {
-          "time": "01:00",
+          "time": "03:00",
           "code": 3,
           "temp": 13,
-          "pop": 42
+          "pop": 18
         },
         {
-          "time": "04:00",
+          "time": "06:00",
           "code": 3,
           "temp": 13,
-          "pop": 14
+          "pop": 20
         },
         {
-          "time": "07:00",
+          "time": "09:00",
           "code": 3,
           "temp": 13,
-          "pop": 39
+          "pop": 84
         },
         {
-          "time": "10:00",
+          "time": "12:00",
+          "code": 3,
+          "temp": 15,
+          "pop": 86
+        },
+        {
+          "time": "15:00",
+          "code": 63,
+          "temp": 16,
+          "pop": 86
+        },
+        {
+          "time": "18:00",
+          "code": 1,
+          "temp": 16,
+          "pop": 59
+        },
+        {
+          "time": "21:00",
+          "code": 1,
+          "temp": 15,
+          "pop": 16
+        },
+        {
+          "time": "00:00",
           "code": 2,
           "temp": 14,
-          "pop": 89
-        },
-        {
-          "time": "13:00",
-          "code": 51,
-          "temp": 16,
-          "pop": 87
-        },
-        {
-          "time": "16:00",
-          "code": 1,
-          "temp": 17,
-          "pop": 80
-        },
-        {
-          "time": "19:00",
-          "code": 1,
-          "temp": 16,
-          "pop": 45
-        },
-        {
-          "time": "22:00",
-          "code": 2,
-          "temp": 15,
-          "pop": 8
+          "pop": 0
         }
       ],
       "daily": [
@@ -959,57 +959,57 @@ window.NEWS_DATA = {
       "region": "四国",
       "temp": 14,
       "code": 1,
-      "wind": 4,
+      "wind": 5,
       "maxTemp": 19,
       "minTemp": 14,
       "pop": 95,
       "hourly": [
         {
-          "time": "01:00",
+          "time": "03:00",
           "code": 1,
           "temp": 14,
-          "pop": 56
+          "pop": 8
         },
         {
-          "time": "04:00",
+          "time": "06:00",
           "code": 1,
           "temp": 14,
-          "pop": 2
+          "pop": 6
         },
         {
-          "time": "07:00",
-          "code": 1,
-          "temp": 14,
-          "pop": 12
-        },
-        {
-          "time": "10:00",
+          "time": "09:00",
           "code": 2,
-          "temp": 17,
-          "pop": 51
+          "temp": 15,
+          "pop": 33
         },
         {
-          "time": "13:00",
-          "code": 2,
-          "temp": 19,
-          "pop": 93
+          "time": "12:00",
+          "code": 51,
+          "temp": 18,
+          "pop": 86
         },
         {
-          "time": "16:00",
-          "code": 63,
-          "temp": 17,
-          "pop": 77
+          "time": "15:00",
+          "code": 51,
+          "temp": 18,
+          "pop": 90
         },
         {
-          "time": "19:00",
+          "time": "18:00",
           "code": 63,
           "temp": 16,
-          "pop": 24
+          "pop": 39
         },
         {
-          "time": "22:00",
+          "time": "21:00",
           "code": 0,
           "temp": 14,
+          "pop": 0
+        },
+        {
+          "time": "00:00",
+          "code": 0,
+          "temp": 15,
           "pop": 0
         }
       ],
@@ -1076,59 +1076,59 @@ window.NEWS_DATA = {
       "name": "福岡",
       "region": "九州",
       "temp": 17,
-      "code": 1,
-      "wind": 12,
+      "code": 2,
+      "wind": 10,
       "maxTemp": 20,
       "minTemp": 16,
       "pop": 100,
       "hourly": [
         {
-          "time": "01:00",
-          "code": 1,
-          "temp": 16,
-          "pop": 3
-        },
-        {
-          "time": "04:00",
+          "time": "03:00",
           "code": 2,
           "temp": 17,
-          "pop": 41
+          "pop": 20
         },
         {
-          "time": "07:00",
+          "time": "06:00",
+          "code": 1,
+          "temp": 17,
+          "pop": 86
+        },
+        {
+          "time": "09:00",
           "code": 53,
           "temp": 17,
-          "pop": 88
+          "pop": 78
         },
         {
-          "time": "10:00",
-          "code": 2,
-          "temp": 19,
-          "pop": 81
+          "time": "12:00",
+          "code": 1,
+          "temp": 20,
+          "pop": 90
         },
         {
-          "time": "13:00",
-          "code": 55,
+          "time": "15:00",
+          "code": 1,
           "temp": 20,
           "pop": 96
         },
         {
-          "time": "16:00",
-          "code": 51,
-          "temp": 19,
-          "pop": 69
-        },
-        {
-          "time": "19:00",
+          "time": "18:00",
           "code": 1,
           "temp": 18,
-          "pop": 0
+          "pop": 4
         },
         {
-          "time": "22:00",
-          "code": 51,
-          "temp": 17,
-          "pop": 16
+          "time": "21:00",
+          "code": 1,
+          "temp": 18,
+          "pop": 8
+        },
+        {
+          "time": "00:00",
+          "code": 2,
+          "temp": 16,
+          "pop": 31
         }
       ],
       "daily": [
@@ -1195,56 +1195,56 @@ window.NEWS_DATA = {
       "region": "沖縄",
       "temp": 21,
       "code": 0,
-      "wind": 1,
+      "wind": 2,
       "maxTemp": 25,
       "minTemp": 20,
       "pop": 4,
       "hourly": [
         {
-          "time": "01:00",
+          "time": "03:00",
           "code": 0,
           "temp": 21,
           "pop": 0
         },
         {
-          "time": "04:00",
-          "code": 0,
-          "temp": 20,
-          "pop": 0
-        },
-        {
-          "time": "07:00",
+          "time": "06:00",
           "code": 1,
           "temp": 21,
           "pop": 0
         },
         {
-          "time": "10:00",
-          "code": 1,
+          "time": "09:00",
+          "code": 2,
           "temp": 24,
-          "pop": 1
+          "pop": 0
         },
         {
-          "time": "13:00",
-          "code": 1,
+          "time": "12:00",
+          "code": 2,
           "temp": 25,
           "pop": 4
         },
         {
-          "time": "16:00",
+          "time": "15:00",
           "code": 1,
           "temp": 24,
-          "pop": 1
+          "pop": 2
         },
         {
-          "time": "19:00",
-          "code": 1,
+          "time": "18:00",
+          "code": 0,
           "temp": 23,
           "pop": 0
         },
         {
-          "time": "22:00",
-          "code": 1,
+          "time": "21:00",
+          "code": 0,
+          "temp": 22,
+          "pop": 0
+        },
+        {
+          "time": "00:00",
+          "code": 0,
           "temp": 22,
           "pop": 0
         }
@@ -1620,24 +1620,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "subculture",
-      "title": "理系の説明構文「これの何が嬉しいのかというと」に共感の声",
-      "source": "togetter.com",
-      "publishedAt": "2026-12-02 16:10",
-      "publishedTs": 1796195433,
-      "image": "https://s.tgstc.com/ogp3/6d0bdac007efd863a839c060898a583e-1200x630.jpeg",
-      "summary": "理系オタク特有の「これの何が嬉しいのかというと」から始まる説明構文について、相手への優しさと知恵の結晶だと話題に。",
+      "title": "竹本泉『来る日もねこめ～わく』2027年春アニメ化",
+      "source": "dengekionline.com",
+      "publishedAt": "2026-12-02 22:56",
+      "publishedTs": 1796219777,
+      "image": "https://cimg.kgl-systems.io/camion/files/95931/ogp_cQCl.jpg?x=1280",
+      "summary": "竹本泉氏の人気作『来る日もねこめ～わく』のアニメ化が決定。放送は2027年春を予定しており、ファンから期待が寄せられている。",
       "points": [
-        "理系の説明でよく使われる特徴的な構文",
-        "相手に理解してもらおうという強い意志を感じる",
-        "ネット上で理系オタクの優しさと知恵として共感を集める"
+        "竹本泉の人気作『来る日もねこめ～わく』がアニメ化",
+        "放送時期は2027年春を予定",
+        "電撃オンラインなどで詳細が発表"
       ],
-      "impact": "日常のコミュニケーションにおける理系特有のロジカルかつ思いやりのある表現として、SNSで共感が広がっています。",
+      "impact": "長年愛される原作の待望のアニメ化決定により、ファンコミュニティで大きな話題となっています。",
       "tags": [
-        "SNS",
-        "理系",
-        "話題"
+        "アニメ",
+        "竹本泉",
+        "マンガ"
       ],
-      "url": "https://togetter.com/li/2777591",
+      "url": "https://dengekionline.com/article/202612/95931",
       "isAiEnriched": true
     },
     {
@@ -1730,24 +1730,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "subculture",
-      "title": "「少年ジャンプ＋」掲載作品の最新情報",
+      "title": "「WITCHRIV」第49話が少年ジャンプ＋で公開",
       "source": "shonenjumpplus.com",
-      "publishedAt": "2026-12-03 00:14",
-      "publishedTs": 1796224494,
-      "image": "https://cdn-ak-img.shonenjumpplus.com/public/series-thumbnail/9253191258174106812-ff4368af8849affa501c333e1daadf03?1796100832",
-      "summary": "少年ジャンプ＋で配信されている橋本道郎氏の作品「往生際」の配信ページおよびJASRAC許諾情報などの詳細。",
+      "publishedAt": "2026-12-03 00:00",
+      "publishedTs": 1796223626,
+      "image": "https://cdn-ak-img.shonenjumpplus.com/public/series-thumbnail/17107094911495081270-cc5aa71d484fd7461431feb27b6739b1?1795591267",
+      "summary": "魔法を隠して暮らすノナは、親友のメガネを直したことで監視局に狙われる。小さな優しさが招く運命の波乱を描く。",
       "points": [
-        "少年ジャンプ＋にて連載・配信",
-        "作者は橋本道郎氏",
-        "著作権および配信に関する各種許諾を表示"
+        "人間社会で暮らす魔法使いのノナが主人公",
+        "親友のメガネを魔法で直したことが発端",
+        "魔法監視局に目をつけられ運命が動き出す"
       ],
-      "impact": "Web漫画プラットフォームにおける権利表記と作品展開の仕組みを示しています。",
+      "impact": "人気漫画の最新展開であり、今後のストーリーの盛り上がりやコミックス最新刊への期待が高まります。",
       "tags": [
         "漫画",
         "少年ジャンプ＋",
-        "Webcomics"
+        "サブカルチャー"
       ],
-      "url": "https://shonenjumpplus.com/episode/9253191258174207576",
+      "url": "https://shonenjumpplus.com/episode/9253191258174207614",
       "isAiEnriched": true
     },
     {
@@ -2038,46 +2038,46 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "コン・リー、キャリア初のドラマシリーズ出演決定",
+      "title": "テイラー・スウィフトが憧れのジュリア・ロバーツと対談",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-03 01:27",
-      "publishedTs": 1796228856,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261203-00010000-thrjapan-000-1-view.jpg?exp=10800",
-      "summary": "名優コン・リーが約40年のキャリアで初となる長編ドラマシリーズに出演決定。アリババ傘下Youkuの新作で主演と製作総指揮を務める。",
+      "publishedAt": "2026-12-03 03:17",
+      "publishedTs": 1796235420,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261203-00010002-thrjapan-000-1-view.jpg?exp=10800",
+      "summary": "世界的歌手のテイラー・スウィフトが俳優ジュリア・ロバーツと対談。2015年の共演秘話や名声への向き合い方を語り合う。",
       "points": [
-        "中国の名優コン・リーが初のドラマ出演",
-        "アリババ傘下のYoukuが手掛ける新作",
-        "主演および製作総指揮を兼任"
+        "第一線で活躍するトップスター同士の対談が実現",
+        "2015年のワールドツアーでの共演秘話を披露",
+        "長年の名声とプライベートの向き合い方を語る"
       ],
-      "impact": "アジア圏の動画配信サービスにおける大型ドラマ制作の規模感と国際的注目度を高めます。",
+      "impact": "時代を築く女性スター2人の貴重な対談は、ファンやエンタメ界に大きな感動と共感を与えています。",
       "tags": [
-        "映画",
-        "ドラマ",
-        "中国"
+        "テイラー・スウィフト",
+        "ジュリア・ロバーツ",
+        "エンタメ"
       ],
-      "url": "https://news.yahoo.co.jp/articles/9feab35cf57932a363e506e1c7f83ef2fed674d1?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/acc6f562ef0bf927cf60533551c21f7426bb69d2?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "subculture",
-      "title": "竹本泉『来る日もねこめ～わく』2027年春アニメ化",
-      "source": "dengekionline.com",
-      "publishedAt": "2026-12-02 22:56",
-      "publishedTs": 1796219777,
-      "image": "https://cimg.kgl-systems.io/camion/files/95931/ogp_cQCl.jpg?x=1280",
-      "summary": "竹本泉氏の人気作『来る日もねこめ～わく』のアニメ化が決定。放送は2027年春を予定しており、ファンから期待が寄せられている。",
+      "title": "理系の説明構文「これの何が嬉しいのかというと」に共感の声",
+      "source": "togetter.com",
+      "publishedAt": "2026-12-02 16:10",
+      "publishedTs": 1796195433,
+      "image": "https://s.tgstc.com/ogp3/6d0bdac007efd863a839c060898a583e-1200x630.jpeg",
+      "summary": "理系オタク特有の「これの何が嬉しいのかというと」から始まる説明構文について、相手への優しさと知恵の結晶だと話題に。",
       "points": [
-        "竹本泉の人気作『来る日もねこめ～わく』がアニメ化",
-        "放送時期は2027年春を予定",
-        "電撃オンラインなどで詳細が発表"
+        "理系の説明でよく使われる特徴的な構文",
+        "相手に理解してもらおうという強い意志を感じる",
+        "ネット上で理系オタクの優しさと知恵として共感を集める"
       ],
-      "impact": "長年愛される原作の待望のアニメ化決定により、ファンコミュニティで大きな話題となっています。",
+      "impact": "日常のコミュニケーションにおける理系特有のロジカルかつ思いやりのある表現として、SNSで共感が広がっています。",
       "tags": [
-        "アニメ",
-        "竹本泉",
-        "マンガ"
+        "SNS",
+        "理系",
+        "話題"
       ],
-      "url": "https://dengekionline.com/article/202612/95931",
+      "url": "https://togetter.com/li/2777591",
       "isAiEnriched": true
     },
     {
@@ -2148,46 +2148,46 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "AIツールとゲームの台頭でメディア対応に変化か",
+      "title": "渡辺直美がシュワルツェネッガー主演映画のプレミアに登場",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-03 01:01",
-      "publishedTs": 1796227263,
-      "image": "https://tse2.mm.bing.net/th?q=%E2%80%9CAI%E3%83%84%E3%83%BC%E3%83%AB%EF%BC%86%E3%82%B2%E3%83%BC%E3%83%A0%E3%81%AE%E5%8F%B0%E9%A0%AD%E2%80%9D%E3%81%A7%E4%BD%9C%E5%93%81%E3%81%8C%E7%B4%B9%E4%BB%8B%E3%81%95%E3%82%8C%E3%81%AB%E3%81%8F%E3%81%8F%E3%81%AA%E3%81%A3%E3%81%9F%20%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2%E3%82%84%E3%82%A4%E3%83%B3%E3%83%95%E3%83%AB%E3%82%A8%E3%83%B3&w=800&h=450&c=7&rs=1&p=0",
-      "summary": "インディーゲームのマーケティング現場で、AIツールの普及やゲームの急増により、メディアやインフルエンサーへの連絡が返信されにくい状況が起きている。",
+      "publishedAt": "2026-12-03 02:53",
+      "publishedTs": 1796234005,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261203-00015000-thrjapan-000-1-view.jpg?exp=10800",
+      "summary": "渡辺直美がシュワルツェネッガー主演映画『サンタクロースと魔法の袋』のワールド・プレミアに登場し、クリスマスの思い出も語った。",
       "points": [
-        "インディーゲームマーケティングでの課題",
-        "AIツールの台頭により作品情報が溢れる",
-        "メディアやインフルエンサーへの連絡が難化"
+        "Prime Original映画のワールド・プレミアに出席",
+        "アーノルド・シュワルツェネッガー主演の注目作",
+        "イベント内で自身のクリスマスの思い出を告白"
       ],
-      "impact": "クリエイターやPR担当者の情報発信戦略に大きな見直しを迫る契機となります。",
+      "impact": "世界的に活躍する渡辺直美の国際的な活動ぶりが、日本のファンやメディアの注目を集めています。",
       "tags": [
-        "ゲーム",
-        "AI",
-        "マーケティング"
+        "渡辺直美",
+        "映画",
+        "シュワルツェネッガー"
       ],
-      "url": "https://news.yahoo.co.jp/articles/69eba3c3a14f74be422a2b572de1c4f6681d46a5?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/f6c982dce502a9c9a5f60ca75ad5a815f197ca8a?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "subculture",
-      "title": "「アスラの沙汰」第41話、少年ジャンプ＋にて配信",
+      "title": "「少年ジャンプ＋」掲載作品の最新情報",
       "source": "shonenjumpplus.com",
-      "publishedAt": "2026-12-03 00:09",
-      "publishedTs": 1796224169,
-      "image": "https://cdn-ak-img.shonenjumpplus.com/public/series-thumbnail/17106567261425153061-f6981e25c2f2f02423aeef60f7e7c70b?1795682328",
-      "summary": "亡くなった母の教えを守り善い行いに励むアスラが、不気味なおじいさんから地獄の扉を開く鍵を手渡される衝撃の展開を描いた話題作。",
+      "publishedAt": "2026-12-03 00:14",
+      "publishedTs": 1796224494,
+      "image": "https://cdn-ak-img.shonenjumpplus.com/public/series-thumbnail/9253191258174106812-ff4368af8849affa501c333e1daadf03?1796100832",
+      "summary": "少年ジャンプ＋で配信されている橋本道郎氏の作品「往生際」の配信ページおよびJASRAC許諾情報などの詳細。",
       "points": [
-        "宇乃花空樹による人気連載作の第41話",
-        "主人公アスラの数奇な運命を描く",
-        "コミックス第5巻が12月4日に発売"
+        "少年ジャンプ＋にて連載・配信",
+        "作者は橋本道郎氏",
+        "著作権および配信に関する各種許諾を表示"
       ],
-      "impact": "単行本発売と連載の相乗効果で、作品ファンのエンゲージメントがさらに高まります。",
+      "impact": "Web漫画プラットフォームにおける権利表記と作品展開の仕組みを示しています。",
       "tags": [
         "漫画",
         "少年ジャンプ＋",
-        "新刊"
+        "Webcomics"
       ],
-      "url": "https://shonenjumpplus.com/episode/9253191258174207621",
+      "url": "https://shonenjumpplus.com/episode/9253191258174207576",
       "isAiEnriched": true
     },
     {
@@ -2236,46 +2236,46 @@ window.NEWS_DATA = {
     },
     {
       "category": "business",
-      "title": "「ルノー5」と「アルピーヌA290」の魅力に迫る",
+      "title": "為替相場：3日日本時間3時時点の結果",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-03 01:00",
-      "publishedTs": 1796227200,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261203-00000001-impcaw-000-1-view.jpg?exp=10800",
-      "summary": "南仏ドライブの様子を交えながら、乗る人の好奇心を刺激する新型車「ルノー5」と「アルピーヌA290」の魅力を紹介する自動車コラム。",
+      "publishedAt": "2026-12-03 03:00",
+      "publishedTs": 1796234446,
+      "image": "https://tse2.mm.bing.net/th?q=%E7%82%BA%E6%9B%BF%E7%9B%B8%E5%A0%B4%203%E6%97%A5&w=800&h=450&c=7&rs=1&p=0",
+      "summary": "3日日本時間3時時点の為替相場は、1ドル＝160円86銭～87銭、1ユーロ＝174円38銭～39銭で推移している。",
       "points": [
-        "フランス・南仏でのドライブ体験をレポート",
-        "「乗ってみたい」を刺激するルノー5",
-        "高い注目を集めるアルピーヌA290"
+        "1ドルは160円86銭～87銭前後で推移",
+        "前日比はマイナス0円02銭の小動き",
+        "1ユーロは174円38銭～39銭で前日比プラス"
       ],
-      "impact": "欧州製コンパクトEVや新型車の市場における訴求力とトレンドを伝えます。",
+      "impact": "日々の為替変動は、輸入コストや海外投資、家計や企業の為替リスク管理に直結するため注意が必要です。",
       "tags": [
-        "自動車",
-        "ルノー",
-        "アルピーヌ"
+        "為替",
+        "経済",
+        "金融"
       ],
-      "url": "https://news.yahoo.co.jp/articles/c49846e97f6661302bf84495d5f6203f8d8254ca?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/5a3e4581e140beb0804d0e4760f4157736ddc239?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "entertainment",
-      "title": "「タテ読みマンガアワード」にLINEマンガ18作品ノミネート",
+      "title": "アンソニー・チェン監督が初のドラマシリーズを発表",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-03 01:00",
-      "publishedTs": 1796227210,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261203-00010002-realsound-000-1-view.jpg?exp=10800",
-      "summary": "コミックナタリー主催の賞にLINEマンガのウェブトゥーン18作品がノミネート。記念として50%OFFクーポン配布キャンペーンを実施中。",
+      "publishedAt": "2026-12-03 02:34",
+      "publishedTs": 1796232898,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261203-00010001-thrjapan-000-1-view.jpg?exp=10800",
+      "summary": "名匠アンソニー・チェンが初のテレビシリーズ『Fish Head Curry』を発表。ウー・カンレンらが主演を務める。",
       "points": [
-        "「タテ読みマンガアワード 2027」に多数ノミネート",
-        "LINEマンガで記念キャンペーンを開催",
-        "期間中にお得な50%OFFクーポンを配布"
+        "アンソニー・チェン監督による初のドラマシリーズ",
+        "タイトルは『Fish Head Curry（原題）』",
+        "ウー・カンレンとヴィヴィアン・ウーが主演を担当"
       ],
-      "impact": "縦スクロールマンガ市場の活性化と、ユーザーの読書体験を促進する施策として注目されます。",
+      "impact": "映画界で評価の高い監督がテレビドラマへ進出することで、アジア発の高品質な映像作品として注目されます。",
       "tags": [
-        "LINEマンガ",
-        "ウェブトゥーン",
-        "キャンペーン"
+        "ドラマ",
+        "アンソニー・チェン",
+        "海外ドラマ"
       ],
-      "url": "https://news.yahoo.co.jp/articles/798e2d09b61457be29fddca54b27c4f0c3cf4c9d?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/7c5c07d38ed525a9583da1738b37a477901ac773?source=rss",
       "isAiEnriched": true
     },
     {
@@ -2346,46 +2346,46 @@ window.NEWS_DATA = {
     },
     {
       "category": "business",
-      "title": "日米財務相が3日夜にオンライン会談、円安を協議か",
+      "title": "「ルノー5」と「アルピーヌA290」の魅力に迫る",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-03 00:16",
-      "publishedTs": 1796224606,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261203-00000003-kyodonews-000-3-view.jpg?exp=10800",
-      "summary": "片山さつき財務相とベセント米財務長官が3日夜に会談を予定。ドル高円安が進む外国為替市場の動向について意見交換を行う見通し。",
+      "publishedAt": "2026-12-03 01:00",
+      "publishedTs": 1796227200,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261203-00000001-impcaw-000-1-view.jpg?exp=10800",
+      "summary": "南仏ドライブの様子を交えながら、乗る人の好奇心を刺激する新型車「ルノー5」と「アルピーヌA290」の魅力を紹介する自動車コラム。",
       "points": [
-        "片山さつき財務相とベセント米財務長官が会談へ",
-        "外国為替市場の動向について意見交換を予定",
-        "円安ドル高が進行する中での重要な協議"
+        "フランス・南仏でのドライブ体験をレポート",
+        "「乗ってみたい」を刺激するルノー5",
+        "高い注目を集めるアルピーヌA290"
       ],
-      "impact": "為替市場の今後の動向や政府・当局の政策スタンスに大きな影響を与える可能性があります。",
+      "impact": "欧州製コンパクトEVや新型車の市場における訴求力とトレンドを伝えます。",
       "tags": [
-        "経済",
-        "為替",
-        "ニュース"
+        "自動車",
+        "ルノー",
+        "アルピーヌ"
       ],
-      "url": "https://news.yahoo.co.jp/articles/7a41e762f5ccbaba94549340a80a69d9a8883441?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/c49846e97f6661302bf84495d5f6203f8d8254ca?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "entertainment",
-      "title": "セブン-イレブン、『ちいかわ』コラボフェア開催",
+      "title": "橋本環奈の艶やかな着物姿にファン騒然、台湾発の舞台製作発表会で",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-03 01:00",
-      "publishedTs": 1796227200,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261203-00000307-oric-000-1-view.jpg?exp=10800",
-      "summary": "セブン‐イレブン全国店舗で『ちいかわ』コラボフェアがスタート。作中に登場するオムライスなど、全12アイテムの限定商品を順次発売する。",
+      "publishedAt": "2026-12-03 02:30",
+      "publishedTs": 1796232603,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261203-12021166-sph-000-1-view.jpg?exp=10800",
+      "summary": "女優の橋本環奈が台湾発の舞台「千と千尋の神隠し」ワールドツアーの製作発表会に出席。美しい着物姿を披露し、ファンから絶賛の声が寄せられています。",
       "points": [
-        "全国のセブン-イレブンでコラボフェアを開催",
-        "作品に登場する“三ツ星のオムライス”などを再現",
-        "ファン必見の全12アイテムを順次展開"
+        "台湾スタートの舞台「千と千尋の神隠し」の製作発表に出席",
+        "宮﨑駿監督の大ヒット作のワールドツアー2026-2028に向けて意気込み",
+        "ネット上では着物姿の美しさにファンや視聴者から熱視線が集まる"
       ],
-      "impact": "コンビニ業界と人気コンテンツのコラボによる集客効果と消費者の購買意欲を高めます。",
+      "impact": "世界規模での舞台展開や、人気女優のビジュアルに対するファンの動向がエンタメ業界で注目を集めています。",
       "tags": [
-        "ちいかわ",
-        "セブンイレブン",
-        "コラボ"
+        "橋本環奈",
+        "千と千尋の神隠し",
+        "芸能"
       ],
-      "url": "https://news.yahoo.co.jp/articles/a6f31c4ea6f649f6860ebabefd7594d81b9f8bf7?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/f38eb8109bf0d270e544d07fd7a205d6c8d5604f?source=rss",
       "isAiEnriched": true
     },
     {
@@ -2456,46 +2456,46 @@ window.NEWS_DATA = {
     },
     {
       "category": "business",
-      "title": "メルセデス・ベンツ、新型「electric GLB」日本導入",
+      "title": "日米財務相が3日夜にオンライン会談、円安を協議か",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-03 00:11",
-      "publishedTs": 1796224303,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261203-00010000-webcg-000-1-view.jpg?exp=10800",
-      "summary": "メルセデス・ベンツ日本はフル電動7人乗りSUV「electric GLB」の日本導入を発表し、同日より予約注文の受付を開始した。",
+      "publishedAt": "2026-12-03 00:16",
+      "publishedTs": 1796224606,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261203-00000003-kyodonews-000-3-view.jpg?exp=10800",
+      "summary": "片山さつき財務相とベセント米財務長官が3日夜に会談を予定。ドル高円安が進む外国為替市場の動向について意見交換を行う見通し。",
       "points": [
-        "新型フル電動SUV「electric GLB」が日本上陸",
-        "実用的な7人乗り仕様のEVモデル",
-        "12月2日より日本国内で予約受付を開始"
+        "片山さつき財務相とベセント米財務長官が会談へ",
+        "外国為替市場の動向について意見交換を予定",
+        "円安ドル高が進行する中での重要な協議"
       ],
-      "impact": "プレミアムブランドのEVラインナップ拡充により、国内電動車市場の選択肢がさらに広がります。",
+      "impact": "為替市場の今後の動向や政府・当局の政策スタンスに大きな影響を与える可能性があります。",
       "tags": [
-        "自動車",
-        "メルセデスベンツ",
-        "EV"
+        "経済",
+        "為替",
+        "ニュース"
       ],
-      "url": "https://news.yahoo.co.jp/articles/93a083635fcb8056965675f892e6eb3ccfdcdae1?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/7a41e762f5ccbaba94549340a80a69d9a8883441?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "entertainment",
-      "title": "『ゾイド』帝国軍のエレファンダーがプラモデル化",
+      "title": "乃木坂46井上和が大ファンであるLiSAと「オールナイトニッポン」で共演",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-03 00:50",
-      "publishedTs": 1796226600,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261203-00000009-imphbw-000-1-view.jpg?exp=10800",
-      "summary": "タカラトミーのホビーレーベル「T-SPARK」より、アクションプラモデル「RMZ-029 エレファンダー」が2027年7月下旬に発売決定。",
+      "publishedAt": "2026-12-03 02:00",
+      "publishedTs": 1796230811,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261203-00000008-natalien-000-1-view.jpg?exp=10800",
+      "summary": "乃木坂46の井上和がパーソナリティを務める「オールナイトニッポン」に、大ファンであることを公言しているLiSAがゲスト出演し、感涙するほどの共演を果たします。",
       "points": [
-        "帝国軍のエレファント型ゾイドが立体化",
-        "ハイターゲット向けレーベル「T-SPARK」から展開",
-        "2027年7月下旬に価格9,350円で発売"
+        "12月16日放送の「乃木坂46のオールナイトニッポン」にLiSAが登場",
+        "パーソナリティを務める乃木坂46・井上和は以前から大ファンを公言",
+        "憧れのアーティストとの対面で井上和が涙を流すほどの感動的な回に"
       ],
-      "impact": "往年の名作ホビーの復活により、コレクター層やファンからの高い需要が期待されます。",
+      "impact": "人気アイドルとトップアーティストの夢の共演として、音楽ファンやリスナーの間で大きな話題となっています。",
       "tags": [
-        "ゾイド",
-        "ホビー",
-        "プラモデル"
+        "乃木坂46",
+        "井上和",
+        "LiSA"
       ],
-      "url": "https://news.yahoo.co.jp/articles/9264ce6247572081066bf1f1388b4668695a6669?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/59b016134870c660fd0821172a533c7aff210e88?source=rss",
       "isAiEnriched": true
     },
     {
@@ -2566,68 +2566,68 @@ window.NEWS_DATA = {
     },
     {
       "category": "business",
-      "title": "NY株、続伸して始まる ダウ平均は300ドル超高",
+      "title": "メルセデス・ベンツ、新型「electric GLB」日本導入",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-02 23:59",
-      "publishedTs": 1796223594,
-      "image": "https://tse2.mm.bing.net/th?q=NY%E6%A0%AA%20%E7%B6%9A%E4%BC%B8%E3%81%97%E3%81%A6%E5%A7%8B%E3%81%BE%E3%82%8B&w=800&h=450&c=7&rs=1&p=0",
-      "summary": "2日のニューヨーク株式市場のダウ工業株30種平均は続伸して始まり、午前中には前日比341ドル高を記録するなど堅調な値動きとなった。",
+      "publishedAt": "2026-12-03 00:11",
+      "publishedTs": 1796224303,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261203-00010000-webcg-000-1-view.jpg?exp=10800",
+      "summary": "メルセデス・ベンツ日本はフル電動7人乗りSUV「electric GLB」の日本導入を発表し、同日より予約注文の受付を開始した。",
       "points": [
-        "ニューヨーク株式市場のダウ平均が続伸",
-        "午前9時45分時点で341.14ドル高を記録",
-        "市場全体の投資家心理が堅調に推移"
+        "新型フル電動SUV「electric GLB」が日本上陸",
+        "実用的な7人乗り仕様のEVモデル",
+        "12月2日より日本国内で予約受付を開始"
       ],
-      "impact": "米国経済の底堅さを示す指標となり、日本を含めた世界の株式市場にも波及効果をもたらします。",
+      "impact": "プレミアムブランドのEVラインナップ拡充により、国内電動車市場の選択肢がさらに広がります。",
       "tags": [
-        "株式市場",
-        "NY株",
-        "経済"
+        "自動車",
+        "メルセデスベンツ",
+        "EV"
       ],
-      "url": "https://news.yahoo.co.jp/articles/fa760c57313b00c3f4bfc3cf4958d29931bcde95?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/93a083635fcb8056965675f892e6eb3ccfdcdae1?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "entertainment",
-      "title": "「ゴジラ-0.0/C」モノクロ版、1月22日より上映決定",
+      "title": "EA Motiveの新作『Marvel’s Iron Man』トレイラーが12月4日公開",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-03 00:49",
-      "publishedTs": 1796226561,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261203-42030004-nksports-000-1-view.jpg?exp=10800",
-      "summary": "山崎貴監督による「ゴジラ-0.0」のモノクロ版「ゴジラ-0.0／C」が2027年1月22日より上映決定。IMAX版は日本限定で公開される。",
+      "publishedAt": "2026-12-03 01:51",
+      "publishedTs": 1796230293,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261203-00000004-gamespav-000-1-view.jpg?exp=10800",
+      "summary": "EA Motiveが開発を手がける新作ゲーム『Marvel’s Iron Man』の公式トレイラーが、日本時間12月4日午前1時に公開されることが決定しました。",
       "points": [
-        "「ゴジラ-0.0」のモノクロ版上映が決定",
-        "公開日は2027年1月22日を予定",
-        "迫力のIMAX版は日本国内のみで上映"
+        "開発は『Dead Space』リメイク版などを手掛けたEA Motive",
+        "新作『Marvel’s Iron Man』の公式トレイラー初公開の瞬間",
+        "日本時間12月4日午前1時という世界同時刻での発表に期待が高まる"
       ],
-      "impact": "映画ファンの間で劇場体験の価値を高め、再び大きな興行的注目を集める見込みです。",
+      "impact": "マーベルの人気ヒーローを題材にした大作ゲームの最新情報として、世界中のゲームファンや市場から熱い視線が注がれています。",
       "tags": [
-        "映画",
-        "ゴジラ",
-        "山崎貴"
+        "アイアンマン",
+        "ゲーム",
+        "EA Motive"
       ],
-      "url": "https://news.yahoo.co.jp/articles/76812215f285e0b1fed53e471b1597570453c4ab?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/e91c2019c4048edf35d42e24583318124f56cf5d?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "subculture",
-      "title": "チェスAIが時計の時間を学習、「残り時間に焦る人間くささ」を追究",
-      "source": "AUTOMATON",
-      "publishedAt": "2026-12-02 20:39",
-      "publishedTs": 1796211592,
-      "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261202-482224-header.jpg",
-      "summary": "残り時間の情報を与えられたチェスAIが、人間と同様に時間に追われるとミスが増える傾向を学習したことが話題です。",
+      "title": "「アスラの沙汰」第41話、少年ジャンプ＋にて配信",
+      "source": "shonenjumpplus.com",
+      "publishedAt": "2026-12-03 00:09",
+      "publishedTs": 1796224169,
+      "image": "https://cdn-ak-img.shonenjumpplus.com/public/series-thumbnail/17106567261425153061-f6981e25c2f2f02423aeef60f7e7c70b?1795682328",
+      "summary": "亡くなった母の教えを守り善い行いに励むアスラが、不気味なおじいさんから地獄の扉を開く鍵を手渡される衝撃の展開を描いた話題作。",
       "points": [
-        "制限時間の情報をAIに学習させる試み",
-        "時間に追われることでミスが誘発される",
-        "単なる強さだけでなく人間らしさを目指す研究"
+        "宇乃花空樹による人気連載作の第41話",
+        "主人公アスラの数奇な運命を描く",
+        "コミックス第5巻が12月4日に発売"
       ],
-      "impact": "AIの進化において、効率性だけでなく人間味をいかに持たせるかという新たな開発トレンドを示唆します。",
+      "impact": "単行本発売と連載の相乗効果で、作品ファンのエンゲージメントがさらに高まります。",
       "tags": [
-        "AI",
-        "テクノロジー",
-        "チェス"
+        "漫画",
+        "少年ジャンプ＋",
+        "新刊"
       ],
-      "url": "https://automaton-media.com/articles/newsjp/20261202-482224/",
+      "url": "https://shonenjumpplus.com/episode/9253191258174207621",
       "isAiEnriched": true
     },
     {
@@ -2676,68 +2676,68 @@ window.NEWS_DATA = {
     },
     {
       "category": "business",
-      "title": "ホンダの新型EV戦略SUV「アルファ」が300万円台で登場へ",
+      "title": "NY株、続伸して始まる ダウ平均は300ドル超高",
       "source": "Yahoo!ニュース",
       "publishedAt": "2026-12-02 23:59",
-      "publishedTs": 1796223568,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261202-00010003-gqjapan-000-1-view.jpg?exp=10800",
-      "summary": "ホンダが電動化の新たな出発点となる次世代戦略SUV「新型ホンダ アルファ」の日本導入を視野に入れ発表。価格は300万円台前半からを予定し注目を集めています。",
+      "publishedTs": 1796223594,
+      "image": "https://tse2.mm.bing.net/th?q=NY%E6%A0%AA%20%E7%B6%9A%E4%BC%B8%E3%81%97%E3%81%A6%E5%A7%8B%E3%81%BE%E3%82%8B&w=800&h=450&c=7&rs=1&p=0",
+      "summary": "2日のニューヨーク株式市場のダウ工業株30種平均は続伸して始まり、午前中には前日比341ドル高を記録するなど堅調な値動きとなった。",
       "points": [
-        "日本導入を視野に入れた次世代戦略SUV",
-        "ホンダの電動化を象徴する新たな重要モデル",
-        "驚きの300万円台前半からの価格設定を予定"
+        "ニューヨーク株式市場のダウ平均が続伸",
+        "午前9時45分時点で341.14ドル高を記録",
+        "市場全体の投資家心理が堅調に推移"
       ],
-      "impact": "手頃な価格帯の次世代EVとして、国内の電気自動車市場やユーザーの購入意欲に大きな影響を与えそうです。",
+      "impact": "米国経済の底堅さを示す指標となり、日本を含めた世界の株式市場にも波及効果をもたらします。",
       "tags": [
-        "ホンダ",
-        "電気自動車",
-        "新型車"
+        "株式市場",
+        "NY株",
+        "経済"
       ],
-      "url": "https://news.yahoo.co.jp/articles/fe7c97ac8d749f14103c0d9c87c99de707e28a0d?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/fa760c57313b00c3f4bfc3cf4958d29931bcde95?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "entertainment",
-      "title": "大ヒット映画『ゴジラ-0.0』のモノクロ版が公開決定",
+      "title": "コン・リー、キャリア初のドラマシリーズ出演決定",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-03 00:36",
-      "publishedTs": 1796225765,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261203-12031003-sph-000-1-view.jpg?exp=10800",
-      "summary": "全世界で興行収入200億円を突破する大ヒットを記録している映画『ゴジラ-0.0』のモノクロ版が、来年1月22日から公開されることが決定しました。",
+      "publishedAt": "2026-12-03 01:27",
+      "publishedTs": 1796228856,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261203-00010000-thrjapan-000-1-view.jpg?exp=10800",
+      "summary": "名優コン・リーが約40年のキャリアで初となる長編ドラマシリーズに出演決定。アリババ傘下Youkuの新作で主演と製作総指揮を務める。",
       "points": [
-        "全世界興収200億円を超える大ヒット作",
-        "山崎貴監督によるモノクロ版の公開が決定",
-        "公開日は来年1月22日を予定"
+        "中国の名優コン・リーが初のドラマ出演",
+        "アリババ傘下のYoukuが手掛ける新作",
+        "主演および製作総指揮を兼任"
       ],
-      "impact": "話題作の新たな演出版の公開により、映画館への集客やさらなる興行収入の伸びが期待されます。",
+      "impact": "アジア圏の動画配信サービスにおける大型ドラマ制作の規模感と国際的注目度を高めます。",
       "tags": [
-        "ゴジラ",
         "映画",
-        "エンタメ"
+        "ドラマ",
+        "中国"
       ],
-      "url": "https://news.yahoo.co.jp/articles/28850ed148491839a8197f26ce15f6ab659c64ce?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/9feab35cf57932a363e506e1c7f83ef2fed674d1?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "subculture",
-      "title": "「miComet COMPANY!」限定グッズがあみあみで登場",
-      "source": "PANORA",
-      "publishedAt": "2026-12-02 19:25",
-      "publishedTs": 1796207120,
-      "image": "https://asset.panora.tokyo/wp-content/uploads/2026/12/02192431/25615-4024-9d87b30b647e2a68eafad6638f5ea2f1-2160x1350-1.webp",
-      "summary": "さくらみこと星街すいせいが共演する「miComet COMPANY!」のオリジナルグッズが、あみあみ限定で多数登場しました。",
+      "title": "チェスAIが時計の時間を学習、「残り時間に焦る人間くささ」を追究",
+      "source": "AUTOMATON",
+      "publishedAt": "2026-12-02 20:39",
+      "publishedTs": 1796211592,
+      "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261202-482224-header.jpg",
+      "summary": "残り時間の情報を与えられたチェスAIが、人間と同様に時間に追われるとミスが増える傾向を学習したことが話題です。",
       "points": [
-        "さくらみこと星街すいせいのチームリーダー共演企画",
-        "Fanding製『miComet Company』グッズを展開",
-        "ホビー通販大手「あみあみ」にて限定で予約受付中"
+        "制限時間の情報をAIに学習させる試み",
+        "時間に追われることでミスが誘発される",
+        "単なる強さだけでなく人間らしさを目指す研究"
       ],
-      "impact": "VTuberファンの間でコレクターズアイテムとしての需要が高まり、関連グッズ市場の盛り上がりに貢献します。",
+      "impact": "AIの進化において、効率性だけでなく人間味をいかに持たせるかという新たな開発トレンドを示唆します。",
       "tags": [
-        "VTuber",
-        "さくらみこと",
-        "星街すいせい"
+        "AI",
+        "テクノロジー",
+        "チェス"
       ],
-      "url": "https://panora.tokyo/archives/165497",
+      "url": "https://automaton-media.com/articles/newsjp/20261202-482224/",
       "isAiEnriched": true
     },
     {
@@ -2786,68 +2786,68 @@ window.NEWS_DATA = {
     },
     {
       "category": "business",
-      "title": "日米財務相が3日夜にオンライン会談、為替動向を協議へ",
+      "title": "ホンダの新型EV戦略SUV「アルファ」が300万円台で登場へ",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-02 23:52",
-      "publishedTs": 1796223130,
-      "image": "https://tse2.mm.bing.net/th?q=%E6%97%A5%E7%B1%B3%E8%B2%A1%E5%8B%99%E7%9B%B8%203%E6%97%A5%E5%A4%9C%E3%81%AB%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E4%BC%9A%E8%AB%87%E3%81%B8&w=800&h=450&c=7&rs=1&p=0",
-      "summary": "片山さつき財務相と米国のベセント財務長官が3日夜にオンラインで会談することが判明。円安ドル高が進む外国為替市場の動向について意見交換するとみられています。",
+      "publishedAt": "2026-12-02 23:59",
+      "publishedTs": 1796223568,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261202-00010003-gqjapan-000-1-view.jpg?exp=10800",
+      "summary": "ホンダが電動化の新たな出発点となる次世代戦略SUV「新型ホンダ アルファ」の日本導入を視野に入れ発表。価格は300万円台前半からを予定し注目を集めています。",
       "points": [
-        "片山さつき財務相とベセント米財務長官が会談",
-        "3日夜にオンライン形式で実施予定",
-        "円安ドル高が進む為替市場の動向が主な議題"
+        "日本導入を視野に入れた次世代戦略SUV",
+        "ホンダの電動化を象徴する新たな重要モデル",
+        "驚きの300万円台前半からの価格設定を予定"
       ],
-      "impact": "今後の為替介入の可能性や日米の通貨政策に対する市場の警戒感が高まる注目の会談です。",
+      "impact": "手頃な価格帯の次世代EVとして、国内の電気自動車市場やユーザーの購入意欲に大きな影響を与えそうです。",
       "tags": [
-        "為替",
-        "経済",
-        "日米関係"
+        "ホンダ",
+        "電気自動車",
+        "新型車"
       ],
-      "url": "https://news.yahoo.co.jp/articles/50638a6c77fc5400e20b6bcd5598878a1211100d?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/fe7c97ac8d749f14103c0d9c87c99de707e28a0d?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "entertainment",
-      "title": "『ゴジラ-0.0』モノクロ版が2027年1月に公開決定",
+      "title": "AIツールとゲームの台頭でメディア対応に変化か",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-03 00:34",
-      "publishedTs": 1796225648,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261203-00010001-realsound-000-1-view.jpg?exp=10800",
-      "summary": "映画『ゴジラ-0.0』のモノクロ版『ゴジラ-0.0／C』が2027年1月22日より通常およびIMAXで公開決定。キングギドラが史上初の白黒世界に登場します。",
+      "publishedAt": "2026-12-03 01:01",
+      "publishedTs": 1796227263,
+      "image": "https://tse2.mm.bing.net/th?q=%E2%80%9CAI%E3%83%84%E3%83%BC%E3%83%AB%EF%BC%86%E3%82%B2%E3%83%BC%E3%83%A0%E3%81%AE%E5%8F%B0%E9%A0%AD%E2%80%9D%E3%81%A7%E4%BD%9C%E5%93%81%E3%81%8C%E7%B4%B9%E4%BB%8B%E3%81%95%E3%82%8C%E3%81%AB%E3%81%8F%E3%81%8F%E3%81%AA%E3%81%A3%E3%81%9F%20%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2%E3%82%84%E3%82%A4%E3%83%B3%E3%83%95%E3%83%AB%E3%82%A8%E3%83%B3&w=800&h=450&c=7&rs=1&p=0",
+      "summary": "インディーゲームのマーケティング現場で、AIツールの普及やゲームの急増により、メディアやインフルエンサーへの連絡が返信されにくい状況が起きている。",
       "points": [
-        "『ゴジラ-0.0／C』として2027年1月22日に公開",
-        "通常上映に加えてIMAX上映も同時に実施",
-        "キングギドラが白黒の世界に初登場"
+        "インディーゲームマーケティングでの課題",
+        "AIツールの台頭により作品情報が溢れる",
+        "メディアやインフルエンサーへの連絡が難化"
       ],
-      "impact": "異例の長期スパンでの公開発表となり、ファンや映画ファンの間で早くも期待が高まっています。",
+      "impact": "クリエイターやPR担当者の情報発信戦略に大きな見直しを迫る契機となります。",
       "tags": [
-        "ゴジラ",
-        "映画",
-        "IMAX"
+        "ゲーム",
+        "AI",
+        "マーケティング"
       ],
-      "url": "https://news.yahoo.co.jp/articles/f29c00c8d86246e69fac8d572dbbd9a0b5a36f76?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/69eba3c3a14f74be422a2b572de1c4f6681d46a5?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "subculture",
-      "title": "「もうお前、小説でいいよ」と思う漫画の特徴",
-      "source": "anond.hatelabo.jp",
-      "publishedAt": "2026-12-02 12:51",
-      "publishedTs": 1796183497,
-      "image": "https://b.hatena.ne.jp/entry/image/https://anond.hatelabo.jp/20261201192350",
-      "summary": "SNSやネット上で話題となっている「もうお前、小説でいいよ」と感じてしまう漫画の共通点や特徴について、さまざまな意見が寄せられています。",
+      "title": "「miComet COMPANY!」限定グッズがあみあみで登場",
+      "source": "PANORA",
+      "publishedAt": "2026-12-02 19:25",
+      "publishedTs": 1796207120,
+      "image": "https://asset.panora.tokyo/wp-content/uploads/2026/12/02192431/25615-4024-9d87b30b647e2a68eafad6638f5ea2f1-2160x1350-1.webp",
+      "summary": "さくらみこと星街すいせいが共演する「miComet COMPANY!」のオリジナルグッズが、あみあみ限定で多数登場しました。",
       "points": [
-        "テキスト量が多すぎる漫画の演出手法",
-        "絵で見せる必要性についての議論",
-        "読者が感じる表現媒体としての違和感"
+        "さくらみこと星街すいせいのチームリーダー共演企画",
+        "Fanding製『miComet Company』グッズを展開",
+        "ホビー通販大手「あみあみ」にて限定で予約受付中"
       ],
-      "impact": "漫画におけるビジュアルとテキストの黄金比率について、クリエイターや読者の間で議論を呼びます。",
+      "impact": "VTuberファンの間でコレクターズアイテムとしての需要が高まり、関連グッズ市場の盛り上がりに貢献します。",
       "tags": [
-        "漫画",
-        "サブカル",
-        "SNS"
+        "VTuber",
+        "さくらみこと",
+        "星街すいせい"
       ],
-      "url": "https://anond.hatelabo.jp/20261202123929",
+      "url": "https://panora.tokyo/archives/165497",
       "isAiEnriched": true
     },
     {
@@ -2896,68 +2896,68 @@ window.NEWS_DATA = {
     },
     {
       "category": "business",
-      "title": "片山財務相とベッセント米長官が3日夜にオンライン会談",
+      "title": "日米財務相が3日夜にオンライン会談、為替動向を協議へ",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-02 23:48",
-      "publishedTs": 1796222896,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261202-10294195-abemav-000-1-view.jpg?exp=10800",
-      "summary": "片山財務大臣が3日夜、アメリカのベッセント財務長官とオンラインで会談を行うことが決定。進行する円安を踏まえた為替相場について意見を交わす見通しです。",
+      "publishedAt": "2026-12-02 23:52",
+      "publishedTs": 1796223130,
+      "image": "https://tse2.mm.bing.net/th?q=%E6%97%A5%E7%B1%B3%E8%B2%A1%E5%8B%99%E7%9B%B8%203%E6%97%A5%E5%A4%9C%E3%81%AB%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E4%BC%9A%E8%AB%87%E3%81%B8&w=800&h=450&c=7&rs=1&p=0",
+      "summary": "片山さつき財務相と米国のベセント財務長官が3日夜にオンラインで会談することが判明。円安ドル高が進む外国為替市場の動向について意見交換するとみられています。",
       "points": [
-        "3日午後11時から日米財務相会談を実施",
-        "オンライン形式での開催が決定",
-        "足元の円安が進む為替相場についても意見交換へ"
+        "片山さつき財務相とベセント米財務長官が会談",
+        "3日夜にオンライン形式で実施予定",
+        "円安ドル高が進む為替市場の動向が主な議題"
       ],
-      "impact": "日米の金融当局によるコミュニケーションとして、為替市場の価格変動に影響を与える可能性があります。",
+      "impact": "今後の為替介入の可能性や日米の通貨政策に対する市場の警戒感が高まる注目の会談です。",
       "tags": [
         "為替",
-        "財務省",
-        "経済"
+        "経済",
+        "日米関係"
       ],
-      "url": "https://news.yahoo.co.jp/articles/ffe897a95ebc587dddb179d57c8691f110cf2202?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/50638a6c77fc5400e20b6bcd5598878a1211100d?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "entertainment",
-      "title": "「報ステ」大越健介氏、「サザンカ梅雨」の話題に笑顔",
+      "title": "「タテ読みマンガアワード」にLINEマンガ18作品ノミネート",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-03 00:30",
-      "publishedTs": 1796225404,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261203-12021437-sph-000-1-view.jpg?exp=10800",
-      "summary": "2日放送の報道番組で、気象コーナーで紹介された「サザンカ梅雨」という表現に対し、キャスターの大越健介氏が名曲を引いたユーモアなコメントで笑顔を見せました。",
+      "publishedAt": "2026-12-03 01:00",
+      "publishedTs": 1796227210,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261203-00010002-realsound-000-1-view.jpg?exp=10800",
+      "summary": "コミックナタリー主催の賞にLINEマンガのウェブトゥーン18作品がノミネート。記念として50%OFFクーポン配布キャンペーンを実施中。",
       "points": [
-        "報道ステーションの気象コーナーでの一幕",
-        "「サザンカ梅雨」という言葉を取り上げる",
-        "大越健介氏がユーモアを交えて笑顔で反応"
+        "「タテ読みマンガアワード 2027」に多数ノミネート",
+        "LINEマンガで記念キャンペーンを開催",
+        "期間中にお得な50%OFFクーポンを配布"
       ],
-      "impact": "硬いニュース番組の中での和やかなワンシーンとして、視聴者の間でほっこりする話題となりました。",
+      "impact": "縦スクロールマンガ市場の活性化と、ユーザーの読書体験を促進する施策として注目されます。",
       "tags": [
-        "報道ステーション",
-        "テレビ",
-        "ニュース"
+        "LINEマンガ",
+        "ウェブトゥーン",
+        "キャンペーン"
       ],
-      "url": "https://news.yahoo.co.jp/articles/f353d991a3fbd34c75799a0bb4de55d5b7646892?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/798e2d09b61457be29fddca54b27c4f0c3cf4c9d?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "subculture",
-      "title": "令和のおしゃれや生きづらさを描く連載マンガ第24話",
-      "source": "mangaspa.nikkan-spa.jp",
-      "publishedAt": "2026-12-02 18:07",
-      "publishedTs": 1796202463,
-      "image": "https://cdn-public.comici.jp/articlevisual/2372252/default/20261130160606994EBCBEAE0ED1608A2A5845CFC7884C2B8.webp",
-      "summary": "おじさん世代にとって生きづらい令和の世をテーマに、上司からの理不尽や部下への気遣い、日々の身体の不調などをリアルに描く人気マンガの第24話が配信されました。",
+      "title": "オトメイト新作『神隷心中』発表、神の奴隷と巫女の恋物語",
+      "source": "AUTOMATON",
+      "publishedAt": "2026-12-02 20:29",
+      "publishedTs": 1796210968,
+      "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261202-482219-header.jpg",
+      "summary": "オトメイトは異世界日本転生をテーマにした乙女ゲーム『神隷心中』を2027年にリリースすると発表しました。",
       "points": [
-        "令和の世を生きるおじさんの葛藤を描く",
-        "人間関係やハラスメントへの気遣いをリアルに描写",
-        "マンガSPA!の人気連載エピソード"
+        "“異世界日本転生”をテーマにした乙女ゲーム",
+        "福山潤さんや木村良平さんら豪華声優陣が出演",
+        "神の奴隷と巫女が織りなす時空を超えた恋を描く"
       ],
-      "impact": "ビジネスパーソン層の共感を呼び、日々のストレス解消やリフレッシュの読み物として読まれています。",
+      "impact": "ゲーム業界および女性向けエンタメ市場において、新作タイトルの話題性やファンの期待を高めます。",
       "tags": [
-        "マンガ",
-        "ビジネスパーソン",
-        "エンタメ"
+        "ゲーム",
+        "乙女ゲーム",
+        "オトメイト"
       ],
-      "url": "https://mangaspa.nikkan-spa.jp/episodes/601618c3c0559",
+      "url": "https://automaton-media.com/articles/newsjp/20261202-482219/",
       "isAiEnriched": true
     },
     {
@@ -3006,68 +3006,68 @@ window.NEWS_DATA = {
     },
     {
       "category": "business",
-      "title": "メルセデス・ベンツ初となる電動3列SUVが日本で発表",
+      "title": "片山財務相とベッセント米長官が3日夜にオンライン会談",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-02 23:31",
-      "publishedTs": 1796221916,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261202-00010002-gqjapan-000-1-view.jpg?exp=10800",
-      "summary": "メルセデス・ベンツ初の3列7人乗り電気自動車SUV「electric GLB」が日本で発表。価格899万円からとなる新型EVの真価に大きな注目が集まっています。",
+      "publishedAt": "2026-12-02 23:48",
+      "publishedTs": 1796222896,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261202-10294195-abemav-000-1-view.jpg?exp=10800",
+      "summary": "片山財務大臣が3日夜、アメリカのベッセント財務長官とオンラインで会談を行うことが決定。進行する円安を踏まえた為替相場について意見を交わす見通しです。",
       "points": [
-        "3列7人乗りSUVが初のEVへ進化",
-        "新型メルセデス・ベンツ electric GLBが日本上陸",
-        "販売価格は8,990,000円から設定"
+        "3日午後11時から日米財務相会談を実施",
+        "オンライン形式での開催が決定",
+        "足元の円安が進む為替相場についても意見交換へ"
       ],
-      "impact": "高級輸入車市場におけるファミリー向けEVの選択肢として、今後の普及動向に影響を与えそうです。",
+      "impact": "日米の金融当局によるコミュニケーションとして、為替市場の価格変動に影響を与える可能性があります。",
       "tags": [
-        "メルセデス・ベンツ",
-        "電気自動車",
-        "新型車"
+        "為替",
+        "財務省",
+        "経済"
       ],
-      "url": "https://news.yahoo.co.jp/articles/7537b9ffb36ced6ebb7f5d692bc83d4715ae8c40?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/ffe897a95ebc587dddb179d57c8691f110cf2202?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "entertainment",
-      "title": "9月出産した元グラドル原幹恵の露天風呂ショットが話題",
+      "title": "セブン-イレブン、『ちいかわ』コラボフェア開催",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-03 00:30",
-      "publishedTs": 1796225402,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261203-00010003-nishispo-000-1-view.jpg?exp=10800",
-      "summary": "9月に第一子出産を報告した女優の原幹恵が公開した露天風呂での入浴ショットが、ネット上で「さらに魅力が増した」など大きな反響を呼んでいます。",
+      "publishedAt": "2026-12-03 01:00",
+      "publishedTs": 1796227200,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261203-00000307-oric-000-1-view.jpg?exp=10800",
+      "summary": "セブン‐イレブン全国店舗で『ちいかわ』コラボフェアがスタート。作中に登場するオムライスなど、全12アイテムの限定商品を順次発売する。",
       "points": [
-        "9月に出産を発表した女優の原幹恵",
-        "SNSに投稿された露天風呂ショットが話題に",
-        "ファンから絶賛や祝福の声が多数寄せられる"
+        "全国のセブン-イレブンでコラボフェアを開催",
+        "作品に登場する“三ツ星のオムライス”などを再現",
+        "ファン必見の全12アイテムを順次展開"
       ],
-      "impact": "出産を経た彼女の変わらぬ美しさと新たな魅力がSNSやネットニュースで拡散され注目を集めました。",
+      "impact": "コンビニ業界と人気コンテンツのコラボによる集客効果と消費者の購買意欲を高めます。",
       "tags": [
-        "原幹恵",
-        "芸能",
-        "SNS"
+        "ちいかわ",
+        "セブンイレブン",
+        "コラボ"
       ],
-      "url": "https://news.yahoo.co.jp/articles/21acfd0a479bd9caab180ecbd632a0c3f4c53f9d?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/a6f31c4ea6f649f6860ebabefd7594d81b9f8bf7?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "subculture",
-      "title": "オトメイト新作『神隷心中』発表、神の奴隷と巫女の恋物語",
-      "source": "AUTOMATON",
-      "publishedAt": "2026-12-02 20:29",
-      "publishedTs": 1796210968,
-      "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261202-482219-header.jpg",
-      "summary": "オトメイトは異世界日本転生をテーマにした乙女ゲーム『神隷心中』を2027年にリリースすると発表しました。",
+      "title": "奈良県庁に広報VTuber「奈々鹿」の来庁記念スタンプ登場",
+      "source": "PANORA",
+      "publishedAt": "2026-12-02 17:55",
+      "publishedTs": 1796201740,
+      "image": "https://asset.panora.tokyo/wp-content/uploads/2026/12/02175513/142065-689-bcd7b9b2cccfb6477e4f1253a7936397-1042x1007-1.webp",
+      "summary": "奈良県庁は本庁舎受付に、広報担当VTuber「奈々鹿」を描いた新しい来庁記念スタンプを設置し、国内外の来庁者を出迎える。",
       "points": [
-        "“異世界日本転生”をテーマにした乙女ゲーム",
-        "福山潤さんや木村良平さんら豪華声優陣が出演",
-        "神の奴隷と巫女が織りなす時空を超えた恋を描く"
+        "奈良県庁本庁舎1階受付に新スタンプを設置",
+        "広報担当VTuber「奈々鹿」のデザインを採用",
+        "インバウンド観光客など国内外の来庁者に対応"
       ],
-      "impact": "ゲーム業界および女性向けエンタメ市場において、新作タイトルの話題性やファンの期待を高めます。",
+      "impact": "自治体広報におけるVTuber活用がさらに進み、観光客との新たなコミュニケーションツールとして期待されます。",
       "tags": [
-        "ゲーム",
-        "乙女ゲーム",
-        "オトメイト"
+        "VTuber",
+        "奈良県",
+        "観光"
       ],
-      "url": "https://automaton-media.com/articles/newsjp/20261202-482219/",
+      "url": "https://panora.tokyo/archives/165478",
       "isAiEnriched": true
     },
     {
@@ -3116,68 +3116,68 @@ window.NEWS_DATA = {
     },
     {
       "category": "business",
-      "title": "NY円、161円台前半で推移",
+      "title": "メルセデス・ベンツ初となる電動3列SUVが日本で発表",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-02 22:59",
-      "publishedTs": 1796219997,
-      "image": "https://tse2.mm.bing.net/th?q=NY%E5%86%86%20161%E5%86%86%E5%8F%B0%E5%89%8D%E5%8D%8A&w=800&h=450&c=7&rs=1&p=0",
-      "summary": "2日のニューヨーク外国為替市場の円相場は、前日比32銭の円安ドル高となる1ドル＝161円08〜18銭を付け、円安基調が継続しています。",
+      "publishedAt": "2026-12-02 23:31",
+      "publishedTs": 1796221916,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261202-00010002-gqjapan-000-1-view.jpg?exp=10800",
+      "summary": "メルセデス・ベンツ初の3列7人乗り電気自動車SUV「electric GLB」が日本で発表。価格899万円からとなる新型EVの真価に大きな注目が集まっています。",
       "points": [
-        "ニューヨーク外国為替市場での円相場を速報",
-        "前日比32銭の円安ドル高を記録",
-        "1ドル＝161円台前半での取引が続く"
+        "3列7人乗りSUVが初のEVへ進化",
+        "新型メルセデス・ベンツ electric GLBが日本上陸",
+        "販売価格は8,990,000円から設定"
       ],
-      "impact": "輸入コストの上昇や日本国内の物価、金融政策の動向に引き続き影響を与える重要指標となります。",
+      "impact": "高級輸入車市場におけるファミリー向けEVの選択肢として、今後の普及動向に影響を与えそうです。",
       "tags": [
-        "ビジネス・経済",
-        "為替",
-        "円安"
+        "メルセデス・ベンツ",
+        "電気自動車",
+        "新型車"
       ],
-      "url": "https://news.yahoo.co.jp/articles/bfd31c61a12408c09442d2f36c012b00bb0b69e0?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/7537b9ffb36ced6ebb7f5d692bc83d4715ae8c40?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "entertainment",
-      "title": "完全新作アニメ『THE ONE PIECE』が2027年配信決定",
+      "title": "『ゾイド』帝国軍のエレファンダーがプラモデル化",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-03 00:25",
-      "publishedTs": 1796225100,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261203-00015001-animage-000-1-view.jpg?exp=10800",
-      "summary": "Netflixで配信される完全新作アニメ『THE ONE PIECE』が2027年2月4日より世界配信決定。ゾロやナミなどの豪華声優陣や本予告が初公開されました。",
+      "publishedAt": "2026-12-03 00:50",
+      "publishedTs": 1796226600,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261203-00000009-imphbw-000-1-view.jpg?exp=10800",
+      "summary": "タカラトミーのホビーレーベル「T-SPARK」より、アクションプラモデル「RMZ-029 エレファンダー」が2027年7月下旬に発売決定。",
       "points": [
-        "Netflixにて2027年2月4日より世界配信",
-        "ゾロ、ナミ、ウソップらの新キャスト陣を発表",
-        "本予告と第二弾キーアートが世界初公開"
+        "帝国軍のエレファント型ゾイドが立体化",
+        "ハイターゲット向けレーベル「T-SPARK」から展開",
+        "2027年7月下旬に価格9,350円で発売"
       ],
-      "impact": "世界中のワンピースファン待望の大型プロジェクトであり、配信プラットフォーム全体の注目度を高めています。",
+      "impact": "往年の名作ホビーの復活により、コレクター層やファンからの高い需要が期待されます。",
       "tags": [
-        "ONEPIECE",
-        "アニメ",
-        "Netflix"
+        "ゾイド",
+        "ホビー",
+        "プラモデル"
       ],
-      "url": "https://news.yahoo.co.jp/articles/25f148983e5a0411de19e89eaf138ae5245b85bd?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/9264ce6247572081066bf1f1388b4668695a6669?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "subculture",
-      "title": "奈良県庁に広報VTuber「奈々鹿」の来庁記念スタンプ登場",
-      "source": "PANORA",
-      "publishedAt": "2026-12-02 17:55",
-      "publishedTs": 1796201740,
-      "image": "https://asset.panora.tokyo/wp-content/uploads/2026/12/02175513/142065-689-bcd7b9b2cccfb6477e4f1253a7936397-1042x1007-1.webp",
-      "summary": "奈良県庁は本庁舎受付に、広報担当VTuber「奈々鹿」を描いた新しい来庁記念スタンプを設置し、国内外の来庁者を出迎える。",
+      "title": "「もうお前、小説でいいよ」と思う漫画の特徴",
+      "source": "anond.hatelabo.jp",
+      "publishedAt": "2026-12-02 12:51",
+      "publishedTs": 1796183497,
+      "image": "https://b.hatena.ne.jp/entry/image/https://anond.hatelabo.jp/20261201192350",
+      "summary": "SNSやネット上で話題となっている「もうお前、小説でいいよ」と感じてしまう漫画の共通点や特徴について、さまざまな意見が寄せられています。",
       "points": [
-        "奈良県庁本庁舎1階受付に新スタンプを設置",
-        "広報担当VTuber「奈々鹿」のデザインを採用",
-        "インバウンド観光客など国内外の来庁者に対応"
+        "テキスト量が多すぎる漫画の演出手法",
+        "絵で見せる必要性についての議論",
+        "読者が感じる表現媒体としての違和感"
       ],
-      "impact": "自治体広報におけるVTuber活用がさらに進み、観光客との新たなコミュニケーションツールとして期待されます。",
+      "impact": "漫画におけるビジュアルとテキストの黄金比率について、クリエイターや読者の間で議論を呼びます。",
       "tags": [
-        "VTuber",
-        "奈良県",
-        "観光"
+        "漫画",
+        "サブカル",
+        "SNS"
       ],
-      "url": "https://panora.tokyo/archives/165478",
+      "url": "https://anond.hatelabo.jp/20261202123929",
       "isAiEnriched": true
     },
     {
@@ -3226,68 +3226,68 @@ window.NEWS_DATA = {
     },
     {
       "category": "business",
-      "title": "大日本印刷、決済カード製造のAUSTRIACARDを約622億円で子会社化",
+      "title": "NY円、161円台前半で推移",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-02 22:55",
-      "publishedTs": 1796219706,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261202-00188977-biz_plus-000-1-view.jpg?exp=10800",
-      "summary": "大日本印刷（DNP）は、ウィーンに本社を置くAUSTRIACARD HOLDINGS AGへの公開買付け決済を完了し、同社を連結子会社化した。取得額は総額約622億円にのぼる。",
+      "publishedAt": "2026-12-02 22:59",
+      "publishedTs": 1796219997,
+      "image": "https://tse2.mm.bing.net/th?q=NY%E5%86%86%20161%E5%86%86%E5%8F%B0%E5%89%8D%E5%8D%8A&w=800&h=450&c=7&rs=1&p=0",
+      "summary": "2日のニューヨーク外国為替市場の円相場は、前日比32銭の円安ドル高となる1ドル＝161円08〜18銭を付け、円安基調が継続しています。",
       "points": [
-        "ウィーン本社の決済カード製造会社を買収",
-        "取得総額は約622億円",
-        "11月23日に応募株式の決済を完了"
+        "ニューヨーク外国為替市場での円相場を速報",
+        "前日比32銭の円安ドル高を記録",
+        "1ドル＝161円台前半での取引が続く"
       ],
-      "impact": "欧州市場における決済カード事業の拡大と、グローバルなセキュリティ・認証分野での競争力強化が見込まれます。",
+      "impact": "輸入コストの上昇や日本国内の物価、金融政策の動向に引き続き影響を与える重要指標となります。",
       "tags": [
-        "大日本印刷",
-        "M&A",
-        "決済カード"
+        "ビジネス・経済",
+        "為替",
+        "円安"
       ],
-      "url": "https://news.yahoo.co.jp/articles/7d003d53f60579fa65e288cea9b5e138937de37b?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/bfd31c61a12408c09442d2f36c012b00bb0b69e0?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "entertainment",
-      "title": "『スカイリム』敵を倒すごとに悔やむユニークなMod映像",
+      "title": "「ゴジラ-0.0/C」モノクロ版、1月22日より上映決定",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-03 00:20",
-      "publishedTs": 1796224839,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261203-00000002-gamespav-000-1-view.jpg?exp=10800",
-      "summary": "人気ゲーム『スカイリム』にて、敵を倒すたびにお悔やみを言わなければならない特製Modを使ったプレイ映像が話題を集めている。",
+      "publishedAt": "2026-12-03 00:49",
+      "publishedTs": 1796226561,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261203-42030004-nksports-000-1-view.jpg?exp=10800",
+      "summary": "山崎貴監督による「ゴジラ-0.0」のモノクロ版「ゴジラ-0.0／C」が2027年1月22日より上映決定。IMAX版は日本限定で公開される。",
       "points": [
-        "公募案を基にしたユニークなModを導入",
-        "敵を撃破するたびにお悔やみが必要な仕様",
-        "ゲーム系ストリーマーの配信がXで注目"
+        "「ゴジラ-0.0」のモノクロ版上映が決定",
+        "公開日は2027年1月22日を予定",
+        "迫力のIMAX版は日本国内のみで上映"
       ],
-      "impact": "ゲーム実況やMod文化のユニークな創作活動としてファンを楽しませています。",
+      "impact": "映画ファンの間で劇場体験の価値を高め、再び大きな興行的注目を集める見込みです。",
       "tags": [
-        "スカイリム",
-        "ゲーム",
-        "Mod"
+        "映画",
+        "ゴジラ",
+        "山崎貴"
       ],
-      "url": "https://news.yahoo.co.jp/articles/36397a65e41f20e34191134763dc1edfc67275bb?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/76812215f285e0b1fed53e471b1597570453c4ab?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "subculture",
-      "title": "セガの名作『パンツァードラグーン ツヴァイ』リメイク版が配信決定",
-      "source": "AUTOMATON",
-      "publishedAt": "2026-12-02 20:00",
-      "publishedTs": 1796209209,
-      "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261202-482205-header.jpg",
-      "summary": "セガの名作レールシューティングゲームのリメイク版が、約30年の時を経て2027年1月21日に配信されることが決定しました。",
+      "title": "令和のおしゃれや生きづらさを描く連載マンガ第24話",
+      "source": "mangaspa.nikkan-spa.jp",
+      "publishedAt": "2026-12-02 18:07",
+      "publishedTs": 1796202463,
+      "image": "https://cdn-public.comici.jp/articlevisual/2372252/default/20261130160606994EBCBEAE0ED1608A2A5845CFC7884C2B8.webp",
+      "summary": "おじさん世代にとって生きづらい令和の世をテーマに、上司からの理不尽や部下への気遣い、日々の身体の不調などをリアルに描く人気マンガの第24話が配信されました。",
       "points": [
-        "名作レールシューティングのリメイク版『パンツァードラグーン ツヴァイ：リメイク』",
-        "2027年1月21日の配信に向けて開発が進行中",
-        "約30年ぶりの蘇りにファンから期待の声"
+        "令和の世を生きるおじさんの葛藤を描く",
+        "人間関係やハラスメントへの気遣いをリアルに描写",
+        "マンガSPA!の人気連載エピソード"
       ],
-      "impact": "レトロゲームファンの間で懐かしさと新しさが融合したタイトルとして、市場での注目を集めています。",
+      "impact": "ビジネスパーソン層の共感を呼び、日々のストレス解消やリフレッシュの読み物として読まれています。",
       "tags": [
-        "ゲーム",
-        "リメイク",
-        "セガ"
+        "マンガ",
+        "ビジネスパーソン",
+        "エンタメ"
       ],
-      "url": "https://automaton-media.com/articles/newsjp/20261202-482205/",
+      "url": "https://mangaspa.nikkan-spa.jp/episodes/601618c3c0559",
       "isAiEnriched": true
     },
     {
@@ -3336,68 +3336,68 @@ window.NEWS_DATA = {
     },
     {
       "category": "business",
-      "title": "みかんへの支出は11〜1月が約66％　12月の世帯支出額はいくら？",
+      "title": "大日本印刷、決済カード製造のAUSTRIACARDを約622億円で子会社化",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-02 22:48",
-      "publishedTs": 1796219280,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261202-00015198-toushin-000-1-view.jpg?exp=10800",
-      "summary": "冬に買う機会が増えるみかんについて、総務省統計局の家計調査によると、11月から1月の支出が年間の約66％を占めることが分かった。2025年12月の二人以上世帯の支出額は1,445円で年間最高となった。",
+      "publishedAt": "2026-12-02 22:55",
+      "publishedTs": 1796219706,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261202-00188977-biz_plus-000-1-view.jpg?exp=10800",
+      "summary": "大日本印刷（DNP）は、ウィーンに本社を置くAUSTRIACARD HOLDINGS AGへの公開買付け決済を完了し、同社を連結子会社化した。取得額は総額約622億円にのぼる。",
       "points": [
-        "11月〜1月で年間支出の約66％を占める",
-        "12月は購入する世帯が半分を超える",
-        "2025年12月の二人以上世帯の支出は1,445円"
+        "ウィーン本社の決済カード製造会社を買収",
+        "取得総額は約622億円",
+        "11月23日に応募株式の決済を完了"
       ],
-      "impact": "冬の定番であるみかんの消費動向が明らかになり、食品小売や年末年始の販促計画の参考データとなります。",
+      "impact": "欧州市場における決済カード事業の拡大と、グローバルなセキュリティ・認証分野での競争力強化が見込まれます。",
       "tags": [
-        "みかん",
-        "家計調査",
-        "消費動向"
+        "大日本印刷",
+        "M&A",
+        "決済カード"
       ],
-      "url": "https://news.yahoo.co.jp/articles/474859442c648847369bf335b8d12659684726e0?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/7d003d53f60579fa65e288cea9b5e138937de37b?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "entertainment",
-      "title": "宮脇舞依の全身タイツSuica新キャラコスプレが話題に",
+      "title": "大ヒット映画『ゴジラ-0.0』のモノクロ版が公開決定",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-03 00:20",
-      "publishedTs": 1796224802,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261203-00010002-nishispo-000-1-view.jpg?exp=10800",
-      "summary": "ご当地アイドルの宮脇舞依が披露した、Suicaの新キャラクターをモチーフにした奇抜な全身タイツのコスプレがネット上で注目を集めている。",
+      "publishedAt": "2026-12-03 00:36",
+      "publishedTs": 1796225765,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261203-12031003-sph-000-1-view.jpg?exp=10800",
+      "summary": "全世界で興行収入200億円を突破する大ヒットを記録している映画『ゴジラ-0.0』のモノクロ版が、来年1月22日から公開されることが決定しました。",
       "points": [
-        "ご当地アイドル宮脇舞依が奇抜なコスプレを披露",
-        "Suicaの新キャラクターを全身タイツで再現",
-        "ファンやネットユーザーから驚きとツッコミの声"
+        "全世界興収200億円を超える大ヒット作",
+        "山崎貴監督によるモノクロ版の公開が決定",
+        "公開日は来年1月22日を予定"
       ],
-      "impact": "SNSやエンタメニュースでユーモラスな話題として拡散され、ファンの笑いを誘っています。",
+      "impact": "話題作の新たな演出版の公開により、映画館への集客やさらなる興行収入の伸びが期待されます。",
       "tags": [
-        "宮脇舞依",
-        "コスプレ",
-        "芸能"
+        "ゴジラ",
+        "映画",
+        "エンタメ"
       ],
-      "url": "https://news.yahoo.co.jp/articles/0d73b2e2d5e58b9d100cfa033df25bdc791f13a7?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/28850ed148491839a8197f26ce15f6ab659c64ce?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "subculture",
-      "title": "世界中の街並みを飛行するVRアプリ発売",
-      "source": "PANORA",
-      "publishedAt": "2026-12-02 15:39",
-      "publishedTs": 1796193598,
-      "image": "https://asset.panora.tokyo/wp-content/uploads/2026/12/02153611/soartour-tokyo-tower.jpg",
-      "summary": "オーナカは、Meta Quest 3シリーズ向けに世界中の実在する街並みの上空を自由に飛行できるVRアプリ「どこでもフライト」を配信開始しました。",
+      "title": "セガの名作『パンツァードラグーン ツヴァイ』リメイク版が配信決定",
+      "source": "AUTOMATON",
+      "publishedAt": "2026-12-02 20:00",
+      "publishedTs": 1796209209,
+      "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261202-482205-header.jpg",
+      "summary": "セガの名作レールシューティングゲームのリメイク版が、約30年の時を経て2027年1月21日に配信されることが決定しました。",
       "points": [
-        "Meta Quest 3およびQuest 3Sに対応",
-        "世界中の実在する街並みの上空を飛行可能",
-        "没入感の高いバーチャル遊覧飛行を実現"
+        "名作レールシューティングのリメイク版『パンツァードラグーン ツヴァイ：リメイク』",
+        "2027年1月21日の配信に向けて開発が進行中",
+        "約30年ぶりの蘇りにファンから期待の声"
       ],
-      "impact": "手軽に世界旅行気分を味わえるエンタメアプリとして、VRユーザーの新たな体験価値を提供します。",
+      "impact": "レトロゲームファンの間で懐かしさと新しさが融合したタイトルとして、市場での注目を集めています。",
       "tags": [
-        "VR",
-        "MetaQuest",
-        "アプリ"
+        "ゲーム",
+        "リメイク",
+        "セガ"
       ],
-      "url": "https://panora.tokyo/archives/165460",
+      "url": "https://automaton-media.com/articles/newsjp/20261202-482205/",
       "isAiEnriched": true
     },
     {
@@ -3446,68 +3446,68 @@ window.NEWS_DATA = {
     },
     {
       "category": "business",
-      "title": "NY円相場、1ドル＝161円08～18銭　前日比32銭の円安ドル高",
+      "title": "みかんへの支出は11〜1月が約66％　12月の世帯支出額はいくら？",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-02 22:45",
-      "publishedTs": 1796219158,
-      "image": "https://tse2.mm.bing.net/th?q=NY%E5%86%86%20161%E5%86%8608%EF%BD%9E18%E9%8A%AD&w=800&h=450&c=7&rs=1&p=0",
-      "summary": "2日のニューヨーク外国為替市場の円相場は、午前8時40分現在で1ドル＝161円08～18銭をつけた。前日比で32銭の円安ドル高水準で推移している。",
+      "publishedAt": "2026-12-02 22:48",
+      "publishedTs": 1796219280,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261202-00015198-toushin-000-1-view.jpg?exp=10800",
+      "summary": "冬に買う機会が増えるみかんについて、総務省統計局の家計調査によると、11月から1月の支出が年間の約66％を占めることが分かった。2025年12月の二人以上世帯の支出額は1,445円で年間最高となった。",
       "points": [
-        "2日NY市場午前8時40分現在の円相場",
-        "1ドル＝161円08～18銭で推移",
-        "前日比で32銭の円安ドル高"
+        "11月〜1月で年間支出の約66％を占める",
+        "12月は購入する世帯が半分を超える",
+        "2025年12月の二人以上世帯の支出は1,445円"
       ],
-      "impact": "161円台での円安水準が続いており、輸入物価の上昇や企業の海外収益、家計への影響が注視されます。",
+      "impact": "冬の定番であるみかんの消費動向が明らかになり、食品小売や年末年始の販促計画の参考データとなります。",
       "tags": [
-        "為替",
-        "円安",
-        "NY市場"
+        "みかん",
+        "家計調査",
+        "消費動向"
       ],
-      "url": "https://news.yahoo.co.jp/articles/000cf315f56ff420bf8881570b3c583b6668726f?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/474859442c648847369bf335b8d12659684726e0?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "entertainment",
-      "title": "アニメ「魔法騎士レイアース」第1クール最終回へ向けPV公開",
+      "title": "『ゴジラ-0.0』モノクロ版が2027年1月に公開決定",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-03 00:15",
-      "publishedTs": 1796224510,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261203-00000007-nataliec-000-1-view.jpg?exp=10800",
-      "summary": "人気アニメ「魔法騎士レイアース」の第1クール最終話放送を控え、これまでの激闘の軌跡を収めたクライマックスPVが公開された。",
+      "publishedAt": "2026-12-03 00:34",
+      "publishedTs": 1796225648,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261203-00010001-realsound-000-1-view.jpg?exp=10800",
+      "summary": "映画『ゴジラ-0.0』のモノクロ版『ゴジラ-0.0／C』が2027年1月22日より通常およびIMAXで公開決定。キングギドラが史上初の白黒世界に登場します。",
       "points": [
-        "CLAMP原作の人気アニメが第1クール最終回を迎える",
-        "魔法騎士たちの迫力ある激闘を描くPVを公開",
-        "来週の第10話放送に向けて期待が高まる"
+        "『ゴジラ-0.0／C』として2027年1月22日に公開",
+        "通常上映に加えてIMAX上映も同時に実施",
+        "キングギドラが白黒の世界に初登場"
       ],
-      "impact": "往年のファンから新規の視聴者まで、アニメの盛り上がりがさらに加速する契機となっています。",
+      "impact": "異例の長期スパンでの公開発表となり、ファンや映画ファンの間で早くも期待が高まっています。",
       "tags": [
-        "魔法騎士レイアース",
-        "アニメ",
-        "PV"
+        "ゴジラ",
+        "映画",
+        "IMAX"
       ],
-      "url": "https://news.yahoo.co.jp/articles/8724829b998badcfd3376a8e77ec6e2d54124b7e?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/f29c00c8d86246e69fac8d572dbbd9a0b5a36f76?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "subculture",
-      "title": "ゲームフリーク新作『雨のちハレ女』12月17日配信",
-      "source": "AUTOMATON",
-      "publishedAt": "2026-12-02 18:43",
-      "publishedTs": 1796204635,
-      "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261202-482197-header.jpg",
-      "summary": "ゲームフリークの完全新作スマホゲーム『雨のちハレ女』が12月17日に配信決定。全国のリアル天気と連動する魔法少女お天気バトルを描く。",
+      "title": "世界中の街並みを飛行するVRアプリ発売",
+      "source": "PANORA",
+      "publishedAt": "2026-12-02 15:39",
+      "publishedTs": 1796193598,
+      "image": "https://asset.panora.tokyo/wp-content/uploads/2026/12/02153611/soartour-tokyo-tower.jpg",
+      "summary": "オーナカは、Meta Quest 3シリーズ向けに世界中の実在する街並みの上空を自由に飛行できるVRアプリ「どこでもフライト」を配信開始しました。",
       "points": [
-        "ゲームフリークの完全新作スマホ向けアプリ",
-        "12月17日よりサービス開始予定",
-        "全国の実際の天気と連動するシステムを搭載"
+        "Meta Quest 3およびQuest 3Sに対応",
+        "世界中の実在する街並みの上空を飛行可能",
+        "没入感の高いバーチャル遊覧飛行を実現"
       ],
-      "impact": "現実の気象情報とゲーム体験が連動する新しい試みは、スマホゲーム市場で大きな話題を呼びそうです。",
+      "impact": "手軽に世界旅行気分を味わえるエンタメアプリとして、VRユーザーの新たな体験価値を提供します。",
       "tags": [
-        "ゲーム",
-        "スマホゲーム",
-        "新作"
+        "VR",
+        "MetaQuest",
+        "アプリ"
       ],
-      "url": "https://automaton-media.com/articles/newsjp/20261202-482197/",
+      "url": "https://panora.tokyo/archives/165460",
       "isAiEnriched": true
     },
     {
@@ -3556,68 +3556,68 @@ window.NEWS_DATA = {
     },
     {
       "category": "business",
-      "title": "夜間運転のLEDまぶしさ対策に専用レンズ「LED PRO」が登場",
+      "title": "NY円相場、1ドル＝161円08～18銭　前日比32銭の円安ドル高",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-02 22:31",
-      "publishedTs": 1796218265,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261202-00000023-bestcar-000-1-view.jpg?exp=10800",
-      "summary": "夜間運転中の対向車のLEDヘッドライトなどのまぶしさに着目し、昭和光学が新しい眼鏡レンズ「LED PRO」を開発した。光の特定波長を抑えることで、夜間の視認性を保ちつつまぶしさを軽減する。",
+      "publishedAt": "2026-12-02 22:45",
+      "publishedTs": 1796219158,
+      "image": "https://tse2.mm.bing.net/th?q=NY%E5%86%86%20161%E5%86%8608%EF%BD%9E18%E9%8A%AD&w=800&h=450&c=7&rs=1&p=0",
+      "summary": "2日のニューヨーク外国為替市場の円相場は、午前8時40分現在で1ドル＝161円08～18銭をつけた。前日比で32銭の円安ドル高水準で推移している。",
       "points": [
-        "昭和光学が夜間用レンズ「LED PRO」を発売",
-        "対向車のLEDライトなどのまぶしさを軽減",
-        "光の特定波長を抑える技術を採用"
+        "2日NY市場午前8時40分現在の円相場",
+        "1ドル＝161円08～18銭で推移",
+        "前日比で32銭の円安ドル高"
       ],
-      "impact": "夜間運転時のドライバーの疲労軽減や視界の安全性向上につながり、新たなアイウェア需要の喚起が期待されます。",
+      "impact": "161円台での円安水準が続いており、輸入物価の上昇や企業の海外収益、家計への影響が注視されます。",
       "tags": [
-        "サングラス",
-        "LEDライト",
-        "夜間運転"
+        "為替",
+        "円安",
+        "NY市場"
       ],
-      "url": "https://news.yahoo.co.jp/articles/4d9825c6c24fdec56166cc78ae668f062444f999?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/000cf315f56ff420bf8881570b3c583b6668726f?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "entertainment",
-      "title": "『魔法騎士レイアース』最終話直前のクライマックスPV公開",
+      "title": "「報ステ」大越健介氏、「サザンカ梅雨」の話題に笑顔",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-03 00:15",
-      "publishedTs": 1796224500,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261203-00015000-animage-000-1-view.jpg?exp=10800",
-      "summary": "テレビ朝日系で放送中のアニメ『魔法騎士レイアース』の第1クール最終話直前を記念し、クライマックスPVが公開された。",
+      "publishedAt": "2026-12-03 00:30",
+      "publishedTs": 1796225404,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261203-12021437-sph-000-1-view.jpg?exp=10800",
+      "summary": "2日放送の報道番組で、気象コーナーで紹介された「サザンカ梅雨」という表現に対し、キャスターの大越健介氏が名曲を引いたユーモアなコメントで笑顔を見せました。",
       "points": [
-        "水曜夜のIMAnimation W枠で放送中の注目作",
-        "第1クール最終話の放送を来週に控えたタイミング",
-        "これまでの物語を振り返るドラマチックな映像"
+        "報道ステーションの気象コーナーでの一幕",
+        "「サザンカ梅雨」という言葉を取り上げる",
+        "大越健介氏がユーモアを交えて笑顔で反応"
       ],
-      "impact": "ファンコミュニティでの期待感を高め、配信サービス等での視聴者数増加につながることが期待されます。",
+      "impact": "硬いニュース番組の中での和やかなワンシーンとして、視聴者の間でほっこりする話題となりました。",
       "tags": [
-        "魔法騎士レイアース",
-        "アニメ",
-        "テレビ朝日"
+        "報道ステーション",
+        "テレビ",
+        "ニュース"
       ],
-      "url": "https://news.yahoo.co.jp/articles/a227e85522ea7755a05864549603cd83e21a2987?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/f353d991a3fbd34c75799a0bb4de55d5b7646892?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "subculture",
-      "title": "個人勢VTuber向け確定申告ガイド公開",
-      "source": "PANORA",
-      "publishedAt": "2026-12-02 15:21",
-      "publishedTs": 1796192466,
-      "image": "https://asset.panora.tokyo/wp-content/uploads/2026/12/02151241/image-14.png",
-      "summary": "配信者向けの解説サイトが、2026年分の確定申告に向けて個人勢VTuberを対象とした無料の準備ガイド資料を公開し、注目を集めています。",
+      "title": "ゲームフリーク新作『雨のちハレ女』12月17日配信",
+      "source": "AUTOMATON",
+      "publishedAt": "2026-12-02 18:43",
+      "publishedTs": 1796204635,
+      "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261202-482197-header.jpg",
+      "summary": "ゲームフリークの完全新作スマホゲーム『雨のちハレ女』が12月17日に配信決定。全国のリアル天気と連動する魔法少女お天気バトルを描く。",
       "points": [
-        "2026年分の確定申告に向けた無料資料",
-        "個人勢VTuberに特化した内容で解説",
-        "税務の準備に役立つA4サイズのガイド"
+        "ゲームフリークの完全新作スマホ向けアプリ",
+        "12月17日よりサービス開始予定",
+        "全国の実際の天気と連動するシステムを搭載"
       ],
-      "impact": "確定申告の知識が少ない個人活動のVTuberやクリエイターの負担軽減に大きく貢献します。",
+      "impact": "現実の気象情報とゲーム体験が連動する新しい試みは、スマホゲーム市場で大きな話題を呼びそうです。",
       "tags": [
-        "VTuber",
-        "確定申告",
-        "税金"
+        "ゲーム",
+        "スマホゲーム",
+        "新作"
       ],
-      "url": "https://panora.tokyo/archives/165450",
+      "url": "https://automaton-media.com/articles/newsjp/20261202-482197/",
       "isAiEnriched": true
     },
     {
@@ -3666,68 +3666,68 @@ window.NEWS_DATA = {
     },
     {
       "category": "business",
-      "title": "職場規模で異なる平均年収、大企業と小規模の格差",
+      "title": "夜間運転のLEDまぶしさ対策に専用レンズ「LED PRO」が登場",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-02 22:30",
-      "publishedTs": 1796218200,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261202-00015195-toushin-000-1-view.jpg?exp=10800",
-      "summary": "国税庁の統計によると、従業員5000人以上の職場における男性の平均年収は710万円である一方、1〜4人の職場では465万円となり、企業規模による年収の差が浮き彫りになりました。",
+      "publishedAt": "2026-12-02 22:31",
+      "publishedTs": 1796218265,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261202-00000023-bestcar-000-1-view.jpg?exp=10800",
+      "summary": "夜間運転中の対向車のLEDヘッドライトなどのまぶしさに着目し、昭和光学が新しい眼鏡レンズ「LED PRO」を開発した。光の特定波長を抑えることで、夜間の視認性を保ちつつまぶしさを軽減する。",
       "points": [
-        "従業員5000人以上の男性平均年収は710万円",
-        "従業員1〜4人の職場では465万円と大きな開きがある",
-        "国税庁の民間給与実態統計調査によるデータ"
+        "昭和光学が夜間用レンズ「LED PRO」を発売",
+        "対向車のLEDライトなどのまぶしさを軽減",
+        "光の特定波長を抑える技術を採用"
       ],
-      "impact": "就職や転職活動において、企業の規模が賃金水準に与える影響を再認識する指標となります。",
+      "impact": "夜間運転時のドライバーの疲労軽減や視界の安全性向上につながり、新たなアイウェア需要の喚起が期待されます。",
       "tags": [
-        "経済",
-        "年収",
-        "給与統計"
+        "サングラス",
+        "LEDライト",
+        "夜間運転"
       ],
-      "url": "https://news.yahoo.co.jp/articles/4c6ecb5238cd77e06f9180661588e23210bc7070?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/4d9825c6c24fdec56166cc78ae668f062444f999?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "entertainment",
-      "title": "『魔法騎士レイアース』激闘の軌跡を振り返るPVが公開",
+      "title": "9月出産した元グラドル原幹恵の露天風呂ショットが話題",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-03 00:15",
-      "publishedTs": 1796224500,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261203-01463263-the_tv-000-2-view.jpg?exp=10800",
-      "summary": "アニメ『魔法騎士レイアース』第9話の放送に合わせ、第1クール最終話を控えたキャラクターたちの激闘を振り返るPVが公開された。",
+      "publishedAt": "2026-12-03 00:30",
+      "publishedTs": 1796225402,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261203-00010003-nishispo-000-1-view.jpg?exp=10800",
+      "summary": "9月に第一子出産を報告した女優の原幹恵が公開した露天風呂での入浴ショットが、ネット上で「さらに魅力が増した」など大きな反響を呼んでいます。",
       "points": [
-        "最新第9話の放送直後にクライマックスPVを公開",
-        "魔法騎士たちのこれまでの軌跡と激闘を凝縮",
-        "各種配信プラットフォームでも見逃し配信中"
+        "9月に出産を発表した女優の原幹恵",
+        "SNSに投稿された露天風呂ショットが話題に",
+        "ファンから絶賛や祝福の声が多数寄せられる"
       ],
-      "impact": "クライマックスに向けた盛り上がりを演出し、アニメファンの注目を集めています。",
+      "impact": "出産を経た彼女の変わらぬ美しさと新たな魅力がSNSやネットニュースで拡散され注目を集めました。",
       "tags": [
-        "魔法騎士レイアース",
-        "アニメ",
-        "WEBザテレビジョン"
+        "原幹恵",
+        "芸能",
+        "SNS"
       ],
-      "url": "https://news.yahoo.co.jp/articles/d13eac06cb060e912685e17ffc5d0c240a99f68b?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/21acfd0a479bd9caab180ecbd632a0c3f4c53f9d?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "subculture",
-      "title": "ポプテピピック・season10-32が竹コミ！で公開",
-      "source": "takecomic.jp",
-      "publishedAt": "2026-12-02 12:08",
-      "publishedTs": 1796180934,
-      "image": "https://cdn-public.comici.jp/episode/637150/9c1f7fafb9ff77a5.webp",
-      "summary": "人気webマンガ『ポプテピピック』の最新エピソードが、電子書籍配信サービスの竹コミ！にて公開された。",
+      "title": "個人勢VTuber向け確定申告ガイド公開",
+      "source": "PANORA",
+      "publishedAt": "2026-12-02 15:21",
+      "publishedTs": 1796192466,
+      "image": "https://asset.panora.tokyo/wp-content/uploads/2026/12/02151241/image-14.png",
+      "summary": "配信者向けの解説サイトが、2026年分の確定申告に向けて個人勢VTuberを対象とした無料の準備ガイド資料を公開し、注目を集めています。",
       "points": [
-        "大人気不条理ギャグマンガの最新話",
-        "正規版配信サービスを通じて公開",
-        "ファンにおなじみの独特な世界観を展開"
+        "2026年分の確定申告に向けた無料資料",
+        "個人勢VTuberに特化した内容で解説",
+        "税務の準備に役立つA4サイズのガイド"
       ],
-      "impact": "ファンの間でSNSを中心に毎回のネタや展開が話題となり、エンタメの定番として楽しまれています。",
+      "impact": "確定申告の知識が少ない個人活動のVTuberやクリエイターの負担軽減に大きく貢献します。",
       "tags": [
-        "ポプテピピック",
-        "マンガ",
-        "竹コミ"
+        "VTuber",
+        "確定申告",
+        "税金"
       ],
-      "url": "https://takecomic.jp/episodes/d00d02e8bf0e2",
+      "url": "https://panora.tokyo/archives/165450",
       "isAiEnriched": true
     },
     {
@@ -3776,46 +3776,46 @@ window.NEWS_DATA = {
     },
     {
       "category": "business",
-      "title": "厚生年金受給額、女性で月15万円以上は12.3％",
+      "title": "職場規模で異なる平均年収、大企業と小規模の格差",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-02 22:20",
-      "publishedTs": 1796217600,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261202-00015193-toushin-000-1-view.jpg?exp=10800",
-      "summary": "厚生労働省の統計によると、厚生年金を受給する女性のうち基礎年金を含めた月額が15万円以上の人は12.3％にとどまり、支給日に向けた年金受給実態に関心が集まっています。",
+      "publishedAt": "2026-12-02 22:30",
+      "publishedTs": 1796218200,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261202-00015195-toushin-000-1-view.jpg?exp=10800",
+      "summary": "国税庁の統計によると、従業員5000人以上の職場における男性の平均年収は710万円である一方、1〜4人の職場では465万円となり、企業規模による年収の差が浮き彫りになりました。",
       "points": [
-        "厚生年金を受け取る女性で月額15万円以上は12.3％",
-        "12月15日の支給日には2か月分がまとめて支給される",
-        "男女合わせた受給状況にも大きな違いが存在する"
+        "従業員5000人以上の男性平均年収は710万円",
+        "従業員1〜4人の職場では465万円と大きな開きがある",
+        "国税庁の民間給与実態統計調査によるデータ"
       ],
-      "impact": "高齢期のライフプラン設計や、男女間の賃金・年金格差についての議論を促します。",
+      "impact": "就職や転職活動において、企業の規模が賃金水準に与える影響を再認識する指標となります。",
       "tags": [
-        "年金",
-        "家計",
-        "社会保障"
+        "経済",
+        "年収",
+        "給与統計"
       ],
-      "url": "https://news.yahoo.co.jp/articles/fe84798b8420f26b7dd165cb5fcdfdac2b8b55bd?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/4c6ecb5238cd77e06f9180661588e23210bc7070?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "entertainment",
-      "title": "アニメ『魔法騎士レイアース』来週の最終回を前にPV解禁",
+      "title": "完全新作アニメ『THE ONE PIECE』が2027年配信決定",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-03 00:15",
-      "publishedTs": 1796224500,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261203-00000381-oric-000-1-view.jpg?exp=10800",
-      "summary": "テレビ朝日系で放送中のアニメ『魔法騎士レイアース』は、第9話の放送後となる来週に第1クール最終話の第10話を迎える。",
+      "publishedAt": "2026-12-03 00:25",
+      "publishedTs": 1796225100,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261203-00015001-animage-000-1-view.jpg?exp=10800",
+      "summary": "Netflixで配信される完全新作アニメ『THE ONE PIECE』が2027年2月4日より世界配信決定。ゾロやナミなどの豪華声優陣や本予告が初公開されました。",
       "points": [
-        "毎週水曜深夜に放送中の人気アニメシリーズ",
-        "第1クール最終話を前にクライマックスPVを解禁",
-        "これまでの物語の盛り上がりをファンに向けて訴求"
+        "Netflixにて2027年2月4日より世界配信",
+        "ゾロ、ナミ、ウソップらの新キャスト陣を発表",
+        "本予告と第二弾キーアートが世界初公開"
       ],
-      "impact": "放送のクライマックスに向けて視聴者の期待値や関連グッズの注目度が高まっています。",
+      "impact": "世界中のワンピースファン待望の大型プロジェクトであり、配信プラットフォーム全体の注目度を高めています。",
       "tags": [
-        "魔法騎士レイアース",
+        "ONEPIECE",
         "アニメ",
-        "オリコン"
+        "Netflix"
       ],
-      "url": "https://news.yahoo.co.jp/articles/8b7125557853fb7995c1e56c4ee59b7fccf714de?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/25f148983e5a0411de19e89eaf138ae5245b85bd?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3886,46 +3886,46 @@ window.NEWS_DATA = {
     },
     {
       "category": "business",
-      "title": "70歳以上の世帯年収平均は405万円、中央値は273万円",
+      "title": "厚生年金受給額、女性で月15万円以上は12.3％",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-02 22:19",
-      "publishedTs": 1796217540,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261202-00015192-toushin-000-1-view.jpg?exp=10800",
-      "summary": "家計の収入が気になる季節、70歳以上世帯の平均年収は405万円、高齢者世帯全体の中央値は273万円であることが分かり、他年代との比較に関心が集まっています。",
+      "publishedAt": "2026-12-02 22:20",
+      "publishedTs": 1796217600,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261202-00015193-toushin-000-1-view.jpg?exp=10800",
+      "summary": "厚生労働省の統計によると、厚生年金を受給する女性のうち基礎年金を含めた月額が15万円以上の人は12.3％にとどまり、支給日に向けた年金受給実態に関心が集まっています。",
       "points": [
-        "70歳以上の世帯年収平均は405万円",
-        "高齢者世帯全体の中央値は273万円となっている",
-        "年末の時期に自身の家計の立ち位置を確認する人が増加"
+        "厚生年金を受け取る女性で月額15万円以上は12.3％",
+        "12月15日の支給日には2か月分がまとめて支給される",
+        "男女合わせた受給状況にも大きな違いが存在する"
       ],
-      "impact": "リタイア後の資産管理や老後資金の計画を見直す重要な参考データとなります。",
+      "impact": "高齢期のライフプラン設計や、男女間の賃金・年金格差についての議論を促します。",
       "tags": [
+        "年金",
         "家計",
-        "高齢者",
-        "世帯年収"
+        "社会保障"
       ],
-      "url": "https://news.yahoo.co.jp/articles/e52b192cc4ae8c3d23477527a8e2a462d2d7ecfa?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/fe84798b8420f26b7dd165cb5fcdfdac2b8b55bd?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "entertainment",
-      "title": "サツマカワRPGの「カツラなし姿」にでか美ちゃんも仰天",
+      "title": "『スカイリム』敵を倒すごとに悔やむユニークなMod映像",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-03 00:10",
-      "publishedTs": 1796224202,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261203-00010001-nishispo-000-1-view.jpg?exp=10800",
-      "summary": "お笑い芸人サツマカワRPGがカツラを外した素顔の姿を公開し、妻のでか美ちゃんがガチでビビったと驚愕の声を上げ話題になっている。",
+      "publishedAt": "2026-12-03 00:20",
+      "publishedTs": 1796224839,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261203-00000002-gamespav-000-1-view.jpg?exp=10800",
+      "summary": "人気ゲーム『スカイリム』にて、敵を倒すたびにお悔やみを言わなければならない特製Modを使ったプレイ映像が話題を集めている。",
       "points": [
-        "サツマカワRPGがトレードマークのカツラを外した姿",
-        "妻のでか美ちゃんが「ガチでビビった」と反応",
-        "「怖いけど面白い」とSNSで大きな反響"
+        "公募案を基にしたユニークなModを導入",
+        "敵を撃破するたびにお悔やみが必要な仕様",
+        "ゲーム系ストリーマーの配信がXで注目"
       ],
-      "impact": "芸能人夫婦のユニークなやり取りやギャップのある姿がSNSで笑いを誘い、親しみを生んでいます。",
+      "impact": "ゲーム実況やMod文化のユニークな創作活動としてファンを楽しませています。",
       "tags": [
-        "サツマカワRPG",
-        "でか美ちゃん",
-        "芸能"
+        "スカイリム",
+        "ゲーム",
+        "Mod"
       ],
-      "url": "https://news.yahoo.co.jp/articles/f390be967ee2097176934d2ef183101a46b4507f?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/36397a65e41f20e34191134763dc1edfc67275bb?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3996,68 +3996,68 @@ window.NEWS_DATA = {
     },
     {
       "category": "business",
-      "title": "冬の多忙な時期に実践したい、快眠を得るための生活習慣",
+      "title": "70歳以上の世帯年収平均は405万円、中央値は273万円",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-02 22:10",
-      "publishedTs": 1796217000,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261202-10479537-vague-000-1-view.jpg?exp=10800",
-      "summary": "冬の忙しさやストレスで睡眠の質が低下しがちな中、朝の光を浴びることや食事、夜の体温調節を活用して効率よく休息を取り入れる快眠のコツを紹介します。",
+      "publishedAt": "2026-12-02 22:19",
+      "publishedTs": 1796217540,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261202-00015192-toushin-000-1-view.jpg?exp=10800",
+      "summary": "家計の収入が気になる季節、70歳以上世帯の平均年収は405万円、高齢者世帯全体の中央値は273万円であることが分かり、他年代との比較に関心が集まっています。",
       "points": [
-        "年末は仕事や家事で睡眠の質が乱れやすい時期",
-        "「質」だけでなく朝の光や食事、体温調節が重要",
-        "忙しい冬でも実践できる具体的な快眠習慣を提案"
+        "70歳以上の世帯年収平均は405万円",
+        "高齢者世帯全体の中央値は273万円となっている",
+        "年末の時期に自身の家計の立ち位置を確認する人が増加"
       ],
-      "impact": "多忙なビジネスパーソンの疲労回復や健康管理、生産性の維持に役立ちます。",
+      "impact": "リタイア後の資産管理や老後資金の計画を見直す重要な参考データとなります。",
       "tags": [
-        "健康",
-        "睡眠",
-        "ライフスタイル"
+        "家計",
+        "高齢者",
+        "世帯年収"
       ],
-      "url": "https://news.yahoo.co.jp/articles/4842eda1de066b3d264b02d23cb1646dab7c6f67?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/e52b192cc4ae8c3d23477527a8e2a462d2d7ecfa?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "entertainment",
-      "title": "「Yahoo！検索大賞2026」大賞はりくりゅう",
+      "title": "宮脇舞依の全身タイツSuica新キャラコスプレが話題に",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-03 00:05",
-      "publishedTs": 1796223953,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261203-00000001-chuspo-000-1-view.jpg?exp=10800",
-      "summary": "今年最も検索数が急上昇した顔を選ぶ「Yahoo！検索大賞2026」が発表され、大賞はフィギュアスケート・ペアの三浦璃来・木原龍一組が受賞しました。",
+      "publishedAt": "2026-12-03 00:20",
+      "publishedTs": 1796224802,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261203-00010002-nishispo-000-1-view.jpg?exp=10800",
+      "summary": "ご当地アイドルの宮脇舞依が披露した、Suicaの新キャラクターをモチーフにした奇抜な全身タイツのコスプレがネット上で注目を集めている。",
       "points": [
-        "大賞はミラノ五輪金メダルの「りくりゅう」に決定",
-        "ネクストブレイク人物部門にEBiDAN関連が選出",
-        "東京都内で授賞式が開催され各受賞者が登壇した"
+        "ご当地アイドル宮脇舞依が奇抜なコスプレを披露",
+        "Suicaの新キャラクターを全身タイツで再現",
+        "ファンやネットユーザーから驚きとツッコミの声"
       ],
-      "impact": "今年の世相を反映する検索トレンドの総決算として、受賞者の今後の活動に注目が集まります。",
+      "impact": "SNSやエンタメニュースでユーモラスな話題として拡散され、ファンの笑いを誘っています。",
       "tags": [
-        "検索大賞",
-        "りくりゅう",
-        "芸能・エンタメ"
+        "宮脇舞依",
+        "コスプレ",
+        "芸能"
       ],
-      "url": "https://news.yahoo.co.jp/articles/741e2760ab312deb7bc05c6d8d40c539f81e9999?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/0d73b2e2d5e58b9d100cfa033df25bdc791f13a7?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "subculture",
-      "title": "石田スイ原作『ジャックジャンヌ』の前日譚を描く特別読切が公開",
-      "source": "tonarinoyj.jp",
-      "publishedAt": "2026-12-02 12:43",
-      "publishedTs": 1796183012,
-      "image": "https://cdn-img.tonarinoyj.jp/public/series-thumbnail/3270375685339574845-586ec779ab69a03dae4b79d14a728ff9?1796181257",
-      "summary": "石田スイによる革新的少年歌劇シミュレーションゲームの前日譚を描く読切シリーズ第4弾が公開されました。",
+      "title": "ポプテピピック・season10-32が竹コミ！で公開",
+      "source": "takecomic.jp",
+      "publishedAt": "2026-12-02 12:08",
+      "publishedTs": 1796180934,
+      "image": "https://cdn-public.comici.jp/episode/637150/9c1f7fafb9ff77a5.webp",
+      "summary": "人気webマンガ『ポプテピピック』の最新エピソードが、電子書籍配信サービスの竹コミ！にて公開された。",
       "points": [
-        "となりのヤングジャンプで石田スイの特別読切を公開",
-        "ゲーム『ジャックジャンヌ』の前日譚を描くシリーズ第4弾",
-        "クラス「クォーツ」を舞台にした少年たちの葛藤を描く"
+        "大人気不条理ギャグマンガの最新話",
+        "正規版配信サービスを通じて公開",
+        "ファンにおなじみの独特な世界観を展開"
       ],
-      "impact": "原作ゲームファンやマンガファンの間で高い注目を集め、作品世界への没入感をさらに高めるコンテンツとなっています。",
+      "impact": "ファンの間でSNSを中心に毎回のネタや展開が話題となり、エンタメの定番として楽しまれています。",
       "tags": [
-        "漫画",
-        "サブカルチャー",
-        "石田スイ"
+        "ポプテピピック",
+        "マンガ",
+        "竹コミ"
       ],
-      "url": "https://tonarinoyj.jp/episode/12207421984579928188",
+      "url": "https://takecomic.jp/episodes/d00d02e8bf0e2",
       "isAiEnriched": true
     },
     {
@@ -4106,46 +4106,46 @@ window.NEWS_DATA = {
     },
     {
       "category": "business",
-      "title": "レクサス「新型NX」発売へ、フルモデルチェンジ級の大刷新",
+      "title": "冬の多忙な時期に実践したい、快眠を得るための生活習慣",
       "source": "Yahoo!ニュース",
       "publishedAt": "2026-12-02 22:10",
       "publishedTs": 1796217000,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261202-01149070-kurumans-000-1-view.jpg?exp=10800",
-      "summary": "レクサスは人気コンパクトSUV「NX」の一部改良モデルを発表し、ほぼフルモデルチェンジ並みの大幅な仕様変更を行った新型モデルを12月7日に発売します。",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261202-10479537-vague-000-1-view.jpg?exp=10800",
+      "summary": "冬の忙しさやストレスで睡眠の質が低下しがちな中、朝の光を浴びることや食事、夜の体温調節を活用して効率よく休息を取り入れる快眠のコツを紹介します。",
       "points": [
-        "レクサスの人気コンパクトSUV「NX」の一部改良モデル",
-        "ほぼフルモデルチェンジ並みの大型アップデートを実施",
-        "11月26日の発表を経て12月7日に発売予定"
+        "年末は仕事や家事で睡眠の質が乱れやすい時期",
+        "「質」だけでなく朝の光や食事、体温調節が重要",
+        "忙しい冬でも実践できる具体的な快眠習慣を提案"
       ],
-      "impact": "高級SUV市場における販売競争や、次世代の先進装備・デザインのトレンドをリードします。",
+      "impact": "多忙なビジネスパーソンの疲労回復や健康管理、生産性の維持に役立ちます。",
       "tags": [
-        "自動車",
-        "レクサス",
-        "新型車"
+        "健康",
+        "睡眠",
+        "ライフスタイル"
       ],
-      "url": "https://news.yahoo.co.jp/articles/0011393f7068d5fc23add3fa2b95a12518424dc7?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/4842eda1de066b3d264b02d23cb1646dab7c6f67?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "entertainment",
-      "title": "新作アニメ「THE ONE PIECE」予告公開",
+      "title": "アニメ「魔法騎士レイアース」第1クール最終回へ向けPV公開",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-03 00:00",
-      "publishedTs": 1796223649,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261203-00000006-nataliec-000-1-view.jpg?exp=10800",
-      "summary": "人気マンガを原作とする新アニメシリーズ「THE ONE PIECE」の本予告と第2弾キーアートが公開され、主要キャストの続投が発表されました。",
+      "publishedAt": "2026-12-03 00:15",
+      "publishedTs": 1796224510,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261203-00000007-nataliec-000-1-view.jpg?exp=10800",
+      "summary": "人気アニメ「魔法騎士レイアース」の第1クール最終話放送を控え、これまでの激闘の軌跡を収めたクライマックスPVが公開された。",
       "points": [
-        "新作アニメの本予告と第2弾キーアートが解禁",
-        "ゾロやナミなどのメインキャストは続投を予定",
-        "2027年2月4日よりNetflixで世界配信へ"
+        "CLAMP原作の人気アニメが第1クール最終回を迎える",
+        "魔法騎士たちの迫力ある激闘を描くPVを公開",
+        "来週の第10話放送に向けて期待が高まる"
       ],
-      "impact": "世界的な人気作品の完全新作アニメ化とあり、グローバル規模での配信市場に大きな影響を与えます。",
+      "impact": "往年のファンから新規の視聴者まで、アニメの盛り上がりがさらに加速する契機となっています。",
       "tags": [
-        "ONE PIECE",
+        "魔法騎士レイアース",
         "アニメ",
-        "Netflix"
+        "PV"
       ],
-      "url": "https://news.yahoo.co.jp/articles/26ff10036a1a410172428bae331a3e957f36d842?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/8724829b998badcfd3376a8e77ec6e2d54124b7e?source=rss",
       "isAiEnriched": true
     },
     {
@@ -4216,46 +4216,46 @@ window.NEWS_DATA = {
     },
     {
       "category": "business",
-      "title": "片山財務大臣と米財務長官があす会談へ",
+      "title": "レクサス「新型NX」発売へ、フルモデルチェンジ級の大刷新",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-02 22:05",
-      "publishedTs": 1796216730,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261202-00000109-ann-000-7-thumb.jpg?exp=10800",
-      "summary": "片山財務大臣が3日夜にアメリカのベッセント財務長官とオンライン会談を実施することが判明し、急速な円安が進む為替相場についても意見交換を行う見通しです。",
+      "publishedAt": "2026-12-02 22:10",
+      "publishedTs": 1796217000,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261202-01149070-kurumans-000-1-view.jpg?exp=10800",
+      "summary": "レクサスは人気コンパクトSUV「NX」の一部改良モデルを発表し、ほぼフルモデルチェンジ並みの大幅な仕様変更を行った新型モデルを12月7日に発売します。",
       "points": [
-        "片山財務大臣と米ベッセント財務長官のオンライン会談が決定",
-        "3日夜の開催で為替相場や円安への対応が主要議題に",
-        "日米間の経済政策や協調姿勢に市場の関心が集まる"
+        "レクサスの人気コンパクトSUV「NX」の一部改良モデル",
+        "ほぼフルモデルチェンジ並みの大型アップデートを実施",
+        "11月26日の発表を経て12月7日に発売予定"
       ],
-      "impact": "為替介入への警戒感や今後の円相場の値動きに直結するため、金融市場やビジネスへの影響が非常に大きいです。",
+      "impact": "高級SUV市場における販売競争や、次世代の先進装備・デザインのトレンドをリードします。",
       "tags": [
-        "為替",
-        "財務省",
-        "経済"
+        "自動車",
+        "レクサス",
+        "新型車"
       ],
-      "url": "https://news.yahoo.co.jp/articles/5ea481f20f92a85b0b669a710ccb38567dcf377d?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/0011393f7068d5fc23add3fa2b95a12518424dc7?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "entertainment",
-      "title": "検索大賞ミュージシャン部門1位はM!LK",
+      "title": "『魔法騎士レイアース』最終話直前のクライマックスPV公開",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-03 00:00",
-      "publishedTs": 1796223641,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261203-00000005-natalien-000-1-view.jpg?exp=10800",
-      "summary": "LINEヤフーが発表した「Yahoo！検索大賞2026」で、ミュージシャン部門の1位にM!LKが選ばれ、ネクストブレイク受賞に喜びの声を語りました。",
+      "publishedAt": "2026-12-03 00:15",
+      "publishedTs": 1796224500,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261203-00015000-animage-000-1-view.jpg?exp=10800",
+      "summary": "テレビ朝日系で放送中のアニメ『魔法騎士レイアース』の第1クール最終話直前を記念し、クライマックスPVが公開された。",
       "points": [
-        "2026年の検索急上昇ランキングが公開された",
-        "M!LKがミュージシャン部門の1位を獲得",
-        "EBiDANメンバーもイベントに登壇し喜びを表現"
+        "水曜夜のIMAnimation W枠で放送中の注目作",
+        "第1クール最終話の放送を来週に控えたタイミング",
+        "これまでの物語を振り返るドラマチックな映像"
       ],
-      "impact": "音楽シーンにおけるファンの関心度や、SNS・ネットを通じた拡散力の高まりが示されました。",
+      "impact": "ファンコミュニティでの期待感を高め、配信サービス等での視聴者数増加につながることが期待されます。",
       "tags": [
-        "M!LK",
-        "Yahoo検索大賞",
-        "音楽"
+        "魔法騎士レイアース",
+        "アニメ",
+        "テレビ朝日"
       ],
-      "url": "https://news.yahoo.co.jp/articles/818e26e2910965fb4635a5f010fdbff9b1769687?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/a227e85522ea7755a05864549603cd83e21a2987?source=rss",
       "isAiEnriched": true
     },
     {
@@ -4326,68 +4326,68 @@ window.NEWS_DATA = {
     },
     {
       "category": "business",
-      "title": "育休中の12月賞与、社会保険料免除の条件",
+      "title": "片山財務大臣と米財務長官があす会談へ",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-02 22:03",
-      "publishedTs": 1796216580,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261202-00015190-toushin-000-1-view.jpg?exp=10800",
-      "summary": "日本年金機構によると、育休中の12月の賞与に対する社会保険料は、賞与支給月の末日を含み連続して1か月を超える育休を取得している場合に免除される仕組みとなっています。",
+      "publishedAt": "2026-12-02 22:05",
+      "publishedTs": 1796216730,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261202-00000109-ann-000-7-thumb.jpg?exp=10800",
+      "summary": "片山財務大臣が3日夜にアメリカのベッセント財務長官とオンライン会談を実施することが判明し、急速な円安が進む為替相場についても意見交換を行う見通しです。",
       "points": [
-        "12月の賞与にかかる社会保険料の免除要件を解説",
-        "賞与支払月の末日を含み1か月超の育休取得が条件",
-        "賞与50万円の場合で約7万950円の本人負担が免除対象に"
+        "片山財務大臣と米ベッセント財務長官のオンライン会談が決定",
+        "3日夜の開催で為替相場や円安への対応が主要議題に",
+        "日米間の経済政策や協調姿勢に市場の関心が集まる"
       ],
-      "impact": "育児休業を取得している子育て世帯の家計管理や、年末の収入・支出計画に直接関わる重要な実務情報です。",
+      "impact": "為替介入への警戒感や今後の円相場の値動きに直結するため、金融市場やビジネスへの影響が非常に大きいです。",
       "tags": [
-        "育休",
-        "社会保険料",
-        "お金"
+        "為替",
+        "財務省",
+        "経済"
       ],
-      "url": "https://news.yahoo.co.jp/articles/2adb0d4f1bc02440c1f66e43687f49170aac2cff?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/5ea481f20f92a85b0b669a710ccb38567dcf377d?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "entertainment",
-      "title": "EBiDAN「Yahoo！検索大賞」受賞イベント",
+      "title": "『魔法騎士レイアース』激闘の軌跡を振り返るPVが公開",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-03 00:00",
-      "publishedTs": 1796223632,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261203-00000004-natalien-000-1-view.jpg?exp=10800",
-      "summary": "「Yahoo！検索大賞2026」のネクストブレイク部門を受賞したEBiDANのメンバーが登壇し、ユーモアを交えたトークで会場を盛り上げました。",
+      "publishedAt": "2026-12-03 00:15",
+      "publishedTs": 1796224500,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261203-01463263-the_tv-000-2-view.jpg?exp=10800",
+      "summary": "アニメ『魔法騎士レイアース』第9話の放送に合わせ、第1クール最終話を控えたキャラクターたちの激闘を振り返るPVが公開された。",
       "points": [
-        "EBiDANがネクストブレイクカテゴリー人物部門に選出",
-        "BUDDiiSやゲンジブのメンバーらがイベントに出席",
-        "お笑い芸人からの絡みを巧みに回避する一幕も"
+        "最新第9話の放送直後にクライマックスPVを公開",
+        "魔法騎士たちのこれまでの軌跡と激闘を凝縮",
+        "各種配信プラットフォームでも見逃し配信中"
       ],
-      "impact": "若手男性アーティストグループ全体の勢いや、次世代スターとしての注目度の高さを証明しました。",
+      "impact": "クライマックスに向けた盛り上がりを演出し、アニメファンの注目を集めています。",
       "tags": [
-        "EBiDAN",
-        "検索大賞",
-        "イベント"
+        "魔法騎士レイアース",
+        "アニメ",
+        "WEBザテレビジョン"
       ],
-      "url": "https://news.yahoo.co.jp/articles/cbaaf200726781d4ec76efc48ffb3aed74ada932?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/d13eac06cb060e912685e17ffc5d0c240a99f68b?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "subculture",
-      "title": "『星のカービィ ワールドビヨンド』任天堂初のキーカード採用",
-      "source": "automaton-media.com",
-      "publishedAt": "2026-12-02 09:18",
-      "publishedTs": 1796170701,
-      "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261201-482074-header-1.jpg",
-      "summary": "任天堂が国内販売するタイトルとして初めて、『星のカービィ ワールドビヨンド』に「キーカード」が採用される。パッケージ版であってもプレイにはダウンロードが必須となる仕様だ。",
+      "title": "石田スイ原作『ジャックジャンヌ』の前日譚を描く特別読切が公開",
+      "source": "tonarinoyj.jp",
+      "publishedAt": "2026-12-02 12:43",
+      "publishedTs": 1796183012,
+      "image": "https://cdn-img.tonarinoyj.jp/public/series-thumbnail/3270375685339574845-586ec779ab69a03dae4b79d14a728ff9?1796181257",
+      "summary": "石田スイによる革新的少年歌劇シミュレーションゲームの前日譚を描く読切シリーズ第4弾が公開されました。",
       "points": [
-        "任天堂の国内販売タイトルとして初の「キーカード」採用",
-        "『ぽこ あ ポケモン』などと同様の仕様",
-        "パッケージ版購入時もインターネット経由のDLが必須"
+        "となりのヤングジャンプで石田スイの特別読切を公開",
+        "ゲーム『ジャックジャンヌ』の前日譚を描くシリーズ第4弾",
+        "クラス「クォーツ」を舞台にした少年たちの葛藤を描く"
       ],
-      "impact": "今後の任天堂パッケージソフトの販売形態やユーザー体験の変化を示唆している。",
+      "impact": "原作ゲームファンやマンガファンの間で高い注目を集め、作品世界への没入感をさらに高めるコンテンツとなっています。",
       "tags": [
-        "星のカービィ",
-        "任天堂",
-        "ゲーム"
+        "漫画",
+        "サブカルチャー",
+        "石田スイ"
       ],
-      "url": "https://automaton-media.com/articles/newsjp/20261201-482074/",
+      "url": "https://tonarinoyj.jp/episode/12207421984579928188",
       "isAiEnriched": true
     },
     {
@@ -4436,68 +4436,68 @@ window.NEWS_DATA = {
     },
     {
       "category": "business",
-      "title": "Androidの広告をブロックする無料の選択肢",
+      "title": "育休中の12月賞与、社会保険料免除の条件",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-02 21:51",
-      "publishedTs": 1796215861,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261202-00000005-biz_lifeh-000-1-view.jpg?exp=10800",
-      "summary": "Android端末でアプリや動画の広告に悩むユーザーに向け、有料プランに加入せずともすっきりと快適に利用できる無料の広告ブロック手法やアプリが紹介されています。",
+      "publishedAt": "2026-12-02 22:03",
+      "publishedTs": 1796216580,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261202-00015190-toushin-000-1-view.jpg?exp=10800",
+      "summary": "日本年金機構によると、育休中の12月の賞与に対する社会保険料は、賞与支給月の末日を含み連続して1か月を超える育休を取得している場合に免除される仕組みとなっています。",
       "points": [
-        "Androidで煩わしい広告をブロックする無料の方法を紹介",
-        "プレミアムプランに入らなくても快適なブラウジングが可能に",
-        "アプリや動画サービスをすっきりと利用する実用的なテクニック"
+        "12月の賞与にかかる社会保険料の免除要件を解説",
+        "賞与支払月の末日を含み1か月超の育休取得が条件",
+        "賞与50万円の場合で約7万950円の本人負担が免除対象に"
       ],
-      "impact": "スマホの利便性向上や通信費・課金コストの節約に関心を持つガジェットユーザーの関心を集めます。",
+      "impact": "育児休業を取得している子育て世帯の家計管理や、年末の収入・支出計画に直接関わる重要な実務情報です。",
       "tags": [
-        "Android",
-        "ガジェット",
-        "ライフハック"
+        "育休",
+        "社会保険料",
+        "お金"
       ],
-      "url": "https://news.yahoo.co.jp/articles/9c6f8168ef1e641d51b9a8fc6be5692e777d8cbc?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/2adb0d4f1bc02440c1f66e43687f49170aac2cff?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "entertainment",
-      "title": "アニメ「ガールクラッシュ」ティザー公開",
+      "title": "アニメ『魔法騎士レイアース』来週の最終回を前にPV解禁",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-03 00:00",
-      "publishedTs": 1796223628,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261203-00000003-nataliec-000-1-view.jpg?exp=10800",
-      "summary": "K-POPアイドルを目指す少女たちの青春を描くタヤマ碧原作のTVアニメ「ガールクラッシュ」のティザービジュアルとスタッフ情報が公開されました。",
+      "publishedAt": "2026-12-03 00:15",
+      "publishedTs": 1796224500,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261203-00000381-oric-000-1-view.jpg?exp=10800",
+      "summary": "テレビ朝日系で放送中のアニメ『魔法騎士レイアース』は、第9話の放送後となる来週に第1クール最終話の第10話を迎える。",
       "points": [
-        "人気マンガ「ガールクラッシュ」のアニメ化が進行中",
-        "ティザービジュアルとメインスタッフ情報が解禁",
-        "K-POPを目指す少女たちの青春群像劇を描く"
+        "毎週水曜深夜に放送中の人気アニメシリーズ",
+        "第1クール最終話を前にクライマックスPVを解禁",
+        "これまでの物語の盛り上がりをファンに向けて訴求"
       ],
-      "impact": "アイドル文化や青春をテーマにした作品として、アニメファンや原作ファンの間で期待が高まっています。",
+      "impact": "放送のクライマックスに向けて視聴者の期待値や関連グッズの注目度が高まっています。",
       "tags": [
-        "ガールクラッシュ",
+        "魔法騎士レイアース",
         "アニメ",
-        "K-POP"
+        "オリコン"
       ],
-      "url": "https://news.yahoo.co.jp/articles/5c8fcebb3db5ee673c876668a979742796fe4714?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/8b7125557853fb7995c1e56c4ee59b7fccf714de?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "subculture",
-      "title": "「ファイアーエムブレム」ネイミーの魅力",
-      "source": "leohoshikawa.hatenablog.com",
-      "publishedAt": "2026-12-02 08:01",
-      "publishedTs": 1796166081,
-      "image": "https://cdn.image.st-hatena.com/image/scale/6eb50506a23ba9543bf51789ea869cdd66b84a47/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fl%2Fleohoshikawa%2F20260329%2F20260329202443.png",
-      "summary": "人気シミュレーションRPG「ファイアーエムブレム 聖魔の光石」に登場する、泣き虫なキャラクター「ネイミー」のプロフィールや魅力を紹介します。",
+      "title": "フリューの新作ACT『クライムライト』発売",
+      "source": "AUTOMATON",
+      "publishedAt": "2026-12-02 15:19",
+      "publishedTs": 1796192367,
+      "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261202-482141-header.jpg",
+      "summary": "フリューは、ポーカーの要素を取り入れた新作ローグライクアクション『クライムライト』のSteam版を発売しました。少女たちの切ない物語も描かれます。",
       "points": [
-        "聖魔の光石に登場するネイミーのキャラクター性を紹介",
-        "悲しいことがあるとすぐ泣いてしまう心優しい性格",
-        "関連アプリの声優情報や支援会話の相手についても解説"
+        "ポーカー要素による多彩なビルド構築",
+        "幻想的かつ切ない少女たちのストーリー",
+        "Steam版が12月1日より配信開始"
       ],
-      "impact": "往年の名作ゲームのキャラクターにスポットを当てることで、シリーズファンの間で懐古と共感を呼んでいます。",
+      "impact": "独自性の高いシステムと感情を揺さぶるシナリオで、インディーゲーム市場の注目を集めています。",
       "tags": [
-        "ファイアーエムブレム",
         "ゲーム",
-        "キャラクター"
+        "アクション",
+        "Steam"
       ],
-      "url": "https://leohoshikawa.hatenablog.com/entry/2026/12/02/060000",
+      "url": "https://automaton-media.com/articles/reportjp/20261202-482141/",
       "isAiEnriched": true
     },
     {
@@ -4546,68 +4546,68 @@ window.NEWS_DATA = {
     },
     {
       "category": "business",
-      "title": "一人暮らし年金生活、月約3万円の赤字試算",
+      "title": "Androidの広告をブロックする無料の選択肢",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-02 21:45",
-      "publishedTs": 1796215500,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261202-00015187-toushin-000-1-view.jpg?exp=10800",
-      "summary": "総務省の家計調査によると、65歳以上の一人暮らし無職世帯では毎月約2万9980円の赤字が発生しており、貯蓄500万円なら約14年、1000万円ならその倍の期間もつ計算となります。",
+      "publishedAt": "2026-12-02 21:51",
+      "publishedTs": 1796215861,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261202-00000005-biz_lifeh-000-1-view.jpg?exp=10800",
+      "summary": "Android端末でアプリや動画の広告に悩むユーザーに向け、有料プランに加入せずともすっきりと快適に利用できる無料の広告ブロック手法やアプリが紹介されています。",
       "points": [
-        "65歳以上の一人暮らし無職世帯は月平均約3万円の赤字",
-        "年間ではおよそ36万円の生活費不足が発生する構造",
-        "貯蓄500万円で約13年10か月、1000万円での持続期間を試算"
+        "Androidで煩わしい広告をブロックする無料の方法を紹介",
+        "プレミアムプランに入らなくても快適なブラウジングが可能に",
+        "アプリや動画サービスをすっきりと利用する実用的なテクニック"
       ],
-      "impact": "高齢期の資産寿命や老後資金の計画を見直すための重要なファイナンシャル指標となります。",
+      "impact": "スマホの利便性向上や通信費・課金コストの節約に関心を持つガジェットユーザーの関心を集めます。",
       "tags": [
-        "年金",
-        "老後資金",
-        "家計"
+        "Android",
+        "ガジェット",
+        "ライフハック"
       ],
-      "url": "https://news.yahoo.co.jp/articles/ff684ecefa2aae53d381db32d8d461d7f87d42e8?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/9c6f8168ef1e641d51b9a8fc6be5692e777d8cbc?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "entertainment",
-      "title": "「ゴジラ-0.0／C」モノクロ版が公開決定",
+      "title": "サツマカワRPGの「カツラなし姿」にでか美ちゃんも仰天",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-03 00:00",
-      "publishedTs": 1796223620,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261203-00000002-nataliee-000-1-view.jpg?exp=10800",
-      "summary": "ヒット映画「ゴジラ-0.0」のモノクロ映像版となる「ゴジラ-0.0／C」が1月22日より公開決定。キングギドラ未登場の白黒世界がIMAXでも同時上映されます。",
+      "publishedAt": "2026-12-03 00:10",
+      "publishedTs": 1796224202,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261203-00010001-nishispo-000-1-view.jpg?exp=10800",
+      "summary": "お笑い芸人サツマカワRPGがカツラを外した素顔の姿を公開し、妻のでか美ちゃんがガチでビビったと驚愕の声を上げ話題になっている。",
       "points": [
-        "「ゴジラ-0.0」のモノクロ版が1月22日より公開",
-        "YouTubeにて予告編映像が解禁される",
-        "IMAXスクリーンでの同時公開も決定"
+        "サツマカワRPGがトレードマークのカツラを外した姿",
+        "妻のでか美ちゃんが「ガチでビビった」と反応",
+        "「怖いけど面白い」とSNSで大きな反響"
       ],
-      "impact": "映像の質感にこだわったモノクロ版の劇場公開により、映画ファンの間で新たな鑑賞体験として話題になりそうです。",
+      "impact": "芸能人夫婦のユニークなやり取りやギャップのある姿がSNSで笑いを誘い、親しみを生んでいます。",
       "tags": [
-        "ゴジラ",
-        "映画",
-        "エンタメ"
+        "サツマカワRPG",
+        "でか美ちゃん",
+        "芸能"
       ],
-      "url": "https://news.yahoo.co.jp/articles/9db1146db65d1b70a69560cd1fe01f993f90c26a?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/f390be967ee2097176934d2ef183101a46b4507f?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "subculture",
-      "title": "フリューの新作ACT『クライムライト』発売",
-      "source": "AUTOMATON",
-      "publishedAt": "2026-12-02 15:19",
-      "publishedTs": 1796192367,
-      "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261202-482141-header.jpg",
-      "summary": "フリューは、ポーカーの要素を取り入れた新作ローグライクアクション『クライムライト』のSteam版を発売しました。少女たちの切ない物語も描かれます。",
+      "title": "Fang Pulseが新たなVTuber事務所「CY:CODE」を設立し本格始動",
+      "source": "PANORA",
+      "publishedAt": "2026-12-02 12:18",
+      "publishedTs": 1796181481,
+      "image": "https://asset.panora.tokyo/wp-content/uploads/2026/12/02121738/164714-1-f74c5e138cc63ac70e2b359a25917c85-2048x1152-1.webp",
+      "summary": "株式会社Fang Pulseが、新たなVTuber事務所「CY:CODE」を設立。運営する「ふぁんぐあくと -FANG ACT-」のYouTube部門として12月2日より本格始動します。",
       "points": [
-        "ポーカー要素による多彩なビルド構築",
-        "幻想的かつ切ない少女たちのストーリー",
-        "Steam版が12月1日より配信開始"
+        "株式会社Fang Pulseが新VTuber事務所「CY:CODE」を設立",
+        "既存の「ふぁんぐあくと -FANG ACT-」のYouTube部門として展開",
+        "12月2日より新たな体制での本格的な活動がスタート"
       ],
-      "impact": "独自性の高いシステムと感情を揺さぶるシナリオで、インディーゲーム市場の注目を集めています。",
+      "impact": "バーチャルライバー業界において、新事務所の立ち上げと今後のタレント展開が業界のトレンドに影響を与えます。",
       "tags": [
-        "ゲーム",
-        "アクション",
-        "Steam"
+        "VTuber",
+        "CY:CODE",
+        "Fang Pulse"
       ],
-      "url": "https://automaton-media.com/articles/reportjp/20261202-482141/",
+      "url": "https://panora.tokyo/archives/165434",
       "isAiEnriched": true
     }
   ]
