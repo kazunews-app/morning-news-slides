@@ -1,71 +1,71 @@
 window.NEWS_DATA = {
   "date": "2026年12月5日 (土)",
-  "updatedAt": "2026-12-05 03:35",
+  "updatedAt": "2026-12-05 04:47",
   "title": "TREND NEWS",
   "keywords": [
-    "マインクラフト",
-    "後藤真希",
-    "PICO Space Pro",
-    "キム・ウビン",
-    "為替相場"
+    "ビットコイン",
+    "中国中車",
+    "国家公務員",
+    "地域手当",
+    "経済安全保障"
   ],
   "weatherCities": [
     {
       "name": "札幌",
       "region": "北海道",
-      "temp": -2,
+      "temp": 1,
       "code": 71,
-      "wind": 4,
+      "wind": 21,
       "maxTemp": 1,
       "minTemp": -4,
       "pop": 100,
       "hourly": [
         {
-          "time": "03:00",
+          "time": "04:00",
           "code": 71,
-          "temp": -2,
+          "temp": -1,
           "pop": 96
         },
         {
-          "time": "06:00",
-          "code": 85,
-          "temp": 1,
-          "pop": 92
+          "time": "07:00",
+          "code": 71,
+          "temp": 0,
+          "pop": 78
         },
         {
-          "time": "09:00",
-          "code": 85,
-          "temp": 1,
-          "pop": 45
-        },
-        {
-          "time": "12:00",
+          "time": "10:00",
           "code": 71,
           "temp": 1,
-          "pop": 35
+          "pop": 39
         },
         {
-          "time": "15:00",
+          "time": "13:00",
           "code": 71,
           "temp": 1,
-          "pop": 20
+          "pop": 31
         },
         {
-          "time": "18:00",
-          "code": 85,
+          "time": "16:00",
+          "code": 3,
+          "temp": 0,
+          "pop": 13
+        },
+        {
+          "time": "19:00",
+          "code": 71,
           "temp": -1,
           "pop": 0
         },
         {
-          "time": "21:00",
+          "time": "22:00",
           "code": 3,
-          "temp": -2,
+          "temp": -3,
           "pop": 0
         },
         {
-          "time": "00:00",
-          "code": 3,
-          "temp": -4,
+          "time": "01:00",
+          "code": 45,
+          "temp": -6,
           "pop": 0
         }
       ],
@@ -81,16 +81,16 @@ window.NEWS_DATA = {
         {
           "date": "12/6",
           "dow": "明日",
-          "code": 51,
-          "maxTemp": 1,
-          "minTemp": -8,
+          "code": 85,
+          "maxTemp": 0,
+          "minTemp": -9,
           "pop": 6
         },
         {
           "date": "12/7",
           "dow": "月",
           "code": 85,
-          "maxTemp": 0,
+          "maxTemp": 1,
           "minTemp": -7,
           "pop": 43
         },
@@ -105,25 +105,25 @@ window.NEWS_DATA = {
         {
           "date": "12/9",
           "dow": "水",
-          "code": 71,
-          "maxTemp": 1,
+          "code": 85,
+          "maxTemp": 0,
           "minTemp": -5,
           "pop": 51
         },
         {
           "date": "12/10",
           "dow": "木",
-          "code": 45,
-          "maxTemp": -4,
-          "minTemp": -12,
+          "code": 71,
+          "maxTemp": -3,
+          "minTemp": -15,
           "pop": 51
         },
         {
           "date": "12/11",
           "dow": "金",
           "code": 45,
-          "maxTemp": -2,
-          "minTemp": -12,
+          "maxTemp": -4,
+          "minTemp": -15,
           "pop": 35
         }
       ]
@@ -132,59 +132,59 @@ window.NEWS_DATA = {
       "name": "仙台",
       "region": "東北",
       "temp": 4,
-      "code": 0,
+      "code": 1,
       "wind": 5,
-      "maxTemp": 13,
+      "maxTemp": 12,
       "minTemp": 3,
       "pop": 7,
       "hourly": [
         {
-          "time": "03:00",
+          "time": "04:00",
           "code": 0,
           "temp": 4,
           "pop": 0
         },
         {
-          "time": "06:00",
+          "time": "07:00",
           "code": 2,
           "temp": 6,
           "pop": 0
         },
         {
-          "time": "09:00",
+          "time": "10:00",
           "code": 2,
-          "temp": 8,
+          "temp": 9,
           "pop": 0
         },
         {
-          "time": "12:00",
+          "time": "13:00",
           "code": 1,
           "temp": 12,
           "pop": 0
         },
         {
-          "time": "15:00",
+          "time": "16:00",
           "code": 1,
-          "temp": 13,
+          "temp": 11,
           "pop": 0
         },
         {
-          "time": "18:00",
-          "code": 1,
-          "temp": 10,
+          "time": "19:00",
+          "code": 2,
+          "temp": 9,
           "pop": 0
         },
         {
-          "time": "21:00",
+          "time": "22:00",
           "code": 2,
           "temp": 8,
-          "pop": 2
+          "pop": 4
         },
         {
-          "time": "00:00",
-          "code": 2,
-          "temp": 8,
-          "pop": 16
+          "time": "01:00",
+          "code": 51,
+          "temp": 7,
+          "pop": 37
         }
       ],
       "daily": [
@@ -192,15 +192,15 @@ window.NEWS_DATA = {
           "date": "12/5",
           "dow": "今日",
           "code": 3,
-          "maxTemp": 13,
+          "maxTemp": 12,
           "minTemp": 3,
           "pop": 7
         },
         {
           "date": "12/6",
           "dow": "明日",
-          "code": 53,
-          "maxTemp": 11,
+          "code": 61,
+          "maxTemp": 12,
           "minTemp": 6,
           "pop": 100
         },
@@ -215,33 +215,33 @@ window.NEWS_DATA = {
         {
           "date": "12/8",
           "dow": "火",
-          "code": 53,
-          "maxTemp": 10,
+          "code": 61,
+          "maxTemp": 14,
           "minTemp": 6,
           "pop": 67
         },
         {
           "date": "12/9",
           "dow": "水",
-          "code": 3,
-          "maxTemp": 13,
-          "minTemp": 6,
+          "code": 51,
+          "maxTemp": 14,
+          "minTemp": 7,
           "pop": 41
         },
         {
           "date": "12/10",
           "dow": "木",
-          "code": 53,
-          "maxTemp": 6,
-          "minTemp": 3,
+          "code": 61,
+          "maxTemp": 7,
+          "minTemp": 4,
           "pop": 65
         },
         {
           "date": "12/11",
           "dow": "金",
-          "code": 51,
+          "code": 3,
           "maxTemp": 11,
-          "minTemp": 4,
+          "minTemp": 5,
           "pop": 33
         }
       ]
@@ -249,7 +249,7 @@ window.NEWS_DATA = {
     {
       "name": "新潟",
       "region": "北陸",
-      "temp": 8,
+      "temp": 9,
       "code": 1,
       "wind": 16,
       "maxTemp": 12,
@@ -257,52 +257,52 @@ window.NEWS_DATA = {
       "pop": 100,
       "hourly": [
         {
-          "time": "03:00",
-          "code": 1,
+          "time": "04:00",
+          "code": 0,
           "temp": 8,
-          "pop": 0
+          "pop": 30
         },
         {
-          "time": "06:00",
-          "code": 3,
+          "time": "07:00",
+          "code": 63,
           "temp": 10,
           "pop": 100
         },
         {
-          "time": "09:00",
-          "code": 51,
-          "temp": 10,
-          "pop": 92
-        },
-        {
-          "time": "12:00",
-          "code": 51,
-          "temp": 12,
-          "pop": 10
-        },
-        {
-          "time": "15:00",
-          "code": 2,
-          "temp": 12,
-          "pop": 6
-        },
-        {
-          "time": "18:00",
+          "time": "10:00",
           "code": 3,
+          "temp": 10,
+          "pop": 67
+        },
+        {
+          "time": "13:00",
+          "code": 1,
+          "temp": 12,
+          "pop": 3
+        },
+        {
+          "time": "16:00",
+          "code": 1,
+          "temp": 12,
+          "pop": 4
+        },
+        {
+          "time": "19:00",
+          "code": 2,
           "temp": 11,
           "pop": 0
         },
         {
-          "time": "21:00",
-          "code": 2,
-          "temp": 10,
-          "pop": 0
+          "time": "22:00",
+          "code": 63,
+          "temp": 11,
+          "pop": 4
         },
         {
-          "time": "00:00",
-          "code": 51,
-          "temp": 10,
-          "pop": 22
+          "time": "01:00",
+          "code": 55,
+          "temp": 11,
+          "pop": 43
         }
       ],
       "daily": [
@@ -317,7 +317,7 @@ window.NEWS_DATA = {
         {
           "date": "12/6",
           "dow": "明日",
-          "code": 61,
+          "code": 63,
           "maxTemp": 14,
           "minTemp": 10,
           "pop": 100
@@ -333,7 +333,7 @@ window.NEWS_DATA = {
         {
           "date": "12/8",
           "dow": "火",
-          "code": 61,
+          "code": 80,
           "maxTemp": 13,
           "minTemp": 11,
           "pop": 96
@@ -341,8 +341,8 @@ window.NEWS_DATA = {
         {
           "date": "12/9",
           "dow": "水",
-          "code": 51,
-          "maxTemp": 12,
+          "code": 53,
+          "maxTemp": 13,
           "minTemp": 9,
           "pop": 67
         },
@@ -351,7 +351,7 @@ window.NEWS_DATA = {
           "dow": "木",
           "code": 61,
           "maxTemp": 10,
-          "minTemp": 7,
+          "minTemp": 8,
           "pop": 76
         },
         {
@@ -367,60 +367,60 @@ window.NEWS_DATA = {
     {
       "name": "金沢",
       "region": "北陸",
-      "temp": 10,
-      "code": 0,
+      "temp": 12,
+      "code": 1,
       "wind": 10,
       "maxTemp": 18,
-      "minTemp": 8,
+      "minTemp": 9,
       "pop": 56,
       "hourly": [
         {
-          "time": "03:00",
-          "code": 0,
-          "temp": 10,
+          "time": "04:00",
+          "code": 1,
+          "temp": 11,
           "pop": 0
         },
         {
-          "time": "06:00",
+          "time": "07:00",
           "code": 1,
           "temp": 12,
-          "pop": 0
+          "pop": 1
         },
         {
-          "time": "09:00",
+          "time": "10:00",
           "code": 0,
-          "temp": 15,
+          "temp": 16,
           "pop": 2
         },
         {
-          "time": "12:00",
-          "code": 0,
-          "temp": 17,
-          "pop": 0
-        },
-        {
-          "time": "15:00",
-          "code": 0,
-          "temp": 17,
-          "pop": 0
-        },
-        {
-          "time": "18:00",
+          "time": "13:00",
           "code": 1,
-          "temp": 15,
+          "temp": 18,
           "pop": 0
         },
         {
-          "time": "21:00",
+          "time": "16:00",
+          "code": 2,
+          "temp": 16,
+          "pop": 0
+        },
+        {
+          "time": "19:00",
+          "code": 51,
+          "temp": 14,
+          "pop": 13
+        },
+        {
+          "time": "22:00",
           "code": 61,
           "temp": 13,
-          "pop": 45
+          "pop": 52
         },
         {
-          "time": "00:00",
-          "code": 53,
-          "temp": 12,
-          "pop": 61
+          "time": "01:00",
+          "code": 51,
+          "temp": 13,
+          "pop": 70
         }
       ],
       "daily": [
@@ -429,15 +429,15 @@ window.NEWS_DATA = {
           "dow": "今日",
           "code": 61,
           "maxTemp": 18,
-          "minTemp": 8,
+          "minTemp": 9,
           "pop": 56
         },
         {
           "date": "12/6",
           "dow": "明日",
-          "code": 65,
-          "maxTemp": 17,
-          "minTemp": 12,
+          "code": 63,
+          "maxTemp": 16,
+          "minTemp": 13,
           "pop": 100
         },
         {
@@ -451,33 +451,33 @@ window.NEWS_DATA = {
         {
           "date": "12/8",
           "dow": "火",
-          "code": 81,
-          "maxTemp": 15,
-          "minTemp": 12,
+          "code": 80,
+          "maxTemp": 14,
+          "minTemp": 11,
           "pop": 94
         },
         {
           "date": "12/9",
           "dow": "水",
           "code": 53,
-          "maxTemp": 12,
-          "minTemp": 9,
+          "maxTemp": 11,
+          "minTemp": 10,
           "pop": 84
         },
         {
           "date": "12/10",
           "dow": "木",
-          "code": 53,
-          "maxTemp": 12,
+          "code": 80,
+          "maxTemp": 13,
           "minTemp": 9,
           "pop": 86
         },
         {
           "date": "12/11",
           "dow": "金",
-          "code": 51,
-          "maxTemp": 16,
-          "minTemp": 9,
+          "code": 3,
+          "maxTemp": 14,
+          "minTemp": 8,
           "pop": 33
         }
       ]
@@ -487,65 +487,65 @@ window.NEWS_DATA = {
       "region": "関東",
       "temp": 7,
       "code": 0,
-      "wind": 5,
+      "wind": 4,
       "maxTemp": 16,
       "minTemp": 6,
       "pop": 3,
       "hourly": [
         {
-          "time": "03:00",
+          "time": "04:00",
           "code": 0,
           "temp": 7,
           "pop": 0
         },
         {
-          "time": "06:00",
+          "time": "07:00",
           "code": 0,
-          "temp": 7,
+          "temp": 6,
           "pop": 0
         },
         {
-          "time": "09:00",
+          "time": "10:00",
           "code": 0,
-          "temp": 9,
+          "temp": 12,
           "pop": 0
         },
         {
-          "time": "12:00",
-          "code": 0,
-          "temp": 15,
-          "pop": 0
-        },
-        {
-          "time": "15:00",
+          "time": "13:00",
           "code": 0,
           "temp": 16,
           "pop": 0
         },
         {
-          "time": "18:00",
-          "code": 1,
-          "temp": 13,
+          "time": "16:00",
+          "code": 0,
+          "temp": 15,
           "pop": 0
         },
         {
-          "time": "21:00",
+          "time": "19:00",
+          "code": 2,
+          "temp": 12,
+          "pop": 0
+        },
+        {
+          "time": "22:00",
           "code": 3,
           "temp": 11,
-          "pop": 0
+          "pop": 1
         },
         {
-          "time": "00:00",
-          "code": 51,
+          "time": "01:00",
+          "code": 3,
           "temp": 10,
-          "pop": 4
+          "pop": 5
         }
       ],
       "daily": [
         {
           "date": "12/5",
           "dow": "今日",
-          "code": 51,
+          "code": 3,
           "maxTemp": 16,
           "minTemp": 6,
           "pop": 3
@@ -553,8 +553,8 @@ window.NEWS_DATA = {
         {
           "date": "12/6",
           "dow": "明日",
-          "code": 63,
-          "maxTemp": 13,
+          "code": 51,
+          "maxTemp": 15,
           "minTemp": 10,
           "pop": 59
         },
@@ -569,15 +569,15 @@ window.NEWS_DATA = {
         {
           "date": "12/8",
           "dow": "火",
-          "code": 81,
-          "maxTemp": 14,
+          "code": 55,
+          "maxTemp": 16,
           "minTemp": 11,
           "pop": 80
         },
         {
           "date": "12/9",
           "dow": "水",
-          "code": 51,
+          "code": 81,
           "maxTemp": 14,
           "minTemp": 11,
           "pop": 62
@@ -585,9 +585,9 @@ window.NEWS_DATA = {
         {
           "date": "12/10",
           "dow": "木",
-          "code": 53,
+          "code": 81,
           "maxTemp": 11,
-          "minTemp": 9,
+          "minTemp": 8,
           "pop": 57
         },
         {
@@ -595,7 +595,7 @@ window.NEWS_DATA = {
           "dow": "金",
           "code": 3,
           "maxTemp": 12,
-          "minTemp": 9,
+          "minTemp": 8,
           "pop": 36
         }
       ]
@@ -611,52 +611,52 @@ window.NEWS_DATA = {
       "pop": 51,
       "hourly": [
         {
-          "time": "03:00",
-          "code": 0,
-          "temp": 6,
-          "pop": 0
-        },
-        {
-          "time": "06:00",
+          "time": "04:00",
           "code": 0,
           "temp": 5,
           "pop": 0
         },
         {
-          "time": "09:00",
+          "time": "07:00",
           "code": 0,
-          "temp": 8,
+          "temp": 5,
           "pop": 0
         },
         {
-          "time": "12:00",
+          "time": "10:00",
           "code": 0,
-          "temp": 14,
+          "temp": 10,
           "pop": 0
         },
         {
-          "time": "15:00",
+          "time": "13:00",
           "code": 1,
+          "temp": 15,
+          "pop": 0
+        },
+        {
+          "time": "16:00",
+          "code": 2,
           "temp": 16,
           "pop": 0
         },
         {
-          "time": "18:00",
-          "code": 3,
-          "temp": 14,
-          "pop": 0
-        },
-        {
-          "time": "21:00",
-          "code": 2,
+          "time": "19:00",
+          "code": 1,
           "temp": 13,
-          "pop": 20
+          "pop": 4
         },
         {
-          "time": "00:00",
-          "code": 2,
+          "time": "22:00",
+          "code": 51,
           "temp": 12,
-          "pop": 65
+          "pop": 34
+        },
+        {
+          "time": "01:00",
+          "code": 61,
+          "temp": 11,
+          "pop": 73
         }
       ],
       "daily": [
@@ -671,8 +671,8 @@ window.NEWS_DATA = {
         {
           "date": "12/6",
           "dow": "明日",
-          "code": 63,
-          "maxTemp": 16,
+          "code": 65,
+          "maxTemp": 18,
           "minTemp": 11,
           "pop": 100
         },
@@ -688,32 +688,32 @@ window.NEWS_DATA = {
           "date": "12/8",
           "dow": "火",
           "code": 81,
-          "maxTemp": 20,
-          "minTemp": 14,
+          "maxTemp": 18,
+          "minTemp": 13,
           "pop": 92
         },
         {
           "date": "12/9",
           "dow": "水",
-          "code": 80,
-          "maxTemp": 17,
-          "minTemp": 12,
+          "code": 55,
+          "maxTemp": 14,
+          "minTemp": 11,
           "pop": 38
         },
         {
           "date": "12/10",
           "dow": "木",
-          "code": 80,
-          "maxTemp": 16,
-          "minTemp": 12,
+          "code": 55,
+          "maxTemp": 17,
+          "minTemp": 10,
           "pop": 67
         },
         {
           "date": "12/11",
           "dow": "金",
-          "code": 51,
+          "code": 3,
           "maxTemp": 17,
-          "minTemp": 11,
+          "minTemp": 8,
           "pop": 31
         }
       ]
@@ -721,60 +721,60 @@ window.NEWS_DATA = {
     {
       "name": "大阪",
       "region": "近畿",
-      "temp": 7,
+      "temp": 6,
       "code": 0,
-      "wind": 5,
+      "wind": 4,
       "maxTemp": 16,
       "minTemp": 6,
       "pop": 75,
       "hourly": [
         {
-          "time": "03:00",
-          "code": 0,
-          "temp": 7,
-          "pop": 0
-        },
-        {
-          "time": "06:00",
+          "time": "04:00",
           "code": 0,
           "temp": 6,
           "pop": 0
         },
         {
-          "time": "09:00",
+          "time": "07:00",
           "code": 0,
-          "temp": 9,
+          "temp": 6,
           "pop": 0
         },
         {
-          "time": "12:00",
+          "time": "10:00",
           "code": 1,
-          "temp": 14,
+          "temp": 11,
           "pop": 0
         },
         {
-          "time": "15:00",
+          "time": "13:00",
           "code": 1,
+          "temp": 15,
+          "pop": 0
+        },
+        {
+          "time": "16:00",
+          "code": 2,
           "temp": 16,
           "pop": 0
         },
         {
-          "time": "18:00",
-          "code": 2,
+          "time": "19:00",
+          "code": 1,
           "temp": 14,
-          "pop": 2
+          "pop": 16
         },
         {
-          "time": "21:00",
+          "time": "22:00",
           "code": 2,
           "temp": 13,
-          "pop": 51
+          "pop": 64
         },
         {
-          "time": "00:00",
-          "code": 2,
-          "temp": 13,
-          "pop": 82
+          "time": "01:00",
+          "code": 51,
+          "temp": 14,
+          "pop": 81
         }
       ],
       "daily": [
@@ -789,9 +789,9 @@ window.NEWS_DATA = {
         {
           "date": "12/6",
           "dow": "明日",
-          "code": 63,
+          "code": 65,
           "maxTemp": 20,
-          "minTemp": 13,
+          "minTemp": 14,
           "pop": 98
         },
         {
@@ -806,24 +806,24 @@ window.NEWS_DATA = {
           "date": "12/8",
           "dow": "火",
           "code": 81,
-          "maxTemp": 20,
-          "minTemp": 16,
+          "maxTemp": 19,
+          "minTemp": 14,
           "pop": 86
         },
         {
           "date": "12/9",
           "dow": "水",
-          "code": 51,
-          "maxTemp": 16,
+          "code": 53,
+          "maxTemp": 15,
           "minTemp": 12,
           "pop": 24
         },
         {
           "date": "12/10",
           "dow": "木",
-          "code": 51,
-          "maxTemp": 17,
-          "minTemp": 11,
+          "code": 53,
+          "maxTemp": 16,
+          "minTemp": 10,
           "pop": 53
         },
         {
@@ -831,7 +831,7 @@ window.NEWS_DATA = {
           "dow": "金",
           "code": 3,
           "maxTemp": 16,
-          "minTemp": 11,
+          "minTemp": 8,
           "pop": 19
         }
       ]
@@ -841,58 +841,58 @@ window.NEWS_DATA = {
       "region": "中国",
       "temp": 10,
       "code": 1,
-      "wind": 4,
+      "wind": 5,
       "maxTemp": 18,
       "minTemp": 9,
       "pop": 82,
       "hourly": [
         {
-          "time": "03:00",
+          "time": "04:00",
           "code": 0,
           "temp": 10,
           "pop": 0
         },
         {
-          "time": "06:00",
-          "code": 3,
-          "temp": 10,
-          "pop": 0
-        },
-        {
-          "time": "09:00",
-          "code": 3,
-          "temp": 11,
-          "pop": 2
-        },
-        {
-          "time": "12:00",
-          "code": 1,
-          "temp": 15,
-          "pop": 0
-        },
-        {
-          "time": "15:00",
+          "time": "07:00",
           "code": 2,
-          "temp": 17,
-          "pop": 18
+          "temp": 9,
+          "pop": 1
         },
         {
-          "time": "18:00",
+          "time": "10:00",
+          "code": 1,
+          "temp": 12,
+          "pop": 1
+        },
+        {
+          "time": "13:00",
+          "code": 1,
+          "temp": 16,
+          "pop": 4
+        },
+        {
+          "time": "16:00",
+          "code": 51,
+          "temp": 16,
+          "pop": 29
+        },
+        {
+          "time": "19:00",
           "code": 2,
           "temp": 16,
-          "pop": 55
+          "pop": 65
         },
         {
-          "time": "21:00",
-          "code": 3,
-          "temp": 17,
-          "pop": 80
+          "time": "22:00",
+          "code": 2,
+          "temp": 18,
+          "pop": 82
         },
         {
-          "time": "00:00",
+          "time": "01:00",
           "code": 51,
           "temp": 18,
-          "pop": 80
+          "pop": 82
         }
       ],
       "daily": [
@@ -908,7 +908,7 @@ window.NEWS_DATA = {
           "date": "12/6",
           "dow": "明日",
           "code": 63,
-          "maxTemp": 18,
+          "maxTemp": 19,
           "minTemp": 17,
           "pop": 100
         },
@@ -924,16 +924,16 @@ window.NEWS_DATA = {
           "date": "12/8",
           "dow": "火",
           "code": 65,
-          "maxTemp": 18,
-          "minTemp": 14,
+          "maxTemp": 19,
+          "minTemp": 15,
           "pop": 82
         },
         {
           "date": "12/9",
           "dow": "水",
-          "code": 53,
+          "code": 51,
           "maxTemp": 15,
-          "minTemp": 12,
+          "minTemp": 13,
           "pop": 45
         },
         {
@@ -941,15 +941,15 @@ window.NEWS_DATA = {
           "dow": "木",
           "code": 53,
           "maxTemp": 16,
-          "minTemp": 11,
+          "minTemp": 8,
           "pop": 51
         },
         {
           "date": "12/11",
           "dow": "金",
-          "code": 51,
-          "maxTemp": 17,
-          "minTemp": 9,
+          "code": 3,
+          "maxTemp": 15,
+          "minTemp": 7,
           "pop": 14
         }
       ]
@@ -957,69 +957,69 @@ window.NEWS_DATA = {
     {
       "name": "高知",
       "region": "四国",
-      "temp": 10,
-      "code": 1,
-      "wind": 5,
+      "temp": 9,
+      "code": 0,
+      "wind": 6,
       "maxTemp": 19,
-      "minTemp": 10,
+      "minTemp": 9,
       "pop": 32,
       "hourly": [
         {
-          "time": "03:00",
-          "code": 0,
-          "temp": 10,
+          "time": "04:00",
+          "code": 1,
+          "temp": 9,
           "pop": 0
         },
         {
-          "time": "06:00",
+          "time": "07:00",
           "code": 0,
-          "temp": 10,
+          "temp": 9,
           "pop": 0
         },
         {
-          "time": "09:00",
+          "time": "10:00",
           "code": 0,
-          "temp": 13,
+          "temp": 16,
           "pop": 0
         },
         {
-          "time": "12:00",
-          "code": 0,
-          "temp": 18,
-          "pop": 0
-        },
-        {
-          "time": "15:00",
+          "time": "13:00",
           "code": 0,
           "temp": 19,
           "pop": 0
         },
         {
-          "time": "18:00",
+          "time": "16:00",
           "code": 1,
-          "temp": 16,
+          "temp": 18,
           "pop": 0
         },
         {
-          "time": "21:00",
+          "time": "19:00",
           "code": 2,
           "temp": 16,
-          "pop": 16
+          "pop": 4
         },
         {
-          "time": "00:00",
+          "time": "22:00",
           "code": 2,
           "temp": 16,
-          "pop": 43
+          "pop": 23
+        },
+        {
+          "time": "01:00",
+          "code": 2,
+          "temp": 16,
+          "pop": 59
         }
       ],
       "daily": [
         {
           "date": "12/5",
           "dow": "今日",
-          "code": 3,
+          "code": 2,
           "maxTemp": 19,
-          "minTemp": 10,
+          "minTemp": 9,
           "pop": 32
         },
         {
@@ -1043,31 +1043,31 @@ window.NEWS_DATA = {
           "dow": "火",
           "code": 63,
           "maxTemp": 25,
-          "minTemp": 17,
+          "minTemp": 16,
           "pop": 82
         },
         {
           "date": "12/9",
           "dow": "水",
-          "code": 80,
-          "maxTemp": 20,
-          "minTemp": 17,
+          "code": 55,
+          "maxTemp": 18,
+          "minTemp": 16,
           "pop": 71
         },
         {
           "date": "12/10",
           "dow": "木",
-          "code": 80,
-          "maxTemp": 19,
-          "minTemp": 15,
+          "code": 81,
+          "maxTemp": 20,
+          "minTemp": 13,
           "pop": 67
         },
         {
           "date": "12/11",
           "dow": "金",
           "code": 53,
-          "maxTemp": 20,
-          "minTemp": 12,
+          "maxTemp": 19,
+          "minTemp": 10,
           "pop": 36
         }
       ]
@@ -1076,59 +1076,59 @@ window.NEWS_DATA = {
       "name": "福岡",
       "region": "九州",
       "temp": 14,
-      "code": 2,
-      "wind": 9,
+      "code": 1,
+      "wind": 10,
       "maxTemp": 21,
       "minTemp": 14,
       "pop": 90,
       "hourly": [
         {
-          "time": "03:00",
-          "code": 1,
-          "temp": 14,
-          "pop": 0
-        },
-        {
-          "time": "06:00",
-          "code": 3,
-          "temp": 14,
-          "pop": 4
-        },
-        {
-          "time": "09:00",
-          "code": 1,
-          "temp": 15,
-          "pop": 0
-        },
-        {
-          "time": "12:00",
-          "code": 1,
-          "temp": 20,
-          "pop": 51
-        },
-        {
-          "time": "15:00",
-          "code": 1,
-          "temp": 20,
-          "pop": 49
-        },
-        {
-          "time": "18:00",
-          "code": 3,
-          "temp": 20,
-          "pop": 90
-        },
-        {
-          "time": "21:00",
+          "time": "04:00",
           "code": 2,
-          "temp": 21,
-          "pop": 80
+          "temp": 14,
+          "pop": 1
         },
         {
-          "time": "00:00",
+          "time": "07:00",
+          "code": 2,
+          "temp": 14,
+          "pop": 1
+        },
+        {
+          "time": "10:00",
+          "code": 1,
+          "temp": 16,
+          "pop": 15
+        },
+        {
+          "time": "13:00",
+          "code": 1,
+          "temp": 20,
+          "pop": 53
+        },
+        {
+          "time": "16:00",
+          "code": 1,
+          "temp": 20,
+          "pop": 61
+        },
+        {
+          "time": "19:00",
+          "code": 2,
+          "temp": 20,
+          "pop": 90
+        },
+        {
+          "time": "22:00",
+          "code": 1,
+          "temp": 20,
+          "pop": 82
+        },
+        {
+          "time": "01:00",
           "code": 1,
           "temp": 21,
-          "pop": 90
+          "pop": 94
         }
       ],
       "daily": [
@@ -1160,16 +1160,16 @@ window.NEWS_DATA = {
           "date": "12/8",
           "dow": "火",
           "code": 55,
-          "maxTemp": 20,
-          "minTemp": 17,
+          "maxTemp": 21,
+          "minTemp": 18,
           "pop": 84
         },
         {
           "date": "12/9",
           "dow": "水",
-          "code": 55,
+          "code": 51,
           "maxTemp": 19,
-          "minTemp": 15,
+          "minTemp": 16,
           "pop": 45
         },
         {
@@ -1177,14 +1177,14 @@ window.NEWS_DATA = {
           "dow": "木",
           "code": 53,
           "maxTemp": 18,
-          "minTemp": 14,
+          "minTemp": 12,
           "pop": 55
         },
         {
           "date": "12/11",
           "dow": "金",
           "code": 51,
-          "maxTemp": 16,
+          "maxTemp": 15,
           "minTemp": 11,
           "pop": 22
         }
@@ -1194,57 +1194,57 @@ window.NEWS_DATA = {
       "name": "那覇",
       "region": "沖縄",
       "temp": 22,
-      "code": 1,
-      "wind": 9,
+      "code": 2,
+      "wind": 11,
       "maxTemp": 26,
       "minTemp": 22,
       "pop": 2,
       "hourly": [
         {
-          "time": "03:00",
+          "time": "04:00",
           "code": 1,
           "temp": 22,
           "pop": 0
         },
         {
-          "time": "06:00",
+          "time": "07:00",
           "code": 1,
           "temp": 22,
           "pop": 0
         },
         {
-          "time": "09:00",
-          "code": 1,
-          "temp": 24,
-          "pop": 0
-        },
-        {
-          "time": "12:00",
+          "time": "10:00",
           "code": 2,
           "temp": 25,
-          "pop": 2
+          "pop": 1
         },
         {
-          "time": "15:00",
+          "time": "13:00",
           "code": 1,
           "temp": 26,
           "pop": 2
         },
         {
-          "time": "18:00",
-          "code": 3,
-          "temp": 24,
-          "pop": 0
+          "time": "16:00",
+          "code": 2,
+          "temp": 25,
+          "pop": 1
         },
         {
-          "time": "21:00",
+          "time": "19:00",
           "code": 2,
           "temp": 24,
           "pop": 0
         },
         {
-          "time": "00:00",
-          "code": 3,
+          "time": "22:00",
+          "code": 1,
+          "temp": 24,
+          "pop": 0
+        },
+        {
+          "time": "01:00",
+          "code": 2,
           "temp": 24,
           "pop": 0
         }
@@ -1253,7 +1253,7 @@ window.NEWS_DATA = {
         {
           "date": "12/5",
           "dow": "今日",
-          "code": 3,
+          "code": 51,
           "maxTemp": 26,
           "minTemp": 22,
           "pop": 2
@@ -1263,7 +1263,7 @@ window.NEWS_DATA = {
           "dow": "明日",
           "code": 51,
           "maxTemp": 26,
-          "minTemp": 24,
+          "minTemp": 23,
           "pop": 25
         },
         {
@@ -1271,7 +1271,7 @@ window.NEWS_DATA = {
           "dow": "月",
           "code": 3,
           "maxTemp": 26,
-          "minTemp": 23,
+          "minTemp": 24,
           "pop": 2
         },
         {
@@ -1286,8 +1286,8 @@ window.NEWS_DATA = {
           "date": "12/9",
           "dow": "水",
           "code": 51,
-          "maxTemp": 26,
-          "minTemp": 22,
+          "maxTemp": 25,
+          "minTemp": 23,
           "pop": 30
         },
         {
@@ -1295,15 +1295,15 @@ window.NEWS_DATA = {
           "dow": "木",
           "code": 95,
           "maxTemp": 24,
-          "minTemp": 20,
+          "minTemp": 21,
           "pop": 79
         },
         {
           "date": "12/11",
           "dow": "金",
-          "code": 80,
+          "code": 55,
           "maxTemp": 24,
-          "minTemp": 20,
+          "minTemp": 21,
           "pop": 65
         }
       ]
@@ -1664,24 +1664,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "tech",
-      "title": "ASUSの軽量ゲーミングマウスにAmazon専売のアクアブルー追加",
+      "title": "ビットコインが5万ドル割れ、4万ドル台へ下落",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-05 00:02",
-      "publishedTs": 1796396520,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261205-00000003-impahw-000-1-view.jpg?exp=10800",
-      "summary": "ASUSの重量調整対応ワイヤレスゲーミングマウス「ROG Gladius IV Ace」に、新色アクアブルーが登場しました。",
+      "publishedAt": "2026-12-05 04:40",
+      "publishedTs": 1796413226,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261205-00414371-coindesk-000-2-view.jpg?exp=10800",
+      "summary": "暗号資産ビットコインの価格が日本時間12月5日未明に5万ドル（約805万円）を割り込み、4万ドル台へと下落した。市場の動向に注目が集まっている。",
       "points": [
-        "重量調整に対応した高性能ゲーミングマウス",
-        "Amazon専売の新色「Aqua Blue」が追加",
-        "デザイン性と機能性を両立した人気の周辺機器"
+        "12月5日午前3時5分ごろに5万ドルを下回った",
+        "日本円換算で約805万円（1ドル161円）の水準",
+        "午前4時37分時点でも4万ドル台で推移している"
       ],
-      "impact": "PCゲーマーの選択肢が広がり、好みに合わせたデバイスカラーコーディネートが可能になります。",
+      "impact": "暗号資産市場全体の下落圧力となる可能性があり、関連銘柄や投資家のリスク管理、今後の相場動向に注意が必要です。",
       "tags": [
-        "ASUS",
-        "ゲーミングデバイス",
-        "周辺機器"
+        "ビットコイン",
+        "暗号資産",
+        "相場速報"
       ],
-      "url": "https://news.yahoo.co.jp/articles/26f3791950d4c47fab13efe23e30dad49e463d4a?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/3008c234c5d66789ac87a2d56942ce3aa4eec4c8?source=rss",
       "isAiEnriched": true
     },
     {
@@ -1774,24 +1774,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "tech",
-      "title": "12ボタン搭載のASUS製MMO向けワイヤレスマウスが登場",
+      "title": "ASUSの軽量ゲーミングマウスにAmazon専売のアクアブルー追加",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-05 00:01",
-      "publishedTs": 1796396460,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261205-00000002-impahw-000-1-view.jpg?exp=10800",
-      "summary": "ASUSから12ボタンを搭載し、重量や重心の調整にも対応したMMO・MOBA向けワイヤレスゲーミングマウスが発売されました。",
+      "publishedAt": "2026-12-05 00:02",
+      "publishedTs": 1796396520,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261205-00000003-impahw-000-1-view.jpg?exp=10800",
+      "summary": "ASUSの重量調整対応ワイヤレスゲーミングマウス「ROG Gladius IV Ace」に、新色アクアブルーが登場しました。",
       "points": [
-        "多数のボタンを搭載したMMO向けマウス",
-        "詳細な重量や重心のカスタマイズが可能",
-        "店頭価格は35,800円で発売中"
+        "重量調整に対応した高性能ゲーミングマウス",
+        "Amazon専売の新色「Aqua Blue」が追加",
+        "デザイン性と機能性を両立した人気の周辺機器"
       ],
-      "impact": "MMOプレイヤーのプレイスタイルや操作性を大きく向上させるハイエンドモデルとして市場に投入されます。",
+      "impact": "PCゲーマーの選択肢が広がり、好みに合わせたデバイスカラーコーディネートが可能になります。",
       "tags": [
         "ASUS",
-        "マウス",
-        "ゲーミングPC"
+        "ゲーミングデバイス",
+        "周辺機器"
       ],
-      "url": "https://news.yahoo.co.jp/articles/53f935740f267728b8746e8ef3388a80e4734604?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/26f3791950d4c47fab13efe23e30dad49e463d4a?source=rss",
       "isAiEnriched": true
     },
     {
@@ -1884,24 +1884,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "tech",
-      "title": "ASUS、リストレスト付き96%ワイヤレスゲーミングキーボード発売",
+      "title": "12ボタン搭載のASUS製MMO向けワイヤレスマウスが登場",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-05 00:00",
-      "publishedTs": 1796396400,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261205-00000001-impahw-000-1-view.jpg?exp=10800",
-      "summary": "省スペースとテンキーの利便性を両立した96%レイアウトを採用し、便利なリストレストが付属するワイヤレスキーボードが登場。",
+      "publishedAt": "2026-12-05 00:01",
+      "publishedTs": 1796396460,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261205-00000002-impahw-000-1-view.jpg?exp=10800",
+      "summary": "ASUSから12ボタンを搭載し、重量や重心の調整にも対応したMMO・MOBA向けワイヤレスゲーミングマウスが発売されました。",
       "points": [
-        "デスク周りを広く使える96%レイアウト",
-        "快適なタイピングを支えるリストレスト付き",
-        "ワイヤレス接続でケーブルレスな環境を実現"
+        "多数のボタンを搭載したMMO向けマウス",
+        "詳細な重量や重心のカスタマイズが可能",
+        "店頭価格は35,800円で発売中"
       ],
-      "impact": "デスクスペースを有効活用したいゲーマーやPCワーカーの環境改善に貢献します。",
+      "impact": "MMOプレイヤーのプレイスタイルや操作性を大きく向上させるハイエンドモデルとして市場に投入されます。",
       "tags": [
         "ASUS",
-        "キーボード",
-        "ガジェット"
+        "マウス",
+        "ゲーミングPC"
       ],
-      "url": "https://news.yahoo.co.jp/articles/d97a8f4aa1d7049cacdcec6b0cbc18b4590de391?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/53f935740f267728b8746e8ef3388a80e4734604?source=rss",
       "isAiEnriched": true
     },
     {
@@ -1994,24 +1994,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "tech",
-      "title": "アリババ、100万トークン対応のオープンウェイトAIモデル公開",
+      "title": "ASUS、リストレスト付き96%ワイヤレスゲーミングキーボード発売",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-04 23:45",
-      "publishedTs": 1796395511,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-00000019-technoed-000-1-view.jpg?exp=10800",
-      "summary": "アリババのQwenチームが、ローカル環境でも動作する最新のオープンウェイトAIモデル「Qwen4-35B-A3B」を公開しました。",
+      "publishedAt": "2026-12-05 00:00",
+      "publishedTs": 1796396400,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261205-00000001-impahw-000-1-view.jpg?exp=10800",
+      "summary": "省スペースとテンキーの利便性を両立した96%レイアウトを採用し、便利なリストレストが付属するワイヤレスキーボードが登場。",
       "points": [
-        "100万トークンの長文脈処理に対応",
-        "4ビット版は約33GBでローカル稼働が可能",
-        "Hugging Faceにて一般公開"
+        "デスク周りを広く使える96%レイアウト",
+        "快適なタイピングを支えるリストレスト付き",
+        "ワイヤレス接続でケーブルレスな環境を実現"
       ],
-      "impact": "AI開発者や研究者が高性能な大規模言語モデルを自社環境で手軽に活用できるようになります。",
+      "impact": "デスクスペースを有効活用したいゲーマーやPCワーカーの環境改善に貢献します。",
       "tags": [
-        "AI",
-        "アリババ",
-        "テクノロジー"
+        "ASUS",
+        "キーボード",
+        "ガジェット"
       ],
-      "url": "https://news.yahoo.co.jp/articles/5641ca4dbb510982381f45091fab66c86fe41ea5?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/d97a8f4aa1d7049cacdcec6b0cbc18b4590de391?source=rss",
       "isAiEnriched": true
     },
     {
@@ -2104,46 +2104,46 @@ window.NEWS_DATA = {
     },
     {
       "category": "tech",
-      "title": "中国MiniMax、設計でメモリ不足を補う2.7兆パラメータのAI発表",
+      "title": "アリババ、100万トークン対応のオープンウェイトAIモデル公開",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-04 23:33",
-      "publishedTs": 1796394816,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-00000018-technoed-000-1-view.jpg?exp=10800",
-      "summary": "中国のAI企業MiniMaxが、独自の設計思想によりメモリ不足を克服した総パラメータ数2兆7400億の新モデルを発表しました。",
+      "publishedAt": "2026-12-04 23:45",
+      "publishedTs": 1796395511,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-00000019-technoed-000-1-view.jpg?exp=10800",
+      "summary": "アリババのQwenチームが、ローカル環境でも動作する最新のオープンウェイトAIモデル「Qwen4-35B-A3B」を公開しました。",
       "points": [
-        "総パラメータ数2兆7400億の巨大マルチモーダルAI",
-        "1トークン処理時は660億で動作する効率設計",
-        "中国製チップを活用して稼働を実現"
+        "100万トークンの長文脈処理に対応",
+        "4ビット版は約33GBでローカル稼働が可能",
+        "Hugging Faceにて一般公開"
       ],
-      "impact": "半導体供給の制約がある中でも高度なAI開発を進める中国企業の技術力として注目されます。",
+      "impact": "AI開発者や研究者が高性能な大規模言語モデルを自社環境で手軽に活用できるようになります。",
       "tags": [
         "AI",
-        "中国",
+        "アリババ",
         "テクノロジー"
       ],
-      "url": "https://news.yahoo.co.jp/articles/4adc7fb10bf59014e70ee4891d97bf555d398b1c?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/5641ca4dbb510982381f45091fab66c86fe41ea5?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "business",
-      "title": "東京外国為替市場、1ドル＝160円台前半で推移",
+      "title": "欧米が警戒する中国製鉄道車両の「品質以外のリスク」",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-05 03:00",
-      "publishedTs": 1796407240,
-      "image": "https://tse2.mm.bing.net/th?q=%E7%82%BA%E6%9B%BF%E7%9B%B8%E5%A0%B4%205%E6%97%A5&w=800&h=450&c=7&rs=1&p=0",
-      "summary": "日本時間の5日午前3時時点の為替相場は、1ドル＝160円67銭～68銭、1ユーロ＝173円97銭～99銭で取引されています。",
+      "publishedAt": "2026-12-05 04:30",
+      "publishedTs": 1796412638,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261205-00966665-toyo-000-1-view.jpg?exp=10800",
+      "summary": "世界シェア1位の中国中車（CRRC）が性能や技術を向上させる一方、欧米の鉄道業界では品質面以外の深刻なリスクに対する警戒感が高まっている。",
       "points": [
-        "5日3時時点のドル円は1ドル＝160円67銭付近",
-        "前日比で0円26銭の円安水準",
-        "ユーロは173円台後半で小幅な値動き"
+        "国策合併で誕生した中国中車が世界シェア首位を獲得",
+        "日本や韓国のメーカーはCRRCを追いかける立場にある",
+        "性能向上とは別に、欧米では新たな懸念が浮上している"
       ],
-      "impact": "円安傾向が継続する中、輸入コストや海外市場への影響に引き続き警戒感が高まっています。",
+      "impact": "インフラ分野における経済安全保障の意識が高まる中、日本企業の受注機会や世界の鉄道市場の勢力図に影響を与える可能性があります。",
       "tags": [
-        "為替",
-        "経済",
-        "円安"
+        "中国中車",
+        "鉄道インフラ",
+        "経済安全保障"
       ],
-      "url": "https://news.yahoo.co.jp/articles/0a65bc4bafde542d1055f9a6af1efb7eeb483f8f?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/e7216bfcb5a970736baedc0885cbe1a62612fcf1?source=rss",
       "isAiEnriched": true
     },
     {
@@ -2214,46 +2214,46 @@ window.NEWS_DATA = {
     },
     {
       "category": "tech",
-      "title": "米テスラとスペースXの統合交渉は未合意",
+      "title": "中国MiniMax、設計でメモリ不足を補う2.7兆パラメータのAI発表",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-04 23:05",
-      "publishedTs": 1796393106,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-00189018-biz_plus-000-1-view.jpg?exp=10800",
-      "summary": "米テスラの株主総会でマスクCEOらの再任が承認されましたが、スペースXとの統合案は進展しつつも合意に至っていません。（94文字）",
+      "publishedAt": "2026-12-04 23:33",
+      "publishedTs": 1796394816,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-00000018-technoed-000-1-view.jpg?exp=10800",
+      "summary": "中国のAI企業MiniMaxが、独自の設計思想によりメモリ不足を克服した総パラメータ数2兆7400億の新モデルを発表しました。",
       "points": [
-        "年次株主総会でマスクCEO再任を承認",
-        "スペースXとの統合は継続協議中",
-        "市場の期待は高まるが合意は未定"
+        "総パラメータ数2兆7400億の巨大マルチモーダルAI",
+        "1トークン処理時は660億で動作する効率設計",
+        "中国製チップを活用して稼働を実現"
       ],
-      "impact": "統合の行方は自動車・宇宙開発市場および株価の動向に大きく影響します。（67文字）",
+      "impact": "半導体供給の制約がある中でも高度なAI開発を進める中国企業の技術力として注目されます。",
       "tags": [
-        "テスラ",
-        "スペースX",
-        "イーロン・マスク"
+        "AI",
+        "中国",
+        "テクノロジー"
       ],
-      "url": "https://news.yahoo.co.jp/articles/ae4d40b7805922403557687a631afe3b5b0d24a2?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/4adc7fb10bf59014e70ee4891d97bf555d398b1c?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "business",
-      "title": "NY株反発、ダウ平均は一時112ドル高で推移",
+      "title": "国家公務員の地域手当、2027年4月に最大16％へ引き上げも",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-04 23:58",
-      "publishedTs": 1796396331,
-      "image": "https://tse2.mm.bing.net/th?q=NY%E6%A0%AA%20%E5%8F%8D%E7%99%BA%E3%81%97%E3%81%A6%E5%A7%8B%E3%81%BE%E3%82%8B&w=800&h=450&c=7&rs=1&p=0",
-      "summary": "4日のニューヨーク株式市場は反発して始まり、ダウ工業株30種平均は前日比でプラス圏で堅調な値動きを見せています。",
+      "publishedAt": "2026-12-05 04:01",
+      "publishedTs": 1796410860,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261205-00015000-toushin-000-1-view.jpg?exp=10800",
+      "summary": "人事院は2027年度の国家公務員地域手当の支給割合を示した。現在の10％から16％へ引き上げられる地域がある一方、1％の地域は0％となる見通し。",
       "points": [
-        "前日比112.00ドル高で取引がスタート",
-        "市場全体のセンチメントが改善傾向に",
-        "今後の経済指標発表に向けた動向に注目"
+        "人事院が2026年8月7日の勧告で支給割合を提示",
+        "2027年4月から10％が16％に上がる地域が存在",
+        "現在1％の地域については0％へ引き下げられる"
       ],
-      "impact": "米国市場の動向が、翌日の日本市場を含むグローバルな株式・為替市場に影響を与えます。",
+      "impact": "地域間の給与格差是正や人材確保に影響するほか、民間企業の給与水準や地方の雇用環境にも波及する可能性があります。",
       "tags": [
-        "経済",
-        "株価",
-        "ニューヨーク市場"
+        "国家公務員",
+        "地域手当",
+        "人事院勧告"
       ],
-      "url": "https://news.yahoo.co.jp/articles/273777d366e99eb2d01c0b8b999d3073384204f9?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/b1c3fb1dcf038544ebe88bbf6581ef9bb69fe3cd?source=rss",
       "isAiEnriched": true
     },
     {
@@ -2324,46 +2324,46 @@ window.NEWS_DATA = {
     },
     {
       "category": "tech",
-      "title": "AWSがClaudeとOpenAIをオンプレ提供へ",
+      "title": "米テスラとスペースXの統合交渉は未合意",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-04 23:00",
-      "publishedTs": 1796392807,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-00189044-biz_plus-000-1-view.jpg?exp=10800",
-      "summary": "AWSはAnthropicのClaudeやOpenAIのAIモデルを社外にデータを出さず自社環境で運用できるサービスを発表しました。（91文字）",
+      "publishedAt": "2026-12-04 23:05",
+      "publishedTs": 1796393106,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-00189018-biz_plus-000-1-view.jpg?exp=10800",
+      "summary": "米テスラの株主総会でマスクCEOらの再任が承認されましたが、スペースXとの統合案は進展しつつも合意に至っていません。（94文字）",
       "points": [
-        "自社データセンター内でAIを運用可能",
-        "機密データを保持したまま高度AIを利用",
-        "AnthropicとOpenAIのモデルに対応"
+        "年次株主総会でマスクCEO再任を承認",
+        "スペースXとの統合は継続協議中",
+        "市場の期待は高まるが合意は未定"
       ],
-      "impact": "厳格なデータ管理を求める金融や医療などの企業で生成AI活用が加速します。（69文字）",
+      "impact": "統合の行方は自動車・宇宙開発市場および株価の動向に大きく影響します。（67文字）",
       "tags": [
-        "AWS",
-        "生成AI",
-        "セキュリティ"
+        "テスラ",
+        "スペースX",
+        "イーロン・マスク"
       ],
-      "url": "https://news.yahoo.co.jp/articles/86c642b0bafebed562695705ec61bd1f16b77996?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/ae4d40b7805922403557687a631afe3b5b0d24a2?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "business",
-      "title": "SBI証券、米国株の23時間取引開始を延期へ",
+      "title": "東京外国為替市場、1ドル＝160円台前半で推移",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-04 23:26",
-      "publishedTs": 1796394389,
-      "image": "https://tse2.mm.bing.net/th?q=SBI%E8%A8%BC%E5%88%B8%20%E7%B1%B3%E5%9B%BD%E6%A0%AA23%E6%99%82%E9%96%93%E5%8F%96%E5%BC%95%E9%96%8B%E5%A7%8B%E3%82%92%E5%BB%B6%E6%9C%9F%20%E6%B3%A8%E6%96%87%E5%8F%97%E3%81%91%E4%BB%98%E3%81%91%E3%81%AF12%E6%9C%88%E4%B8%AD%E6%97%AC%E3%81%AE%E4%BA%88%E5%AE%9A&w=800&h=450&c=7&rs=1&p=0",
-      "summary": "SBI証券は、来週に予定していた米国株の「23時間取引」の注文受付開始を延期することを発表しました。",
+      "publishedAt": "2026-12-05 03:00",
+      "publishedTs": 1796407240,
+      "image": "https://tse2.mm.bing.net/th?q=%E7%82%BA%E6%9B%BF%E7%9B%B8%E5%A0%B4%205%E6%97%A5&w=800&h=450&c=7&rs=1&p=0",
+      "summary": "日本時間の5日午前3時時点の為替相場は、1ドル＝160円67銭～68銭、1ユーロ＝173円97銭～99銭で取引されています。",
       "points": [
-        "米国市場のほぼ終日取引に対応予定だった",
-        "システムや準備の都合で注文受付を延期",
-        "新たな開始時期は12月中旬を予定"
+        "5日3時時点のドル円は1ドル＝160円67銭付近",
+        "前日比で0円26銭の円安水準",
+        "ユーロは173円台後半で小幅な値動き"
       ],
-      "impact": "ほぼ一日中米国の株式を取引したいと考えていた個人投資家の投資戦略に一時的な影響を与えます。",
+      "impact": "円安傾向が継続する中、輸入コストや海外市場への影響に引き続き警戒感が高まっています。",
       "tags": [
-        "SBI証券",
-        "株取引",
-        "金融"
+        "為替",
+        "経済",
+        "円安"
       ],
-      "url": "https://news.yahoo.co.jp/articles/d8aa9d1ea4587c33b36a5d03b6bd73efd9e342fb?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/0a65bc4bafde542d1055f9a6af1efb7eeb483f8f?source=rss",
       "isAiEnriched": true
     },
     {
@@ -2434,46 +2434,46 @@ window.NEWS_DATA = {
     },
     {
       "category": "tech",
-      "title": "中部電力ミライズに不正アクセス、情報漏えいか",
+      "title": "AWSがClaudeとOpenAIをオンプレ提供へ",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-04 22:55",
-      "publishedTs": 1796392506,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-00189043-biz_plus-000-1-view.jpg?exp=10800",
-      "summary": "中部電力ミライズのシステムが不正アクセスを受け、顧客のメールアドレス14件が漏えいした可能性があり、Webサービスを停止しました。（94文字）",
+      "publishedAt": "2026-12-04 23:00",
+      "publishedTs": 1796392807,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-00189044-biz_plus-000-1-view.jpg?exp=10800",
+      "summary": "AWSはAnthropicのClaudeやOpenAIのAIモデルを社外にデータを出さず自社環境で運用できるサービスを発表しました。（91文字）",
       "points": [
-        "「カテエネ」などで不正アクセス検知",
-        "メールアドレス14件漏えいの可能性",
-        "二次被害防止のためWebサービスを停止"
+        "自社データセンター内でAIを運用可能",
+        "機密データを保持したまま高度AIを利用",
+        "AnthropicとOpenAIのモデルに対応"
       ],
-      "impact": "オンライン手続きやポイント利用に影響が出るため、ユーザー側の警戒が必要です。（70文字）",
+      "impact": "厳格なデータ管理を求める金融や医療などの企業で生成AI活用が加速します。（69文字）",
       "tags": [
-        "サイバー攻撃",
-        "情報漏えい",
-        "中部電力"
+        "AWS",
+        "生成AI",
+        "セキュリティ"
       ],
-      "url": "https://news.yahoo.co.jp/articles/931c28474d32eecc24f7b2d0390bcafc2bc62db1?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/86c642b0bafebed562695705ec61bd1f16b77996?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "business",
-      "title": "失効した商品券の払い戻し受付、申出期間は60日以上",
+      "title": "NY株反発、ダウ平均は一時112ドル高で推移",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-04 23:03",
-      "publishedTs": 1796392980,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-00015205-toushin-000-1-view.jpg?exp=10800",
-      "summary": "金融庁は発行終了した商品券の払い戻し一覧を更新しました。申出期間は60日以上設定されており、手元の不要な商品券の確認が推奨されます。（94文字）",
+      "publishedAt": "2026-12-04 23:58",
+      "publishedTs": 1796396331,
+      "image": "https://tse2.mm.bing.net/th?q=NY%E6%A0%AA%20%E5%8F%8D%E7%99%BA%E3%81%97%E3%81%A6%E5%A7%8B%E3%81%BE%E3%82%8B&w=800&h=450&c=7&rs=1&p=0",
+      "summary": "4日のニューヨーク株式市場は反発して始まり、ダウ工業株30種平均は前日比でプラス圏で堅調な値動きを見せています。",
       "points": [
-        "金融庁が発行停止商品券の一覧を更新",
-        "払い戻し申出期間は60日以上に限定",
-        "手持ちの古い商品券が換金できる可能性"
+        "前日比112.00ドル高で取引がスタート",
+        "市場全体のセンチメントが改善傾向に",
+        "今後の経済指標発表に向けた動向に注目"
       ],
-      "impact": "タンスに眠る古い商品券を現金化できるチャンスであり、期限内の確認が重要です。（70文字）",
+      "impact": "米国市場の動向が、翌日の日本市場を含むグローバルな株式・為替市場に影響を与えます。",
       "tags": [
-        "商品券",
-        "金融庁",
-        "節約"
+        "経済",
+        "株価",
+        "ニューヨーク市場"
       ],
-      "url": "https://news.yahoo.co.jp/articles/e3ac8d98db4e39c973c44458918ec654b054b9e6?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/273777d366e99eb2d01c0b8b999d3073384204f9?source=rss",
       "isAiEnriched": true
     },
     {
@@ -2544,46 +2544,46 @@ window.NEWS_DATA = {
     },
     {
       "category": "tech",
-      "title": "米NSA、AI大手に暗号研究の一時停止を要請",
+      "title": "中部電力ミライズに不正アクセス、情報漏えいか",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-04 22:45",
-      "publishedTs": 1796391906,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-00189028-biz_plus-000-1-view.jpg?exp=10800",
-      "summary": "米国家安全保障局がOpenAIとAnthropicに対し、暗号技術研究の一時停止とチーム制限を求めたと報じられました。（89文字）",
+      "publishedAt": "2026-12-04 22:55",
+      "publishedTs": 1796392506,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-00189043-biz_plus-000-1-view.jpg?exp=10800",
+      "summary": "中部電力ミライズのシステムが不正アクセスを受け、顧客のメールアドレス14件が漏えいした可能性があり、Webサービスを停止しました。（94文字）",
       "points": [
-        "米NSAがAI開発2社に研究自粛を要請",
-        "暗号解読や安全保障上のリスクを警戒",
-        "次世代暗号への移行に向けた安全確保"
+        "「カテエネ」などで不正アクセス検知",
+        "メールアドレス14件漏えいの可能性",
+        "二次被害防止のためWebサービスを停止"
       ],
-      "impact": "高度AIによるセキュリティ解読リスクを抑止し、各国の防衛政策に影響します。（69文字）",
+      "impact": "オンライン手続きやポイント利用に影響が出るため、ユーザー側の警戒が必要です。（70文字）",
       "tags": [
-        "NSA",
-        "AI研究",
-        "暗号技術"
+        "サイバー攻撃",
+        "情報漏えい",
+        "中部電力"
       ],
-      "url": "https://news.yahoo.co.jp/articles/5e1208faa570abc2bc1fb306458c9ec0bda5511b?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/931c28474d32eecc24f7b2d0390bcafc2bc62db1?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "business",
-      "title": "「KITH」がホリデー限定コレクションを発表",
+      "title": "SBI証券、米国株の23時間取引開始を延期へ",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-04 23:00",
-      "publishedTs": 1796392800,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-02568889-wwdjapan-000-1-view.jpg?exp=10800",
-      "summary": "KITHが恒例のホリデーコレクション「KITHMAS」を発売し、コカ・コーラやビルケンシュトックなど有名ブランドとのコラボを展開します。（91文字）",
+      "publishedAt": "2026-12-04 23:26",
+      "publishedTs": 1796394389,
+      "image": "https://tse2.mm.bing.net/th?q=SBI%E8%A8%BC%E5%88%B8%20%E7%B1%B3%E5%9B%BD%E6%A0%AA23%E6%99%82%E9%96%93%E5%8F%96%E5%BC%95%E9%96%8B%E5%A7%8B%E3%82%92%E5%BB%B6%E6%9C%9F%20%E6%B3%A8%E6%96%87%E5%8F%97%E3%81%91%E4%BB%98%E3%81%91%E3%81%AF12%E6%9C%88%E4%B8%AD%E6%97%AC%E3%81%AE%E4%BA%88%E5%AE%9A&w=800&h=450&c=7&rs=1&p=0",
+      "summary": "SBI証券は、来週に予定していた米国株の「23時間取引」の注文受付開始を延期することを発表しました。",
       "points": [
-        "毎年恒例の「KITHMAS」コレクション",
-        "コカ・コーラやビルケンシュトックとコラボ",
-        "ホリデー限定のコレクターズアイテムを展開"
+        "米国市場のほぼ終日取引に対応予定だった",
+        "システムや準備の都合で注文受付を延期",
+        "新たな開始時期は12月中旬を予定"
       ],
-      "impact": "ストリートファッション市場や年末のギフト商戦で大きな話題を集めそうです。（69文字）",
+      "impact": "ほぼ一日中米国の株式を取引したいと考えていた個人投資家の投資戦略に一時的な影響を与えます。",
       "tags": [
-        "KITH",
-        "ファッション",
-        "コラボ"
+        "SBI証券",
+        "株取引",
+        "金融"
       ],
-      "url": "https://news.yahoo.co.jp/articles/1c8dc1c94451ec49f17014f5eb397e058380a406?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/d8aa9d1ea4587c33b36a5d03b6bd73efd9e342fb?source=rss",
       "isAiEnriched": true
     },
     {
@@ -2654,46 +2654,46 @@ window.NEWS_DATA = {
     },
     {
       "category": "tech",
-      "title": "J.ビーバーのブランドからY2K有線イヤホン登場",
+      "title": "米NSA、AI大手に暗号研究の一時停止を要請",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-04 22:00",
-      "publishedTs": 1796389202,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-00000017-giz-000-1-view.jpg?exp=10800",
-      "summary": "ジャスティン・ビーバーのブランド「SKYLRK」から、ネオンカラーと光るロゴが特徴的なY2Kデザインの有線イヤホンが登場しました。（93文字）",
+      "publishedAt": "2026-12-04 22:45",
+      "publishedTs": 1796391906,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-00189028-biz_plus-000-1-view.jpg?exp=10800",
+      "summary": "米国家安全保障局がOpenAIとAnthropicに対し、暗号技術研究の一時停止とチーム制限を求めたと報じられました。（89文字）",
       "points": [
-        "SKYLRK初のオーディオ製品を発表",
-        "光るロゴとネオンカラーのY2Kデザイン",
-        "イヤホンとスピーカーをラインナップ"
+        "米NSAがAI開発2社に研究自粛を要請",
+        "暗号解読や安全保障上のリスクを警戒",
+        "次世代暗号への移行に向けた安全確保"
       ],
-      "impact": "レトロブームの若年層やアーティストファンを中心に関心が高まりそうです。（68文字）",
+      "impact": "高度AIによるセキュリティ解読リスクを抑止し、各国の防衛政策に影響します。（69文字）",
       "tags": [
-        "オーディオ",
-        "Y2K",
-        "ガジェット"
+        "NSA",
+        "AI研究",
+        "暗号技術"
       ],
-      "url": "https://news.yahoo.co.jp/articles/7ae21b62243b494fbec01d0bf184fc396884d8e8?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/5e1208faa570abc2bc1fb306458c9ec0bda5511b?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "business",
-      "title": "NY円相場、1ドル＝160円台半ばで推移",
+      "title": "失効した商品券の払い戻し受付、申出期間は60日以上",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-04 22:58",
-      "publishedTs": 1796392712,
-      "image": "https://tse2.mm.bing.net/th?q=NY%E5%86%86%20160%E5%86%86%E5%8F%B0%E5%8D%8A%E3%81%B0&w=800&h=450&c=7&rs=1&p=0",
-      "summary": "4日のニューヨーク外国為替市場の円相場は、前日比40銭円高ドル安の1ドル＝160円44〜54銭で推移しました。",
+      "publishedAt": "2026-12-04 23:03",
+      "publishedTs": 1796392980,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-00015205-toushin-000-1-view.jpg?exp=10800",
+      "summary": "金融庁は発行終了した商品券の払い戻し一覧を更新しました。申出期間は60日以上設定されており、手元の不要な商品券の確認が推奨されます。（94文字）",
       "points": [
-        "1ドル＝160円44〜54銭を記録",
-        "前日比で40銭の円高ドル安傾向",
-        "ユーロは174円15銭付近で取引"
+        "金融庁が発行停止商品券の一覧を更新",
+        "払い戻し申出期間は60日以上に限定",
+        "手持ちの古い商品券が換金できる可能性"
       ],
-      "impact": "円安基調のなかでやや戻す展開となり、今後の為替介入警戒感や市場動向が注目されます。",
+      "impact": "タンスに眠る古い商品券を現金化できるチャンスであり、期限内の確認が重要です。（70文字）",
       "tags": [
-        "為替",
-        "円相場",
-        "NY市場"
+        "商品券",
+        "金融庁",
+        "節約"
       ],
-      "url": "https://news.yahoo.co.jp/articles/466f5aff74e817fce21d869083e3fa990eccb1c5?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/e3ac8d98db4e39c973c44458918ec654b054b9e6?source=rss",
       "isAiEnriched": true
     },
     {
@@ -2764,46 +2764,46 @@ window.NEWS_DATA = {
     },
     {
       "category": "tech",
-      "title": "LINEヤフー系アプリでログイン情報など外部送信",
+      "title": "J.ビーバーのブランドからY2K有線イヤホン登場",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-04 21:55",
-      "publishedTs": 1796388906,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-00189042-biz_plus-000-1-view.jpg?exp=10800",
-      "summary": "LINEヤフーの9アプリから、ログイン用トークンやメール件名などの不要な情報が広告測定サービスへ外部送信されていたことが判明しました。（93文字）",
+      "publishedAt": "2026-12-04 22:00",
+      "publishedTs": 1796389202,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-00000017-giz-000-1-view.jpg?exp=10800",
+      "summary": "ジャスティン・ビーバーのブランド「SKYLRK」から、ネオンカラーと光るロゴが特徴的なY2Kデザインの有線イヤホンが登場しました。（93文字）",
       "points": [
-        "9アプリでログイン用トークンを外部送信",
-        "Yahoo!メールの件名情報なども含まれる",
-        "最長7年間にわたり不要データを送信"
+        "SKYLRK初のオーディオ製品を発表",
+        "光るロゴとネオンカラーのY2Kデザイン",
+        "イヤホンとスピーカーをラインナップ"
       ],
-      "impact": "利用者のプライバシー懸念が高まり、アプリ更新やセキュリティ設定確認が必要です。（71文字）",
+      "impact": "レトロブームの若年層やアーティストファンを中心に関心が高まりそうです。（68文字）",
       "tags": [
-        "LINEヤフー",
-        "プライバシー",
-        "不具合"
+        "オーディオ",
+        "Y2K",
+        "ガジェット"
       ],
-      "url": "https://news.yahoo.co.jp/articles/19d9fb10d4d838922402476b6e55b7151fb8c470?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/7ae21b62243b494fbec01d0bf184fc396884d8e8?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "business",
-      "title": "11月の米就業者数6千人減、予想を大幅下回る",
+      "title": "「KITH」がホリデー限定コレクションを発表",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-04 22:56",
-      "publishedTs": 1796392579,
-      "image": "https://tse2.mm.bing.net/th?q=11%E6%9C%88%E3%81%AE%E7%B1%B3%E5%B0%B1%E6%A5%AD%E8%80%85%E6%95%B06%E5%8D%83%E4%BA%BA%E6%B8%9B%20%E4%BA%88%E6%83%B3%E3%82%92%E5%A4%A7%E5%B9%85%E3%81%AB%E4%B8%8B%E5%9B%9E%E3%82%8B&w=800&h=450&c=7&rs=1&p=0",
-      "summary": "米労働省が発表した11月の雇用統計によると、非農業部門の就業者数が前月比6千人減少となり、市場予想を大きく裏切る結果となりました。",
+      "publishedAt": "2026-12-04 23:00",
+      "publishedTs": 1796392800,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-02568889-wwdjapan-000-1-view.jpg?exp=10800",
+      "summary": "KITHが恒例のホリデーコレクション「KITHMAS」を発売し、コカ・コーラやビルケンシュトックなど有名ブランドとのコラボを展開します。（91文字）",
       "points": [
-        "非農業部門の就業者数が6千人減少",
-        "市場予想の9万人増加を大きく下回る",
-        "アメリカの景気減速懸念が強まる結果に"
+        "毎年恒例の「KITHMAS」コレクション",
+        "コカ・コーラやビルケンシュトックとコラボ",
+        "ホリデー限定のコレクターズアイテムを展開"
       ],
-      "impact": "米労働市場の減速感が示されたことで、FRBの金融政策判断や為替市場に影響を与える可能性があります。",
+      "impact": "ストリートファッション市場や年末のギフト商戦で大きな話題を集めそうです。（69文字）",
       "tags": [
-        "米国経済",
-        "雇用統計",
-        "就業者数"
+        "KITH",
+        "ファッション",
+        "コラボ"
       ],
-      "url": "https://news.yahoo.co.jp/articles/3eea712c4f52492bd0f45a5f679c649ff251a3c6?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/1c8dc1c94451ec49f17014f5eb397e058380a406?source=rss",
       "isAiEnriched": true
     },
     {
@@ -2874,46 +2874,46 @@ window.NEWS_DATA = {
     },
     {
       "category": "tech",
-      "title": "暗号資産基盤ハイパーリキッド、耐量子暗号への移行を初表明",
+      "title": "LINEヤフー系アプリでログイン情報など外部送信",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-04 21:31",
-      "publishedTs": 1796387510,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-00414607-coindesk-000-1-view.jpg?exp=10800",
-      "summary": "暗号資産取引基盤のHyperliquidは、独自ブロックチェーンを耐量子暗号へ移行する方針を公式Xで表明した。量子コンピューターの脅威に備え、2027年1〜3月の移行を最優先課題とする。",
+      "publishedAt": "2026-12-04 21:55",
+      "publishedTs": 1796388906,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-00189042-biz_plus-000-1-view.jpg?exp=10800",
+      "summary": "LINEヤフーの9アプリから、ログイン用トークンやメール件名などの不要な情報が広告測定サービスへ外部送信されていたことが判明しました。（93文字）",
       "points": [
-        "Hyperliquidが耐量子暗号への移行方針を発表",
-        "移行を最優先課題とし2027年1〜3月の完了を目指す",
-        "量子コンピューターによる暗号解読リスクへの先制対応"
+        "9アプリでログイン用トークンを外部送信",
+        "Yahoo!メールの件名情報なども含まれる",
+        "最長7年間にわたり不要データを送信"
       ],
-      "impact": "次世代のセキュリティ基準への対応が進み、暗号資産市場の長期的な信頼性向上につながる。",
+      "impact": "利用者のプライバシー懸念が高まり、アプリ更新やセキュリティ設定確認が必要です。（71文字）",
       "tags": [
-        "暗号資産",
-        "量子コンピュータ",
-        "セキュリティ"
+        "LINEヤフー",
+        "プライバシー",
+        "不具合"
       ],
-      "url": "https://news.yahoo.co.jp/articles/8a6278633c1c3e368055261bd2772cd5632e7826?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/19d9fb10d4d838922402476b6e55b7151fb8c470?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "business",
-      "title": "長バッテリー持ちのスマートリングが健康管理の日常を変える",
+      "title": "NY円相場、1ドル＝160円台半ばで推移",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-04 22:51",
-      "publishedTs": 1796392261,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-00000015-biz_lifeh-000-1-view.jpg?exp=10800",
-      "summary": "長期間充電なしで利用できる「Ultrahuman Ring Pro」など、データを眺めるだけに留まらない次世代スマートリングの魅力が話題です。",
+      "publishedAt": "2026-12-04 22:58",
+      "publishedTs": 1796392712,
+      "image": "https://tse2.mm.bing.net/th?q=NY%E5%86%86%20160%E5%86%86%E5%8F%B0%E5%8D%8A%E3%81%B0&w=800&h=450&c=7&rs=1&p=0",
+      "summary": "4日のニューヨーク外国為替市場の円相場は、前日比40銭円高ドル安の1ドル＝160円44〜54銭で推移しました。",
       "points": [
-        "充電の手間を減らす圧倒的なバッテリー持ち",
-        "単なるデータ閲覧を超えた日常生活への活用",
-        "競合製品と一線を画す独自の設計と実用性"
+        "1ドル＝160円44〜54銭を記録",
+        "前日比で40銭の円高ドル安傾向",
+        "ユーロは174円15銭付近で取引"
       ],
-      "impact": "ウェアラブル端末の利便性向上により、ヘルスケア市場での導入促進や日常生活の質向上が期待されます。",
+      "impact": "円安基調のなかでやや戻す展開となり、今後の為替介入警戒感や市場動向が注目されます。",
       "tags": [
-        "スマートリング",
-        "ガジェット",
-        "ヘルスケア"
+        "為替",
+        "円相場",
+        "NY市場"
       ],
-      "url": "https://news.yahoo.co.jp/articles/4d90c6029bed8ccf7d352b2e4086019b593826a8?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/466f5aff74e817fce21d869083e3fa990eccb1c5?source=rss",
       "isAiEnriched": true
     },
     {
@@ -2984,46 +2984,46 @@ window.NEWS_DATA = {
     },
     {
       "category": "tech",
-      "title": "大阪ガスに不正アクセス、マイ大阪ガスなど9サービスを停止",
+      "title": "暗号資産基盤ハイパーリキッド、耐量子暗号への移行を初表明",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-04 21:10",
-      "publishedTs": 1796386206,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-00189041-biz_plus-000-1-view.jpg?exp=10800",
-      "summary": "大阪ガスは12月3日に第三者による不正アクセスを受けたと発表した。被害拡大の防止と影響調査のため、「マイ大阪ガス」など家庭向けおよび業務・産業用向けの計9サービスを停止している。",
+      "publishedAt": "2026-12-04 21:31",
+      "publishedTs": 1796387510,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-00414607-coindesk-000-1-view.jpg?exp=10800",
+      "summary": "暗号資産取引基盤のHyperliquidは、独自ブロックチェーンを耐量子暗号へ移行する方針を公式Xで表明した。量子コンピューターの脅威に備え、2027年1〜3月の移行を最優先課題とする。",
       "points": [
-        "12月3日に同社システムへの不正アクセスが判明",
-        "家庭向け・業務向けの計9サービスを一時停止",
-        "現在、被害の拡大防止と詳細な影響調査を実施中"
+        "Hyperliquidが耐量子暗号への移行方針を発表",
+        "移行を最優先課題とし2027年1〜3月の完了を目指す",
+        "量子コンピューターによる暗号解読リスクへの先制対応"
       ],
-      "impact": "インフラ企業のサイバー攻撃対策が急務となる中、利用者は今後の復旧情報に注意が必要だ。",
+      "impact": "次世代のセキュリティ基準への対応が進み、暗号資産市場の長期的な信頼性向上につながる。",
       "tags": [
-        "大阪ガス",
-        "不正アクセス",
-        "サイバー攻撃"
+        "暗号資産",
+        "量子コンピュータ",
+        "セキュリティ"
       ],
-      "url": "https://news.yahoo.co.jp/articles/5cea7f8f1343e09eeefbf5366953925888947f3f?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/8a6278633c1c3e368055261bd2772cd5632e7826?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "business",
-      "title": "会社員の平均年収は487万円、中央値は約420万円の実態",
+      "title": "11月の米就業者数6千人減、予想を大幅下回る",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-04 22:50",
-      "publishedTs": 1796392200,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-00015203-toushin-000-1-view.jpg?exp=10800",
-      "summary": "国税庁の統計によると会社員の平均給与は486.6万円ですが、一部の高所得者が引き上げているため「真ん中の人」の中央値は約420万円となりました。",
+      "publishedAt": "2026-12-04 22:56",
+      "publishedTs": 1796392579,
+      "image": "https://tse2.mm.bing.net/th?q=11%E6%9C%88%E3%81%AE%E7%B1%B3%E5%B0%B1%E6%A5%AD%E8%80%85%E6%95%B06%E5%8D%83%E4%BA%BA%E6%B8%9B%20%E4%BA%88%E6%83%B3%E3%82%92%E5%A4%A7%E5%B9%85%E3%81%AB%E4%B8%8B%E5%9B%9E%E3%82%8B&w=800&h=450&c=7&rs=1&p=0",
+      "summary": "米労働省が発表した11月の雇用統計によると、非農業部門の就業者数が前月比6千人減少となり、市場予想を大きく裏切る結果となりました。",
       "points": [
-        "平均年収は486万6000円と公表",
-        "中央値（真ん中の人）は約420万円に留まる",
-        "高所得者層が全体の平均値を押し上げる構図"
+        "非農業部門の就業者数が6千人減少",
+        "市場予想の9万人増加を大きく下回る",
+        "アメリカの景気減速懸念が強まる結果に"
       ],
-      "impact": "平均値と中央値の格差が浮き彫りとなり、生活実感に即したマネープランや格差問題への関心が高まります。",
+      "impact": "米労働市場の減速感が示されたことで、FRBの金融政策判断や為替市場に影響を与える可能性があります。",
       "tags": [
-        "年収",
-        "経済",
-        "統計"
+        "米国経済",
+        "雇用統計",
+        "就業者数"
       ],
-      "url": "https://news.yahoo.co.jp/articles/97ed60bfe4d72a88ee0d85cf54e91bbb2bf651d4?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/3eea712c4f52492bd0f45a5f679c649ff251a3c6?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3094,46 +3094,46 @@ window.NEWS_DATA = {
     },
     {
       "category": "tech",
-      "title": "カギ迷子を防ぐ超小型ポーチ「ナノポ」の使い勝手を徹底検証",
+      "title": "大阪ガスに不正アクセス、マイ大阪ガスなど9サービスを停止",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-04 20:50",
-      "publishedTs": 1796385045,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-00010000-dime-000-1-view.jpg?exp=10800",
-      "summary": "現代のビジネスパーソンが抱える移動時のストレスを軽減する超小型ポーチ「ナノポ」を検証。玄関前や駅でカギが見つからない「カギ迷子」を解消し、快適なライフスタイルを支える実用性を探る。",
+      "publishedAt": "2026-12-04 21:10",
+      "publishedTs": 1796386206,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-00189041-biz_plus-000-1-view.jpg?exp=10800",
+      "summary": "大阪ガスは12月3日に第三者による不正アクセスを受けたと発表した。被害拡大の防止と影響調査のため、「マイ大阪ガス」など家庭向けおよび業務・産業用向けの計9サービスを停止している。",
       "points": [
-        "日常の移動における些細なストレスを削ぎ落とす超小型ポーチ",
-        "玄関前や駅でのカギの紛失・探索の手間を解消",
-        "ビジネスパーソンの快適な外出をサポートする携帯性"
+        "12月3日に同社システムへの不正アクセスが判明",
+        "家庭向け・業務向けの計9サービスを一時停止",
+        "現在、被害の拡大防止と詳細な影響調査を実施中"
       ],
-      "impact": "日々の小さなストレスを解消する機能的雑貨への関心が、忙しい現代人の間で高まっている。",
+      "impact": "インフラ企業のサイバー攻撃対策が急務となる中、利用者は今後の復旧情報に注意が必要だ。",
       "tags": [
-        "ガジェット",
-        "ライフハック",
-        "ビジネス"
+        "大阪ガス",
+        "不正アクセス",
+        "サイバー攻撃"
       ],
-      "url": "https://news.yahoo.co.jp/articles/503196a007c0e8db94de3ed740be51075fe5fd83?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/5cea7f8f1343e09eeefbf5366953925888947f3f?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "business",
-      "title": "NY円、1ドル＝160円44〜54銭で取引開始",
+      "title": "長バッテリー持ちのスマートリングが健康管理の日常を変える",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-04 22:44",
-      "publishedTs": 1796391849,
-      "image": "https://tse2.mm.bing.net/th?q=NY%E5%86%86%20160%E5%86%8644%EF%BD%9E54%E9%8A%AD&w=800&h=450&c=7&rs=1&p=0",
-      "summary": "4日のニューヨーク外国為替市場では、前日比40銭の円高となる1ドル＝160円44〜54銭で取引が始まりました。",
+      "publishedAt": "2026-12-04 22:51",
+      "publishedTs": 1796392261,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-00000015-biz_lifeh-000-1-view.jpg?exp=10800",
+      "summary": "長期間充電なしで利用できる「Ultrahuman Ring Pro」など、データを眺めるだけに留まらない次世代スマートリングの魅力が話題です。",
       "points": [
-        "ニューヨーク外為市場で1ドル＝160円44〜54銭",
-        "前日比40銭の円高ドル安水準",
-        "米国の経済指標や動向に注目が集まる"
+        "充電の手間を減らす圧倒的なバッテリー持ち",
+        "単なるデータ閲覧を超えた日常生活への活用",
+        "競合製品と一線を画す独自の設計と実用性"
       ],
-      "impact": "為替の乱高下が続く中、企業の輸入コストや個人消費への影響に注目が必要です。",
+      "impact": "ウェアラブル端末の利便性向上により、ヘルスケア市場での導入促進や日常生活の質向上が期待されます。",
       "tags": [
-        "為替",
-        "円相場",
-        "経済"
+        "スマートリング",
+        "ガジェット",
+        "ヘルスケア"
       ],
-      "url": "https://news.yahoo.co.jp/articles/d7efd40c0805d5ada7e4a9f43432609157666890?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/4d90c6029bed8ccf7d352b2e4086019b593826a8?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3204,46 +3204,46 @@ window.NEWS_DATA = {
     },
     {
       "category": "tech",
-      "title": "ニコン、待望の高性能APS-Cミラーレス一眼「Z70」発売",
+      "title": "カギ迷子を防ぐ超小型ポーチ「ナノポ」の使い勝手を徹底検証",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-04 20:30",
-      "publishedTs": 1796383801,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-00000012-giz-000-1-view.jpg?exp=10800",
-      "summary": "ニコンは、長らく待たれていたAPS-Cフォーマットの高性能ミラーレスカメラ「Z70」を12月25日より発売すると発表し、カメラファンの間で大きな話題となっています。",
+      "publishedAt": "2026-12-04 20:50",
+      "publishedTs": 1796385045,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-00010000-dime-000-1-view.jpg?exp=10800",
+      "summary": "現代のビジネスパーソンが抱える移動時のストレスを軽減する超小型ポーチ「ナノポ」を検証。玄関前や駅でカギが見つからない「カギ迷子」を解消し、快適なライフスタイルを支える実用性を探る。",
       "points": [
-        "APS-Cフォーマットの高性能ミラーレスカメラ",
-        "12月25日のクリスマスに発売開始",
-        "ユーザー待望の新モデルとして期待大"
+        "日常の移動における些細なストレスを削ぎ落とす超小型ポーチ",
+        "玄関前や駅でのカギの紛失・探索の手間を解消",
+        "ビジネスパーソンの快適な外出をサポートする携帯性"
       ],
-      "impact": "カメラ市場におけるAPS-C機の選択肢が広がり、写真愛好家の購買意欲を刺激しそうです。",
+      "impact": "日々の小さなストレスを解消する機能的雑貨への関心が、忙しい現代人の間で高まっている。",
       "tags": [
-        "ニコン",
-        "カメラ",
-        "ガジェット"
+        "ガジェット",
+        "ライフハック",
+        "ビジネス"
       ],
-      "url": "https://news.yahoo.co.jp/articles/e4426a407b510dd8d10b9121bc2e91e27e9d20d3?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/503196a007c0e8db94de3ed740be51075fe5fd83?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "business",
-      "title": "11月の米失業率は4.0％へ改善、雇用維持の兆候示す",
+      "title": "会社員の平均年収は487万円、中央値は約420万円の実態",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-04 22:42",
-      "publishedTs": 1796391732,
-      "image": "https://tse2.mm.bing.net/th?q=11%E6%9C%88%E3%81%AE%E7%B1%B3%E5%A4%B1%E6%A5%AD%E7%8E%874.0%EF%BC%85%E3%81%AB%E6%94%B9%E5%96%84&w=800&h=450&c=7&rs=1&p=0",
-      "summary": "米労働省が発表した11月の雇用統計によると、失業率は4.0％となり前月から改善したことが分かった。",
+      "publishedAt": "2026-12-04 22:50",
+      "publishedTs": 1796392200,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-00015203-toushin-000-1-view.jpg?exp=10800",
+      "summary": "国税庁の統計によると会社員の平均給与は486.6万円ですが、一部の高所得者が引き上げているため「真ん中の人」の中央値は約420万円となりました。",
       "points": [
-        "11月の米失業率は4.0％に低下",
-        "前月比で雇用状況に一定の改善が見られる",
-        "米連邦準備制度の金利政策判断に影響する可能性"
+        "平均年収は486万6000円と公表",
+        "中央値（真ん中の人）は約420万円に留まる",
+        "高所得者層が全体の平均値を押し上げる構図"
       ],
-      "impact": "米国の景気動向や金利見通しに直結し、為替相場や世界的な株価動向に影響を与える可能性がある。",
+      "impact": "平均値と中央値の格差が浮き彫りとなり、生活実感に即したマネープランや格差問題への関心が高まります。",
       "tags": [
-        "ビジネス",
-        "アメリカ経済",
-        "雇用統計"
+        "年収",
+        "経済",
+        "統計"
       ],
-      "url": "https://news.yahoo.co.jp/articles/7f78fad1d427fd29f511a1d4d5b7e7ffc84458ad?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/97ed60bfe4d72a88ee0d85cf54e91bbb2bf651d4?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3314,46 +3314,46 @@ window.NEWS_DATA = {
     },
     {
       "category": "tech",
-      "title": "セールで5000円以下のPC作業効率化左手デバイス",
+      "title": "ニコン、待望の高性能APS-Cミラーレス一眼「Z70」発売",
       "source": "Yahoo!ニュース",
       "publishedAt": "2026-12-04 20:30",
       "publishedTs": 1796383801,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-00000011-giz-000-1-view.jpg?exp=10800",
-      "summary": "ボタンやノブに好みのショートカットを割り当ててPC作業を効率化できる左手デバイス「Ulanzi D100H Dial」が、セールで5000円以下で購入できると紹介されています。",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-00000012-giz-000-1-view.jpg?exp=10800",
+      "summary": "ニコンは、長らく待たれていたAPS-Cフォーマットの高性能ミラーレスカメラ「Z70」を12月25日より発売すると発表し、カメラファンの間で大きな話題となっています。",
       "points": [
-        "ボタンやノブに機能を割り当て可能",
-        "PC作業の効率化に大きく貢献",
-        "セールで5000円以下の手頃な価格"
+        "APS-Cフォーマットの高性能ミラーレスカメラ",
+        "12月25日のクリスマスに発売開始",
+        "ユーザー待望の新モデルとして期待大"
       ],
-      "impact": "デスクワークやクリエイティブ作業を行う人の生産性向上アイテムとして人気が出そうです。",
+      "impact": "カメラ市場におけるAPS-C機の選択肢が広がり、写真愛好家の購買意欲を刺激しそうです。",
       "tags": [
-        "ガジェット",
-        "PC作業",
-        "セール"
+        "ニコン",
+        "カメラ",
+        "ガジェット"
       ],
-      "url": "https://news.yahoo.co.jp/articles/d446fdb49e181bdaa457c72bae0c12ab5d814040?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/e4426a407b510dd8d10b9121bc2e91e27e9d20d3?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "business",
-      "title": "11月の米就業者数は6千人減、市場予想を大幅に下回る",
+      "title": "NY円、1ドル＝160円44〜54銭で取引開始",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-04 22:40",
-      "publishedTs": 1796391637,
-      "image": "https://tse2.mm.bing.net/th?q=11%E6%9C%88%E3%81%AE%E7%B1%B3%E5%B0%B1%E6%A5%AD%E8%80%85%E6%95%B06%E5%8D%83%E4%BA%BA%E6%B8%9B&w=800&h=450&c=7&rs=1&p=0",
-      "summary": "米労働省が発表した11月の雇用統計で、非農業部門の就業者数が前月から6千人減少し、市場予想を下回った。",
+      "publishedAt": "2026-12-04 22:44",
+      "publishedTs": 1796391849,
+      "image": "https://tse2.mm.bing.net/th?q=NY%E5%86%86%20160%E5%86%8644%EF%BD%9E54%E9%8A%AD&w=800&h=450&c=7&rs=1&p=0",
+      "summary": "4日のニューヨーク外国為替市場では、前日比40銭の円高となる1ドル＝160円44〜54銭で取引が始まりました。",
       "points": [
-        "非農業部門の就業者数が前月比6千人減と急減",
-        "市場予想（約9万人増）を大幅に下回る結果に",
-        "米国の景気減速懸念が強まる要因となる可能性"
+        "ニューヨーク外為市場で1ドル＝160円44〜54銭",
+        "前日比40銭の円高ドル安水準",
+        "米国の経済指標や動向に注目が集まる"
       ],
-      "impact": "労働市場の鈍化を示唆する結果であり、今後のFRBの金融政策や株式市場の警戒感を高める。",
+      "impact": "為替の乱高下が続く中、企業の輸入コストや個人消費への影響に注目が必要です。",
       "tags": [
-        "ビジネス",
-        "アメリカ経済",
-        "雇用統計"
+        "為替",
+        "円相場",
+        "経済"
       ],
-      "url": "https://news.yahoo.co.jp/articles/fe4c3b5d1d61c09f4d0998d6bc00aa2e1c2de1e4?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/d7efd40c0805d5ada7e4a9f43432609157666890?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3424,46 +3424,46 @@ window.NEWS_DATA = {
     },
     {
       "category": "tech",
-      "title": "HTCのAIチャーム「VIVEE」が話題、会話楽しむたまごっち系",
+      "title": "セールで5000円以下のPC作業効率化左手デバイス",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-04 20:17",
-      "publishedTs": 1796383077,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-00000017-technoed-000-1-view.jpg?exp=10800",
-      "summary": "HTCが展開するAIチャーム「VIVEE（バイビー）」は、会話を楽しむことができるたまごっち系の物理コンパニオンとして、最先端AIデバイスの注目を集めています。",
+      "publishedAt": "2026-12-04 20:30",
+      "publishedTs": 1796383801,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-00000011-giz-000-1-view.jpg?exp=10800",
+      "summary": "ボタンやノブに好みのショートカットを割り当ててPC作業を効率化できる左手デバイス「Ulanzi D100H Dial」が、セールで5000円以下で購入できると紹介されています。",
       "points": [
-        "会話を楽しめるたまごっち系のAIコンパニオン",
-        "物理デバイスとしてのユニークな存在感",
-        "AIハードウェア市場の新たなトレンド"
+        "ボタンやノブに機能を割り当て可能",
+        "PC作業の効率化に大きく貢献",
+        "セールで5000円以下の手頃な価格"
       ],
-      "impact": "AI技術が身近なウェアラブルやガジェットに組み込まれる潮流を加速させる可能性があります。",
+      "impact": "デスクワークやクリエイティブ作業を行う人の生産性向上アイテムとして人気が出そうです。",
       "tags": [
-        "AI",
         "ガジェット",
-        "HTC"
+        "PC作業",
+        "セール"
       ],
-      "url": "https://news.yahoo.co.jp/articles/b0463807f25ea4631a3f90c76cdda53054ad0502?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/d446fdb49e181bdaa457c72bae0c12ab5d814040?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "business",
-      "title": "フォロフライ、6人乗り商用EV「F11VS」発表で現場改革",
+      "title": "11月の米失業率は4.0％へ改善、雇用維持の兆候示す",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-04 22:31",
-      "publishedTs": 1796391060,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-00000020-bestcar-000-1-view.jpg?exp=10800",
-      "summary": "フォロフライが1トン積載クラスの商用EV「F11VS」に6人乗り仕様を追加し、作業員と資材の一括輸送を可能にした。",
+      "publishedAt": "2026-12-04 22:42",
+      "publishedTs": 1796391732,
+      "image": "https://tse2.mm.bing.net/th?q=11%E6%9C%88%E3%81%AE%E7%B1%B3%E5%A4%B1%E6%A5%AD%E7%8E%874.0%EF%BC%85%E3%81%AB%E6%94%B9%E5%96%84&w=800&h=450&c=7&rs=1&p=0",
+      "summary": "米労働省が発表した11月の雇用統計によると、失業率は4.0％となり前月から改善したことが分かった。",
       "points": [
-        "荷物積載と6人乗車を両立した新型商用EV",
-        "建設や設備工事現場での車両・移動効率を向上",
-        "作業員と資機材を1台で運べる利便性を実現"
+        "11月の米失業率は4.0％に低下",
+        "前月比で雇用状況に一定の改善が見られる",
+        "米連邦準備制度の金利政策判断に影響する可能性"
       ],
-      "impact": "現場移動の車台数を削減することで、建設・設備業界におけるEV化推進と業務効率化・コスト削減に貢献する。",
+      "impact": "米国の景気動向や金利見通しに直結し、為替相場や世界的な株価動向に影響を与える可能性がある。",
       "tags": [
         "ビジネス",
-        "EV",
-        "自動車"
+        "アメリカ経済",
+        "雇用統計"
       ],
-      "url": "https://news.yahoo.co.jp/articles/28d975e69cc33815fcfd85100e6a4155e6b09264?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/7f78fad1d427fd29f511a1d4d5b7e7ffc84458ad?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3534,46 +3534,46 @@ window.NEWS_DATA = {
     },
     {
       "category": "tech",
-      "title": "TSUKUMO通販の個人情報流出可能性、業務委託先への不正アクセス",
+      "title": "HTCのAIチャーム「VIVEE」が話題、会話楽しむたまごっち系",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-04 20:14",
-      "publishedTs": 1796382840,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-00000012-impahw-000-1-view.jpg?exp=10800",
-      "summary": "ヤマダデンキは、TSUKUMO通販サイトで利用している業務委託先サービスが第三者による不正アクセスを受け、顧客の個人情報が流出した可能性があると発表しました。",
+      "publishedAt": "2026-12-04 20:17",
+      "publishedTs": 1796383077,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-00000017-technoed-000-1-view.jpg?exp=10800",
+      "summary": "HTCが展開するAIチャーム「VIVEE（バイビー）」は、会話を楽しむことができるたまごっち系の物理コンパニオンとして、最先端AIデバイスの注目を集めています。",
       "points": [
-        "業務委託先への不正アクセスが原因",
-        "顧客の個人情報の一部が流出した可能性",
-        "ヤマダデンキが公式に発表"
+        "会話を楽しめるたまごっち系のAIコンパニオン",
+        "物理デバイスとしてのユニークな存在感",
+        "AIハードウェア市場の新たなトレンド"
       ],
-      "impact": "企業におけるサプライチェーン全体のセキュリティ対策の重要性が改めて問われる事態となっています。",
+      "impact": "AI技術が身近なウェアラブルやガジェットに組み込まれる潮流を加速させる可能性があります。",
       "tags": [
-        "セキュリティ",
-        "個人情報",
-        "トラブル"
+        "AI",
+        "ガジェット",
+        "HTC"
       ],
-      "url": "https://news.yahoo.co.jp/articles/46c1229209f453a4c4a514326370f58e60cbcb80?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/b0463807f25ea4631a3f90c76cdda53054ad0502?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "business",
-      "title": "育休中の冬ボーナス所得税計算、給与なしで税額下がる例も",
+      "title": "11月の米就業者数は6千人減、市場予想を大幅に下回る",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-04 22:29",
-      "publishedTs": 1796390940,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-00015200-toushin-000-1-view.jpg?exp=10800",
-      "summary": "育休中に支給される冬のボーナスは前月の給与がない場合に特別計算が適用され、所得税が大幅に下がるケースがある。",
+      "publishedAt": "2026-12-04 22:40",
+      "publishedTs": 1796391637,
+      "image": "https://tse2.mm.bing.net/th?q=11%E6%9C%88%E3%81%AE%E7%B1%B3%E5%B0%B1%E6%A5%AD%E8%80%85%E6%95%B06%E5%8D%83%E4%BA%BA%E6%B8%9B&w=800&h=450&c=7&rs=1&p=0",
+      "summary": "米労働省が発表した11月の雇用統計で、非農業部門の就業者数が前月から6千人減少し、市場予想を下回った。",
       "points": [
-        "前月に給料支払いがない場合、所得税の計算方法が変動",
-        "額面76万円超のケースで税額が約3.1万円から7800円に減額",
-        "国税庁の計算ルールに基づき控除額が変化"
+        "非農業部門の就業者数が前月比6千人減と急減",
+        "市場予想（約9万人増）を大幅に下回る結果に",
+        "米国の景気減速懸念が強まる要因となる可能性"
       ],
-      "impact": "育児休業中の労働者にとって手取り額に直結する知識であり、家計管理や税金・手当の理解を深める一助となる。",
+      "impact": "労働市場の鈍化を示唆する結果であり、今後のFRBの金融政策や株式市場の警戒感を高める。",
       "tags": [
-        "マネー",
-        "育休",
-        "所得税"
+        "ビジネス",
+        "アメリカ経済",
+        "雇用統計"
       ],
-      "url": "https://news.yahoo.co.jp/articles/e312c1d4dc65f0461e8f126bf4202b315e08304f?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/fe4c3b5d1d61c09f4d0998d6bc00aa2e1c2de1e4?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3644,46 +3644,46 @@ window.NEWS_DATA = {
     },
     {
       "category": "tech",
-      "title": "ZOZO、取引先や従業員情報も漏えいのおそれ、開発環境で",
+      "title": "TSUKUMO通販の個人情報流出可能性、業務委託先への不正アクセス",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-04 20:13",
-      "publishedTs": 1796382834,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-00000047-zdn_n-000-1-view.jpg?exp=10800",
-      "summary": "ZOZOは、ZOZOTOWNの開発環境データベースで保管していた取引先1506社や従業員の情報が漏えいした、もしくはその可能性があると発表しました。",
+      "publishedAt": "2026-12-04 20:14",
+      "publishedTs": 1796382840,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-00000012-impahw-000-1-view.jpg?exp=10800",
+      "summary": "ヤマダデンキは、TSUKUMO通販サイトで利用している業務委託先サービスが第三者による不正アクセスを受け、顧客の個人情報が流出した可能性があると発表しました。",
       "points": [
-        "取引先や従業員の情報が漏えいの対象に",
-        "開発環境のデータベースで発生",
-        "顧客データは一部マスキング済みだが対象外も"
+        "業務委託先への不正アクセスが原因",
+        "顧客の個人情報の一部が流出した可能性",
+        "ヤマダデンキが公式に発表"
       ],
-      "impact": "企業間の取引情報や従業員データの管理体制におけるリスク管理の甘さが露呈し、信頼回復への課題となります。",
+      "impact": "企業におけるサプライチェーン全体のセキュリティ対策の重要性が改めて問われる事態となっています。",
       "tags": [
-        "ZOZO",
         "セキュリティ",
-        "情報漏洩"
+        "個人情報",
+        "トラブル"
       ],
-      "url": "https://news.yahoo.co.jp/articles/8bf1e6f3765e8f70f507797b450040d248021285?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/46c1229209f453a4c4a514326370f58e60cbcb80?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "business",
-      "title": "60代おひとりさまの3人に1人が「金融資産1000万円以上」",
+      "title": "フォロフライ、6人乗り商用EV「F11VS」発表で現場改革",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-04 22:25",
-      "publishedTs": 1796390700,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-00015199-toushin-000-1-view.jpg?exp=10800",
-      "summary": "2025年の世論調査によると、60代単身世帯の33.3%が金融資産1000万円以上を保有していることが判明した。",
+      "publishedAt": "2026-12-04 22:31",
+      "publishedTs": 1796391060,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-00000020-bestcar-000-1-view.jpg?exp=10800",
+      "summary": "フォロフライが1トン積載クラスの商用EV「F11VS」に6人乗り仕様を追加し、作業員と資材の一括輸送を可能にした。",
       "points": [
-        "60代単身世帯の33.3%が1000万円以上の資産を保有",
-        "高齢単身者の格差や資産形成の実態が浮き彫りに",
-        "老後資金の備えに対する関心が世代問わず向上"
+        "荷物積載と6人乗車を両立した新型商用EV",
+        "建設や設備工事現場での車両・移動効率を向上",
+        "作業員と資機材を1台で運べる利便性を実現"
       ],
-      "impact": "自身の老後資金計画を見直すきっかけを提供し、資産運用やNISAなどの活用意識を高める影響がある。",
+      "impact": "現場移動の車台数を削減することで、建設・設備業界におけるEV化推進と業務効率化・コスト削減に貢献する。",
       "tags": [
-        "マネー",
-        "シニア",
-        "資産形成"
+        "ビジネス",
+        "EV",
+        "自動車"
       ],
-      "url": "https://news.yahoo.co.jp/articles/3e72184a5ebbd97a6dfdb1c3387701cccb6106dd?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/28d975e69cc33815fcfd85100e6a4155e6b09264?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3754,46 +3754,46 @@ window.NEWS_DATA = {
     },
     {
       "category": "tech",
-      "title": "ビットコインテクニカル分析、新たな底値を探る展開か",
+      "title": "ZOZO、取引先や従業員情報も漏えいのおそれ、開発環境で",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-04 20:10",
-      "publishedTs": 1796382600,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-00414550-coindesk-000-1-view.jpg?exp=10800",
-      "summary": "楽天ウォレットによるビットコイン相場のテクニカル分析が公開され、複数の指標を用いた5段階評価から新たな底値を探る展開になることが予測されています。",
+      "publishedAt": "2026-12-04 20:13",
+      "publishedTs": 1796382834,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-00000047-zdn_n-000-1-view.jpg?exp=10800",
+      "summary": "ZOZOは、ZOZOTOWNの開発環境データベースで保管していた取引先1506社や従業員の情報が漏えいした、もしくはその可能性があると発表しました。",
       "points": [
-        "6種類の代表的なテクニカル指標で分析",
-        "相場は5段階評価で弱めの傾向",
-        "新たな底値を探る局面に入っている可能性"
+        "取引先や従業員の情報が漏えいの対象に",
+        "開発環境のデータベースで発生",
+        "顧客データは一部マスキング済みだが対象外も"
       ],
-      "impact": "暗号資産投資家にとって、今後の相場動向を予測しリスク管理を行うための重要な判断材料となります。",
+      "impact": "企業間の取引情報や従業員データの管理体制におけるリスク管理の甘さが露呈し、信頼回復への課題となります。",
       "tags": [
-        "暗号資産",
-        "ビットコイン",
-        "投資"
+        "ZOZO",
+        "セキュリティ",
+        "情報漏洩"
       ],
-      "url": "https://news.yahoo.co.jp/articles/e0853f4d52b308f21c22c14fd763cccb293680e1?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/8bf1e6f3765e8f70f507797b450040d248021285?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "business",
-      "title": "スバル最大SUV「アセント」限定150台に倍率3倍超の応募",
+      "title": "育休中の冬ボーナス所得税計算、給与なしで税額下がる例も",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-04 22:10",
-      "publishedTs": 1796389800,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-01151559-kurumans-000-1-view.jpg?exp=10800",
-      "summary": "スバルの大型SUV「アセント」の国内限定150台抽選販売に、価格770万円ながら3倍以上の申し込みが殺到した。",
+      "publishedAt": "2026-12-04 22:29",
+      "publishedTs": 1796390940,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-00015200-toushin-000-1-view.jpg?exp=10800",
+      "summary": "育休中に支給される冬のボーナスは前月の給与がない場合に特別計算が適用され、所得税が大幅に下がるケースがある。",
       "points": [
-        "スバル最大の左ハンドルSUV「アセント」を限定150台導入",
-        "車両価格770万円に対して倍率3倍以上の応募が集中",
-        "30代・40代を中心に幅広い層から高い支持を獲得"
+        "前月に給料支払いがない場合、所得税の計算方法が変動",
+        "額面76万円超のケースで税額が約3.1万円から7800円に減額",
+        "国税庁の計算ルールに基づき控除額が変化"
       ],
-      "impact": "輸入車・大型SUV市場におけるスバルブランドの強みを示し、限定車戦略の成功例として自動車業界の注目を集める。",
+      "impact": "育児休業中の労働者にとって手取り額に直結する知識であり、家計管理や税金・手当の理解を深める一助となる。",
       "tags": [
-        "ビジネス",
-        "スバル",
-        "自動車"
+        "マネー",
+        "育休",
+        "所得税"
       ],
-      "url": "https://news.yahoo.co.jp/articles/9ebd985b6a289e2014849bb5d30ac296f6f035af?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/e312c1d4dc65f0461e8f126bf4202b315e08304f?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3864,46 +3864,46 @@ window.NEWS_DATA = {
     },
     {
       "category": "tech",
-      "title": "KODAK「PIXPRO C1」がオールドコンデジより売れている理由",
+      "title": "ビットコインテクニカル分析、新たな底値を探る展開か",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-04 20:00",
-      "publishedTs": 1796382002,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-00000010-giz-000-1-view.jpg?exp=10800",
-      "summary": "若い世代に人気のオールドコンデジに対し、より合理的で実用的な選択肢としてKODAKの「PIXPRO C1」が非常に高い人気を集めている理由が解説されています。",
+      "publishedAt": "2026-12-04 20:10",
+      "publishedTs": 1796382600,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-00414550-coindesk-000-1-view.jpg?exp=10800",
+      "summary": "楽天ウォレットによるビットコイン相場のテクニカル分析が公開され、複数の指標を用いた5段階評価から新たな底値を探る展開になることが予測されています。",
       "points": [
-        "若い世代で続くオールドコンデジブーム",
-        "KODAK「PIXPRO C1」が合理的な選択肢に",
-        "現代のニーズにマッチした売れている理由"
+        "6種類の代表的なテクニカル指標で分析",
+        "相場は5段階評価で弱めの傾向",
+        "新たな底値を探る局面に入っている可能性"
       ],
-      "impact": "デジタルカメラ市場において、レトロ感と実用性を兼ね備えたエントリモデルの新たなトレンドを生み出しています。",
+      "impact": "暗号資産投資家にとって、今後の相場動向を予測しリスク管理を行うための重要な判断材料となります。",
       "tags": [
-        "カメラ",
-        "ガジェット",
-        "KODAK"
+        "暗号資産",
+        "ビットコイン",
+        "投資"
       ],
-      "url": "https://news.yahoo.co.jp/articles/9e3cb667c2ab7c34b4ef43dafc1dcb7617d6272d?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/e0853f4d52b308f21c22c14fd763cccb293680e1?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "business",
-      "title": "AIエージェントの自動代行、過失やトラブルの法的責任は誰にある？",
+      "title": "60代おひとりさまの3人に1人が「金融資産1000万円以上」",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-04 22:09",
-      "publishedTs": 1796389781,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-00000094-ann-000-2-thumb.jpg?exp=10800",
-      "summary": "買い物や予約、金融取引などを代行するAIエージェントが普及し始める中、勝手な行動によるトラブル時の法的責任の所在が議論となっています。",
+      "publishedAt": "2026-12-04 22:25",
+      "publishedTs": 1796390700,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-00015199-toushin-000-1-view.jpg?exp=10800",
+      "summary": "2025年の世論調査によると、60代単身世帯の33.3%が金融資産1000万円以上を保有していることが判明した。",
       "points": [
-        "AIエージェントが生活や事務処理を自動代行する時代へ",
-        "アメリカでは代行操作が可能な専用端末が発売開始",
-        "トラブル発生時の責任が利用者か開発者かの法整備が課題"
+        "60代単身世帯の33.3%が1000万円以上の資産を保有",
+        "高齢単身者の格差や資産形成の実態が浮き彫りに",
+        "老後資金の備えに対する関心が世代問わず向上"
       ],
-      "impact": "AI決済や自動予約の利便性が高まる一方、誤作動時の自己責任範囲に注意が必要です。",
+      "impact": "自身の老後資金計画を見直すきっかけを提供し、資産運用やNISAなどの活用意識を高める影響がある。",
       "tags": [
-        "AIエージェント",
-        "テクノロジー",
-        "法的責任"
+        "マネー",
+        "シニア",
+        "資産形成"
       ],
-      "url": "https://news.yahoo.co.jp/articles/13049482a73b3190b9fcb2f3f4d7450515237cf1?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/3e72184a5ebbd97a6dfdb1c3387701cccb6106dd?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3974,46 +3974,46 @@ window.NEWS_DATA = {
     },
     {
       "category": "tech",
-      "title": "ニトリル手袋で毎年のあかぎれ悩みを解消",
+      "title": "KODAK「PIXPRO C1」がオールドコンデジより売れている理由",
       "source": "Yahoo!ニュース",
       "publishedAt": "2026-12-04 20:00",
       "publishedTs": 1796382002,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-00000009-giz-000-1-view.jpg?exp=10800",
-      "summary": "冬の季節の悩ましい乾燥やあかぎれを、1枚8.6円のニトリル手袋を使って食器洗い時に着用することで見事に克服したという体験談が注目を集めている。",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-00000010-giz-000-1-view.jpg?exp=10800",
+      "summary": "若い世代に人気のオールドコンデジに対し、より合理的で実用的な選択肢としてKODAKの「PIXPRO C1」が非常に高い人気を集めている理由が解説されています。",
       "points": [
-        "毎年の乾燥によるあかぎれに悩まされていた",
-        "1枚8.6円のニトリル手袋を活用",
-        "ハンドクリーム要らずの対策として話題"
+        "若い世代で続くオールドコンデジブーム",
+        "KODAK「PIXPRO C1」が合理的な選択肢に",
+        "現代のニーズにマッチした売れている理由"
       ],
-      "impact": "手軽に実践できる冬の乾燥対策として、日常生活や美容・健康の分野で参考になる。",
+      "impact": "デジタルカメラ市場において、レトロ感と実用性を兼ね備えたエントリモデルの新たなトレンドを生み出しています。",
       "tags": [
-        "ライフハック",
-        "美容",
-        "節約"
+        "カメラ",
+        "ガジェット",
+        "KODAK"
       ],
-      "url": "https://news.yahoo.co.jp/articles/14e62bb4876a700d6dfe69ee7f40aecc517f11f3?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/9e3cb667c2ab7c34b4ef43dafc1dcb7617d6272d?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "business",
-      "title": "傷病手当金の支給期間は通算1年6か月へ！復職期間は繰り越し可能に",
+      "title": "スバル最大SUV「アセント」限定150台に倍率3倍超の応募",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-04 22:05",
-      "publishedTs": 1796389500,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-00015194-toushin-000-1-view.jpg?exp=10800",
-      "summary": "病気や怪我で休業した際の「傷病手当金」は、法改正により通算で1年6か月まで受給可能となり、復帰期間を除いて繰り越せる仕組みに変わっています。",
+      "publishedAt": "2026-12-04 22:10",
+      "publishedTs": 1796389800,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-01151559-kurumans-000-1-view.jpg?exp=10800",
+      "summary": "スバルの大型SUV「アセント」の国内限定150台抽選販売に、価格770万円ながら3倍以上の申し込みが殺到した。",
       "points": [
-        "傷病手当金の受給期間が「通算1年6か月」に変更",
-        "一時的に復職した期間はカウントされず繰り越しが可能",
-        "年末の体調不良や長期休業に備えた制度理解が重要"
+        "スバル最大の左ハンドルSUV「アセント」を限定150台導入",
+        "車両価格770万円に対して倍率3倍以上の応募が集中",
+        "30代・40代を中心に幅広い層から高い支持を獲得"
       ],
-      "impact": "病気療養と仕事復帰を繰り返す労働者の給与補償が手厚くなり、働きやすさが向上します。",
+      "impact": "輸入車・大型SUV市場におけるスバルブランドの強みを示し、限定車戦略の成功例として自動車業界の注目を集める。",
       "tags": [
-        "傷病手当金",
-        "社会保険",
-        "労働環境"
+        "ビジネス",
+        "スバル",
+        "自動車"
       ],
-      "url": "https://news.yahoo.co.jp/articles/313e1fa79e1b0620e04afc2c8850dd7785e1d989?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/9ebd985b6a289e2014849bb5d30ac296f6f035af?source=rss",
       "isAiEnriched": true
     },
     {
@@ -4084,46 +4084,46 @@ window.NEWS_DATA = {
     },
     {
       "category": "tech",
-      "title": "M-1準決勝のバインダー映り込みに視聴者騒然",
+      "title": "ニトリル手袋で毎年のあかぎれ悩みを解消",
       "source": "Yahoo!ニュース",
       "publishedAt": "2026-12-04 20:00",
-      "publishedTs": 1796382000,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-00015022-jct-000-1-view.jpg?exp=10800",
-      "summary": "M-1グランプリ2026の準決勝進出者発表会見の配信中、野田クリスタルの持つバインダーに決勝進出者が映り込んでいるのではないかとSNSで大きな話題となった。",
+      "publishedTs": 1796382002,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-00000009-giz-000-1-view.jpg?exp=10800",
+      "summary": "冬の季節の悩ましい乾燥やあかぎれを、1枚8.6円のニトリル手袋を使って食器洗い時に着用することで見事に克服したという体験談が注目を集めている。",
       "points": [
-        "M-1グランプリ2026の準決勝が終了",
-        "配信でのバインダーの映り込みが指摘される",
-        "決勝進出者のネタバレではないかと視聴者が騒然"
+        "毎年の乾燥によるあかぎれに悩まされていた",
+        "1枚8.6円のニトリル手袋を活用",
+        "ハンドクリーム要らずの対策として話題"
       ],
-      "impact": "お笑いファンや大会の注目度の高さを示す象徴的なハプニングとしてSNSで拡散された。",
+      "impact": "手軽に実践できる冬の乾燥対策として、日常生活や美容・健康の分野で参考になる。",
       "tags": [
-        "エンタメ",
-        "M-1",
-        "SNS"
+        "ライフハック",
+        "美容",
+        "節約"
       ],
-      "url": "https://news.yahoo.co.jp/articles/4d59ce8498d2587b0bed3d6fb1ff56128361bb07?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/14e62bb4876a700d6dfe69ee7f40aecc517f11f3?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "business",
-      "title": "建設現場の退職金に技能加算制度を導入へ、厚労省が人材確保を狙う",
+      "title": "AIエージェントの自動代行、過失やトラブルの法的責任は誰にある？",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-04 22:04",
-      "publishedTs": 1796389495,
-      "image": "https://tse2.mm.bing.net/th?q=%E5%BB%BA%E7%AF%89%E6%A5%AD%E7%95%8C%20%E9%80%80%E8%81%B7%E9%87%91%E4%B8%8A%E4%B9%97%E3%81%9B%E3%81%B8%20%E6%8A%80%E8%83%BD%E3%81%A7%E5%8A%A0%E7%AE%97%20%E4%BA%BA%E6%9D%90%E7%A2%BA%E4%BF%9D%E7%8B%99%E3%81%84&w=800&h=450&c=7&rs=1&p=0",
-      "summary": "厚生労働省は、建築労働者の退職金に技能や就業経験に応じた額を上乗せできる仕組みを導入し、業界の人手不足や定着率の改善を目指します。",
+      "publishedAt": "2026-12-04 22:09",
+      "publishedTs": 1796389781,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-00000094-ann-000-2-thumb.jpg?exp=10800",
+      "summary": "買い物や予約、金融取引などを代行するAIエージェントが普及し始める中、勝手な行動によるトラブル時の法的責任の所在が議論となっています。",
       "points": [
-        "建設労働者の退職金に技能や経験による加算制度を導入",
-        "他業種に比べ少ないとされる建設業界の退職金水準を改善",
-        "若手人材の確保とベテラン技能者の定着を目的とする"
+        "AIエージェントが生活や事務処理を自動代行する時代へ",
+        "アメリカでは代行操作が可能な専用端末が発売開始",
+        "トラブル発生時の責任が利用者か開発者かの法整備が課題"
       ],
-      "impact": "建設業界の待遇改善が進むことで、求職者の参入意欲向上や人手不足解消が期待されます。",
+      "impact": "AI決済や自動予約の利便性が高まる一方、誤作動時の自己責任範囲に注意が必要です。",
       "tags": [
-        "建設業界",
-        "退職金",
-        "厚生労働省"
+        "AIエージェント",
+        "テクノロジー",
+        "法的責任"
       ],
-      "url": "https://news.yahoo.co.jp/articles/c7662dd800186272f62d8a341c9c0f1d0598ed29?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/13049482a73b3190b9fcb2f3f4d7450515237cf1?source=rss",
       "isAiEnriched": true
     },
     {
@@ -4194,46 +4194,46 @@ window.NEWS_DATA = {
     },
     {
       "category": "tech",
-      "title": "Yahoo!メール、外部送信の設定不備を公表",
+      "title": "M-1準決勝のバインダー映り込みに視聴者騒然",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-04 19:57",
-      "publishedTs": 1796381820,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-35255867-cnetj-000-1-view.jpg?exp=10800",
-      "summary": "LINEヤフーは、Yahoo!メールの一部ウィジェット操作において、メール件名や送信者アドレスなどの情報が外部サービスに最長7年間送信されていたと発表した。",
+      "publishedAt": "2026-12-04 20:00",
+      "publishedTs": 1796382000,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-00015022-jct-000-1-view.jpg?exp=10800",
+      "summary": "M-1グランプリ2026の準決勝進出者発表会見の配信中、野田クリスタルの持つバインダーに決勝進出者が映り込んでいるのではないかとSNSで大きな話題となった。",
       "points": [
-        "iPhone・iPad版Yahoo!メールで発生",
-        "受信メールの件名や送信者が外部へ送信",
-        "9つのアプリで設定不備が最長7年間継続"
+        "M-1グランプリ2026の準決勝が終了",
+        "配信でのバインダーの映り込みが指摘される",
+        "決勝進出者のネタバレではないかと視聴者が騒然"
       ],
-      "impact": "利用者のプライバシー保護やセキュリティ管理の観点から大きな信頼性の問題につながる。",
+      "impact": "お笑いファンや大会の注目度の高さを示す象徴的なハプニングとしてSNSで拡散された。",
       "tags": [
-        "セキュリティ",
-        "IT",
-        "Yahoo!"
+        "エンタメ",
+        "M-1",
+        "SNS"
       ],
-      "url": "https://news.yahoo.co.jp/articles/ad8555964a849ae0af5ea348d128cba671d1fda9?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/4d59ce8498d2587b0bed3d6fb1ff56128361bb07?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "business",
-      "title": "12月15日は年金振込日！加給年金や振替加算などの上乗せ額を解説",
+      "title": "傷病手当金の支給期間は通算1年6か月へ！復職期間は繰り越し可能に",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-04 21:55",
-      "publishedTs": 1796388900,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-00015192-toushin-000-1-view.jpg?exp=10800",
-      "summary": "12月15日に10月・11月分の年金が支給されます。夫の加給年金や妻の振替加算、支援給付金など、条件に応じて加算される支給額について解説します。",
+      "publishedAt": "2026-12-04 22:05",
+      "publishedTs": 1796389500,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-00015194-toushin-000-1-view.jpg?exp=10800",
+      "summary": "病気や怪我で休業した際の「傷病手当金」は、法改正により通算で1年6か月まで受給可能となり、復帰期間を除いて繰り越せる仕組みに変わっています。",
       "points": [
-        "12月15日に10・11月分の年金2か月分が口座振込",
-        "夫の加給年金は2か月分で約7万616円が支給される",
-        "振替加算や年金生活者支援給付金の条件と上乗せ額を確認"
+        "傷病手当金の受給期間が「通算1年6か月」に変更",
+        "一時的に復職した期間はカウントされず繰り越しが可能",
+        "年末の体調不良や長期休業に備えた制度理解が重要"
       ],
-      "impact": "受給者の年末の資金計画に直結し、各種加算条件の再確認が促されます。",
+      "impact": "病気療養と仕事復帰を繰り返す労働者の給与補償が手厚くなり、働きやすさが向上します。",
       "tags": [
-        "年金",
-        "加給年金",
-        "マネー"
+        "傷病手当金",
+        "社会保険",
+        "労働環境"
       ],
-      "url": "https://news.yahoo.co.jp/articles/0458649c1f80e61eaa867483fe95b4ec32cc6f79?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/313e1fa79e1b0620e04afc2c8850dd7785e1d989?source=rss",
       "isAiEnriched": true
     },
     {
@@ -4304,46 +4304,46 @@ window.NEWS_DATA = {
     },
     {
       "category": "tech",
-      "title": "暗号資産市場下落の中「耐量子暗号」銘柄が逆行高",
+      "title": "Yahoo!メール、外部送信の設定不備を公表",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-04 19:55",
-      "publishedTs": 1796381706,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-00414557-coindesk-000-1-view.jpg?exp=10800",
-      "summary": "仮想通貨市場全体が下落基調にある中、耐量子暗号を導入したニアなどが逆行高を記録。耐量子署名の導入を検討する銘柄にも急上昇の動きが見られた。",
+      "publishedAt": "2026-12-04 19:57",
+      "publishedTs": 1796381820,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-35255867-cnetj-000-1-view.jpg?exp=10800",
+      "summary": "LINEヤフーは、Yahoo!メールの一部ウィジェット操作において、メール件名や送信者アドレスなどの情報が外部サービスに最長7年間送信されていたと発表した。",
       "points": [
-        "仮想通貨市場が下落する中で発生した動き",
-        "耐量子暗号を導入したニア（NEAR）が約50％上昇",
-        "ジーキャッシュ（ZEC）なども25％超の上昇を記録"
+        "iPhone・iPad版Yahoo!メールで発生",
+        "受信メールの件名や送信者が外部へ送信",
+        "9つのアプリで設定不備が最長7年間継続"
       ],
-      "impact": "仮想通貨投資家やブロックチェーン業界において、セキュリティ技術のトレンドに対する関心を高める。",
+      "impact": "利用者のプライバシー保護やセキュリティ管理の観点から大きな信頼性の問題につながる。",
       "tags": [
-        "仮想通貨",
-        "テクノロジー",
-        "投資"
+        "セキュリティ",
+        "IT",
+        "Yahoo!"
       ],
-      "url": "https://news.yahoo.co.jp/articles/d61d7f9bb78e9be1525228d6214f4dc8d826f7de?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/ad8555964a849ae0af5ea348d128cba671d1fda9?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "business",
-      "title": "「転職上手」が年に一度実践する履歴書見直しのシンプル習慣",
+      "title": "建設現場の退職金に技能加算制度を導入へ、厚労省が人材確保を狙う",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-04 21:51",
-      "publishedTs": 1796388662,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-00000013-biz_lifeh-000-1-view.jpg?exp=10800",
-      "summary": "3万回以上の面接を行ってきた専門家は、転職の意思がなくても年に一度は履歴書を更新すべきだと提言する。自身のキャリアや市場価値を客観的に把握するシンプルな習慣が、将来の選択肢を広げる。",
+      "publishedAt": "2026-12-04 22:04",
+      "publishedTs": 1796389495,
+      "image": "https://tse2.mm.bing.net/th?q=%E5%BB%BA%E7%AF%89%E6%A5%AD%E7%95%8C%20%E9%80%80%E8%81%B7%E9%87%91%E4%B8%8A%E4%B9%97%E3%81%9B%E3%81%B8%20%E6%8A%80%E8%83%BD%E3%81%A7%E5%8A%A0%E7%AE%97%20%E4%BA%BA%E6%9D%90%E7%A2%BA%E4%BF%9D%E7%8B%99%E3%81%84&w=800&h=450&c=7&rs=1&p=0",
+      "summary": "厚生労働省は、建築労働者の退職金に技能や就業経験に応じた額を上乗せできる仕組みを導入し、業界の人手不足や定着率の改善を目指します。",
       "points": [
-        "転職希望の有無に関わらず年1回の履歴書更新を推奨",
-        "3万回以上の面接経験を持つ著者が重要性を指摘",
-        "自身のスキルや実績を定期的に棚卸しする効果がある"
+        "建設労働者の退職金に技能や経験による加算制度を導入",
+        "他業種に比べ少ないとされる建設業界の退職金水準を改善",
+        "若手人材の確保とベテラン技能者の定着を目的とする"
       ],
-      "impact": "キャリアの流動性が高まる中、定期的な自己分析がビジネスパーソンのリスクヘッジにつながる。",
+      "impact": "建設業界の待遇改善が進むことで、求職者の参入意欲向上や人手不足解消が期待されます。",
       "tags": [
-        "転職",
-        "キャリア",
-        "ライフハック"
+        "建設業界",
+        "退職金",
+        "厚生労働省"
       ],
-      "url": "https://news.yahoo.co.jp/articles/a838777473ace7b57e93ef44bccd96bb6bb7c856?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/c7662dd800186272f62d8a341c9c0f1d0598ed29?source=rss",
       "isAiEnriched": true
     },
     {
@@ -4414,46 +4414,46 @@ window.NEWS_DATA = {
     },
     {
       "category": "tech",
-      "title": "マネックス証券が予想、2027年後半のビットコイン回復シナリオ",
+      "title": "暗号資産市場下落の中「耐量子暗号」銘柄が逆行高",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-04 19:40",
-      "publishedTs": 1796380800,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-00414555-coindesk-000-1-view.jpg?exp=10800",
-      "summary": "マネックス証券による2027年のビットコイン相場展望が発表された。マクロ経済環境の変化や投資資金の動向を受け、後半には8万5000ドル前後への回復を試す展開を予想している。",
+      "publishedAt": "2026-12-04 19:55",
+      "publishedTs": 1796381706,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-00414557-coindesk-000-1-view.jpg?exp=10800",
+      "summary": "仮想通貨市場全体が下落基調にある中、耐量子暗号を導入したニアなどが逆行高を記録。耐量子署名の導入を検討する銘柄にも急上昇の動きが見られた。",
       "points": [
-        "2026年相場の検証と2027年のマクロ経済環境",
-        "AI・半導体から仮想通貨への資金シフトの可能性",
-        "2027年後半に8万5000ドル前後への回復を予想"
+        "仮想通貨市場が下落する中で発生した動き",
+        "耐量子暗号を導入したニア（NEAR）が約50％上昇",
+        "ジーキャッシュ（ZEC）なども25％超の上昇を記録"
       ],
-      "impact": "暗号資産市場の今後の資金流入や中長期の投資戦略を立てる上で重要な指標となります。",
+      "impact": "仮想通貨投資家やブロックチェーン業界において、セキュリティ技術のトレンドに対する関心を高める。",
       "tags": [
-        "ビットコイン",
-        "マネックス証券",
+        "仮想通貨",
+        "テクノロジー",
         "投資"
       ],
-      "url": "https://news.yahoo.co.jp/articles/ff8e29e062bd1d75b9a2bd78713508933d249298?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/d61d7f9bb78e9be1525228d6214f4dc8d826f7de?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "business",
-      "title": "笠松将×佐藤琢磨が語るモータースポーツの魅力と特別イベント",
+      "title": "12月15日は年金振込日！加給年金や振替加算などの上乗せ額を解説",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-04 21:50",
-      "publishedTs": 1796388625,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-00010006-gqjapan-000-1-view.jpg?exp=10800",
-      "summary": "「GQ × FOD MOTORSPORTS SALON」が開催され、俳優の笠松将とレーシングドライバーの佐藤琢磨が共鳴。会場ではシミュレーター体験やポートレイト撮影など、モータースポーツの世界観を体感できる企画が並んだ。",
+      "publishedAt": "2026-12-04 21:55",
+      "publishedTs": 1796388900,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-00015192-toushin-000-1-view.jpg?exp=10800",
+      "summary": "12月15日に10月・11月分の年金が支給されます。夫の加給年金や妻の振替加算、支援給付金など、条件に応じて加算される支給額について解説します。",
       "points": [
-        "俳優・笠松将とレーサー・佐藤琢磨による対談が実現",
-        "ドライビングシミュレーター体験などの特別コンテンツを提供",
-        "プロカメラマン撮影やDJプレイなど大人の社交場を展開"
+        "12月15日に10・11月分の年金2か月分が口座振込",
+        "夫の加給年金は2か月分で約7万616円が支給される",
+        "振替加算や年金生活者支援給付金の条件と上乗せ額を確認"
       ],
-      "impact": "異分野のトップランナーが交わることで、モータースポーツの新たなファン層開拓が進んでいる。",
+      "impact": "受給者の年末の資金計画に直結し、各種加算条件の再確認が促されます。",
       "tags": [
-        "モータースポーツ",
-        "佐藤琢磨",
-        "イベント"
+        "年金",
+        "加給年金",
+        "マネー"
       ],
-      "url": "https://news.yahoo.co.jp/articles/f7dce524787a4a53c88eb44576fd74a23559c5a8?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/0458649c1f80e61eaa867483fe95b4ec32cc6f79?source=rss",
       "isAiEnriched": true
     },
     {
@@ -4524,46 +4524,46 @@ window.NEWS_DATA = {
     },
     {
       "category": "tech",
-      "title": "じゃんぱら通販サイトに不正アクセス、最大16名の氏名漏えいか",
+      "title": "マネックス証券が予想、2027年後半のビットコイン回復シナリオ",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-04 19:29",
-      "publishedTs": 1796380140,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-00000011-impahw-000-1-view.jpg?exp=10800",
-      "summary": "じゃんぱらは12月4日、同社が運営する通販サイトに第三者による不正アクセスがあり、最大16名の顧客の氏名が漏えいした可能性があると発表しました。",
+      "publishedAt": "2026-12-04 19:40",
+      "publishedTs": 1796380800,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-00414555-coindesk-000-1-view.jpg?exp=10800",
+      "summary": "マネックス証券による2027年のビットコイン相場展望が発表された。マクロ経済環境の変化や投資資金の動向を受け、後半には8万5000ドル前後への回復を試す展開を予想している。",
       "points": [
-        "じゃんぱらの通販サイトが不正アクセスの被害",
-        "最大16名の顧客氏名が漏えいした可能性",
-        "11月24日の事象を受け12月4日に公表"
+        "2026年相場の検証と2027年のマクロ経済環境",
+        "AI・半導体から仮想通貨への資金シフトの可能性",
+        "2027年後半に8万5000ドル前後への回復を予想"
       ],
-      "impact": "ECサイトにおけるセキュリティ対策の重要性が再認識されており、利用者は不審な連絡への警戒が求められます。",
+      "impact": "暗号資産市場の今後の資金流入や中長期の投資戦略を立てる上で重要な指標となります。",
       "tags": [
-        "じゃんぱら",
-        "不正アクセス",
-        "情報漏えい"
+        "ビットコイン",
+        "マネックス証券",
+        "投資"
       ],
-      "url": "https://news.yahoo.co.jp/articles/b4abafba78db73c07e26b4cc1469ac5e61f0683d?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/ff8e29e062bd1d75b9a2bd78713508933d249298?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "business",
-      "title": "ヒョンデ車を非常用電源に活用するV2H住宅「ウーディア」公開",
+      "title": "「転職上手」が年に一度実践する履歴書見直しのシンプル習慣",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-04 21:45",
-      "publishedTs": 1796388300,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-00000010-impcaw-000-1-view.jpg?exp=10800",
-      "summary": "アイム・ユニバースは東京都練馬区でV2H住宅「ウーディア」を公開した。ヒョンデのEV「インスター」と連携し、自動車の電力を住宅の非常用電源として活用できる次世代の防災・省エネ住宅を提案する。",
+      "publishedAt": "2026-12-04 21:51",
+      "publishedTs": 1796388662,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-00000013-biz_lifeh-000-1-view.jpg?exp=10800",
+      "summary": "3万回以上の面接を行ってきた専門家は、転職の意思がなくても年に一度は履歴書を更新すべきだと提言する。自身のキャリアや市場価値を客観的に把握するシンプルな習慣が、将来の選択肢を広げる。",
       "points": [
-        "練馬住宅展示場でV2H対応の戸建住宅「ウーディア」を公開",
-        "ヒョンデのEV「インスター」を住宅の非常用電源として活用",
-        "屋上テラス付き住宅に最新の電力供給システムを融合"
+        "転職希望の有無に関わらず年1回の履歴書更新を推奨",
+        "3万回以上の面接経験を持つ著者が重要性を指摘",
+        "自身のスキルや実績を定期的に棚卸しする効果がある"
       ],
-      "impact": "EVと住宅の連携が進むことで、災害時のレジリエンス向上と脱炭素社会の実現が加速する。",
+      "impact": "キャリアの流動性が高まる中、定期的な自己分析がビジネスパーソンのリスクヘッジにつながる。",
       "tags": [
-        "V2H",
-        "EV",
-        "住宅"
+        "転職",
+        "キャリア",
+        "ライフハック"
       ],
-      "url": "https://news.yahoo.co.jp/articles/0b130380eadb0e675575aed735071e174d0c8424?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/a838777473ace7b57e93ef44bccd96bb6bb7c856?source=rss",
       "isAiEnriched": true
     },
     {
