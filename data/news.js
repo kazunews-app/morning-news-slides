@@ -1,6 +1,6 @@
 window.NEWS_DATA = {
   "date": "2026年12月6日 (日)",
-  "updatedAt": "2026-12-06 02:16",
+  "updatedAt": "2026-12-06 03:05",
   "title": "TREND NEWS",
   "keywords": [
     "EU",
@@ -13,118 +13,118 @@ window.NEWS_DATA = {
     {
       "name": "札幌",
       "region": "北海道",
-      "temp": -7,
-      "code": 45,
-      "wind": 2,
-      "maxTemp": 0,
-      "minTemp": -9,
-      "pop": 6,
+      "temp": -2,
+      "code": 71,
+      "wind": 4,
+      "maxTemp": 3,
+      "minTemp": -2,
+      "pop": 10,
       "hourly": [
         {
-          "time": "02:00",
-          "code": 45,
-          "temp": -7,
-          "pop": 0
-        },
-        {
-          "time": "05:00",
-          "code": 2,
-          "temp": -9,
-          "pop": 0
-        },
-        {
-          "time": "08:00",
-          "code": 45,
-          "temp": -9,
-          "pop": 0
-        },
-        {
-          "time": "11:00",
-          "code": 45,
-          "temp": -4,
-          "pop": 0
-        },
-        {
-          "time": "14:00",
-          "code": 0,
+          "time": "03:00",
+          "code": 71,
           "temp": -2,
-          "pop": 0
+          "pop": 10
         },
         {
-          "time": "17:00",
-          "code": 3,
-          "temp": -2,
-          "pop": 0
-        },
-        {
-          "time": "20:00",
-          "code": 3,
+          "time": "06:00",
+          "code": 71,
           "temp": 0,
-          "pop": 4
+          "pop": 10
         },
         {
-          "time": "23:00",
-          "code": 3,
-          "temp": -1,
-          "pop": 4
+          "time": "09:00",
+          "code": 71,
+          "temp": 1,
+          "pop": 10
+        },
+        {
+          "time": "12:00",
+          "code": 71,
+          "temp": 2,
+          "pop": 10
+        },
+        {
+          "time": "15:00",
+          "code": 71,
+          "temp": 3,
+          "pop": 10
+        },
+        {
+          "time": "18:00",
+          "code": 71,
+          "temp": 1,
+          "pop": 10
+        },
+        {
+          "time": "21:00",
+          "code": 71,
+          "temp": 0,
+          "pop": 10
+        },
+        {
+          "time": "00:00",
+          "code": 71,
+          "temp": -2,
+          "pop": 10
         }
       ],
       "daily": [
         {
           "date": "12/6",
           "dow": "今日",
-          "code": 45,
-          "maxTemp": 0,
-          "minTemp": -9,
-          "pop": 6
+          "code": 3,
+          "maxTemp": 3,
+          "minTemp": -2,
+          "pop": 10
         },
         {
           "date": "12/7",
           "dow": "明日",
-          "code": 85,
-          "maxTemp": -1,
-          "minTemp": -6,
-          "pop": 35
+          "code": 3,
+          "maxTemp": 1,
+          "minTemp": -1,
+          "pop": 20
         },
         {
           "date": "12/8",
           "dow": "火",
-          "code": 71,
+          "code": 3,
           "maxTemp": 0,
-          "minTemp": -5,
-          "pop": 69
+          "minTemp": -3,
+          "pop": 50
         },
         {
           "date": "12/9",
           "dow": "水",
-          "code": 71,
-          "maxTemp": 0,
-          "minTemp": -5,
-          "pop": 69
+          "code": 3,
+          "maxTemp": 1,
+          "minTemp": -3,
+          "pop": 50
         },
         {
           "date": "12/10",
           "dow": "木",
-          "code": 71,
-          "maxTemp": -5,
-          "minTemp": -9,
-          "pop": 69
+          "code": 3,
+          "maxTemp": 0,
+          "minTemp": -4,
+          "pop": 50
         },
         {
           "date": "12/11",
           "dow": "金",
-          "code": 45,
-          "maxTemp": -4,
-          "minTemp": -13,
-          "pop": 26
+          "code": 3,
+          "maxTemp": 0,
+          "minTemp": -4,
+          "pop": 50
         },
         {
           "date": "12/12",
           "dow": "土",
           "code": 3,
-          "maxTemp": -2,
-          "minTemp": -16,
-          "pop": 24
+          "maxTemp": 0,
+          "minTemp": -5,
+          "pop": 50
         }
       ]
     },
@@ -132,59 +132,59 @@ window.NEWS_DATA = {
       "name": "仙台",
       "region": "東北",
       "temp": 7,
-      "code": 53,
-      "wind": 5,
-      "maxTemp": 10,
-      "minTemp": 6,
-      "pop": 100,
+      "code": 80,
+      "wind": 4,
+      "maxTemp": 12,
+      "minTemp": 7,
+      "pop": 80,
       "hourly": [
         {
-          "time": "02:00",
-          "code": 51,
+          "time": "03:00",
+          "code": 80,
           "temp": 7,
-          "pop": 84
+          "pop": 80
         },
         {
-          "time": "05:00",
-          "code": 51,
-          "temp": 6,
-          "pop": 100
-        },
-        {
-          "time": "08:00",
-          "code": 53,
-          "temp": 6,
-          "pop": 100
-        },
-        {
-          "time": "11:00",
-          "code": 51,
-          "temp": 8,
-          "pop": 100
-        },
-        {
-          "time": "14:00",
-          "code": 2,
+          "time": "06:00",
+          "code": 80,
           "temp": 9,
-          "pop": 40
+          "pop": 80
         },
         {
-          "time": "17:00",
-          "code": 1,
+          "time": "09:00",
+          "code": 80,
+          "temp": 10,
+          "pop": 80
+        },
+        {
+          "time": "12:00",
+          "code": 80,
+          "temp": 11,
+          "pop": 80
+        },
+        {
+          "time": "15:00",
+          "code": 80,
+          "temp": 12,
+          "pop": 80
+        },
+        {
+          "time": "18:00",
+          "code": 80,
+          "temp": 10,
+          "pop": 80
+        },
+        {
+          "time": "21:00",
+          "code": 80,
           "temp": 9,
-          "pop": 3
+          "pop": 80
         },
         {
-          "time": "20:00",
-          "code": 1,
-          "temp": 8,
-          "pop": 0
-        },
-        {
-          "time": "23:00",
-          "code": 2,
-          "temp": 8,
-          "pop": 0
+          "time": "00:00",
+          "code": 80,
+          "temp": 7,
+          "pop": 80
         }
       ],
       "daily": [
@@ -192,1119 +192,1119 @@ window.NEWS_DATA = {
           "date": "12/6",
           "dow": "今日",
           "code": 61,
-          "maxTemp": 10,
-          "minTemp": 6,
-          "pop": 100
+          "maxTemp": 12,
+          "minTemp": 7,
+          "pop": 80
         },
         {
           "date": "12/7",
           "dow": "明日",
-          "code": 51,
-          "maxTemp": 8,
-          "minTemp": 6,
-          "pop": 73
+          "code": 3,
+          "maxTemp": 11,
+          "minTemp": 7,
+          "pop": 80
         },
         {
           "date": "12/8",
           "dow": "火",
-          "code": 61,
-          "maxTemp": 10,
-          "minTemp": 7,
-          "pop": 95
+          "code": 3,
+          "maxTemp": 12,
+          "minTemp": 6,
+          "pop": 70
         },
         {
           "date": "12/9",
           "dow": "水",
-          "code": 51,
-          "maxTemp": 12,
-          "minTemp": 6,
-          "pop": 39
+          "code": 3,
+          "maxTemp": 11,
+          "minTemp": 5,
+          "pop": 40
         },
         {
           "date": "12/10",
           "dow": "木",
-          "code": 53,
+          "code": 3,
           "maxTemp": 9,
           "minTemp": 4,
-          "pop": 73
+          "pop": 50
         },
         {
           "date": "12/11",
           "dow": "金",
-          "code": 51,
-          "maxTemp": 8,
-          "minTemp": 1,
-          "pop": 48
+          "code": 3,
+          "maxTemp": 10,
+          "minTemp": 4,
+          "pop": 30
         },
         {
           "date": "12/12",
           "dow": "土",
-          "code": 45,
-          "maxTemp": 10,
-          "minTemp": 1,
-          "pop": 26
+          "code": 3,
+          "maxTemp": 9,
+          "minTemp": 2,
+          "pop": 30
         }
       ]
     },
     {
       "name": "新潟",
       "region": "北陸",
-      "temp": 10,
-      "code": 53,
-      "wind": 11,
-      "maxTemp": 14,
-      "minTemp": 10,
-      "pop": 100,
+      "temp": 9,
+      "code": 80,
+      "wind": 4,
+      "maxTemp": 15,
+      "minTemp": 9,
+      "pop": 80,
       "hourly": [
         {
-          "time": "02:00",
-          "code": 61,
+          "time": "03:00",
+          "code": 80,
           "temp": 10,
-          "pop": 96
+          "pop": 80
         },
         {
-          "time": "05:00",
-          "code": 51,
+          "time": "06:00",
+          "code": 80,
           "temp": 11,
-          "pop": 100
+          "pop": 80
         },
         {
-          "time": "08:00",
-          "code": 61,
-          "temp": 11,
-          "pop": 100
-        },
-        {
-          "time": "11:00",
-          "code": 51,
+          "time": "09:00",
+          "code": 80,
           "temp": 12,
-          "pop": 100
+          "pop": 80
         },
         {
-          "time": "14:00",
-          "code": 51,
+          "time": "12:00",
+          "code": 80,
           "temp": 14,
-          "pop": 95
+          "pop": 80
         },
         {
-          "time": "17:00",
-          "code": 2,
+          "time": "15:00",
+          "code": 80,
           "temp": 14,
-          "pop": 42
+          "pop": 80
         },
         {
-          "time": "20:00",
-          "code": 1,
+          "time": "18:00",
+          "code": 80,
           "temp": 13,
-          "pop": 6
+          "pop": 80
         },
         {
-          "time": "23:00",
-          "code": 1,
-          "temp": 13,
-          "pop": 8
+          "time": "21:00",
+          "code": 80,
+          "temp": 12,
+          "pop": 80
+        },
+        {
+          "time": "00:00",
+          "code": 80,
+          "temp": 9,
+          "pop": 80
         }
       ],
       "daily": [
         {
           "date": "12/6",
           "dow": "今日",
-          "code": 63,
-          "maxTemp": 14,
-          "minTemp": 10,
-          "pop": 100
+          "code": 61,
+          "maxTemp": 15,
+          "minTemp": 9,
+          "pop": 80
         },
         {
           "date": "12/7",
           "dow": "明日",
-          "code": 51,
-          "maxTemp": 13,
-          "minTemp": 11,
-          "pop": 52
+          "code": 3,
+          "maxTemp": 15,
+          "minTemp": 9,
+          "pop": 80
         },
         {
           "date": "12/8",
           "dow": "火",
-          "code": 61,
-          "maxTemp": 13,
-          "minTemp": 12,
-          "pop": 92
+          "code": 3,
+          "maxTemp": 14,
+          "minTemp": 8,
+          "pop": 70
         },
         {
           "date": "12/9",
           "dow": "水",
-          "code": 53,
+          "code": 3,
           "maxTemp": 12,
-          "minTemp": 9,
-          "pop": 69
+          "minTemp": 6,
+          "pop": 60
         },
         {
           "date": "12/10",
           "dow": "木",
-          "code": 55,
-          "maxTemp": 9,
+          "code": 3,
+          "maxTemp": 11,
           "minTemp": 6,
-          "pop": 84
+          "pop": 60
         },
         {
           "date": "12/11",
           "dow": "金",
           "code": 3,
-          "maxTemp": 12,
-          "minTemp": 7,
-          "pop": 23
+          "maxTemp": 11,
+          "minTemp": 5,
+          "pop": 50
         },
         {
           "date": "12/12",
           "dow": "土",
           "code": 3,
-          "maxTemp": 12,
-          "minTemp": 6,
-          "pop": 27
+          "maxTemp": 10,
+          "minTemp": 4,
+          "pop": 40
         }
       ]
     },
     {
       "name": "金沢",
       "region": "北陸",
-      "temp": 13,
-      "code": 65,
-      "wind": 5,
+      "temp": 12,
+      "code": 80,
+      "wind": 4,
       "maxTemp": 19,
-      "minTemp": 13,
-      "pop": 100,
+      "minTemp": 12,
+      "pop": 90,
       "hourly": [
         {
-          "time": "02:00",
-          "code": 63,
+          "time": "03:00",
+          "code": 80,
           "temp": 13,
-          "pop": 100
+          "pop": 90
         },
         {
-          "time": "05:00",
-          "code": 65,
-          "temp": 13,
-          "pop": 100
+          "time": "06:00",
+          "code": 80,
+          "temp": 14,
+          "pop": 90
         },
         {
-          "time": "08:00",
-          "code": 63,
-          "temp": 17,
-          "pop": 100
-        },
-        {
-          "time": "11:00",
-          "code": 3,
-          "temp": 19,
-          "pop": 85
-        },
-        {
-          "time": "14:00",
-          "code": 2,
-          "temp": 17,
-          "pop": 74
-        },
-        {
-          "time": "17:00",
-          "code": 2,
+          "time": "09:00",
+          "code": 80,
           "temp": 16,
-          "pop": 69
+          "pop": 90
         },
         {
-          "time": "20:00",
-          "code": 3,
-          "temp": 14,
-          "pop": 78
+          "time": "12:00",
+          "code": 80,
+          "temp": 18,
+          "pop": 90
         },
         {
-          "time": "23:00",
-          "code": 2,
-          "temp": 14,
-          "pop": 84
+          "time": "15:00",
+          "code": 80,
+          "temp": 18,
+          "pop": 90
+        },
+        {
+          "time": "18:00",
+          "code": 80,
+          "temp": 17,
+          "pop": 90
+        },
+        {
+          "time": "21:00",
+          "code": 80,
+          "temp": 15,
+          "pop": 90
+        },
+        {
+          "time": "00:00",
+          "code": 80,
+          "temp": 12,
+          "pop": 90
         }
       ],
       "daily": [
         {
           "date": "12/6",
           "dow": "今日",
-          "code": 65,
+          "code": 61,
           "maxTemp": 19,
-          "minTemp": 13,
-          "pop": 100
+          "minTemp": 12,
+          "pop": 90
         },
         {
           "date": "12/7",
           "dow": "明日",
           "code": 61,
-          "maxTemp": 14,
+          "maxTemp": 16,
           "minTemp": 12,
-          "pop": 84
+          "pop": 90
         },
         {
           "date": "12/8",
           "dow": "火",
-          "code": 63,
-          "maxTemp": 14,
+          "code": 3,
+          "maxTemp": 16,
           "minTemp": 10,
-          "pop": 100
+          "pop": 70
         },
         {
           "date": "12/9",
           "dow": "水",
-          "code": 55,
-          "maxTemp": 11,
-          "minTemp": 9,
-          "pop": 98
+          "code": 3,
+          "maxTemp": 13,
+          "minTemp": 8,
+          "pop": 60
         },
         {
           "date": "12/10",
           "dow": "木",
-          "code": 51,
-          "maxTemp": 11,
+          "code": 3,
+          "maxTemp": 12,
           "minTemp": 7,
-          "pop": 88
+          "pop": 60
         },
         {
           "date": "12/11",
           "dow": "金",
           "code": 3,
-          "maxTemp": 13,
-          "minTemp": 5,
-          "pop": 24
+          "maxTemp": 12,
+          "minTemp": 7,
+          "pop": 50
         },
         {
           "date": "12/12",
           "dow": "土",
-          "code": 51,
+          "code": 3,
           "maxTemp": 12,
-          "minTemp": 5,
-          "pop": 47
+          "minTemp": 6,
+          "pop": 40
         }
       ]
     },
     {
       "name": "東京",
       "region": "関東",
-      "temp": 9,
+      "temp": 10,
       "code": 1,
-      "wind": 1,
-      "maxTemp": 13,
-      "minTemp": 9,
-      "pop": 57,
+      "wind": 4,
+      "maxTemp": 17,
+      "minTemp": 10,
+      "pop": 50,
       "hourly": [
         {
-          "time": "02:00",
+          "time": "03:00",
           "code": 1,
-          "temp": 9,
-          "pop": 0
+          "temp": 11,
+          "pop": 50
         },
         {
-          "time": "05:00",
-          "code": 3,
+          "time": "06:00",
+          "code": 1,
+          "temp": 12,
+          "pop": 50
+        },
+        {
+          "time": "09:00",
+          "code": 1,
+          "temp": 14,
+          "pop": 50
+        },
+        {
+          "time": "12:00",
+          "code": 1,
+          "temp": 16,
+          "pop": 50
+        },
+        {
+          "time": "15:00",
+          "code": 1,
+          "temp": 16,
+          "pop": 50
+        },
+        {
+          "time": "18:00",
+          "code": 1,
+          "temp": 15,
+          "pop": 50
+        },
+        {
+          "time": "21:00",
+          "code": 1,
+          "temp": 13,
+          "pop": 50
+        },
+        {
+          "time": "00:00",
+          "code": 1,
           "temp": 10,
-          "pop": 21
-        },
-        {
-          "time": "08:00",
-          "code": 3,
-          "temp": 10,
-          "pop": 35
-        },
-        {
-          "time": "11:00",
-          "code": 61,
-          "temp": 10,
-          "pop": 48
-        },
-        {
-          "time": "14:00",
-          "code": 3,
-          "temp": 12,
-          "pop": 31
-        },
-        {
-          "time": "17:00",
-          "code": 3,
-          "temp": 12,
-          "pop": 11
-        },
-        {
-          "time": "20:00",
-          "code": 3,
-          "temp": 12,
-          "pop": 7
-        },
-        {
-          "time": "23:00",
-          "code": 51,
-          "temp": 12,
-          "pop": 57
+          "pop": 50
         }
       ],
       "daily": [
         {
           "date": "12/6",
           "dow": "今日",
-          "code": 61,
-          "maxTemp": 13,
-          "minTemp": 9,
-          "pop": 57
+          "code": 3,
+          "maxTemp": 17,
+          "minTemp": 10,
+          "pop": 50
         },
         {
           "date": "12/7",
           "dow": "明日",
-          "code": 63,
-          "maxTemp": 12,
+          "code": 3,
+          "maxTemp": 15,
           "minTemp": 11,
-          "pop": 90
+          "pop": 80
         },
         {
           "date": "12/8",
           "dow": "火",
-          "code": 63,
-          "maxTemp": 15,
+          "code": 3,
+          "maxTemp": 16,
           "minTemp": 11,
-          "pop": 90
+          "pop": 50
         },
         {
           "date": "12/9",
           "dow": "水",
-          "code": 51,
-          "maxTemp": 13,
-          "minTemp": 11,
-          "pop": 83
+          "code": 3,
+          "maxTemp": 15,
+          "minTemp": 9,
+          "pop": 40
         },
         {
           "date": "12/10",
           "dow": "木",
-          "code": 80,
-          "maxTemp": 11,
-          "minTemp": 8,
-          "pop": 76
+          "code": 3,
+          "maxTemp": 13,
+          "minTemp": 9,
+          "pop": 60
         },
         {
           "date": "12/11",
           "dow": "金",
-          "code": 51,
-          "maxTemp": 11,
-          "minTemp": 7,
-          "pop": 55
+          "code": 3,
+          "maxTemp": 13,
+          "minTemp": 8,
+          "pop": 30
         },
         {
           "date": "12/12",
           "dow": "土",
-          "code": 51,
-          "maxTemp": 11,
+          "code": 3,
+          "maxTemp": 12,
           "minTemp": 7,
-          "pop": 67
+          "pop": 40
         }
       ]
     },
     {
       "name": "名古屋",
       "region": "東海",
-      "temp": 11,
-      "code": 2,
-      "wind": 3,
-      "maxTemp": 16,
-      "minTemp": 10,
-      "pop": 100,
+      "temp": 12,
+      "code": 80,
+      "wind": 4,
+      "maxTemp": 19,
+      "minTemp": 12,
+      "pop": 80,
       "hourly": [
         {
-          "time": "02:00",
-          "code": 2,
-          "temp": 11,
-          "pop": 71
-        },
-        {
-          "time": "05:00",
-          "code": 3,
-          "temp": 11,
-          "pop": 100
-        },
-        {
-          "time": "08:00",
-          "code": 61,
+          "time": "03:00",
+          "code": 80,
           "temp": 13,
-          "pop": 98
+          "pop": 80
         },
         {
-          "time": "11:00",
-          "code": 63,
-          "temp": 15,
-          "pop": 100
+          "time": "06:00",
+          "code": 80,
+          "temp": 14,
+          "pop": 80
         },
         {
-          "time": "14:00",
-          "code": 3,
+          "time": "09:00",
+          "code": 80,
           "temp": 16,
-          "pop": 96
+          "pop": 80
         },
         {
-          "time": "17:00",
-          "code": 3,
+          "time": "12:00",
+          "code": 80,
+          "temp": 18,
+          "pop": 80
+        },
+        {
+          "time": "15:00",
+          "code": 80,
+          "temp": 18,
+          "pop": 80
+        },
+        {
+          "time": "18:00",
+          "code": 80,
+          "temp": 17,
+          "pop": 80
+        },
+        {
+          "time": "21:00",
+          "code": 80,
           "temp": 15,
-          "pop": 73
+          "pop": 80
         },
         {
-          "time": "20:00",
-          "code": 3,
-          "temp": 14,
-          "pop": 63
-        },
-        {
-          "time": "23:00",
-          "code": 3,
-          "temp": 14,
-          "pop": 88
+          "time": "00:00",
+          "code": 80,
+          "temp": 12,
+          "pop": 80
         }
       ],
       "daily": [
         {
           "date": "12/6",
           "dow": "今日",
-          "code": 63,
-          "maxTemp": 16,
-          "minTemp": 10,
-          "pop": 100
+          "code": 61,
+          "maxTemp": 19,
+          "minTemp": 12,
+          "pop": 80
         },
         {
           "date": "12/7",
           "dow": "明日",
-          "code": 63,
-          "maxTemp": 14,
-          "minTemp": 12,
-          "pop": 97
+          "code": 3,
+          "maxTemp": 17,
+          "minTemp": 13,
+          "pop": 80
         },
         {
           "date": "12/8",
           "dow": "火",
-          "code": 65,
-          "maxTemp": 19,
-          "minTemp": 13,
-          "pop": 100
+          "code": 3,
+          "maxTemp": 18,
+          "minTemp": 14,
+          "pop": 60
         },
         {
           "date": "12/9",
           "dow": "水",
-          "code": 53,
-          "maxTemp": 15,
-          "minTemp": 11,
-          "pop": 74
+          "code": 3,
+          "maxTemp": 17,
+          "minTemp": 12,
+          "pop": 40
         },
         {
           "date": "12/10",
           "dow": "木",
-          "code": 53,
-          "maxTemp": 16,
-          "minTemp": 10,
-          "pop": 76
-        },
-        {
-          "date": "12/11",
-          "dow": "金",
-          "code": 53,
-          "maxTemp": 16,
-          "minTemp": 9,
-          "pop": 47
-        },
-        {
-          "date": "12/12",
-          "dow": "土",
-          "code": 53,
-          "maxTemp": 13,
-          "minTemp": 7,
-          "pop": 64
-        }
-      ]
-    },
-    {
-      "name": "大阪",
-      "region": "近畿",
-      "temp": 15,
-      "code": 2,
-      "wind": 8,
-      "maxTemp": 20,
-      "minTemp": 12,
-      "pop": 100,
-      "hourly": [
-        {
-          "time": "02:00",
-          "code": 2,
-          "temp": 14,
-          "pop": 53
-        },
-        {
-          "time": "05:00",
-          "code": 1,
-          "temp": 19,
-          "pop": 82
-        },
-        {
-          "time": "08:00",
-          "code": 55,
-          "temp": 20,
-          "pop": 93
-        },
-        {
-          "time": "11:00",
-          "code": 51,
-          "temp": 20,
-          "pop": 98
-        },
-        {
-          "time": "14:00",
           "code": 3,
-          "temp": 20,
-          "pop": 94
-        },
-        {
-          "time": "17:00",
-          "code": 51,
-          "temp": 18,
-          "pop": 85
-        },
-        {
-          "time": "20:00",
-          "code": 3,
-          "temp": 17,
-          "pop": 92
-        },
-        {
-          "time": "23:00",
-          "code": 51,
-          "temp": 16,
-          "pop": 100
-        }
-      ],
-      "daily": [
-        {
-          "date": "12/6",
-          "dow": "今日",
-          "code": 63,
-          "maxTemp": 20,
-          "minTemp": 12,
-          "pop": 100
-        },
-        {
-          "date": "12/7",
-          "dow": "明日",
-          "code": 63,
-          "maxTemp": 18,
-          "minTemp": 15,
-          "pop": 100
-        },
-        {
-          "date": "12/8",
-          "dow": "火",
-          "code": 63,
-          "maxTemp": 19,
-          "minTemp": 15,
-          "pop": 93
-        },
-        {
-          "date": "12/9",
-          "dow": "水",
-          "code": 81,
           "maxTemp": 15,
           "minTemp": 11,
           "pop": 60
         },
         {
-          "date": "12/10",
-          "dow": "木",
-          "code": 53,
-          "maxTemp": 15,
-          "minTemp": 10,
-          "pop": 49
-        },
-        {
           "date": "12/11",
           "dow": "金",
           "code": 3,
-          "maxTemp": 17,
+          "maxTemp": 15,
           "minTemp": 10,
           "pop": 30
         },
         {
           "date": "12/12",
           "dow": "土",
-          "code": 51,
-          "maxTemp": 14,
+          "code": 3,
+          "maxTemp": 15,
           "minTemp": 8,
-          "pop": 67
+          "pop": 40
+        }
+      ]
+    },
+    {
+      "name": "大阪",
+      "region": "近畿",
+      "temp": 16,
+      "code": 80,
+      "wind": 4,
+      "maxTemp": 22,
+      "minTemp": 16,
+      "pop": 80,
+      "hourly": [
+        {
+          "time": "03:00",
+          "code": 80,
+          "temp": 16,
+          "pop": 80
+        },
+        {
+          "time": "06:00",
+          "code": 80,
+          "temp": 18,
+          "pop": 80
+        },
+        {
+          "time": "09:00",
+          "code": 80,
+          "temp": 20,
+          "pop": 80
+        },
+        {
+          "time": "12:00",
+          "code": 80,
+          "temp": 21,
+          "pop": 80
+        },
+        {
+          "time": "15:00",
+          "code": 80,
+          "temp": 22,
+          "pop": 80
+        },
+        {
+          "time": "18:00",
+          "code": 80,
+          "temp": 20,
+          "pop": 80
+        },
+        {
+          "time": "21:00",
+          "code": 80,
+          "temp": 18,
+          "pop": 80
+        },
+        {
+          "time": "00:00",
+          "code": 80,
+          "temp": 16,
+          "pop": 80
+        }
+      ],
+      "daily": [
+        {
+          "date": "12/6",
+          "dow": "今日",
+          "code": 61,
+          "maxTemp": 22,
+          "minTemp": 16,
+          "pop": 80
+        },
+        {
+          "date": "12/7",
+          "dow": "明日",
+          "code": 3,
+          "maxTemp": 22,
+          "minTemp": 16,
+          "pop": 80
+        },
+        {
+          "date": "12/8",
+          "dow": "火",
+          "code": 3,
+          "maxTemp": 19,
+          "minTemp": 13,
+          "pop": 60
+        },
+        {
+          "date": "12/9",
+          "dow": "水",
+          "code": 3,
+          "maxTemp": 16,
+          "minTemp": 11,
+          "pop": 40
+        },
+        {
+          "date": "12/10",
+          "dow": "木",
+          "code": 3,
+          "maxTemp": 15,
+          "minTemp": 11,
+          "pop": 40
+        },
+        {
+          "date": "12/11",
+          "dow": "金",
+          "code": 3,
+          "maxTemp": 15,
+          "minTemp": 10,
+          "pop": 30
+        },
+        {
+          "date": "12/12",
+          "dow": "土",
+          "code": 3,
+          "maxTemp": 15,
+          "minTemp": 9,
+          "pop": 40
         }
       ]
     },
     {
       "name": "広島",
       "region": "中国",
-      "temp": 19,
-      "code": 53,
-      "wind": 10,
-      "maxTemp": 21,
-      "minTemp": 18,
-      "pop": 100,
+      "temp": 16,
+      "code": 80,
+      "wind": 4,
+      "maxTemp": 20,
+      "minTemp": 16,
+      "pop": 80,
       "hourly": [
         {
-          "time": "02:00",
-          "code": 2,
-          "temp": 19,
-          "pop": 86
+          "time": "03:00",
+          "code": 80,
+          "temp": 16,
+          "pop": 80
         },
         {
-          "time": "05:00",
-          "code": 63,
-          "temp": 19,
-          "pop": 100
+          "time": "06:00",
+          "code": 80,
+          "temp": 17,
+          "pop": 80
         },
         {
-          "time": "08:00",
-          "code": 51,
-          "temp": 19,
-          "pop": 100
-        },
-        {
-          "time": "11:00",
-          "code": 2,
-          "temp": 20,
-          "pop": 100
-        },
-        {
-          "time": "14:00",
-          "code": 53,
-          "temp": 20,
-          "pop": 94
-        },
-        {
-          "time": "17:00",
-          "code": 61,
-          "temp": 19,
-          "pop": 96
-        },
-        {
-          "time": "20:00",
-          "code": 51,
+          "time": "09:00",
+          "code": 80,
           "temp": 18,
-          "pop": 100
+          "pop": 80
         },
         {
-          "time": "23:00",
-          "code": 51,
+          "time": "12:00",
+          "code": 80,
+          "temp": 19,
+          "pop": 80
+        },
+        {
+          "time": "15:00",
+          "code": 80,
+          "temp": 20,
+          "pop": 80
+        },
+        {
+          "time": "18:00",
+          "code": 80,
+          "temp": 19,
+          "pop": 80
+        },
+        {
+          "time": "21:00",
+          "code": 80,
           "temp": 18,
-          "pop": 100
+          "pop": 80
+        },
+        {
+          "time": "00:00",
+          "code": 80,
+          "temp": 16,
+          "pop": 80
         }
       ],
       "daily": [
         {
           "date": "12/6",
           "dow": "今日",
-          "code": 63,
-          "maxTemp": 21,
-          "minTemp": 18,
-          "pop": 100
+          "code": 61,
+          "maxTemp": 20,
+          "minTemp": 16,
+          "pop": 80
         },
         {
           "date": "12/7",
           "dow": "明日",
-          "code": 65,
-          "maxTemp": 18,
+          "code": 3,
+          "maxTemp": 20,
           "minTemp": 16,
-          "pop": 100
+          "pop": 80
         },
         {
           "date": "12/8",
           "dow": "火",
-          "code": 55,
+          "code": 3,
           "maxTemp": 20,
           "minTemp": 15,
-          "pop": 98
+          "pop": 60
         },
         {
           "date": "12/9",
           "dow": "水",
-          "code": 51,
-          "maxTemp": 15,
-          "minTemp": 11,
-          "pop": 75
+          "code": 3,
+          "maxTemp": 16,
+          "minTemp": 12,
+          "pop": 50
         },
         {
           "date": "12/10",
           "dow": "木",
-          "code": 51,
-          "maxTemp": 16,
-          "minTemp": 9,
-          "pop": 67
+          "code": 3,
+          "maxTemp": 15,
+          "minTemp": 11,
+          "pop": 40
         },
         {
           "date": "12/11",
           "dow": "金",
           "code": 3,
-          "maxTemp": 17,
-          "minTemp": 8,
-          "pop": 14
+          "maxTemp": 15,
+          "minTemp": 10,
+          "pop": 30
         },
         {
           "date": "12/12",
           "dow": "土",
-          "code": 51,
-          "maxTemp": 14,
-          "minTemp": 7,
-          "pop": 55
+          "code": 3,
+          "maxTemp": 15,
+          "minTemp": 9,
+          "pop": 40
         }
       ]
     },
     {
       "name": "高知",
       "region": "四国",
-      "temp": 16,
-      "code": 2,
+      "temp": 15,
+      "code": 80,
       "wind": 4,
-      "maxTemp": 19,
+      "maxTemp": 24,
       "minTemp": 15,
-      "pop": 100,
+      "pop": 80,
       "hourly": [
         {
-          "time": "02:00",
-          "code": 2,
+          "time": "03:00",
+          "code": 80,
           "temp": 16,
-          "pop": 88
+          "pop": 80
         },
         {
-          "time": "05:00",
-          "code": 3,
-          "temp": 17,
-          "pop": 97
-        },
-        {
-          "time": "08:00",
-          "code": 65,
+          "time": "06:00",
+          "code": 80,
           "temp": 18,
-          "pop": 100
+          "pop": 80
         },
         {
-          "time": "11:00",
-          "code": 61,
+          "time": "09:00",
+          "code": 80,
+          "temp": 20,
+          "pop": 80
+        },
+        {
+          "time": "12:00",
+          "code": 80,
+          "temp": 22,
+          "pop": 80
+        },
+        {
+          "time": "15:00",
+          "code": 80,
+          "temp": 23,
+          "pop": 80
+        },
+        {
+          "time": "18:00",
+          "code": 80,
+          "temp": 21,
+          "pop": 80
+        },
+        {
+          "time": "21:00",
+          "code": 80,
           "temp": 19,
-          "pop": 93
+          "pop": 80
         },
         {
-          "time": "14:00",
-          "code": 63,
-          "temp": 18,
-          "pop": 90
-        },
-        {
-          "time": "17:00",
-          "code": 61,
-          "temp": 18,
-          "pop": 98
-        },
-        {
-          "time": "20:00",
-          "code": 51,
-          "temp": 18,
-          "pop": 94
-        },
-        {
-          "time": "23:00",
-          "code": 1,
-          "temp": 17,
-          "pop": 85
+          "time": "00:00",
+          "code": 80,
+          "temp": 15,
+          "pop": 80
         }
       ],
       "daily": [
         {
           "date": "12/6",
           "dow": "今日",
-          "code": 65,
-          "maxTemp": 19,
+          "code": 3,
+          "maxTemp": 24,
           "minTemp": 15,
-          "pop": 100
+          "pop": 80
         },
         {
           "date": "12/7",
           "dow": "明日",
-          "code": 65,
-          "maxTemp": 21,
+          "code": 3,
+          "maxTemp": 24,
           "minTemp": 18,
-          "pop": 95
+          "pop": 80
         },
         {
           "date": "12/8",
           "dow": "火",
-          "code": 61,
-          "maxTemp": 22,
+          "code": 3,
+          "maxTemp": 23,
           "minTemp": 17,
-          "pop": 84
+          "pop": 60
         },
         {
           "date": "12/9",
           "dow": "水",
-          "code": 55,
-          "maxTemp": 18,
-          "minTemp": 14,
-          "pop": 80
+          "code": 3,
+          "maxTemp": 19,
+          "minTemp": 13,
+          "pop": 60
         },
         {
           "date": "12/10",
           "dow": "木",
-          "code": 55,
-          "maxTemp": 19,
-          "minTemp": 12,
-          "pop": 75
+          "code": 3,
+          "maxTemp": 17,
+          "minTemp": 13,
+          "pop": 50
         },
         {
           "date": "12/11",
           "dow": "金",
-          "code": 51,
-          "maxTemp": 19,
-          "minTemp": 11,
-          "pop": 37
+          "code": 3,
+          "maxTemp": 18,
+          "minTemp": 12,
+          "pop": 30
         },
         {
           "date": "12/12",
           "dow": "土",
-          "code": 51,
-          "maxTemp": 17,
-          "minTemp": 11,
-          "pop": 74
+          "code": 3,
+          "maxTemp": 16,
+          "minTemp": 10,
+          "pop": 50
         }
       ]
     },
     {
       "name": "福岡",
       "region": "九州",
-      "temp": 20,
-      "code": 53,
-      "wind": 11,
+      "temp": 19,
+      "code": 95,
+      "wind": 4,
       "maxTemp": 21,
       "minTemp": 18,
-      "pop": 100,
+      "pop": 90,
       "hourly": [
         {
-          "time": "02:00",
-          "code": 3,
-          "temp": 20,
-          "pop": 100
-        },
-        {
-          "time": "05:00",
-          "code": 61,
-          "temp": 21,
-          "pop": 100
-        },
-        {
-          "time": "08:00",
-          "code": 53,
-          "temp": 20,
-          "pop": 100
-        },
-        {
-          "time": "11:00",
-          "code": 63,
-          "temp": 20,
-          "pop": 100
-        },
-        {
-          "time": "14:00",
-          "code": 63,
-          "temp": 20,
-          "pop": 100
-        },
-        {
-          "time": "17:00",
-          "code": 3,
-          "temp": 19,
-          "pop": 100
-        },
-        {
-          "time": "20:00",
-          "code": 1,
+          "time": "03:00",
+          "code": 95,
           "temp": 18,
-          "pop": 100
+          "pop": 90
         },
         {
-          "time": "23:00",
-          "code": 53,
+          "time": "06:00",
+          "code": 95,
           "temp": 19,
-          "pop": 96
+          "pop": 90
+        },
+        {
+          "time": "09:00",
+          "code": 95,
+          "temp": 20,
+          "pop": 90
+        },
+        {
+          "time": "12:00",
+          "code": 95,
+          "temp": 20,
+          "pop": 90
+        },
+        {
+          "time": "15:00",
+          "code": 95,
+          "temp": 21,
+          "pop": 90
+        },
+        {
+          "time": "18:00",
+          "code": 95,
+          "temp": 20,
+          "pop": 90
+        },
+        {
+          "time": "21:00",
+          "code": 95,
+          "temp": 19,
+          "pop": 90
+        },
+        {
+          "time": "00:00",
+          "code": 95,
+          "temp": 18,
+          "pop": 90
         }
       ],
       "daily": [
         {
           "date": "12/6",
           "dow": "今日",
-          "code": 63,
+          "code": 61,
           "maxTemp": 21,
           "minTemp": 18,
-          "pop": 100
+          "pop": 90
         },
         {
           "date": "12/7",
           "dow": "明日",
-          "code": 65,
-          "maxTemp": 22,
-          "minTemp": 19,
-          "pop": 100
+          "code": 61,
+          "maxTemp": 21,
+          "minTemp": 18,
+          "pop": 90
         },
         {
           "date": "12/8",
           "dow": "火",
-          "code": 51,
-          "maxTemp": 21,
-          "minTemp": 17,
-          "pop": 96
+          "code": 3,
+          "maxTemp": 20,
+          "minTemp": 14,
+          "pop": 60
         },
         {
           "date": "12/9",
           "dow": "水",
-          "code": 51,
-          "maxTemp": 20,
-          "minTemp": 14,
-          "pop": 67
+          "code": 3,
+          "maxTemp": 16,
+          "minTemp": 13,
+          "pop": 50
         },
         {
           "date": "12/10",
           "dow": "木",
-          "code": 51,
+          "code": 3,
           "maxTemp": 16,
           "minTemp": 12,
-          "pop": 52
+          "pop": 40
         },
         {
           "date": "12/11",
           "dow": "金",
-          "code": 51,
-          "maxTemp": 17,
+          "code": 3,
+          "maxTemp": 16,
           "minTemp": 11,
-          "pop": 21
+          "pop": 40
         },
         {
           "date": "12/12",
           "dow": "土",
-          "code": 55,
+          "code": 3,
           "maxTemp": 16,
           "minTemp": 10,
-          "pop": 61
+          "pop": 40
         }
       ]
     },
     {
       "name": "那覇",
       "region": "沖縄",
-      "temp": 24,
-      "code": 1,
-      "wind": 19,
-      "maxTemp": 26,
-      "minTemp": 24,
-      "pop": 13,
+      "temp": 23,
+      "code": 0,
+      "wind": 4,
+      "maxTemp": 28,
+      "minTemp": 23,
+      "pop": 20,
       "hourly": [
         {
-          "time": "02:00",
-          "code": 1,
-          "temp": 24,
-          "pop": 0
+          "time": "03:00",
+          "code": 0,
+          "temp": 23,
+          "pop": 20
         },
         {
-          "time": "05:00",
-          "code": 1,
-          "temp": 24,
-          "pop": 0
+          "time": "06:00",
+          "code": 0,
+          "temp": 25,
+          "pop": 20
         },
         {
-          "time": "08:00",
-          "code": 2,
-          "temp": 24,
-          "pop": 1
-        },
-        {
-          "time": "11:00",
-          "code": 2,
+          "time": "09:00",
+          "code": 0,
           "temp": 26,
-          "pop": 5
+          "pop": 20
         },
         {
-          "time": "14:00",
-          "code": 2,
+          "time": "12:00",
+          "code": 0,
+          "temp": 27,
+          "pop": 20
+        },
+        {
+          "time": "15:00",
+          "code": 0,
+          "temp": 28,
+          "pop": 20
+        },
+        {
+          "time": "18:00",
+          "code": 0,
           "temp": 26,
-          "pop": 5
+          "pop": 20
         },
         {
-          "time": "17:00",
-          "code": 2,
-          "temp": 24,
-          "pop": 1
+          "time": "21:00",
+          "code": 0,
+          "temp": 25,
+          "pop": 20
         },
         {
-          "time": "20:00",
-          "code": 3,
-          "temp": 24,
-          "pop": 3
-        },
-        {
-          "time": "23:00",
-          "code": 51,
-          "temp": 24,
-          "pop": 13
+          "time": "00:00",
+          "code": 0,
+          "temp": 23,
+          "pop": 20
         }
       ],
       "daily": [
         {
           "date": "12/6",
           "dow": "今日",
-          "code": 51,
-          "maxTemp": 26,
-          "minTemp": 24,
-          "pop": 13
+          "code": 1,
+          "maxTemp": 28,
+          "minTemp": 23,
+          "pop": 20
         },
         {
           "date": "12/7",
           "dow": "明日",
-          "code": 53,
-          "maxTemp": 26,
+          "code": 1,
+          "maxTemp": 27,
           "minTemp": 23,
-          "pop": 22
+          "pop": 10
         },
         {
           "date": "12/8",
           "dow": "火",
-          "code": 51,
-          "maxTemp": 26,
-          "minTemp": 23,
-          "pop": 50
+          "code": 3,
+          "maxTemp": 27,
+          "minTemp": 22,
+          "pop": 30
         },
         {
           "date": "12/9",
           "dow": "水",
-          "code": 51,
+          "code": 3,
           "maxTemp": 26,
-          "minTemp": 23,
-          "pop": 45
+          "minTemp": 21,
+          "pop": 40
         },
         {
           "date": "12/10",
           "dow": "木",
-          "code": 81,
-          "maxTemp": 23,
+          "code": 3,
+          "maxTemp": 25,
           "minTemp": 20,
-          "pop": 91
+          "pop": 50
         },
         {
           "date": "12/11",
           "dow": "金",
-          "code": 81,
-          "maxTemp": 23,
-          "minTemp": 20,
-          "pop": 71
+          "code": 3,
+          "maxTemp": 24,
+          "minTemp": 19,
+          "pop": 50
         },
         {
           "date": "12/12",
           "dow": "土",
-          "code": 51,
-          "maxTemp": 25,
-          "minTemp": 21,
-          "pop": 77
+          "code": 3,
+          "maxTemp": 24,
+          "minTemp": 19,
+          "pop": 60
         }
       ]
     }
@@ -2060,24 +2060,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "subculture",
-      "title": "「草と花の部屋」第3話ジャンプルーキーに登場",
-      "source": "rookie.shonenjump.com",
-      "publishedAt": "2026-12-05 19:33",
-      "publishedTs": 1796466831,
-      "image": "https://cdn-img.rookie.shonenjump.com/public/cover_images/4208947663164650531-0c0be4b457ff",
-      "summary": "ジャンプルーキー！にて連載中の「草と花の部屋」第3話が公開されました。作者は読者からの「いいね」や感想を募集しています。",
+      "title": "[第30話]無敵のスバル - 成田成哲 | 少年ジャンプ＋",
+      "source": "shonenjumpplus.com",
+      "publishedAt": "2026-12-06 00:00",
+      "publishedTs": 1796482821,
+      "image": "https://cdn-ak-img.shonenjumpplus.com/public/series-thumbnail/17107419589191699611-1466a3a53b79bfca52c622a6257adc98?1796361470",
+      "summary": "フルコンタクト空手に挑む高校生を描く人気作『無敵のスバル』の第30話が配信され、コミックス3巻の発売も告知されました。",
       "points": [
-        "「草と花の部屋」の第3話が公開された",
-        "ジャンプルーキー！で読むことができる",
-        "読者からの応援や感想を募集中"
+        "実践格闘空手をテーマにした熱い展開",
+        "主人公・神薙昴の成長を描く",
+        "コミックス第3巻が1月4日に発売"
       ],
-      "impact": "新進気鋭の漫画家による作品展開や、インディーズ漫画プラットフォームの盛り上がりに注目が集まります。",
+      "impact": "スポーツ・格闘技を題材にした少年漫画の人気が、単行本の売上やスポーツへの関心喚起に寄与しています。",
       "tags": [
         "漫画",
-        "ジャンプルーキー",
-        "草と花の部屋"
+        "少年ジャンプ＋",
+        "格闘技"
       ],
-      "url": "https://rookie.shonenjump.com/series/OmkvmYUjtME/TWpXKpZmCQY",
+      "url": "https://shonenjumpplus.com/episode/9253191258174207965",
       "isAiEnriched": true
     },
     {
@@ -2500,24 +2500,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "subculture",
-      "title": "[第30話]無敵のスバル - 成田成哲 | 少年ジャンプ＋",
-      "source": "shonenjumpplus.com",
-      "publishedAt": "2026-12-06 00:00",
-      "publishedTs": 1796482821,
-      "image": "https://cdn-ak-img.shonenjumpplus.com/public/series-thumbnail/17107419589191699611-1466a3a53b79bfca52c622a6257adc98?1796361470",
-      "summary": "フルコンタクト空手に挑む高校生を描く人気作『無敵のスバル』の第30話が配信され、コミックス3巻の発売も告知されました。",
+      "title": "「草と花の部屋」第3話ジャンプルーキーに登場",
+      "source": "rookie.shonenjump.com",
+      "publishedAt": "2026-12-05 19:33",
+      "publishedTs": 1796466831,
+      "image": "https://cdn-img.rookie.shonenjump.com/public/cover_images/4208947663164650531-0c0be4b457ff",
+      "summary": "ジャンプルーキー！にて連載中の「草と花の部屋」第3話が公開されました。作者は読者からの「いいね」や感想を募集しています。",
       "points": [
-        "実践格闘空手をテーマにした熱い展開",
-        "主人公・神薙昴の成長を描く",
-        "コミックス第3巻が1月4日に発売"
+        "「草と花の部屋」の第3話が公開された",
+        "ジャンプルーキー！で読むことができる",
+        "読者からの応援や感想を募集中"
       ],
-      "impact": "スポーツ・格闘技を題材にした少年漫画の人気が、単行本の売上やスポーツへの関心喚起に寄与しています。",
+      "impact": "新進気鋭の漫画家による作品展開や、インディーズ漫画プラットフォームの盛り上がりに注目が集まります。",
       "tags": [
         "漫画",
-        "少年ジャンプ＋",
-        "格闘技"
+        "ジャンプルーキー",
+        "草と花の部屋"
       ],
-      "url": "https://shonenjumpplus.com/episode/9253191258174207965",
+      "url": "https://rookie.shonenjump.com/series/OmkvmYUjtME/TWpXKpZmCQY",
       "isAiEnriched": true
     },
     {
