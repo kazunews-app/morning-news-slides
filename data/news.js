@@ -1,13 +1,13 @@
 window.NEWS_DATA = {
   "date": "2026年12月6日 (日)",
-  "updatedAt": "2026-12-06 03:05",
+  "updatedAt": "2026-12-06 03:59",
   "title": "TREND NEWS",
   "keywords": [
-    "EU",
-    "電気自動車",
-    "日本製EV",
-    "救急車事故",
-    "松阪市"
+    "ムルシエラゴ",
+    "大森日雅",
+    "大地葉",
+    "ALI",
+    "アニメ化"
   ],
   "weatherCities": [
     {
@@ -2148,24 +2148,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "山田涼介、ティファニー点灯式にサプライズ登場「実りある1年に」",
+      "title": "アニメ「ムルシエラゴ」2027年1月放送開始！追加キャストやPV公開",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-06 01:00",
-      "publishedTs": 1796486400,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-00000345-oric-000-1-view.jpg?exp=10800",
-      "summary": "Hey! Say! JUMPの山田涼介が東京・六本木ヒルズで行われたティファニーのホリデー点灯式にサプライズ参加した。サンタへの願い事として「実りある1年」を挙げ、ファンへ愛を届けると語った。",
+      "publishedAt": "2026-12-06 03:30",
+      "publishedTs": 1796495420,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-00000002-nataliec-000-1-view.jpg?exp=10800",
+      "summary": "よしむらかな原作のTVアニメ「MURCIÉLAGO-ムルシエラゴ-」が2027年1月9日に放送開始決定。大森日雅と大地葉の出演や、キービジュアル、メインPVが解禁されました。",
       "points": [
-        "六本木ヒルズでのティファニー点灯式にサプライズ登壇",
-        "サンタへの願いは「モノより実りある1年に」とコメント",
-        "自身がサンタになってファンに愛を届ける姿勢をアピール"
+        "2027年1月9日よりTVアニメ放送開始",
+        "追加キャストとして大森日雅と大地葉が出演",
+        "キービジュアルとメインPVが同時に公開"
       ],
-      "impact": "人気タレントのサプライズ起用によりホリデーシーズンの商業施設イベントが盛り上がり、年末商戦への集客効果が期待される。",
+      "impact": "人気バイオレンスアクション漫画のアニメ化詳細が発表され、ファンの期待が高まっています。",
       "tags": [
-        "山田涼介",
-        "ティファニー",
-        "イベント"
+        "アニメ",
+        "ムルシエラゴ",
+        "声優"
       ],
-      "url": "https://news.yahoo.co.jp/articles/fd5f73aa582bb7c6e2bf84b3a0dc33fb2615b132?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/952db2f6a8edd7ececaaf9b26244d9f12cec7738?source=rss",
       "isAiEnriched": true
     },
     {
@@ -2258,24 +2258,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "Aぇ! group『あっちこっちAぇ!』初のリアルイベント開催へ",
+      "title": "ALI、バイオレンスアニメ「ムルシエラゴ」にOPテーマを提供",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-06 01:00",
-      "publishedTs": 1796486400,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-00000314-oric-000-1-view.jpg?exp=10800",
-      "summary": "Aぇ! groupが出演するABCテレビのバラエティ番組『あっちこっちAぇ!』初のリアルイベント開催が決定した。メンバーは「一緒に楽しめたら」と意気込みを語り、番組公式先行チケットの詳細も発表された。",
+      "publishedAt": "2026-12-06 03:30",
+      "publishedTs": 1796495411,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-00000001-natalien-000-1-view.jpg?exp=10800",
+      "summary": "2027年1月放送開始のTVアニメ「MURCIÉLAGO-ムルシエラゴ-」のオープニングテーマに、ALIの新曲「LILY（HENDRIX ORGASM）」が起用されることが決定しました。",
       "points": [
-        "番組『あっちこっちAぇ!』初のリアルイベント開催が決定",
-        "メンバーがイベントに向けた意気込みコメントを発表",
-        "番組公式先行チケットの詳細情報もあわせて解禁"
+        "アニメ「ムルシエラゴ」のオープニングテーマが決定",
+        "楽曲はALIの新曲「LILY（HENDRIX ORGASM）」",
+        "作品のバイオレンスな世界観を彩る楽曲に注目"
       ],
-      "impact": "ローカル番組発のリアルイベント展開は、熱心なファン層のエンゲージメントを高め、番組ブランドの収益多角化につながる。",
+      "impact": "独特の音楽性を持つALIの楽曲が、アニメの疾走感あふれるアクションシーンを盛り上げます。",
       "tags": [
-        "Aぇ! group",
-        "あっちこっちAぇ!",
-        "イベント"
+        "ALI",
+        "アニメ",
+        "主題歌"
       ],
-      "url": "https://news.yahoo.co.jp/articles/7ec690ef9614eec511bf9cfbcd5864692a03a8a2?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/55d5df732d8035e497c3d43cb11e1b7cd298d83b?source=rss",
       "isAiEnriched": true
     },
     {
@@ -2368,24 +2368,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "あの×三宅香帆の特番が放送、SNSの批判やTikTokの治安を語る",
+      "title": "アニメ『ムルシエラゴ』新キャストに大森日雅＆大地葉、メインPVも公開",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-06 00:35",
-      "publishedTs": 1796484907,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-00000351-oric-000-1-view.jpg?exp=10800",
-      "summary": "アーティストのあのと文芸評論家の三宅香帆によるテレビ大阪の特別番組『あのとあーだこーだ』が5日深夜より4週連続で放送される。番組内ではあのがSNSで浴びた批判を告白し、TikTokの治安についても語り合う。",
+      "publishedAt": "2026-12-06 03:30",
+      "publishedTs": 1796495400,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-01464462-the_tv-000-1-view.jpg?exp=10800",
+      "summary": "2027年1月9日から放送開始となるアニメ『MURCIELAGO-ムルシエラゴ-』について、新キャストとして大森日雅と大地葉の出演が決定し、メインPVやキービジュアル、主題歌情報が公開された。",
       "points": [
-        "あのと三宅香帆による特番が5日深夜から4週連続放送",
-        "あのがSNS上で経験した批判について赤裸々に告白",
-        "三宅香帆が「TikTokって治安悪いですよね」とコメント"
+        "新キャストに大森日雅と大地葉が決定",
+        "キービジュアルやメインPV、主題歌情報を公開",
+        "2027年1月9日よりTOKYO MX・BS11ほかで放送開始"
       ],
-      "impact": "SNSでの誹謗中傷やプラットフォームごとの空気感についてタレントと識者が語ることで、ネットリテラシーへの関心が高まる。",
+      "impact": "人気漫画のアニメ化に向けた新情報の解禁により、原作ファンやアニメ視聴者の放送開始への期待が一段と高まっている。",
       "tags": [
-        "あの",
-        "三宅香帆",
-        "SNS"
+        "アニメ",
+        "ムルシエラゴ",
+        "声優"
       ],
-      "url": "https://news.yahoo.co.jp/articles/b33af2435535623b6cf9c40f493478a88b166b21?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/18a72ea730438eb1ba3b942e3a1a889febd1367e?source=rss",
       "isAiEnriched": true
     },
     {
@@ -2478,24 +2478,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "藤あや子、具だくさんな“手作りランチ”公開に「レシピ本出して」の声",
+      "title": "韓国時代劇『神の宝珠』が配信開始、アン・ボヒョンらが危険な旅へ",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-06 00:30",
-      "publishedTs": 1796484640,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-10294748-abemav-000-1-view.jpg?exp=10800",
-      "summary": "演歌歌手の藤あや子が自身のブログを更新し、具だくさんな手作りランチの写真を公開した。24歳年下の夫との仲睦まじい様子や料理の腕前に、ファンからはレシピ本の出版を望む反響が寄せられている。",
+      "publishedAt": "2026-12-06 03:20",
+      "publishedTs": 1796494800,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-00000307-oric-000-1-view.jpg?exp=10800",
+      "summary": "アン・ボヒョン、イ・ソンミン、スヒョンが出演するPrime Originalの韓国時代劇ドラマ『神の宝珠』（全14話）が、本日6日よりPrime Videoで独占配信を開始した。",
       "points": [
-        "藤あや子がブログで具だくさんの手作りランチを公開",
-        "料理のクオリティの高さにファンから称賛の声が殺到",
-        "「レシピ本はいつ出版されますか？」と出版を望む声も"
+        "Prime Original韓国ドラマ『神の宝珠』が配信開始",
+        "アン・ボヒョン、イ・ソンミン、スヒョンが共演",
+        "全14話構成で、毎週日・月曜に新エピソードを配信"
       ],
-      "impact": "著名人のSNSでの日常や手料理の発信は親近感を生み、世代を超えたファン層の獲得や関連書籍の需要喚起につながる。",
+      "impact": "豪華キャストが共演する新作韓国時代劇の独占配信により、動画配信サービスの韓ドラファンの視聴意欲を刺激しそうだ。",
       "tags": [
-        "藤あや子",
-        "手料理",
-        "ブログ"
+        "韓国ドラマ",
+        "PrimeVideo",
+        "時代劇"
       ],
-      "url": "https://news.yahoo.co.jp/articles/391096336aaec36385a9ba6b7a2d476f60406a90?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/3743a23c0be4b5247c49cf89b6e20512b93d9c6e?source=rss",
       "isAiEnriched": true
     },
     {
@@ -2588,24 +2588,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "元アイドル中村守里、寒空のミニ丈ホステス姿に心配の声",
+      "title": "山田涼介、ティファニー点灯式にサプライズ登場「実りある1年に」",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-06 00:30",
-      "publishedTs": 1796484602,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-00010003-nishispo-000-1-view.jpg?exp=10800",
-      "summary": "元アイドルで女優の中村守里が、寒空の下でミニ丈のホステス役衣装を披露し話題となっている。生足の姿に対し、ファンからは体調を気遣う声が多く寄せられている。",
+      "publishedAt": "2026-12-06 01:00",
+      "publishedTs": 1796486400,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-00000345-oric-000-1-view.jpg?exp=10800",
+      "summary": "Hey! Say! JUMPの山田涼介が東京・六本木ヒルズで行われたティファニーのホリデー点灯式にサプライズ参加した。サンタへの願い事として「実りある1年」を挙げ、ファンへ愛を届けると語った。",
       "points": [
-        "元アイドル・中村守里がホステス役の衣装を公開",
-        "寒空でのミニ丈・生足姿がSNS等で話題に",
-        "ファンから「風邪ひかないか心配」などの声"
+        "六本木ヒルズでのティファニー点灯式にサプライズ登壇",
+        "サンタへの願いは「モノより実りある1年に」とコメント",
+        "自身がサンタになってファンに愛を届ける姿勢をアピール"
       ],
-      "impact": "冬の屋外ロケにおける出演者の防寒対策や体調管理に注目が集まっており、SNSでの反響が作品やタレントの話題性にも直結している。",
+      "impact": "人気タレントのサプライズ起用によりホリデーシーズンの商業施設イベントが盛り上がり、年末商戦への集客効果が期待される。",
       "tags": [
-        "中村守里",
-        "芸能",
-        "SNS話題"
+        "山田涼介",
+        "ティファニー",
+        "イベント"
       ],
-      "url": "https://news.yahoo.co.jp/articles/f654dcf8183246277e820214347c6dd9eb80d12e?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/fd5f73aa582bb7c6e2bf84b3a0dc33fb2615b132?source=rss",
       "isAiEnriched": true
     },
     {
@@ -2698,24 +2698,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "中国の動物園でダイエット断念のぽっちゃりヒョウが話題",
+      "title": "Aぇ! group『あっちこっちAぇ!』初のリアルイベント開催へ",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-06 00:20",
-      "publishedTs": 1796484001,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-00010002-nishispo-000-1-view.jpg?exp=10800",
-      "summary": "中国の動物園で飼育されている、ダイエットを断念したぽっちゃりしたヒョウの姿がネット上で大きな注目を集めています。",
+      "publishedAt": "2026-12-06 01:00",
+      "publishedTs": 1796486400,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-00000314-oric-000-1-view.jpg?exp=10800",
+      "summary": "Aぇ! groupが出演するABCテレビのバラエティ番組『あっちこっちAぇ!』初のリアルイベント開催が決定した。メンバーは「一緒に楽しめたら」と意気込みを語り、番組公式先行チケットの詳細も発表された。",
       "points": [
-        "中国の動物園で飼育されるヒョウ",
-        "丸みを帯びた独特の体形が話題に",
-        "SNSでユーモラスなコメントが続出"
+        "番組『あっちこっちAぇ!』初のリアルイベント開催が決定",
+        "メンバーがイベントに向けた意気込みコメントを発表",
+        "番組公式先行チケットの詳細情報もあわせて解禁"
       ],
-      "impact": "ユニークな動物の話題は国境を越えてSNSで拡散され、動物園への関心や来園者増加につながります。",
+      "impact": "ローカル番組発のリアルイベント展開は、熱心なファン層のエンゲージメントを高め、番組ブランドの収益多角化につながる。",
       "tags": [
-        "動物",
-        "中国",
-        "エンタメ"
+        "Aぇ! group",
+        "あっちこっちAぇ!",
+        "イベント"
       ],
-      "url": "https://news.yahoo.co.jp/articles/57685008d7dc7a65e996fc0cab88764aba8f0897?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/7ec690ef9614eec511bf9cfbcd5864692a03a8a2?source=rss",
       "isAiEnriched": true
     },
     {
@@ -2808,24 +2808,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "石黒彩、2月に死去した夫・LUNA SEA真矢への感謝語る",
+      "title": "あの×三宅香帆の特番が放送、SNSの批判やTikTokの治安を語る",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-06 00:15",
-      "publishedTs": 1796483735,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-10294747-abemav-000-1-view.jpg?exp=10800",
-      "summary": "タレントの石黒彩がInstagramを更新し、2月に亡くなった夫でLUNA SEAの真矢がつないだ友人との縁に感謝を述べました。",
+      "publishedAt": "2026-12-06 00:35",
+      "publishedTs": 1796484907,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-00000351-oric-000-1-view.jpg?exp=10800",
+      "summary": "アーティストのあのと文芸評論家の三宅香帆によるテレビ大阪の特別番組『あのとあーだこーだ』が5日深夜より4週連続で放送される。番組内ではあのがSNSで浴びた批判を告白し、TikTokの治安についても語り合う。",
       "points": [
-        "石黒彩がSNSのストーリーズを更新",
-        "故・真矢さんとの思い出の縁に言及",
-        "ファンから温かいメッセージが寄せられる"
+        "あのと三宅香帆による特番が5日深夜から4週連続放送",
+        "あのがSNS上で経験した批判について赤裸々に告白",
+        "三宅香帆が「TikTokって治安悪いですよね」とコメント"
       ],
-      "impact": "故人を偲ぶ芸能人の発信や、家族の絆に関する話題がファンや世間の間で大きな共感を呼んでいます。",
+      "impact": "SNSでの誹謗中傷やプラットフォームごとの空気感についてタレントと識者が語ることで、ネットリテラシーへの関心が高まる。",
       "tags": [
-        "芸能",
-        "LUNA SEA",
+        "あの",
+        "三宅香帆",
         "SNS"
       ],
-      "url": "https://news.yahoo.co.jp/articles/d04511241bba22b4cfcb7e9897fe7edae14b7701?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/b33af2435535623b6cf9c40f493478a88b166b21?source=rss",
       "isAiEnriched": true
     },
     {
@@ -2918,24 +2918,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "めちゃイケ30周年VTRでSMAP映像なしに波紋",
+      "title": "藤あや子、具だくさんな“手作りランチ”公開に「レシピ本出して」の声",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-06 00:10",
-      "publishedTs": 1796483425,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-00412306-tospoweb-000-1-view.jpg?exp=10800",
-      "summary": "フジテレビのバラエティ特番内で放送された「めちゃイケ」30周年VTRを巡り、出演者の扱いに明暗があり注目を集めました。",
+      "publishedAt": "2026-12-06 00:30",
+      "publishedTs": 1796484640,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-10294748-abemav-000-1-view.jpg?exp=10800",
+      "summary": "演歌歌手の藤あや子が自身のブログを更新し、具だくさんな手作りランチの写真を公開した。24歳年下の夫との仲睦まじい様子や料理の腕前に、ファンからはレシピ本の出版を望む反響が寄せられている。",
       "points": [
-        "めちゃイケ誕生30周年記念番組を放送",
-        "VTR内の出演者にネットで賛否両論",
-        "過去の映像使用の基準に注目が集まる"
+        "藤あや子がブログで具だくさんの手作りランチを公開",
+        "料理のクオリティの高さにファンから称賛の声が殺到",
+        "「レシピ本はいつ出版されますか？」と出版を望む声も"
       ],
-      "impact": "テレビ番組のアーカイブ映像の権利や出演者の選定基準について、視聴者やメディアの間で議論が活発化しています。",
+      "impact": "著名人のSNSでの日常や手料理の発信は親近感を生み、世代を超えたファン層の獲得や関連書籍の需要喚起につながる。",
       "tags": [
-        "テレビ",
-        "めちゃイケ",
-        "芸能"
+        "藤あや子",
+        "手料理",
+        "ブログ"
       ],
-      "url": "https://news.yahoo.co.jp/articles/9ead6b31bf7302c668734ff095b98a3991f36b3f?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/391096336aaec36385a9ba6b7a2d476f60406a90?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3028,24 +3028,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "明石家さんま、『明石家サンタ』復活の裏側と不満報道を否定",
+      "title": "元アイドル中村守里、寒空のミニ丈ホステス姿に心配の声",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-06 00:10",
-      "publishedTs": 1796483425,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-00412307-tospoweb-000-1-view.jpg?exp=10800",
-      "summary": "お笑いタレントの明石家さんまがラジオ番組に出演し、2年ぶりに復活するクリスマスの名物番組の経緯や噂を否定しました。",
+      "publishedAt": "2026-12-06 00:30",
+      "publishedTs": 1796484602,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-00010003-nishispo-000-1-view.jpg?exp=10800",
+      "summary": "元アイドルで女優の中村守里が、寒空の下でミニ丈のホステス役衣装を披露し話題となっている。生足の姿に対し、ファンからは体調を気遣う声が多く寄せられている。",
       "points": [
-        "「明石家サンタ」が2年ぶりに復活",
-        "フジテレビ内部の不満報道を否定",
-        "賞品が十分に集まっていると語る"
+        "元アイドル・中村守里がホステス役の衣装を公開",
+        "寒空でのミニ丈・生足姿がSNS等で話題に",
+        "ファンから「風邪ひかないか心配」などの声"
       ],
-      "impact": "年末の恒例特番の復活は、テレビ業界の年末商戦やバラエティ番組の視聴者動向に大きな話題を提供します。",
+      "impact": "冬の屋外ロケにおける出演者の防寒対策や体調管理に注目が集まっており、SNSでの反響が作品やタレントの話題性にも直結している。",
       "tags": [
-        "明石家さんま",
-        "テレビ",
-        "ラジオ"
+        "中村守里",
+        "芸能",
+        "SNS話題"
       ],
-      "url": "https://news.yahoo.co.jp/articles/774f8bf0bc7573ede6ec11aaa243bf3fad0df403?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/f654dcf8183246277e820214347c6dd9eb80d12e?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3138,24 +3138,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "＝LOVE大谷映美里の人気キャラ再現コーデが大反響",
+      "title": "中国の動物園でダイエット断念のぽっちゃりヒョウが話題",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-06 00:10",
-      "publishedTs": 1796483402,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-00010001-nishispo-000-1-view.jpg?exp=10800",
-      "summary": "＝LOVEの大谷映美里が披露した人気漫画キャラクターの再現ショットとあざと可愛いコーディネートが絶賛されています。",
+      "publishedAt": "2026-12-06 00:20",
+      "publishedTs": 1796484001,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-00010002-nishispo-000-1-view.jpg?exp=10800",
+      "summary": "中国の動物園で飼育されている、ダイエットを断念したぽっちゃりしたヒョウの姿がネット上で大きな注目を集めています。",
       "points": [
-        "＝LOVE・大谷映美里がSNSで写真を公開",
-        "人気漫画キャラの完全再現に挑戦",
-        "ファンから高い破壊力と絶賛の声"
+        "中国の動物園で飼育されるヒョウ",
+        "丸みを帯びた独特の体形が話題に",
+        "SNSでユーモラスなコメントが続出"
       ],
-      "impact": "アイドルによる高品質なコスプレやキャラクター再現は、SNSでのバズを生みファン層の拡大に直結します。",
+      "impact": "ユニークな動物の話題は国境を越えてSNSで拡散され、動物園への関心や来園者増加につながります。",
       "tags": [
-        "アイドル",
-        "コスプレ",
-        "SNS"
+        "動物",
+        "中国",
+        "エンタメ"
       ],
-      "url": "https://news.yahoo.co.jp/articles/cfa3567b4c83540101f72f438898d8fc10c9dd0d?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/57685008d7dc7a65e996fc0cab88764aba8f0897?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3248,24 +3248,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "高島礼子、水着姿の女子会やプライベートの散歩を満喫",
+      "title": "石黒彩、2月に死去した夫・LUNA SEA真矢への感謝語る",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-06 00:00",
-      "publishedTs": 1796482840,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-10294749-abemav-000-1-view.jpg?exp=10800",
-      "summary": "俳優の高島礼子自身のInstagramで、水着姿の女子会やひとり散歩を楽しむ充実したプライベート写真を公開しました。",
+      "publishedAt": "2026-12-06 00:15",
+      "publishedTs": 1796483735,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-10294747-abemav-000-1-view.jpg?exp=10800",
+      "summary": "タレントの石黒彩がInstagramを更新し、2月に亡くなった夫でLUNA SEAの真矢がつないだ友人との縁に感謝を述べました。",
       "points": [
-        "高島礼子がInstagramを更新",
-        "水着姿の女子会の様子をシェア",
-        "お一人様カフェなど満喫する姿に反響"
+        "石黒彩がSNSのストーリーズを更新",
+        "故・真矢さんとの思い出の縁に言及",
+        "ファンから温かいメッセージが寄せられる"
       ],
-      "impact": "ベテラン俳優の自然体でアクティブなライフスタイルは、幅広い世代にとって憧れや親近感を与えています。",
+      "impact": "故人を偲ぶ芸能人の発信や、家族の絆に関する話題がファンや世間の間で大きな共感を呼んでいます。",
       "tags": [
         "芸能",
-        "高島礼子",
-        "Instagram"
+        "LUNA SEA",
+        "SNS"
       ],
-      "url": "https://news.yahoo.co.jp/articles/91d55ef3703df86e76cb3debdffc8a52d2dd11ee?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/d04511241bba22b4cfcb7e9897fe7edae14b7701?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3358,24 +3358,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "呪いがコンセプトのアイドル、迫真の顔面憑依が話題",
+      "title": "めちゃイケ30周年VTRでSMAP映像なしに波紋",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-06 00:00",
-      "publishedTs": 1796482802,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-00010000-nishispo-000-1-view.jpg?exp=10800",
-      "summary": "呪いをコンセプトに活動する現役アイドルのプライベートで見せた強烈な顔面憑依ショットがネットで話題騒然となっています。",
+      "publishedAt": "2026-12-06 00:10",
+      "publishedTs": 1796483425,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-00412306-tospoweb-000-1-view.jpg?exp=10800",
+      "summary": "フジテレビのバラエティ特番内で放送された「めちゃイケ」30周年VTRを巡り、出演者の扱いに明暗があり注目を集めました。",
       "points": [
-        "呪いがコンセプトの現役アイドル",
-        "SNSで公開したプライベート写真が話題",
-        "ユニークな表情にドッペルゲンガーの声"
+        "めちゃイケ誕生30周年記念番組を放送",
+        "VTR内の出演者にネットで賛否両論",
+        "過去の映像使用の基準に注目が集まる"
       ],
-      "impact": "個性的なコンセプトを持つ地下・インディーズアイドルのユニークなプロモーション手法が注目を集めています。",
+      "impact": "テレビ番組のアーカイブ映像の権利や出演者の選定基準について、視聴者やメディアの間で議論が活発化しています。",
       "tags": [
-        "アイドル",
-        "SNS",
-        "エンタメ"
+        "テレビ",
+        "めちゃイケ",
+        "芸能"
       ],
-      "url": "https://news.yahoo.co.jp/articles/1d37e76229623e4f1fb1cbdb006301f95f7c4fc7?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/9ead6b31bf7302c668734ff095b98a3991f36b3f?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3468,24 +3468,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "うさまるの「めじるしガチャマスコット」が12月中旬発売",
+      "title": "明石家さんま、『明石家サンタ』復活の裏側と不満報道を否定",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-06 00:00",
-      "publishedTs": 1796482800,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-00000003-imphbw-000-1-view.jpg?exp=10800",
-      "summary": "タカラトミーアーツの人気シリーズより、つぶらな瞳がかわいい「うさまる」のガチャ商品が12月中旬に発売されます。",
+      "publishedAt": "2026-12-06 00:10",
+      "publishedTs": 1796483425,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-00412307-tospoweb-000-1-view.jpg?exp=10800",
+      "summary": "お笑いタレントの明石家さんまがラジオ番組に出演し、2年ぶりに復活するクリスマスの名物番組の経緯や噂を否定しました。",
       "points": [
-        "人気キャラクター「うさまる」の新作",
-        "傘の取っ手などに使えるめじるしマスコット",
-        "全国のガチャ売り場で1回300円で展開"
+        "「明石家サンタ」が2年ぶりに復活",
+        "フジテレビ内部の不満報道を否定",
+        "賞品が十分に集まっていると語る"
       ],
-      "impact": "実用性と可愛らしさを兼ね備えたカプセルトイは、大人から子どもまで幅広い層のコレクター需要を喚起します。",
+      "impact": "年末の恒例特番の復活は、テレビ業界の年末商戦やバラエティ番組の視聴者動向に大きな話題を提供します。",
       "tags": [
-        "グッズ",
-        "ガチャ",
-        "うさまる"
+        "明石家さんま",
+        "テレビ",
+        "ラジオ"
       ],
-      "url": "https://news.yahoo.co.jp/articles/e4c5d718b0b2258979d554397fe7ed3d8ee3f25d?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/774f8bf0bc7573ede6ec11aaa243bf3fad0df403?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3578,24 +3578,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "「ふわふわ大根おろしのねこちゃあぁぁん」ガシャポン12月第3週発売",
+      "title": "＝LOVE大谷映美里の人気キャラ再現コーデが大反響",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-06 00:00",
-      "publishedTs": 1796482800,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-00000001-imphbw-000-1-view.jpg?exp=10800",
-      "summary": "バンダイは、ガシャポン「ふわふわ大根おろしのねこちゃあぁぁん めじるしアクセサリー」を12月第3週に発売します。価格は1回300円で、鍋や焼き魚に添える大根おろし風のデザインです。",
+      "publishedAt": "2026-12-06 00:10",
+      "publishedTs": 1796483402,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-00010001-nishispo-000-1-view.jpg?exp=10800",
+      "summary": "＝LOVEの大谷映美里が披露した人気漫画キャラクターの再現ショットとあざと可愛いコーディネートが絶賛されています。",
       "points": [
-        "12月第3週に全国で発売",
-        "価格は1回300円",
-        "お鍋や焼き魚などの大根おろしを再現"
+        "＝LOVE・大谷映美里がSNSで写真を公開",
+        "人気漫画キャラの完全再現に挑戦",
+        "ファンから高い破壊力と絶賛の声"
       ],
-      "impact": "冬場にぴったりなユニークなカプセルトイとして、SNSや雑貨ファンの間で注目を集めそうです。",
+      "impact": "アイドルによる高品質なコスプレやキャラクター再現は、SNSでのバズを生みファン層の拡大に直結します。",
       "tags": [
-        "ガシャポン",
-        "バンダイ",
-        "カプセルトイ"
+        "アイドル",
+        "コスプレ",
+        "SNS"
       ],
-      "url": "https://news.yahoo.co.jp/articles/cb26112fa0dbe5e51a033a94aa96aebe15479ccf?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/cfa3567b4c83540101f72f438898d8fc10c9dd0d?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3688,46 +3688,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "「なめこ栽培キット」ミニチュアパッケージチャームが12月第2週発売",
+      "title": "高島礼子、水着姿の女子会やプライベートの散歩を満喫",
       "source": "Yahoo!ニュース",
       "publishedAt": "2026-12-06 00:00",
-      "publishedTs": 1796482800,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-00000002-imphbw-000-1-view.jpg?exp=10800",
-      "summary": "バンダイは、ガシャポン「なめこ栽培キット ミニチュアパッケージチャーム」を12月第2週に発売します。価格は1回300円で、商品パッケージをイメージしたブリスター入り仕様です。",
+      "publishedTs": 1796482840,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-10294749-abemav-000-1-view.jpg?exp=10800",
+      "summary": "俳優の高島礼子自身のInstagramで、水着姿の女子会やひとり散歩を楽しむ充実したプライベート写真を公開しました。",
       "points": [
-        "12月第2週より順次発売",
-        "価格は1回300円",
-        "ブリスター入りのミニチュアパッケージ仕様"
+        "高島礼子がInstagramを更新",
+        "水着姿の女子会の様子をシェア",
+        "お一人様カフェなど満喫する姿に反響"
       ],
-      "impact": "人気キャラクターのレトロなパッケージ再現により、往年のファンやコレクターの購買意欲を刺激しそうです。",
+      "impact": "ベテラン俳優の自然体でアクティブなライフスタイルは、幅広い世代にとって憧れや親近感を与えています。",
       "tags": [
-        "なめこ栽培キット",
-        "ガシャポン",
-        "バンダイ"
+        "芸能",
+        "高島礼子",
+        "Instagram"
       ],
-      "url": "https://news.yahoo.co.jp/articles/4eb77b921589522a76119f352f680252d67d8ce8?source=rss",
-      "isAiEnriched": true
-    },
-    {
-      "category": "subculture",
-      "title": "マイクラ、冬アプデ「ディープ・フリーズ」12月9日配信へ",
-      "source": "AUTOMATON",
-      "publishedAt": "2026-12-05 03:34",
-      "publishedTs": 1796409257,
-      "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261205-482946-header.jpg",
-      "summary": "Mojang Studiosは『マインクラフト』のJava版とBedrock版に向け、新要素を追加する冬のゲームドロップ「ディープ・フリーズ」を12月9日に配信すると発表しました。",
-      "points": [
-        "日本時間12月9日に配信が決定",
-        "つららやクレバスが存在する「氷の洞窟」が登場",
-        "頭上と足元の両方に注意が必要な新エリア"
-      ],
-      "impact": "冬らしい新しい探索要素や危険な地形が追加され、プレイヤーの冒険の幅がさらに広がります。",
-      "tags": [
-        "マインクラフト",
-        "ゲーム",
-        "アップデート"
-      ],
-      "url": "https://automaton-media.com/articles/newsjp/20261205-482946/",
+      "url": "https://news.yahoo.co.jp/articles/91d55ef3703df86e76cb3debdffc8a52d2dd11ee?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3798,24 +3776,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "「LOTTEチョコレート」めじるしアクセサリーが12月第1週発売",
+      "title": "呪いがコンセプトのアイドル、迫真の顔面憑依が話題",
       "source": "Yahoo!ニュース",
       "publishedAt": "2026-12-06 00:00",
-      "publishedTs": 1796482800,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-00000001-impgmw-000-1-view.jpg?exp=10800",
-      "summary": "バンダイは、ガシャポン「LOTTEチョコレート めじるしアクセサリー」を12月第1週に発売します。価格は1回300円で、コアラのマーチなどLOTTEの人気お菓子とパッケージを再現しています。",
+      "publishedTs": 1796482802,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-00010000-nishispo-000-1-view.jpg?exp=10800",
+      "summary": "呪いをコンセプトに活動する現役アイドルのプライベートで見せた強烈な顔面憑依ショットがネットで話題騒然となっています。",
       "points": [
-        "12月第1週に発売予定",
-        "価格は1回300円",
-        "LOTTEのお菓子とパッケージを再現"
+        "呪いがコンセプトの現役アイドル",
+        "SNSで公開したプライベート写真が話題",
+        "ユニークな表情にドッペルゲンガーの声"
       ],
-      "impact": "馴染み深いお菓子と実用的なめじるしアクセサリーのコラボで、幅広い層からの人気が期待されます。",
+      "impact": "個性的なコンセプトを持つ地下・インディーズアイドルのユニークなプロモーション手法が注目を集めています。",
       "tags": [
-        "LOTTE",
-        "ガシャポン",
-        "めじるしアクセサリー"
+        "アイドル",
+        "SNS",
+        "エンタメ"
       ],
-      "url": "https://news.yahoo.co.jp/articles/f5b128f2d6317a4240d155acff69a9d2714d1756?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/1d37e76229623e4f1fb1cbdb006301f95f7c4fc7?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3886,24 +3864,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "山田涼介、来年の抱負語る「メンバーとステキな時間を過ごせたら」",
+      "title": "うさまるの「めじるしガチャマスコット」が12月中旬発売",
       "source": "Yahoo!ニュース",
       "publishedAt": "2026-12-06 00:00",
       "publishedTs": 1796482800,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-00000344-oric-000-1-view.jpg?exp=10800",
-      "summary": "Hey! Say! JUMPの山田涼介さんが5日、東京・六本木ヒルズで行われたティファニーのホリデー点灯式イベントにサプライズ登場しました。グループの20周年イヤーとなる来年の抱負を語っています。",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-00000003-imphbw-000-1-view.jpg?exp=10800",
+      "summary": "タカラトミーアーツの人気シリーズより、つぶらな瞳がかわいい「うさまる」のガチャ商品が12月中旬に発売されます。",
       "points": [
-        "六本木ヒルズのティファニー点灯式にサプライズ登場",
-        "Hey! Say! JUMPは来年20周年イヤー",
-        "メンバーと素敵な時間を過ごしたいと抱負"
+        "人気キャラクター「うさまる」の新作",
+        "傘の取っ手などに使えるめじるしマスコット",
+        "全国のガチャ売り場で1回300円で展開"
       ],
-      "impact": "20周年を迎えるグループの記念企画や活動展開に、ファンの期待が一層高まります。",
+      "impact": "実用性と可愛らしさを兼ね備えたカプセルトイは、大人から子どもまで幅広い層のコレクター需要を喚起します。",
       "tags": [
-        "山田涼介",
-        "Hey! Say! JUMP",
-        "ティファニー"
+        "グッズ",
+        "ガチャ",
+        "うさまる"
       ],
-      "url": "https://news.yahoo.co.jp/articles/c04175268bab657bd333633e35fcf5ffd3493a5f?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/e4c5d718b0b2258979d554397fe7ed3d8ee3f25d?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3974,24 +3952,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "大腸がんで休養の松本人志が仕事復帰「入院生活は毎日が地獄」",
+      "title": "「ふわふわ大根おろしのねこちゃあぁぁん」ガシャポン12月第3週発売",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-05 23:51",
-      "publishedTs": 1796482293,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261205-00000109-chuspo-000-1-view.jpg?exp=10800",
-      "summary": "大腸がんを公表し休養していたダウンタウンの松本人志さん（63）が5日、配信プラットフォーム「DOWNTOWN＋」の生配信番組で仕事復帰を果たしました。番組内では過酷だった入院生活について語っています。",
+      "publishedAt": "2026-12-06 00:00",
+      "publishedTs": 1796482800,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-00000001-imphbw-000-1-view.jpg?exp=10800",
+      "summary": "バンダイは、ガシャポン「ふわふわ大根おろしのねこちゃあぁぁん めじるしアクセサリー」を12月第3週に発売します。価格は1回300円で、鍋や焼き魚に添える大根おろし風のデザインです。",
       "points": [
-        "大腸がんによる休養から5日に仕事復帰",
-        "配信番組「LIVE＋」に生出演",
-        "入院生活について「毎日が地獄」と吐露"
+        "12月第3週に全国で発売",
+        "価格は1回300円",
+        "お鍋や焼き魚などの大根おろしを再現"
       ],
-      "impact": "お笑い界の重鎮の復帰はエンターテインメント業界に大きな話題をもたらし、今後の配信活動に注目が集まります。",
+      "impact": "冬場にぴったりなユニークなカプセルトイとして、SNSや雑貨ファンの間で注目を集めそうです。",
       "tags": [
-        "松本人志",
-        "ダウンタウン",
-        "仕事復帰"
+        "ガシャポン",
+        "バンダイ",
+        "カプセルトイ"
       ],
-      "url": "https://news.yahoo.co.jp/articles/11adc971b710cafb53fd7ea6aa398a01a04df98f?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/cb26112fa0dbe5e51a033a94aa96aebe15479ccf?source=rss",
       "isAiEnriched": true
     },
     {
@@ -4062,24 +4040,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "K-1絶対王者セミー・シュルト53歳の近影に「現役で闘えそう」の声",
+      "title": "「なめこ栽培キット」ミニチュアパッケージチャームが12月第2週発売",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-05 23:50",
-      "publishedTs": 1796482213,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261205-00010073-nishispo-000-1-view.jpg?exp=10800",
-      "summary": "身長212センチを誇りK-1の絶対王者として活躍した格闘家セミー・シュルトさん（53）の近影が話題となっています。SNSなどでは「今でも現役で闘えそう」「童顔で可愛い」といった声が寄せられています。",
+      "publishedAt": "2026-12-06 00:00",
+      "publishedTs": 1796482800,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-00000002-imphbw-000-1-view.jpg?exp=10800",
+      "summary": "バンダイは、ガシャポン「なめこ栽培キット ミニチュアパッケージチャーム」を12月第2週に発売します。価格は1回300円で、商品パッケージをイメージしたブリスター入り仕様です。",
       "points": [
-        "元K-1王者セミー・シュルト（53）の近影が話題",
-        "212センチの体格は健在",
-        "「現役で闘えそう」「進撃の巨人」など反響"
+        "12月第2週より順次発売",
+        "価格は1回300円",
+        "ブリスター入りのミニチュアパッケージ仕様"
       ],
-      "impact": "かつての格闘技ブームを支えたレジェンドの変わらぬ姿が、往年のファンの間で懐かしさと話題を呼んでいます。",
+      "impact": "人気キャラクターのレトロなパッケージ再現により、往年のファンやコレクターの購買意欲を刺激しそうです。",
       "tags": [
-        "セミー・シュルト",
-        "K-1",
-        "格闘技"
+        "なめこ栽培キット",
+        "ガシャポン",
+        "バンダイ"
       ],
-      "url": "https://news.yahoo.co.jp/articles/115c081fe1a90189c162fb00f3d4dfb695ef6c2b?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/4eb77b921589522a76119f352f680252d67d8ce8?source=rss",
       "isAiEnriched": true
     },
     {
@@ -4150,24 +4128,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "近藤真彦の3000万円高級車に「このマーク付けていい車じゃない」の声",
+      "title": "「LOTTEチョコレート」めじるしアクセサリーが12月第1週発売",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-05 23:50",
-      "publishedTs": 1796482201,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261205-00010072-nishispo-000-1-view.jpg?exp=10800",
-      "summary": "歌手の近藤真彦さんが所有する3000万円の高級車の画像が注目を集めています。車体に付けられたマークに対し、ネット上では「追い抜きざまに覗き込まれるかも」など驚きの声が上がっています。",
+      "publishedAt": "2026-12-06 00:00",
+      "publishedTs": 1796482800,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-00000001-impgmw-000-1-view.jpg?exp=10800",
+      "summary": "バンダイは、ガシャポン「LOTTEチョコレート めじるしアクセサリー」を12月第1週に発売します。価格は1回300円で、コアラのマーチなどLOTTEの人気お菓子とパッケージを再現しています。",
       "points": [
-        "近藤真彦が所有する3000万円の高級車が話題",
-        "車体に付けられたマークに注目が集まる",
-        "SNSで驚きの声が多数投稿"
+        "12月第1週に発売予定",
+        "価格は1回300円",
+        "LOTTEのお菓子とパッケージを再現"
       ],
-      "impact": "芸能人の愛車公開は車好きやファンの関心を引きやすく、車種やカスタマイズへの注目度が高まっています。",
+      "impact": "馴染み深いお菓子と実用的なめじるしアクセサリーのコラボで、幅広い層からの人気が期待されます。",
       "tags": [
-        "近藤真彦",
-        "高級車",
-        "愛車"
+        "LOTTE",
+        "ガシャポン",
+        "めじるしアクセサリー"
       ],
-      "url": "https://news.yahoo.co.jp/articles/2fee5aff657158cf019ab7818aee0d8cd95408e8?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/f5b128f2d6317a4240d155acff69a9d2714d1756?source=rss",
       "isAiEnriched": true
     },
     {
@@ -4238,24 +4216,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "レインボー・ジャンボたかおが“今年の顔”に、手術で20kg減も報告",
+      "title": "山田涼介、来年の抱負語る「メンバーとステキな時間を過ごせたら」",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-05 23:45",
-      "publishedTs": 1796481931,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261205-10294803-abemav-000-1-view.jpg?exp=10800",
-      "summary": "お笑いコンビ「レインボー」のジャンボたかおさん（37）が、国民が選んだ“今年の顔”に選出されました。2023年に手術を受け体重を20kg減量したことも報告しており、芸能界やファンから祝福の声が寄せられています。",
+      "publishedAt": "2026-12-06 00:00",
+      "publishedTs": 1796482800,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-00000344-oric-000-1-view.jpg?exp=10800",
+      "summary": "Hey! Say! JUMPの山田涼介さんが5日、東京・六本木ヒルズで行われたティファニーのホリデー点灯式イベントにサプライズ登場しました。グループの20周年イヤーとなる来年の抱負を語っています。",
       "points": [
-        "国民が選んだ“今年の顔”に選出",
-        "2023年の手術で体重20kg減を報告",
-        "芸能界やファンから祝福の声が多数"
+        "六本木ヒルズのティファニー点灯式にサプライズ登場",
+        "Hey! Say! JUMPは来年20周年イヤー",
+        "メンバーと素敵な時間を過ごしたいと抱負"
       ],
-      "impact": "健康面での変化と活躍が相まって、今後のバラエティ番組などでのさらなる飛躍が期待されます。",
+      "impact": "20周年を迎えるグループの記念企画や活動展開に、ファンの期待が一層高まります。",
       "tags": [
-        "ジャンボたかお",
-        "レインボー",
-        "ダイエット"
+        "山田涼介",
+        "Hey! Say! JUMP",
+        "ティファニー"
       ],
-      "url": "https://news.yahoo.co.jp/articles/1a782383f0d6e0aa06d312f6b9a75179512cbe50?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/c04175268bab657bd333633e35fcf5ffd3493a5f?source=rss",
       "isAiEnriched": true
     },
     {
@@ -4326,24 +4304,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "安斉星来、2027年カレンダーのオンラインサイン会を23日開催",
+      "title": "大腸がんで休養の松本人志が仕事復帰「入院生活は毎日が地獄」",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-05 23:44",
-      "publishedTs": 1796481849,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261205-42052214-nksports-000-1-view.jpg?exp=10800",
-      "summary": "モデルで女優の安斉星来さん（22）が、23日午後7時から「安斉星来2027カレンダー」のオンラインサイン会を開催することが5日に発表されました。現在公開中の映画「うるわしの宵の月」ではヒロインを務めています。",
+      "publishedAt": "2026-12-05 23:51",
+      "publishedTs": 1796482293,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261205-00000109-chuspo-000-1-view.jpg?exp=10800",
+      "summary": "大腸がんを公表し休養していたダウンタウンの松本人志さん（63）が5日、配信プラットフォーム「DOWNTOWN＋」の生配信番組で仕事復帰を果たしました。番組内では過酷だった入院生活について語っています。",
       "points": [
-        "23日午後7時からオンラインサイン会を開催",
-        "2027年版カレンダーの発売記念イベント",
-        "映画「うるわしの宵の月」ヒロインとしても活躍中"
+        "大腸がんによる休養から5日に仕事復帰",
+        "配信番組「LIVE＋」に生出演",
+        "入院生活について「毎日が地獄」と吐露"
       ],
-      "impact": "オンライン形式のイベントにより遠方のファンも参加しやすく、カレンダーの売上伸長が見込まれます。",
+      "impact": "お笑い界の重鎮の復帰はエンターテインメント業界に大きな話題をもたらし、今後の配信活動に注目が集まります。",
       "tags": [
-        "安斉星来",
-        "カレンダー",
-        "オンラインサイン会"
+        "松本人志",
+        "ダウンタウン",
+        "仕事復帰"
       ],
-      "url": "https://news.yahoo.co.jp/articles/bc0c6d069454bdcdc6251c6e4b06f8f5def5a8b4?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/11adc971b710cafb53fd7ea6aa398a01a04df98f?source=rss",
       "isAiEnriched": true
     },
     {
@@ -4414,24 +4392,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "元RQ相沢菜々子のミニスカバックショットに「拡大すると何かの跡が」",
+      "title": "K-1絶対王者セミー・シュルト53歳の近影に「現役で闘えそう」の声",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-05 23:40",
-      "publishedTs": 1796481616,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261205-00010071-nishispo-000-1-view.jpg?exp=10800",
-      "summary": "元レースクイーンでタレントの相沢菜々子さんが公開したプライベートショットにファンの視線が集まっています。ミニスカート姿のバックショットに対し、「拡大すると何かの跡が見える」など驚きの声が上がっています。",
+      "publishedAt": "2026-12-05 23:50",
+      "publishedTs": 1796482213,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261205-00010073-nishispo-000-1-view.jpg?exp=10800",
+      "summary": "身長212センチを誇りK-1の絶対王者として活躍した格闘家セミー・シュルトさん（53）の近影が話題となっています。SNSなどでは「今でも現役で闘えそう」「童顔で可愛い」といった声が寄せられています。",
       "points": [
-        "元レースクイーン相沢菜々子のオフショットが話題",
-        "ミニスカートのバックショットを公開",
-        "ファンから「見ていいか悩んだ」などの反応"
+        "元K-1王者セミー・シュルト（53）の近影が話題",
+        "212センチの体格は健在",
+        "「現役で闘えそう」「進撃の巨人」など反響"
       ],
-      "impact": "SNSでのプライベート発信がファンの高いエンゲージメントを生み、タレントとしての注目度を高めています。",
+      "impact": "かつての格闘技ブームを支えたレジェンドの変わらぬ姿が、往年のファンの間で懐かしさと話題を呼んでいます。",
       "tags": [
-        "相沢菜々子",
-        "レースクイーン",
-        "SNS"
+        "セミー・シュルト",
+        "K-1",
+        "格闘技"
       ],
-      "url": "https://news.yahoo.co.jp/articles/f0e007526cb488f0c45e9a3484d760fe844d81d2?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/115c081fe1a90189c162fb00f3d4dfb695ef6c2b?source=rss",
       "isAiEnriched": true
     }
   ]
