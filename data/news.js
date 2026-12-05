@@ -1,72 +1,72 @@
 window.NEWS_DATA = {
   "date": "2026年12月6日 (日)",
-  "updatedAt": "2026-12-06 01:23",
+  "updatedAt": "2026-12-06 02:16",
   "title": "TREND NEWS",
   "keywords": [
-    "OpenAI dots",
-    "おかえり水平線",
-    "山田涼介",
-    "Aぇ! group",
-    "藤あや子"
+    "EU",
+    "電気自動車",
+    "日本製EV",
+    "救急車事故",
+    "松阪市"
   ],
   "weatherCities": [
     {
       "name": "札幌",
       "region": "北海道",
-      "temp": -5,
+      "temp": -7,
       "code": 45,
-      "wind": 1,
+      "wind": 2,
       "maxTemp": 0,
       "minTemp": -9,
       "pop": 6,
       "hourly": [
         {
-          "time": "01:00",
+          "time": "02:00",
           "code": 45,
-          "temp": -5,
+          "temp": -7,
           "pop": 0
         },
         {
-          "time": "04:00",
-          "code": 45,
-          "temp": -8,
+          "time": "05:00",
+          "code": 2,
+          "temp": -9,
           "pop": 0
         },
         {
-          "time": "07:00",
+          "time": "08:00",
           "code": 45,
           "temp": -9,
           "pop": 0
         },
         {
-          "time": "10:00",
+          "time": "11:00",
           "code": 45,
-          "temp": -6,
+          "temp": -4,
           "pop": 0
         },
         {
-          "time": "13:00",
-          "code": 45,
+          "time": "14:00",
+          "code": 0,
           "temp": -2,
           "pop": 0
         },
         {
-          "time": "16:00",
-          "code": 1,
+          "time": "17:00",
+          "code": 3,
           "temp": -2,
           "pop": 0
         },
         {
-          "time": "19:00",
+          "time": "20:00",
           "code": 3,
           "temp": 0,
-          "pop": 2
+          "pop": 4
         },
         {
-          "time": "22:00",
+          "time": "23:00",
           "code": 3,
           "temp": -1,
-          "pop": 5
+          "pop": 4
         }
       ],
       "daily": [
@@ -134,56 +134,56 @@ window.NEWS_DATA = {
       "temp": 7,
       "code": 53,
       "wind": 5,
-      "maxTemp": 9,
-      "minTemp": 5,
+      "maxTemp": 10,
+      "minTemp": 6,
       "pop": 100,
       "hourly": [
         {
-          "time": "01:00",
+          "time": "02:00",
           "code": 51,
           "temp": 7,
-          "pop": 66
+          "pop": 84
         },
         {
-          "time": "04:00",
-          "code": 61,
-          "temp": 6,
-          "pop": 100
-        },
-        {
-          "time": "07:00",
+          "time": "05:00",
           "code": 51,
           "temp": 6,
           "pop": 100
         },
         {
-          "time": "10:00",
+          "time": "08:00",
           "code": 53,
-          "temp": 7,
+          "temp": 6,
           "pop": 100
         },
         {
-          "time": "13:00",
+          "time": "11:00",
           "code": 51,
           "temp": 8,
-          "pop": 73
+          "pop": 100
         },
         {
-          "time": "16:00",
+          "time": "14:00",
+          "code": 2,
+          "temp": 9,
+          "pop": 40
+        },
+        {
+          "time": "17:00",
           "code": 1,
           "temp": 9,
-          "pop": 4
+          "pop": 3
         },
         {
-          "time": "19:00",
+          "time": "20:00",
           "code": 1,
           "temp": 8,
-          "pop": 1
+          "pop": 0
         },
         {
-          "time": "22:00",
-          "code": 3,
-          "temp": 7,
+          "time": "23:00",
+          "code": 2,
+          "temp": 8,
           "pop": 0
         }
       ],
@@ -192,14 +192,14 @@ window.NEWS_DATA = {
           "date": "12/6",
           "dow": "今日",
           "code": 61,
-          "maxTemp": 9,
-          "minTemp": 5,
+          "maxTemp": 10,
+          "minTemp": 6,
           "pop": 100
         },
         {
           "date": "12/7",
           "dow": "明日",
-          "code": 53,
+          "code": 51,
           "maxTemp": 8,
           "minTemp": 6,
           "pop": 73
@@ -207,9 +207,9 @@ window.NEWS_DATA = {
         {
           "date": "12/8",
           "dow": "火",
-          "code": 51,
-          "maxTemp": 12,
-          "minTemp": 8,
+          "code": 61,
+          "maxTemp": 10,
+          "minTemp": 7,
           "pop": 95
         },
         {
@@ -249,60 +249,60 @@ window.NEWS_DATA = {
     {
       "name": "新潟",
       "region": "北陸",
-      "temp": 11,
-      "code": 51,
-      "wind": 10,
+      "temp": 10,
+      "code": 53,
+      "wind": 11,
       "maxTemp": 14,
-      "minTemp": 11,
+      "minTemp": 10,
       "pop": 100,
       "hourly": [
         {
-          "time": "01:00",
-          "code": 53,
-          "temp": 11,
-          "pop": 90
-        },
-        {
-          "time": "04:00",
-          "code": 63,
-          "temp": 11,
-          "pop": 100
-        },
-        {
-          "time": "07:00",
+          "time": "02:00",
           "code": 61,
+          "temp": 10,
+          "pop": 96
+        },
+        {
+          "time": "05:00",
+          "code": 51,
+          "temp": 11,
+          "pop": 100
+        },
+        {
+          "time": "08:00",
+          "code": 61,
+          "temp": 11,
+          "pop": 100
+        },
+        {
+          "time": "11:00",
+          "code": 51,
           "temp": 12,
           "pop": 100
         },
         {
-          "time": "10:00",
-          "code": 53,
-          "temp": 12,
-          "pop": 100
+          "time": "14:00",
+          "code": 51,
+          "temp": 14,
+          "pop": 95
         },
         {
-          "time": "13:00",
-          "code": 53,
-          "temp": 13,
-          "pop": 98
-        },
-        {
-          "time": "16:00",
+          "time": "17:00",
           "code": 2,
           "temp": 14,
-          "pop": 67
+          "pop": 42
         },
         {
-          "time": "19:00",
+          "time": "20:00",
           "code": 1,
           "temp": 13,
-          "pop": 12
+          "pop": 6
         },
         {
-          "time": "22:00",
-          "code": 3,
+          "time": "23:00",
+          "code": 1,
           "temp": 13,
-          "pop": 4
+          "pop": 8
         }
       ],
       "daily": [
@@ -311,13 +311,13 @@ window.NEWS_DATA = {
           "dow": "今日",
           "code": 63,
           "maxTemp": 14,
-          "minTemp": 11,
+          "minTemp": 10,
           "pop": 100
         },
         {
           "date": "12/7",
           "dow": "明日",
-          "code": 53,
+          "code": 51,
           "maxTemp": 13,
           "minTemp": 11,
           "pop": 52
@@ -326,7 +326,7 @@ window.NEWS_DATA = {
           "date": "12/8",
           "dow": "火",
           "code": 61,
-          "maxTemp": 14,
+          "maxTemp": 13,
           "minTemp": 12,
           "pop": 92
         },
@@ -368,57 +368,57 @@ window.NEWS_DATA = {
       "name": "金沢",
       "region": "北陸",
       "temp": 13,
-      "code": 51,
-      "wind": 4,
+      "code": 65,
+      "wind": 5,
       "maxTemp": 19,
       "minTemp": 13,
       "pop": 100,
       "hourly": [
         {
-          "time": "01:00",
-          "code": 3,
+          "time": "02:00",
+          "code": 63,
           "temp": 13,
           "pop": 100
         },
         {
-          "time": "04:00",
-          "code": 51,
-          "temp": 16,
-          "pop": 100
-        },
-        {
-          "time": "07:00",
+          "time": "05:00",
           "code": 65,
+          "temp": 13,
+          "pop": 100
+        },
+        {
+          "time": "08:00",
+          "code": 63,
           "temp": 17,
           "pop": 100
         },
         {
-          "time": "10:00",
-          "code": 51,
-          "temp": 18,
-          "pop": 94
+          "time": "11:00",
+          "code": 3,
+          "temp": 19,
+          "pop": 85
         },
         {
-          "time": "13:00",
-          "code": 51,
+          "time": "14:00",
+          "code": 2,
           "temp": 17,
-          "pop": 75
+          "pop": 74
         },
         {
-          "time": "16:00",
+          "time": "17:00",
           "code": 2,
           "temp": 16,
-          "pop": 71
+          "pop": 69
         },
         {
-          "time": "19:00",
+          "time": "20:00",
           "code": 3,
-          "temp": 15,
-          "pop": 72
+          "temp": 14,
+          "pop": 78
         },
         {
-          "time": "22:00",
-          "code": 3,
+          "time": "23:00",
+          "code": 2,
           "temp": 14,
           "pop": 84
         }
@@ -435,7 +435,7 @@ window.NEWS_DATA = {
         {
           "date": "12/7",
           "dow": "明日",
-          "code": 63,
+          "code": 61,
           "maxTemp": 14,
           "minTemp": 12,
           "pop": 84
@@ -443,9 +443,9 @@ window.NEWS_DATA = {
         {
           "date": "12/8",
           "dow": "火",
-          "code": 55,
+          "code": 63,
           "maxTemp": 14,
-          "minTemp": 11,
+          "minTemp": 10,
           "pop": 100
         },
         {
@@ -486,59 +486,59 @@ window.NEWS_DATA = {
       "name": "東京",
       "region": "関東",
       "temp": 9,
-      "code": 3,
-      "wind": 3,
+      "code": 1,
+      "wind": 1,
       "maxTemp": 13,
       "minTemp": 9,
       "pop": 57,
       "hourly": [
         {
-          "time": "01:00",
-          "code": 3,
+          "time": "02:00",
+          "code": 1,
           "temp": 9,
           "pop": 0
         },
         {
-          "time": "04:00",
-          "code": 1,
-          "temp": 9,
-          "pop": 9
+          "time": "05:00",
+          "code": 3,
+          "temp": 10,
+          "pop": 21
         },
         {
-          "time": "07:00",
+          "time": "08:00",
           "code": 3,
           "temp": 10,
           "pop": 35
         },
         {
-          "time": "10:00",
-          "code": 53,
-          "temp": 9,
-          "pop": 42
+          "time": "11:00",
+          "code": 61,
+          "temp": 10,
+          "pop": 48
         },
         {
-          "time": "13:00",
-          "code": 53,
-          "temp": 12,
-          "pop": 42
-        },
-        {
-          "time": "16:00",
-          "code": 3,
-          "temp": 13,
-          "pop": 16
-        },
-        {
-          "time": "19:00",
-          "code": 1,
-          "temp": 12,
-          "pop": 6
-        },
-        {
-          "time": "22:00",
+          "time": "14:00",
           "code": 3,
           "temp": 12,
-          "pop": 32
+          "pop": 31
+        },
+        {
+          "time": "17:00",
+          "code": 3,
+          "temp": 12,
+          "pop": 11
+        },
+        {
+          "time": "20:00",
+          "code": 3,
+          "temp": 12,
+          "pop": 7
+        },
+        {
+          "time": "23:00",
+          "code": 51,
+          "temp": 12,
+          "pop": 57
         }
       ],
       "daily": [
@@ -554,16 +554,16 @@ window.NEWS_DATA = {
           "date": "12/7",
           "dow": "明日",
           "code": 63,
-          "maxTemp": 13,
+          "maxTemp": 12,
           "minTemp": 11,
           "pop": 90
         },
         {
           "date": "12/8",
           "dow": "火",
-          "code": 51,
-          "maxTemp": 17,
-          "minTemp": 10,
+          "code": 63,
+          "maxTemp": 15,
+          "minTemp": 11,
           "pop": 90
         },
         {
@@ -605,58 +605,58 @@ window.NEWS_DATA = {
       "region": "東海",
       "temp": 11,
       "code": 2,
-      "wind": 2,
-      "maxTemp": 15,
+      "wind": 3,
+      "maxTemp": 16,
       "minTemp": 10,
       "pop": 100,
       "hourly": [
         {
-          "time": "01:00",
-          "code": 51,
+          "time": "02:00",
+          "code": 2,
           "temp": 11,
-          "pop": 36
+          "pop": 71
         },
         {
-          "time": "04:00",
+          "time": "05:00",
           "code": 3,
-          "temp": 10,
+          "temp": 11,
           "pop": 100
         },
         {
-          "time": "07:00",
-          "code": 3,
-          "temp": 11,
+          "time": "08:00",
+          "code": 61,
+          "temp": 13,
           "pop": 98
         },
         {
-          "time": "10:00",
+          "time": "11:00",
           "code": 63,
-          "temp": 14,
-          "pop": 99
+          "temp": 15,
+          "pop": 100
         },
         {
-          "time": "13:00",
+          "time": "14:00",
+          "code": 3,
+          "temp": 16,
+          "pop": 96
+        },
+        {
+          "time": "17:00",
           "code": 3,
           "temp": 15,
-          "pop": 99
+          "pop": 73
         },
         {
-          "time": "16:00",
-          "code": 2,
-          "temp": 15,
-          "pop": 83
-        },
-        {
-          "time": "19:00",
+          "time": "20:00",
           "code": 3,
           "temp": 14,
           "pop": 63
         },
         {
-          "time": "22:00",
-          "code": 51,
+          "time": "23:00",
+          "code": 3,
           "temp": 14,
-          "pop": 76
+          "pop": 88
         }
       ],
       "daily": [
@@ -664,7 +664,7 @@ window.NEWS_DATA = {
           "date": "12/6",
           "dow": "今日",
           "code": 63,
-          "maxTemp": 15,
+          "maxTemp": 16,
           "minTemp": 10,
           "pop": 100
         },
@@ -672,15 +672,15 @@ window.NEWS_DATA = {
           "date": "12/7",
           "dow": "明日",
           "code": 63,
-          "maxTemp": 15,
+          "maxTemp": 14,
           "minTemp": 12,
           "pop": 97
         },
         {
           "date": "12/8",
           "dow": "火",
-          "code": 53,
-          "maxTemp": 20,
+          "code": 65,
+          "maxTemp": 19,
           "minTemp": 13,
           "pop": 100
         },
@@ -721,69 +721,69 @@ window.NEWS_DATA = {
     {
       "name": "大阪",
       "region": "近畿",
-      "temp": 14,
+      "temp": 15,
       "code": 2,
-      "wind": 4,
+      "wind": 8,
       "maxTemp": 20,
-      "minTemp": 13,
+      "minTemp": 12,
       "pop": 100,
       "hourly": [
         {
-          "time": "01:00",
-          "code": 51,
-          "temp": 13,
-          "pop": 28
+          "time": "02:00",
+          "code": 2,
+          "temp": 14,
+          "pop": 53
         },
         {
-          "time": "04:00",
-          "code": 3,
-          "temp": 18,
-          "pop": 80
+          "time": "05:00",
+          "code": 1,
+          "temp": 19,
+          "pop": 82
         },
         {
-          "time": "07:00",
-          "code": 53,
+          "time": "08:00",
+          "code": 55,
           "temp": 20,
-          "pop": 88
+          "pop": 93
         },
         {
-          "time": "10:00",
-          "code": 53,
+          "time": "11:00",
+          "code": 51,
           "temp": 20,
           "pop": 98
         },
         {
-          "time": "13:00",
+          "time": "14:00",
           "code": 3,
           "temp": 20,
-          "pop": 97
+          "pop": 94
         },
         {
-          "time": "16:00",
-          "code": 1,
-          "temp": 19,
-          "pop": 89
+          "time": "17:00",
+          "code": 51,
+          "temp": 18,
+          "pop": 85
         },
         {
-          "time": "19:00",
+          "time": "20:00",
           "code": 3,
           "temp": 17,
-          "pop": 87
+          "pop": 92
         },
         {
-          "time": "22:00",
-          "code": 2,
+          "time": "23:00",
+          "code": 51,
           "temp": 16,
-          "pop": 99
+          "pop": 100
         }
       ],
       "daily": [
         {
           "date": "12/6",
           "dow": "今日",
-          "code": 61,
+          "code": 63,
           "maxTemp": 20,
-          "minTemp": 13,
+          "minTemp": 12,
           "pop": 100
         },
         {
@@ -791,14 +791,14 @@ window.NEWS_DATA = {
           "dow": "明日",
           "code": 63,
           "maxTemp": 18,
-          "minTemp": 14,
+          "minTemp": 15,
           "pop": 100
         },
         {
           "date": "12/8",
           "dow": "火",
           "code": 63,
-          "maxTemp": 18,
+          "maxTemp": 19,
           "minTemp": 15,
           "pop": 93
         },
@@ -840,58 +840,58 @@ window.NEWS_DATA = {
       "name": "広島",
       "region": "中国",
       "temp": 19,
-      "code": 51,
-      "wind": 11,
+      "code": 53,
+      "wind": 10,
       "maxTemp": 21,
-      "minTemp": 17,
+      "minTemp": 18,
       "pop": 100,
       "hourly": [
         {
-          "time": "01:00",
+          "time": "02:00",
           "code": 2,
           "temp": 19,
-          "pop": 67
+          "pop": 86
         },
         {
-          "time": "04:00",
+          "time": "05:00",
           "code": 63,
           "temp": 19,
           "pop": 100
         },
         {
-          "time": "07:00",
-          "code": 63,
+          "time": "08:00",
+          "code": 51,
           "temp": 19,
           "pop": 100
         },
         {
-          "time": "10:00",
-          "code": 1,
+          "time": "11:00",
+          "code": 2,
           "temp": 20,
           "pop": 100
         },
         {
-          "time": "13:00",
-          "code": 51,
-          "temp": 21,
-          "pop": 97
-        },
-        {
-          "time": "16:00",
+          "time": "14:00",
           "code": 53,
           "temp": 20,
-          "pop": 93
+          "pop": 94
         },
         {
-          "time": "19:00",
-          "code": 51,
+          "time": "17:00",
+          "code": 61,
           "temp": 19,
-          "pop": 99
+          "pop": 96
         },
         {
-          "time": "22:00",
+          "time": "20:00",
           "code": 51,
-          "temp": 17,
+          "temp": 18,
+          "pop": 100
+        },
+        {
+          "time": "23:00",
+          "code": 51,
+          "temp": 18,
           "pop": 100
         }
       ],
@@ -901,13 +901,13 @@ window.NEWS_DATA = {
           "dow": "今日",
           "code": 63,
           "maxTemp": 21,
-          "minTemp": 17,
+          "minTemp": 18,
           "pop": 100
         },
         {
           "date": "12/7",
           "dow": "明日",
-          "code": 63,
+          "code": 65,
           "maxTemp": 18,
           "minTemp": 16,
           "pop": 100
@@ -915,9 +915,9 @@ window.NEWS_DATA = {
         {
           "date": "12/8",
           "dow": "火",
-          "code": 51,
-          "maxTemp": 19,
-          "minTemp": 14,
+          "code": 55,
+          "maxTemp": 20,
+          "minTemp": 15,
           "pop": 98
         },
         {
@@ -959,58 +959,58 @@ window.NEWS_DATA = {
       "region": "四国",
       "temp": 16,
       "code": 2,
-      "wind": 5,
+      "wind": 4,
       "maxTemp": 19,
-      "minTemp": 16,
+      "minTemp": 15,
       "pop": 100,
       "hourly": [
         {
-          "time": "01:00",
+          "time": "02:00",
           "code": 2,
           "temp": 16,
-          "pop": 86
+          "pop": 88
         },
         {
-          "time": "04:00",
-          "code": 2,
+          "time": "05:00",
+          "code": 3,
           "temp": 17,
-          "pop": 94
+          "pop": 97
         },
         {
-          "time": "07:00",
-          "code": 53,
+          "time": "08:00",
+          "code": 65,
           "temp": 18,
           "pop": 100
         },
         {
-          "time": "10:00",
+          "time": "11:00",
           "code": 61,
-          "temp": 18,
-          "pop": 97
+          "temp": 19,
+          "pop": 93
         },
         {
-          "time": "13:00",
+          "time": "14:00",
           "code": 63,
-          "temp": 19,
+          "temp": 18,
           "pop": 90
         },
         {
-          "time": "16:00",
-          "code": 53,
-          "temp": 19,
-          "pop": 95
-        },
-        {
-          "time": "19:00",
-          "code": 65,
-          "temp": 19,
+          "time": "17:00",
+          "code": 61,
+          "temp": 18,
           "pop": 98
         },
         {
-          "time": "22:00",
-          "code": 2,
+          "time": "20:00",
+          "code": 51,
           "temp": 18,
-          "pop": 87
+          "pop": 94
+        },
+        {
+          "time": "23:00",
+          "code": 1,
+          "temp": 17,
+          "pop": 85
         }
       ],
       "daily": [
@@ -1019,22 +1019,22 @@ window.NEWS_DATA = {
           "dow": "今日",
           "code": 65,
           "maxTemp": 19,
-          "minTemp": 16,
+          "minTemp": 15,
           "pop": 100
         },
         {
           "date": "12/7",
           "dow": "明日",
           "code": 65,
-          "maxTemp": 22,
+          "maxTemp": 21,
           "minTemp": 18,
           "pop": 95
         },
         {
           "date": "12/8",
           "dow": "火",
-          "code": 65,
-          "maxTemp": 23,
+          "code": 61,
+          "maxTemp": 22,
           "minTemp": 17,
           "pop": 84
         },
@@ -1076,59 +1076,59 @@ window.NEWS_DATA = {
       "name": "福岡",
       "region": "九州",
       "temp": 20,
-      "code": 1,
-      "wind": 12,
+      "code": 53,
+      "wind": 11,
       "maxTemp": 21,
       "minTemp": 18,
       "pop": 100,
       "hourly": [
         {
-          "time": "01:00",
-          "code": 1,
+          "time": "02:00",
+          "code": 3,
           "temp": 20,
           "pop": 100
         },
         {
-          "time": "04:00",
-          "code": 63,
-          "temp": 20,
-          "pop": 100
-        },
-        {
-          "time": "07:00",
-          "code": 55,
-          "temp": 20,
-          "pop": 100
-        },
-        {
-          "time": "10:00",
-          "code": 63,
-          "temp": 20,
-          "pop": 100
-        },
-        {
-          "time": "13:00",
-          "code": 51,
+          "time": "05:00",
+          "code": 61,
           "temp": 21,
           "pop": 100
         },
         {
-          "time": "16:00",
+          "time": "08:00",
+          "code": 53,
+          "temp": 20,
+          "pop": 100
+        },
+        {
+          "time": "11:00",
           "code": 63,
+          "temp": 20,
+          "pop": 100
+        },
+        {
+          "time": "14:00",
+          "code": 63,
+          "temp": 20,
+          "pop": 100
+        },
+        {
+          "time": "17:00",
+          "code": 3,
           "temp": 19,
           "pop": 100
         },
         {
-          "time": "19:00",
+          "time": "20:00",
           "code": 1,
           "temp": 18,
           "pop": 100
         },
         {
-          "time": "22:00",
-          "code": 51,
-          "temp": 18,
-          "pop": 98
+          "time": "23:00",
+          "code": 53,
+          "temp": 19,
+          "pop": 96
         }
       ],
       "daily": [
@@ -1145,14 +1145,14 @@ window.NEWS_DATA = {
           "dow": "明日",
           "code": 65,
           "maxTemp": 22,
-          "minTemp": 18,
+          "minTemp": 19,
           "pop": 100
         },
         {
           "date": "12/8",
           "dow": "火",
           "code": 51,
-          "maxTemp": 19,
+          "maxTemp": 21,
           "minTemp": 17,
           "pop": 96
         },
@@ -1201,52 +1201,52 @@ window.NEWS_DATA = {
       "pop": 13,
       "hourly": [
         {
-          "time": "01:00",
+          "time": "02:00",
           "code": 1,
           "temp": 24,
           "pop": 0
         },
         {
-          "time": "04:00",
+          "time": "05:00",
           "code": 1,
           "temp": 24,
           "pop": 0
         },
         {
-          "time": "07:00",
-          "code": 2,
-          "temp": 24,
-          "pop": 0
-        },
-        {
-          "time": "10:00",
-          "code": 2,
-          "temp": 26,
-          "pop": 3
-        },
-        {
-          "time": "13:00",
-          "code": 3,
-          "temp": 26,
-          "pop": 6
-        },
-        {
-          "time": "16:00",
-          "code": 2,
-          "temp": 25,
-          "pop": 2
-        },
-        {
-          "time": "19:00",
+          "time": "08:00",
           "code": 2,
           "temp": 24,
           "pop": 1
         },
         {
-          "time": "22:00",
+          "time": "11:00",
+          "code": 2,
+          "temp": 26,
+          "pop": 5
+        },
+        {
+          "time": "14:00",
+          "code": 2,
+          "temp": 26,
+          "pop": 5
+        },
+        {
+          "time": "17:00",
           "code": 2,
           "temp": 24,
-          "pop": 9
+          "pop": 1
+        },
+        {
+          "time": "20:00",
+          "code": 3,
+          "temp": 24,
+          "pop": 3
+        },
+        {
+          "time": "23:00",
+          "code": 51,
+          "temp": 24,
+          "pop": 13
         }
       ],
       "daily": [
@@ -2060,24 +2060,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "subculture",
-      "title": "[第30話]無敵のスバル - 成田成哲 | 少年ジャンプ＋",
-      "source": "shonenjumpplus.com",
-      "publishedAt": "2026-12-06 00:00",
-      "publishedTs": 1796482821,
-      "image": "https://cdn-ak-img.shonenjumpplus.com/public/series-thumbnail/17107419589191699611-1466a3a53b79bfca52c622a6257adc98?1796361470",
-      "summary": "フルコンタクト空手に挑む高校生を描く人気作『無敵のスバル』の第30話が配信され、コミックス3巻の発売も告知されました。",
+      "title": "「草と花の部屋」第3話ジャンプルーキーに登場",
+      "source": "rookie.shonenjump.com",
+      "publishedAt": "2026-12-05 19:33",
+      "publishedTs": 1796466831,
+      "image": "https://cdn-img.rookie.shonenjump.com/public/cover_images/4208947663164650531-0c0be4b457ff",
+      "summary": "ジャンプルーキー！にて連載中の「草と花の部屋」第3話が公開されました。作者は読者からの「いいね」や感想を募集しています。",
       "points": [
-        "実践格闘空手をテーマにした熱い展開",
-        "主人公・神薙昴の成長を描く",
-        "コミックス第3巻が1月4日に発売"
+        "「草と花の部屋」の第3話が公開された",
+        "ジャンプルーキー！で読むことができる",
+        "読者からの応援や感想を募集中"
       ],
-      "impact": "スポーツ・格闘技を題材にした少年漫画の人気が、単行本の売上やスポーツへの関心喚起に寄与しています。",
+      "impact": "新進気鋭の漫画家による作品展開や、インディーズ漫画プラットフォームの盛り上がりに注目が集まります。",
       "tags": [
         "漫画",
-        "少年ジャンプ＋",
-        "格闘技"
+        "ジャンプルーキー",
+        "草と花の部屋"
       ],
-      "url": "https://shonenjumpplus.com/episode/9253191258174207965",
+      "url": "https://rookie.shonenjump.com/series/OmkvmYUjtME/TWpXKpZmCQY",
       "isAiEnriched": true
     },
     {
@@ -2126,24 +2126,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "business",
-      "title": "中古WRX S4が大人のスポーツセダンとして魅力",
+      "title": "EU、日本製EVは優遇対象外を維持へ 欧州製EV優遇策の修正案で",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-05 23:00",
-      "publishedTs": 1796479251,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261205-00000009-bestcar-000-1-view.jpg?exp=10800",
-      "summary": "MTでなくても300psのハイパワーを楽しめる2014年登場のVA型スバルWRX S4が、大人向けの中古スポーツセダンとして注目を集めています。",
+      "publishedAt": "2026-12-06 01:31",
+      "publishedTs": 1796488287,
+      "image": "https://tse2.mm.bing.net/th?q=EU%20%E6%97%A5%E6%9C%AC%E8%A3%BDEV%E3%81%AF%E5%AF%BE%E8%B1%A1%E5%A4%96%E3%82%92%E7%B6%AD%E6%8C%81&w=800&h=450&c=7&rs=1&p=0",
+      "summary": "欧州連合（EU）が検討している欧州製電気自動車（EV）などの優遇策を巡り、議長国アイルランドは最新の修正案でも日本などで組み立てられた車両を対象外とする方針を維持した。",
       "points": [
-        "最高出力300psを誇る本格派スポーツセダン",
-        "2014年登場のVA型の中古車が狙い目",
-        "MT車以外で走りの楽しさを味わえる"
+        "EU議長国アイルランドが最新の修正案を提示",
+        "欧州製EV優遇策で日本などでの組立車両は対象外を維持",
+        "欧州域内でのEV生産・普及を後押しする方針"
       ],
-      "impact": "手頃な価格で高性能な走りを楽しめる中古スポーツカー市場において、引き合いが強まる可能性があります。",
+      "impact": "日本の自動車メーカーにとって欧州市場での競争力低下が懸念され、現地生産の拡大など戦略の見直しを迫られる可能性がある。",
       "tags": [
-        "スバル",
-        "WRX S4",
-        "中古車"
+        "EU",
+        "電気自動車",
+        "自動車業界"
       ],
-      "url": "https://news.yahoo.co.jp/articles/695a794bae944e10a0889c9971628633bcad6bd0?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/d00ad2a5edcf480afcb4f11cde949a4758580f04?source=rss",
       "isAiEnriched": true
     },
     {
@@ -2236,24 +2236,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "business",
-      "title": "鴻海の11月売上高が約6兆1300億円で過去最高",
+      "title": "中古WRX S4が大人のスポーツセダンとして魅力",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-05 22:55",
-      "publishedTs": 1796478906,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261205-00189057-biz_plus-000-1-view.jpg?exp=10800",
-      "summary": "鴻海精密工業が発表した11月の連結売上高は前年同月比約49%増となり、AI製品の強い需要を背景に11月として過去最高を更新しました。",
+      "publishedAt": "2026-12-05 23:00",
+      "publishedTs": 1796479251,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261205-00000009-bestcar-000-1-view.jpg?exp=10800",
+      "summary": "MTでなくても300psのハイパワーを楽しめる2014年登場のVA型スバルWRX S4が、大人向けの中古スポーツセダンとして注目を集めています。",
       "points": [
-        "11月の連結売上高が前年同月比49.33%増",
-        "AI製品の強い需要が業績を大きく牽引",
-        "クラウド・ネットワーク製品が大きく伸長"
+        "最高出力300psを誇る本格派スポーツセダン",
+        "2014年登場のVA型の中古車が狙い目",
+        "MT車以外で走りの楽しさを味わえる"
       ],
-      "impact": "AI関連ハードウェアの旺盛な需要が継続していることが示され、関連サプライチェーン全体の好調につながっています。",
+      "impact": "手頃な価格で高性能な走りを楽しめる中古スポーツカー市場において、引き合いが強まる可能性があります。",
       "tags": [
-        "鴻海",
-        "AI",
-        "業績"
+        "スバル",
+        "WRX S4",
+        "中古車"
       ],
-      "url": "https://news.yahoo.co.jp/articles/4eb8bc7866763800ec39acccc1f6a8ec55f9129e?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/695a794bae944e10a0889c9971628633bcad6bd0?source=rss",
       "isAiEnriched": true
     },
     {
@@ -2346,24 +2346,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "business",
-      "title": "年金受給前の必要資産平均は2267万円、調査",
+      "title": "鴻海の11月売上高が約6兆1300億円で過去最高",
       "source": "Yahoo!ニュース",
       "publishedAt": "2026-12-05 22:55",
-      "publishedTs": 1796478900,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261205-00015197-toushin-000-1-view.jpg?exp=10800",
-      "summary": "金融経済教育推進機構の調査によると、二人以上世帯が年金受給開始までに最低限準備すべきと考える金融資産の平均額は2267万円であることが分かりました。",
+      "publishedTs": 1796478906,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261205-00189057-biz_plus-000-1-view.jpg?exp=10800",
+      "summary": "鴻海精密工業が発表した11月の連結売上高は前年同月比約49%増となり、AI製品の強い需要を背景に11月として過去最高を更新しました。",
       "points": [
-        "年金受給前の最低準備額の平均は2267万円",
-        "J-FLECによる2025年の調査結果",
-        "高齢期に向けた資産形成への意識が反映"
+        "11月の連結売上高が前年同月比49.33%増",
+        "AI製品の強い需要が業績を大きく牽引",
+        "クラウド・ネットワーク製品が大きく伸長"
       ],
-      "impact": "老後資金に対する人々の具体的な目標額が示され、資産運用やライフプラン見直しの重要性が一段と高まっています。",
+      "impact": "AI関連ハードウェアの旺盛な需要が継続していることが示され、関連サプライチェーン全体の好調につながっています。",
       "tags": [
-        "年金",
-        "老後資金",
-        "マネー"
+        "鴻海",
+        "AI",
+        "業績"
       ],
-      "url": "https://news.yahoo.co.jp/articles/bec12c4dde3f851a323a9827b80995564c6e6e65?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/4eb8bc7866763800ec39acccc1f6a8ec55f9129e?source=rss",
       "isAiEnriched": true
     },
     {
@@ -2456,24 +2456,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "business",
-      "title": "ANAが挑む、時間経過後もおいしい機内食開発の舞台裏",
+      "title": "年金受給前の必要資産平均は2267万円、調査",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-05 22:29",
-      "publishedTs": 1796477342,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261205-00015001-awire-000-1-view.jpg?exp=10800",
-      "summary": "ANAが国際線で提供する著名シェフ監修の機内食について、品質を保ち続けるためのこだわりと開発の裏側を紹介します。",
+      "publishedAt": "2026-12-05 22:55",
+      "publishedTs": 1796478900,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261205-00015197-toushin-000-1-view.jpg?exp=10800",
+      "summary": "金融経済教育推進機構の調査によると、二人以上世帯が年金受給開始までに最低限準備すべきと考える金融資産の平均額は2267万円であることが分かりました。",
       "points": [
-        "ファーストやビジネスの上級クラスで提供",
-        "著名シェフ監修のメニューを3カ月ごとに刷新",
-        "時間が経過してもおいしさを維持する技術を採用"
+        "年金受給前の最低準備額の平均は2267万円",
+        "J-FLECによる2025年の調査結果",
+        "高齢期に向けた資産形成への意識が反映"
       ],
-      "impact": "航空会社のサービス競争において、機内食の質向上は顧客満足度を高める重要な差別化戦略となっています。",
+      "impact": "老後資金に対する人々の具体的な目標額が示され、資産運用やライフプラン見直しの重要性が一段と高まっています。",
       "tags": [
-        "ANA",
-        "機内食",
-        "航空"
+        "年金",
+        "老後資金",
+        "マネー"
       ],
-      "url": "https://news.yahoo.co.jp/articles/469f5faad18d72c8b86f3f862d8bd64a79d30558?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/bec12c4dde3f851a323a9827b80995564c6e6e65?source=rss",
       "isAiEnriched": true
     },
     {
@@ -2500,24 +2500,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "subculture",
-      "title": "「草と花の部屋」第3話ジャンプルーキーに登場",
-      "source": "rookie.shonenjump.com",
-      "publishedAt": "2026-12-05 19:33",
-      "publishedTs": 1796466831,
-      "image": "https://cdn-img.rookie.shonenjump.com/public/cover_images/4208947663164650531-0c0be4b457ff",
-      "summary": "ジャンプルーキー！にて連載中の「草と花の部屋」第3話が公開されました。作者は読者からの「いいね」や感想を募集しています。",
+      "title": "[第30話]無敵のスバル - 成田成哲 | 少年ジャンプ＋",
+      "source": "shonenjumpplus.com",
+      "publishedAt": "2026-12-06 00:00",
+      "publishedTs": 1796482821,
+      "image": "https://cdn-ak-img.shonenjumpplus.com/public/series-thumbnail/17107419589191699611-1466a3a53b79bfca52c622a6257adc98?1796361470",
+      "summary": "フルコンタクト空手に挑む高校生を描く人気作『無敵のスバル』の第30話が配信され、コミックス3巻の発売も告知されました。",
       "points": [
-        "「草と花の部屋」の第3話が公開された",
-        "ジャンプルーキー！で読むことができる",
-        "読者からの応援や感想を募集中"
+        "実践格闘空手をテーマにした熱い展開",
+        "主人公・神薙昴の成長を描く",
+        "コミックス第3巻が1月4日に発売"
       ],
-      "impact": "新進気鋭の漫画家による作品展開や、インディーズ漫画プラットフォームの盛り上がりに注目が集まります。",
+      "impact": "スポーツ・格闘技を題材にした少年漫画の人気が、単行本の売上やスポーツへの関心喚起に寄与しています。",
       "tags": [
         "漫画",
-        "ジャンプルーキー",
-        "草と花の部屋"
+        "少年ジャンプ＋",
+        "格闘技"
       ],
-      "url": "https://rookie.shonenjump.com/series/OmkvmYUjtME/TWpXKpZmCQY",
+      "url": "https://shonenjumpplus.com/episode/9253191258174207965",
       "isAiEnriched": true
     },
     {
@@ -2566,24 +2566,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "business",
-      "title": "進化するゴアテックスで雨の日も快適なアウトドアを実現",
+      "title": "ANAが挑む、時間経過後もおいしい機内食開発の舞台裏",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-05 22:10",
-      "publishedTs": 1796476200,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261205-10480721-vague-000-1-view.jpg?exp=10800",
-      "summary": "誕生50周年を迎えたゴアテックスの防水ウェアやシューズの進化を通じて、雨天でも休日を楽しむ方法を提案します。",
+      "publishedAt": "2026-12-05 22:29",
+      "publishedTs": 1796477342,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261205-00015001-awire-000-1-view.jpg?exp=10800",
+      "summary": "ANAが国際線で提供する著名シェフ監修の機内食について、品質を保ち続けるためのこだわりと開発の裏側を紹介します。",
       "points": [
-        "防水・透湿性に優れた素材が誕生から50年を迎える",
-        "雨天時のゴルフや散歩などのハードルを下げる",
-        "機能性の向上で外遊びの選択肢がさらに広がる"
+        "ファーストやビジネスの上級クラスで提供",
+        "著名シェフ監修のメニューを3カ月ごとに刷新",
+        "時間が経過してもおいしさを維持する技術を採用"
       ],
-      "impact": "アウトドア市場やスポーツアパレルにおいて、天候に左右されない高機能アイテムの需要がさらに高まっています。",
+      "impact": "航空会社のサービス競争において、機内食の質向上は顧客満足度を高める重要な差別化戦略となっています。",
       "tags": [
-        "ゴアテックス",
-        "アウトドア",
-        "防水"
+        "ANA",
+        "機内食",
+        "航空"
       ],
-      "url": "https://news.yahoo.co.jp/articles/3e369679223dcaa1dd2e8868a23346bbf013889b?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/469f5faad18d72c8b86f3f862d8bd64a79d30558?source=rss",
       "isAiEnriched": true
     },
     {
@@ -2676,24 +2676,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "business",
-      "title": "老齢年金の受給開始年齢の実態と繰下げの現状を解説",
+      "title": "進化するゴアテックスで雨の日も快適なアウトドアを実現",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-05 22:05",
-      "publishedTs": 1796475900,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261205-00015188-toushin-000-1-view.jpg?exp=10800",
-      "summary": "年末の家計見直し時期に合わせ、日本の高齢者における年金受給開始年齢の割合や厚生年金の平均受給額を紹介します。",
+      "publishedAt": "2026-12-05 22:10",
+      "publishedTs": 1796476200,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261205-10480721-vague-000-1-view.jpg?exp=10800",
+      "summary": "誕生50周年を迎えたゴアテックスの防水ウェアやシューズの進化を通じて、雨天でも休日を楽しむ方法を提案します。",
       "points": [
-        "65歳受給開始を選ぶ人が96.9％と圧倒的多数",
-        "厚生年金の平均受給額は約15万円",
-        "受給を遅らせる繰下げ受給は1.9％にとどまる"
+        "防水・透湿性に優れた素材が誕生から50年を迎える",
+        "雨天時のゴルフや散歩などのハードルを下げる",
+        "機能性の向上で外遊びの選択肢がさらに広がる"
       ],
-      "impact": "将来のライフプランや老後資金の設計において、いつから年金を受け取るかの選択は多くの人にとって重要な関心事です。",
+      "impact": "アウトドア市場やスポーツアパレルにおいて、天候に左右されない高機能アイテムの需要がさらに高まっています。",
       "tags": [
-        "年金",
-        "老後資金",
-        "家計"
+        "ゴアテックス",
+        "アウトドア",
+        "防水"
       ],
-      "url": "https://news.yahoo.co.jp/articles/25fe7866fa6d1e8b8201ea5fa4d5b7fe1dbd4b98?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/3e369679223dcaa1dd2e8868a23346bbf013889b?source=rss",
       "isAiEnriched": true
     },
     {
@@ -2786,24 +2786,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "business",
-      "title": "ゆうちょ銀行、投資信託と国債の書類受け取り方法を統一へ",
+      "title": "老齢年金の受給開始年齢の実態と繰下げの現状を解説",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-05 21:48",
-      "publishedTs": 1796474880,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261205-00015185-toushin-000-1-view.jpg?exp=10800",
-      "summary": "ゆうちょ銀行で複数資産を持つ顧客を対象に、取引報告書などの受け取り方法に関する変更手続きの期限が迫っています。",
+      "publishedAt": "2026-12-05 22:05",
+      "publishedTs": 1796475900,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261205-00015188-toushin-000-1-view.jpg?exp=10800",
+      "summary": "年末の家計見直し時期に合わせ、日本の高齢者における年金受給開始年齢の割合や厚生年金の平均受給額を紹介します。",
       "points": [
-        "1月4日から書類の受け取り方法が一つに統合",
-        "投資信託と国債で別々の受取方法指定が不可に",
-        "郵送を希望する場合の期限や手続きに注意が必要"
+        "65歳受給開始を選ぶ人が96.9％と圧倒的多数",
+        "厚生年金の平均受給額は約15万円",
+        "受給を遅らせる繰下げ受給は1.9％にとどまる"
       ],
-      "impact": "資産運用を行う利用者にとって、事務手続きの変更や書類管理の方法を見直す重要な確認事項となります。",
+      "impact": "将来のライフプランや老後資金の設計において、いつから年金を受け取るかの選択は多くの人にとって重要な関心事です。",
       "tags": [
-        "ゆうちょ銀行",
-        "投資信託",
-        "国債"
+        "年金",
+        "老後資金",
+        "家計"
       ],
-      "url": "https://news.yahoo.co.jp/articles/5f5c00e1d7dcd14c8cd9eff4787e22412cb454ae?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/25fe7866fa6d1e8b8201ea5fa4d5b7fe1dbd4b98?source=rss",
       "isAiEnriched": true
     },
     {
@@ -2896,24 +2896,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "business",
-      "title": "太平洋クロマグロ大型魚枠が25%拡大で最終合意",
+      "title": "ゆうちょ銀行、投資信託と国債の書類受け取り方法を統一へ",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-05 21:42",
-      "publishedTs": 1796474569,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261205-00000133-kyodonews-000-3-view.jpg?exp=10800",
-      "summary": "水産庁は、WCPFC年次会合において太平洋クロマグロの漁獲枠が日本の提案通りに改定され閉幕したと発表しました。",
+      "publishedAt": "2026-12-05 21:48",
+      "publishedTs": 1796474880,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261205-00015185-toushin-000-1-view.jpg?exp=10800",
+      "summary": "ゆうちょ銀行で複数資産を持つ顧客を対象に、取引報告書などの受け取り方法に関する変更手続きの期限が迫っています。",
       "points": [
-        "30キロ以上の大型魚枠を25％拡大",
-        "30キロ未満の小型魚枠は6％縮小",
-        "日本の提案がそのまま採用され最終合意"
+        "1月4日から書類の受け取り方法が一つに統合",
+        "投資信託と国債で別々の受取方法指定が不可に",
+        "郵送を希望する場合の期限や手続きに注意が必要"
       ],
-      "impact": "水産業界にとって資源管理のバランスを取りながら大型魚の漁獲量を増やせるため、市場の流通に好影響を与えます。",
+      "impact": "資産運用を行う利用者にとって、事務手続きの変更や書類管理の方法を見直す重要な確認事項となります。",
       "tags": [
-        "クロマグロ",
-        "水産庁",
-        "漁獲枠"
+        "ゆうちょ銀行",
+        "投資信託",
+        "国債"
       ],
-      "url": "https://news.yahoo.co.jp/articles/592f8797343093924be484d42ec5e8541332eb08?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/5f5c00e1d7dcd14c8cd9eff4787e22412cb454ae?source=rss",
       "isAiEnriched": true
     },
     {
@@ -2962,24 +2962,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "domestic",
-      "title": "大阪・藤井寺市の住宅密集地で大規模火災、長屋が全焼",
+      "title": "0歳児搬送中の救急車が三重・松阪市で事故 病院到着に4分の遅れ",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-06 00:57",
-      "publishedTs": 1796486234,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-90206011-ann-000-1-view.jpg?exp=10800",
-      "summary": "4日、大阪府藤井寺市の住宅密集地で大規模な火災が発生し、長屋が全焼した。全国で住宅火災が相次ぐ中、発生直後の緊迫した様子を捉えた映像から延焼の経緯が注目されている。",
+      "publishedAt": "2026-12-06 01:31",
+      "publishedTs": 1796488261,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-90038341-nbnv-000-1-view.jpg?exp=10800",
+      "summary": "三重県松阪市で5日、心肺停止状態の0歳児を救急搬送していた救急車が事故を起こし、病院への到着が4分遅れた。0歳児はその後死亡が確認され、消防が搬送遅れと死因の関連を調べている。",
       "points": [
-        "4日に大阪府藤井寺市の住宅密集地で火災が発生",
-        "長屋が全焼する大規模な被害となった",
-        "発生直後の映像から炎の広がり方を検証"
+        "三重県松阪市で0歳児を搬送中の救急車が事故",
+        "事故の影響で病院への到着が4分遅れる",
+        "0歳児は病院で死亡確認、消防が死因との関連を確認中"
       ],
-      "impact": "乾燥する冬場は住宅密集地での火災リスクが高まるため、各家庭での火の元の点検や初期消火・避難経路の確認が急務となっている。",
+      "impact": "緊急車両の運行における安全確保と迅速な搬送の両立が改めて問われており、救急隊の運転訓練や周辺車両の協力が重要となる。",
       "tags": [
-        "火災",
-        "大阪府藤井寺市",
-        "国内ニュース"
+        "救急車",
+        "交通事故",
+        "三重県"
       ],
-      "url": "https://news.yahoo.co.jp/articles/ebed451b8b2f3938058f75d4e3d79e00a8a66b8f?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/49fc5a2d540c2adcedc59d7e2bad51fb7265a4d9?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3006,24 +3006,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "business",
-      "title": "給与所得者の年収分布、1000万円超は約15人に1人",
+      "title": "太平洋クロマグロ大型魚枠が25%拡大で最終合意",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-05 21:40",
-      "publishedTs": 1796474400,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261205-00015183-toushin-000-1-view.jpg?exp=10800",
-      "summary": "最新の給与所得者のデータをもとに、年収1000万円を超える人の割合や高年収層の実際の分布状況を早見表で解説します。",
+      "publishedAt": "2026-12-05 21:42",
+      "publishedTs": 1796474569,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261205-00000133-kyodonews-000-3-view.jpg?exp=10800",
+      "summary": "水産庁は、WCPFC年次会合において太平洋クロマグロの漁獲枠が日本の提案通りに改定され閉幕したと発表しました。",
       "points": [
-        "年収1000万円超の給与所得者は約340万人",
-        "全体における割合は6.6％で約15人に1人",
-        "男性と女性での比率の違いなども明らかに"
+        "30キロ以上の大型魚枠を25％拡大",
+        "30キロ未満の小型魚枠は6％縮小",
+        "日本の提案がそのまま採用され最終合意"
       ],
-      "impact": "日本における個人の所得水準や賃金格差の実態を把握するための重要な経済指標となります。",
+      "impact": "水産業界にとって資源管理のバランスを取りながら大型魚の漁獲量を増やせるため、市場の流通に好影響を与えます。",
       "tags": [
-        "年収",
-        "給与",
-        "経済"
+        "クロマグロ",
+        "水産庁",
+        "漁獲枠"
       ],
-      "url": "https://news.yahoo.co.jp/articles/181e599533487b5a9d438a363539444dbfb65a4c?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/592f8797343093924be484d42ec5e8541332eb08?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3072,24 +3072,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "domestic",
-      "title": "両面テープでさい銭盗んだ疑い、岐阜の寺院で住職が男を逮捕",
+      "title": "大阪・藤井寺市の住宅密集地で大規模火災、長屋が全焼",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-06 00:50",
-      "publishedTs": 1796485802,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-90038340-nbnv-000-1-view.jpg?exp=10800",
-      "summary": "岐阜県関市の寺院で、両面テープを使ってさい銭箱から小銭を盗んだとして、69歳の無職の男が住職により現行犯逮捕（常人逮捕）された。警察が詳しい動機などを調べている。",
+      "publishedAt": "2026-12-06 00:57",
+      "publishedTs": 1796486234,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-90206011-ann-000-1-view.jpg?exp=10800",
+      "summary": "4日、大阪府藤井寺市の住宅密集地で大規模な火災が発生し、長屋が全焼した。全国で住宅火災が相次ぐ中、発生直後の緊迫した様子を捉えた映像から延焼の経緯が注目されている。",
       "points": [
-        "岐阜県関市の寺院でさい銭泥棒事件が発生",
-        "両面テープを用いて小銭を盗んだ疑い",
-        "69歳の無職の男を住職が常人逮捕"
+        "4日に大阪府藤井寺市の住宅密集地で火災が発生",
+        "長屋が全焼する大規模な被害となった",
+        "発生直後の映像から炎の広がり方を検証"
       ],
-      "impact": "寺社仏閣を狙った窃盗被害が後を絶たない中、防犯カメラの設置や地域・関係者による見回りなど、防犯対策の強化が求められている。",
+      "impact": "乾燥する冬場は住宅密集地での火災リスクが高まるため、各家庭での火の元の点検や初期消火・避難経路の確認が急務となっている。",
       "tags": [
-        "窃盗事件",
-        "岐阜県関市",
-        "常人逮捕"
+        "火災",
+        "大阪府藤井寺市",
+        "国内ニュース"
       ],
-      "url": "https://news.yahoo.co.jp/articles/019ec411fbf9ce1b2fc341d921c252ea566c27ca?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/ebed451b8b2f3938058f75d4e3d79e00a8a66b8f?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3116,24 +3116,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "business",
-      "title": "スバル「クロストレック」に1.8Lターボ登場へ　軽量化で走り一新",
+      "title": "給与所得者の年収分布、1000万円超は約15人に1人",
       "source": "Yahoo!ニュース",
       "publishedAt": "2026-12-05 21:40",
       "publishedTs": 1796474400,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261205-10481037-vague-000-1-view.jpg?exp=10800",
-      "summary": "スバルのコンパクトSUV「クロストレック」に、1.8リッターターボエンジンを搭載する「クロストレック tb」が設定される。ハイブリッドモデルより最大150kg軽い車体となり、走りの変化に注目が集まる。",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261205-00015183-toushin-000-1-view.jpg?exp=10800",
+      "summary": "最新の給与所得者のデータをもとに、年収1000万円を超える人の割合や高年収層の実際の分布状況を早見表で解説します。",
       "points": [
-        "「クロストレック tb」に1.8リッターターボエンジンを搭載",
-        "ハイブリッド車と比較して最大150kgの軽量化を実現",
-        "公式サイトではすでに内外装の画像やプロトタイプの主要諸元を公開"
+        "年収1000万円超の給与所得者は約340万人",
+        "全体における割合は6.6％で約15人に1人",
+        "男性と女性での比率の違いなども明らかに"
       ],
-      "impact": "軽量化とターボエンジンの組み合わせにより、コンパクトSUV市場での走行性能重視層の選択肢が広がります。",
+      "impact": "日本における個人の所得水準や賃金格差の実態を把握するための重要な経済指標となります。",
       "tags": [
-        "スバル",
-        "クロストレック",
-        "自動車"
+        "年収",
+        "給与",
+        "経済"
       ],
-      "url": "https://news.yahoo.co.jp/articles/ccb5eaf48e123a03d468912d38409a66970df212?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/181e599533487b5a9d438a363539444dbfb65a4c?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3182,24 +3182,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "domestic",
-      "title": "異常に高い海面水温で大衆魚が激減、食卓を直撃する海の異変",
+      "title": "両面テープでさい銭盗んだ疑い、岐阜の寺院で住職が男を逮捕",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-06 00:48",
-      "publishedTs": 1796485695,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-90206010-ann-000-1-view.jpg?exp=10800",
-      "summary": "5日は各地で12月とは思えない季節外れの暖かさとなった。その一因である異常に高い海面水温により、身近な大衆魚が激減するなど、私たちの食卓を直撃する海の異変が続いている。",
+      "publishedAt": "2026-12-06 00:50",
+      "publishedTs": 1796485802,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-90038340-nbnv-000-1-view.jpg?exp=10800",
+      "summary": "岐阜県関市の寺院で、両面テープを使ってさい銭箱から小銭を盗んだとして、69歳の無職の男が住職により現行犯逮捕（常人逮捕）された。警察が詳しい動機などを調べている。",
       "points": [
-        "12月ながら各地で季節外れの暖かさを記録",
-        "異常に高い海面水温が暖かさの一因に",
-        "身近な大衆魚の激減など食卓への影響が深刻化"
+        "岐阜県関市の寺院でさい銭泥棒事件が発生",
+        "両面テープを用いて小銭を盗んだ疑い",
+        "69歳の無職の男を住職が常人逮捕"
       ],
-      "impact": "海水温の上昇による漁獲量の減少は、水産物の価格高騰や品薄を招き、家計や飲食業界の仕入れコストに直接的な打撃を与える。",
+      "impact": "寺社仏閣を狙った窃盗被害が後を絶たない中、防犯カメラの設置や地域・関係者による見回りなど、防犯対策の強化が求められている。",
       "tags": [
-        "海面水温",
-        "漁業",
-        "食卓への影響"
+        "窃盗事件",
+        "岐阜県関市",
+        "常人逮捕"
       ],
-      "url": "https://news.yahoo.co.jp/articles/e02401d9f960eeaccd80ea046dae6a0f64f75343?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/019ec411fbf9ce1b2fc341d921c252ea566c27ca?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3226,24 +3226,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "business",
-      "title": "人は本来怠けものなのか？心理学の名著から読み解くやる気の正体",
+      "title": "スバル「クロストレック」に1.8Lターボ登場へ　軽量化で走り一新",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-05 21:31",
-      "publishedTs": 1796473862,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261205-00000012-biz_lifeh-000-1-view.jpg?exp=10800",
-      "summary": "ロングセラー『知的好奇心 改版』を基に、発達心理学や認知科学の視点から人間が内発的に行動を起こす「やる気」の本質について解説します。",
+      "publishedAt": "2026-12-05 21:40",
+      "publishedTs": 1796474400,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261205-10481037-vague-000-1-view.jpg?exp=10800",
+      "summary": "スバルのコンパクトSUV「クロストレック」に、1.8リッターターボエンジンを搭載する「クロストレック tb」が設定される。ハイブリッドモデルより最大150kg軽い車体となり、走りの変化に注目が集まる。",
       "points": [
-        "名著『知的好奇心』の改版を基に考察",
-        "認知科学・発達心理学から人の行動動機を分析",
-        "外的な報酬や強制によらない内発的動機づけに注目"
+        "「クロストレック tb」に1.8リッターターボエンジンを搭載",
+        "ハイブリッド車と比較して最大150kgの軽量化を実現",
+        "公式サイトではすでに内外装の画像やプロトタイプの主要諸元を公開"
       ],
-      "impact": "仕事や学習のモチベーション管理に悩むビジネスパーソンや教育関係者にとって、指導や自己研鑽の指針となります。",
+      "impact": "軽量化とターボエンジンの組み合わせにより、コンパクトSUV市場での走行性能重視層の選択肢が広がります。",
       "tags": [
-        "心理学",
-        "モチベーション",
-        "知的好奇心"
+        "スバル",
+        "クロストレック",
+        "自動車"
       ],
-      "url": "https://news.yahoo.co.jp/articles/308deaad57b6558f27ce1cab5e690747ef17c2cc?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/ccb5eaf48e123a03d468912d38409a66970df212?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3292,24 +3292,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "domestic",
-      "title": "12月上旬は「10年に1度レベル」の暖かさの可能性",
+      "title": "異常に高い海面水温で大衆魚が激減、食卓を直撃する海の異変",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-06 00:00",
-      "publishedTs": 1796482836,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-23137045-rsk-000-1-view.jpg?exp=10800",
-      "summary": "気象庁が発表した早期天候情報によると、12月9日頃から全国の多くの地域で平年を大きく上回る高温となる見込みです。",
+      "publishedAt": "2026-12-06 00:48",
+      "publishedTs": 1796485695,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-90206010-ann-000-1-view.jpg?exp=10800",
+      "summary": "5日は各地で12月とは思えない季節外れの暖かさとなった。その一因である異常に高い海面水温により、身近な大衆魚が激減するなど、私たちの食卓を直撃する海の異変が続いている。",
       "points": [
-        "12月3日に気象庁が早期天候情報を発表",
-        "12月9日頃から全国的に高温の予報",
-        "一部地域を除き10年に1度レベルの暖かさ"
+        "12月ながら各地で季節外れの暖かさを記録",
+        "異常に高い海面水温が暖かさの一因に",
+        "身近な大衆魚の激減など食卓への影響が深刻化"
       ],
-      "impact": "記録的な暖冬の可能性は、冬物アパレルの売上やスキー場などの冬型レジャー産業に大きな影響を与えます。",
+      "impact": "海水温の上昇による漁獲量の減少は、水産物の価格高騰や品薄を招き、家計や飲食業界の仕入れコストに直接的な打撃を与える。",
       "tags": [
-        "気象",
-        "天気",
-        "季節"
+        "海面水温",
+        "漁業",
+        "食卓への影響"
       ],
-      "url": "https://news.yahoo.co.jp/articles/07f47854a7e11ba9a767d799833bd3a86eeb88fe?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/e02401d9f960eeaccd80ea046dae6a0f64f75343?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3336,24 +3336,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "business",
-      "title": "後期高齢者医療の「3割負担」割合は？地域差と対象基準を解説",
+      "title": "人は本来怠けものなのか？心理学の名著から読み解くやる気の正体",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-05 21:29",
-      "publishedTs": 1796473740,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261205-00015181-toushin-000-1-view.jpg?exp=10800",
-      "summary": "75歳以上が対象の後期高齢者医療制度における「現役並み所得者（3割負担）」の該当割合を都道府県別にまとめた最新データが公開されました。",
+      "publishedAt": "2026-12-05 21:31",
+      "publishedTs": 1796473862,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261205-00000012-biz_lifeh-000-1-view.jpg?exp=10800",
+      "summary": "ロングセラー『知的好奇心 改版』を基に、発達心理学や認知科学の視点から人間が内発的に行動を起こす「やる気」の本質について解説します。",
       "points": [
-        "後期高齢者の自己負担は所得に応じて1〜3割に分類",
-        "現役並み所得に該当する3割負担者の比率を検証",
-        "都道府県ごとの所得水準や高齢者構成による格差が浮き彫り"
+        "名著『知的好奇心』の改版を基に考察",
+        "認知科学・発達心理学から人の行動動機を分析",
+        "外的な報酬や強制によらない内発的動機づけに注目"
       ],
-      "impact": "老後の医療費負担増に対する備えや、自治体ごとの医療保険財政の将来設計を考える契機となります。",
+      "impact": "仕事や学習のモチベーション管理に悩むビジネスパーソンや教育関係者にとって、指導や自己研鑽の指針となります。",
       "tags": [
-        "後期高齢者医療",
-        "医療費負担",
-        "社会保障"
+        "心理学",
+        "モチベーション",
+        "知的好奇心"
       ],
-      "url": "https://news.yahoo.co.jp/articles/f92beb0dd0cf9cd8267fe1d78a9ad87d87ae0ef7?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/308deaad57b6558f27ce1cab5e690747ef17c2cc?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3402,24 +3402,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "domestic",
-      "title": "宮崎県、鳥インフルエンザの殺処分完了を発表",
+      "title": "12月上旬は「10年に1度レベル」の暖かさの可能性",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-05 23:57",
-      "publishedTs": 1796482675,
-      "image": "https://tse2.mm.bing.net/th?q=%E5%AE%AE%E5%B4%8E%20%E9%B3%A5%E3%82%A4%E3%83%B3%E3%83%95%E3%83%AB%E3%81%AE%E6%AE%BA%E5%87%A6%E5%88%86%E5%AE%8C%E4%BA%86&w=800&h=450&c=7&rs=1&p=0",
-      "summary": "宮崎県は5日、高病原性鳥インフルエンザの陽性が確認された都城市の農場において、鶏の殺処分を完了したと発表しました。感染拡大の防止に向けた防疫措置が進められています。",
+      "publishedAt": "2026-12-06 00:00",
+      "publishedTs": 1796482836,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-23137045-rsk-000-1-view.jpg?exp=10800",
+      "summary": "気象庁が発表した早期天候情報によると、12月9日頃から全国の多くの地域で平年を大きく上回る高温となる見込みです。",
       "points": [
-        "都城市の農場で陽性を確認",
-        "5日までに鶏の殺処分を完了",
-        "感染拡大防止へ防疫措置を実施"
+        "12月3日に気象庁が早期天候情報を発表",
+        "12月9日頃から全国的に高温の予報",
+        "一部地域を除き10年に1度レベルの暖かさ"
       ],
-      "impact": "養鶏業界への影響や今後の鶏肉・卵の供給動向、防疫体制の強化が注視されます。",
+      "impact": "記録的な暖冬の可能性は、冬物アパレルの売上やスキー場などの冬型レジャー産業に大きな影響を与えます。",
       "tags": [
-        "鳥インフルエンザ",
-        "宮崎県",
-        "国内ニュース"
+        "気象",
+        "天気",
+        "季節"
       ],
-      "url": "https://news.yahoo.co.jp/articles/3a044470c78d5a60f14ad339bc14f6541efc063e?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/07f47854a7e11ba9a767d799833bd3a86eeb88fe?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3446,24 +3446,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "business",
-      "title": "ふるさと納税で寄附額や容量が選べる注目返礼品3選を紹介",
+      "title": "後期高齢者医療の「3割負担」割合は？地域差と対象基準を解説",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-05 21:20",
-      "publishedTs": 1796473230,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261205-02076193-dzai-000-1-view.jpg?exp=10800",
-      "summary": "年末の枠調整に適した、ローストビーフやもつ鍋、からあげなど寄附額と容量を柔軟に選択できる人気返礼品が紹介されています。",
+      "publishedAt": "2026-12-05 21:29",
+      "publishedTs": 1796473740,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261205-00015181-toushin-000-1-view.jpg?exp=10800",
+      "summary": "75歳以上が対象の後期高齢者医療制度における「現役並み所得者（3割負担）」の該当割合を都道府県別にまとめた最新データが公開されました。",
       "points": [
-        "限度額の残り枠に合わせて細かく選べる返礼品を厳選",
-        "下妻市のローストビーフや福岡市のもつ鍋が紹介",
-        "豊後高田市のからあげなど量と額の幅広さが魅力"
+        "後期高齢者の自己負担は所得に応じて1〜3割に分類",
+        "現役並み所得に該当する3割負担者の比率を検証",
+        "都道府県ごとの所得水準や高齢者構成による格差が浮き彫り"
       ],
-      "impact": "12月の駆け込み納税需要において、寄附限度額を無駄なく使い切りたい納税者の賢い選択を支援します。",
+      "impact": "老後の医療費負担増に対する備えや、自治体ごとの医療保険財政の将来設計を考える契機となります。",
       "tags": [
-        "ふるさと納税",
-        "返礼品",
-        "節税"
+        "後期高齢者医療",
+        "医療費負担",
+        "社会保障"
       ],
-      "url": "https://news.yahoo.co.jp/articles/8aaa2a3bf8a0f9ca49a9af5e4b12d5c1582ede91?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/f92beb0dd0cf9cd8267fe1d78a9ad87d87ae0ef7?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3512,24 +3512,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "domestic",
-      "title": "神奈川・清川村で気球から男性落下、意識不明の重体",
+      "title": "宮崎県、鳥インフルエンザの殺処分完了を発表",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-05 23:55",
-      "publishedTs": 1796482530,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261205-00000070-ann-000-1-view.jpg?exp=10800",
-      "summary": "5日午後8時半ごろ、神奈川県清川村宮ケ瀬のイベント中に、スタッフとみられる50代男性が気球から転落する事故が発生しました。男性は意識不明の重体で、警察などが詳しい状況を調べています。",
+      "publishedAt": "2026-12-05 23:57",
+      "publishedTs": 1796482675,
+      "image": "https://tse2.mm.bing.net/th?q=%E5%AE%AE%E5%B4%8E%20%E9%B3%A5%E3%82%A4%E3%83%B3%E3%83%95%E3%83%AB%E3%81%AE%E6%AE%BA%E5%87%A6%E5%88%86%E5%AE%8C%E4%BA%86&w=800&h=450&c=7&rs=1&p=0",
+      "summary": "宮崎県は5日、高病原性鳥インフルエンザの陽性が確認された都城市の農場において、鶏の殺処分を完了したと発表しました。感染拡大の防止に向けた防疫措置が進められています。",
       "points": [
-        "5日午後8時半ごろ清川村で発生",
-        "イベント中の気球からスタッフ男性が落下",
-        "男性は意識不明の重体"
+        "都城市の農場で陽性を確認",
+        "5日までに鶏の殺処分を完了",
+        "感染拡大防止へ防疫措置を実施"
       ],
-      "impact": "屋外イベントにおける高所作業や気球運用の安全管理体制について、再点検が求められそうです。",
+      "impact": "養鶏業界への影響や今後の鶏肉・卵の供給動向、防疫体制の強化が注視されます。",
       "tags": [
-        "事故",
-        "気球",
-        "神奈川県"
+        "鳥インフルエンザ",
+        "宮崎県",
+        "国内ニュース"
       ],
-      "url": "https://news.yahoo.co.jp/articles/fe582f39fcfaef06561e3daf249b8e0eb6322622?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/3a044470c78d5a60f14ad339bc14f6541efc063e?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3556,24 +3556,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "business",
-      "title": "ウブロ「クラシック・フュージョン」に4本の新作、原点回帰と日本限定",
+      "title": "ふるさと納税で寄附額や容量が選べる注目返礼品3選を紹介",
       "source": "Yahoo!ニュース",
       "publishedAt": "2026-12-05 21:20",
-      "publishedTs": 1796473201,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261205-00010000-watchnavi-000-1-view.jpg?exp=10800",
-      "summary": "ウブロは1980年の名作を現代技術で復刻したモデルや日本仕様の限定版など、「クラシック・フュージョン」の新作2型4本を発表しました。",
+      "publishedTs": 1796473230,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261205-02076193-dzai-000-1-view.jpg?exp=10800",
+      "summary": "年末の枠調整に適した、ローストビーフやもつ鍋、からあげなど寄附額と容量を柔軟に選択できる人気返礼品が紹介されています。",
       "points": [
-        "1980年の初代「クラシック」を忠実復刻したモデルが登場",
-        "日本仕様を含む計4種類の新作をラインナップ",
-        "現代の最新製造技術を融合した高級ウォッチ"
+        "限度額の残り枠に合わせて細かく選べる返礼品を厳選",
+        "下妻市のローストビーフや福岡市のもつ鍋が紹介",
+        "豊後高田市のからあげなど量と額の幅広さが魅力"
       ],
-      "impact": "高級時計市場での原点回帰トレンドを牽引し、国内のコレクターや富裕層の購買意欲を刺激します。",
+      "impact": "12月の駆け込み納税需要において、寄附限度額を無駄なく使い切りたい納税者の賢い選択を支援します。",
       "tags": [
-        "ウブロ",
-        "高級時計",
-        "クラシック・フュージョン"
+        "ふるさと納税",
+        "返礼品",
+        "節税"
       ],
-      "url": "https://news.yahoo.co.jp/articles/61462cbdeea022ffbcb968972d3efe041ef6f5f8?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/8aaa2a3bf8a0f9ca49a9af5e4b12d5c1582ede91?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3622,24 +3622,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "domestic",
-      "title": "パーキング・チケット駐車枠に二輪車ピクトグラム導入、全国初",
+      "title": "神奈川・清川村で気球から男性落下、意識不明の重体",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-05 23:52",
-      "publishedTs": 1796482348,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261205-00000069-ann-000-1-thumb.jpg?exp=10800",
-      "summary": "警視庁は二輪車の駐車場所不足を受け、路上のパーキング・チケット駐車枠に二輪車も駐車可能であることを示すピクトグラムを表示する全国初の取り組みを開始しました。5日には江東区でイベントも行われました。",
+      "publishedAt": "2026-12-05 23:55",
+      "publishedTs": 1796482530,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261205-00000070-ann-000-1-view.jpg?exp=10800",
+      "summary": "5日午後8時半ごろ、神奈川県清川村宮ケ瀬のイベント中に、スタッフとみられる50代男性が気球から転落する事故が発生しました。男性は意識不明の重体で、警察などが詳しい状況を調べています。",
       "points": [
-        "警視庁が全国初の取り組みを開始",
-        "路上駐車枠に二輪車可のピクトグラム表示",
-        "二輪車の駐車場所不足解消が目的"
+        "5日午後8時半ごろ清川村で発生",
+        "イベント中の気球からスタッフ男性が落下",
+        "男性は意識不明の重体"
       ],
-      "impact": "都心部でのバイク利用者の利便性向上や、違法駐車の減少につながるか注目されます。",
+      "impact": "屋外イベントにおける高所作業や気球運用の安全管理体制について、再点検が求められそうです。",
       "tags": [
-        "警視庁",
-        "二輪車",
-        "パーキングチケット"
+        "事故",
+        "気球",
+        "神奈川県"
       ],
-      "url": "https://news.yahoo.co.jp/articles/c1d4747efcea9f8215fe49c800135ab226f2ad22?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/fe582f39fcfaef06561e3daf249b8e0eb6322622?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3666,24 +3666,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "business",
-      "title": "冬のボーナスから貯蓄はいくら回す？働く世帯の家計黒字額を検証",
+      "title": "ウブロ「クラシック・フュージョン」に4本の新作、原点回帰と日本限定",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-05 21:19",
-      "publishedTs": 1796473140,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261205-00015180-toushin-000-1-view.jpg?exp=10800",
-      "summary": "冬のボーナス支給期を迎え、勤労者世帯が実際に毎月どの程度の黒字を出し、賞与からどれほど預貯金に回しているのかデータを解説します。",
+      "publishedAt": "2026-12-05 21:20",
+      "publishedTs": 1796473201,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261205-00010000-watchnavi-000-1-view.jpg?exp=10800",
+      "summary": "ウブロは1980年の名作を現代技術で復刻したモデルや日本仕様の限定版など、「クラシック・フュージョン」の新作2型4本を発表しました。",
       "points": [
-        "12月のボーナス月における勤労者世帯の黒字額を分析",
-        "他世帯の預貯金充当額の平均水準を一覧化",
-        "生活防衛資金や将来に向けた貯蓄比率の目安を提示"
+        "1980年の初代「クラシック」を忠実復刻したモデルが登場",
+        "日本仕様を含む計4種類の新作をラインナップ",
+        "現代の最新製造技術を融合した高級ウォッチ"
       ],
-      "impact": "物価高が続く中、ボーナスの配分計画や家庭の家計管理を見直すための実用的な判断材料を提供します。",
+      "impact": "高級時計市場での原点回帰トレンドを牽引し、国内のコレクターや富裕層の購買意欲を刺激します。",
       "tags": [
-        "冬のボーナス",
-        "貯蓄",
-        "家計管理"
+        "ウブロ",
+        "高級時計",
+        "クラシック・フュージョン"
       ],
-      "url": "https://news.yahoo.co.jp/articles/b0ae6cc9287c1774750a15cb2eb8c269b73f6920?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/61462cbdeea022ffbcb968972d3efe041ef6f5f8?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3710,46 +3710,46 @@ window.NEWS_DATA = {
     },
     {
       "category": "subculture",
-      "title": "『ちいかわ』ハチワレの最後の言葉が不穏？ネットで反応さまざま",
-      "source": "togetter.com",
-      "publishedAt": "2026-12-05 02:04",
-      "publishedTs": 1796403897,
-      "image": "https://s.tgstc.com/ogp3/ae24b77f60829a111f90f2cc9d79867f-1200x630.jpeg",
-      "summary": "人気作品『ちいかわ』の最新エピソードで、怒ワレの消滅の顛末を語るハチワレの「チカラを感じたんだ」というセリフが倒置法ではない点に注目が集まり、「心の強さを手に入れた」「暴力に目覚めた」など様々な考察が飛び交っている。",
+      "title": "マイクラ、冬アプデ「ディープ・フリーズ」12月9日配信へ",
+      "source": "AUTOMATON",
+      "publishedAt": "2026-12-05 03:34",
+      "publishedTs": 1796409257,
+      "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261205-482946-header.jpg",
+      "summary": "Mojang Studiosは『マインクラフト』のJava版とBedrock版に向け、新要素を追加する冬のゲームドロップ「ディープ・フリーズ」を12月9日に配信すると発表しました。",
       "points": [
-        "ハチワレの「チカラを感じたんだ」という発言が話題に",
-        "通常の倒置法ではない口調に不穏さを感じるファンが続出",
-        "ちいかわとうさぎを含めた3人の友情の成熟を評価する声も"
+        "日本時間12月9日に配信が決定",
+        "つららやクレバスが存在する「氷の洞窟」が登場",
+        "頭上と足元の両方に注意が必要な新エリア"
       ],
-      "impact": "キャラクターの細かなセリフ回し一つで大きな考察ブームが起きるほど、作品の注目度とファン層の厚さがうかがえる。",
+      "impact": "冬らしい新しい探索要素や危険な地形が追加され、プレイヤーの冒険の幅がさらに広がります。",
       "tags": [
-        "ちいかわ",
-        "ハチワレ",
-        "SNS"
+        "マインクラフト",
+        "ゲーム",
+        "アップデート"
       ],
-      "url": "https://togetter.com/li/2778763",
+      "url": "https://automaton-media.com/articles/newsjp/20261205-482946/",
       "isAiEnriched": true
     },
     {
       "category": "domestic",
-      "title": "12月に異例の長雨、季節外れの大雨に警戒を",
+      "title": "パーキング・チケット駐車枠に二輪車ピクトグラム導入、全国初",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-05 23:45",
-      "publishedTs": 1796481930,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261205-23137021-mbcnewsv-000-1-view.jpg?exp=10800",
-      "summary": "華北付近から対馬近海にのびる前線と低気圧の影響で、12月としては異例の長雨が続く見込みです。6日（日）にかけて低気圧が山陰沖から北陸付近へ進むため、季節外れの大雨への警戒が必要です。",
+      "publishedAt": "2026-12-05 23:52",
+      "publishedTs": 1796482348,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261205-00000069-ann-000-1-thumb.jpg?exp=10800",
+      "summary": "警視庁は二輪車の駐車場所不足を受け、路上のパーキング・チケット駐車枠に二輪車も駐車可能であることを示すピクトグラムを表示する全国初の取り組みを開始しました。5日には江東区でイベントも行われました。",
       "points": [
-        "12月としては異例の停滞前線が発生",
-        "6日にかけ低気圧が山陰沖から北陸へ進行",
-        "11日（金）まで全国的に雨の日が続く見込み"
+        "警視庁が全国初の取り組みを開始",
+        "路上駐車枠に二輪車可のピクトグラム表示",
+        "二輪車の駐車場所不足解消が目的"
       ],
-      "impact": "師走の外出や物流への影響が懸念されるため、最新の気象情報と交通状況の確認が欠かせません。",
+      "impact": "都心部でのバイク利用者の利便性向上や、違法駐車の減少につながるか注目されます。",
       "tags": [
-        "大雨情報",
-        "天気予報",
-        "気象庁"
+        "警視庁",
+        "二輪車",
+        "パーキングチケット"
       ],
-      "url": "https://news.yahoo.co.jp/articles/b3ac1461956015827dc1f4dd2cc6bccfce5b7977?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/c1d4747efcea9f8215fe49c800135ab226f2ad22?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3776,24 +3776,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "business",
-      "title": "太平洋大型クロマグロの漁獲枠が25％拡大、来年2千トン増へ",
+      "title": "冬のボーナスから貯蓄はいくら回す？働く世帯の家計黒字額を検証",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-05 21:13",
-      "publishedTs": 1796472806,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261205-00000067-ann-000-10-thumb.jpg?pri=l&w=450&h=253&exp=10800",
-      "summary": "太平洋クロマグロの資源管理に関する国際会議にて、日本の大型クロマグロ漁獲枠を今年と比べて約2000トン、25％拡大することが正式に決定しました。",
+      "publishedAt": "2026-12-05 21:19",
+      "publishedTs": 1796473140,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261205-00015180-toushin-000-1-view.jpg?exp=10800",
+      "summary": "冬のボーナス支給期を迎え、勤労者世帯が実際に毎月どの程度の黒字を出し、賞与からどれほど預貯金に回しているのかデータを解説します。",
       "points": [
-        "太平洋クロマグロの国際会議で正式決定",
-        "日本の大型魚の漁獲枠が約25％拡大",
-        "来年は今年より約2000トンの増枠へ"
+        "12月のボーナス月における勤労者世帯の黒字額を分析",
+        "他世帯の預貯金充当額の平均水準を一覧化",
+        "生活防衛資金や将来に向けた貯蓄比率の目安を提示"
       ],
-      "impact": "国内の水揚げ量増加に伴い、クロマグロの流通量拡大や店頭価格の安定など消費者市場への好影響が期待されます。",
+      "impact": "物価高が続く中、ボーナスの配分計画や家庭の家計管理を見直すための実用的な判断材料を提供します。",
       "tags": [
-        "クロマグロ",
-        "水産業",
-        "漁獲枠"
+        "冬のボーナス",
+        "貯蓄",
+        "家計管理"
       ],
-      "url": "https://news.yahoo.co.jp/articles/25f83a97233d1716728249c6d53c7d9101eb4079?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/b0ae6cc9287c1774750a15cb2eb8c269b73f6920?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3819,47 +3819,25 @@ window.NEWS_DATA = {
       "isAiEnriched": true
     },
     {
-      "category": "subculture",
-      "title": "マイクラ、冬アプデ「ディープ・フリーズ」12月9日配信へ",
-      "source": "AUTOMATON",
-      "publishedAt": "2026-12-05 03:34",
-      "publishedTs": 1796409257,
-      "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261205-482946-header.jpg",
-      "summary": "Mojang Studiosは『マインクラフト』のJava版とBedrock版に向け、新要素を追加する冬のゲームドロップ「ディープ・フリーズ」を12月9日に配信すると発表しました。",
-      "points": [
-        "日本時間12月9日に配信が決定",
-        "つららやクレバスが存在する「氷の洞窟」が登場",
-        "頭上と足元の両方に注意が必要な新エリア"
-      ],
-      "impact": "冬らしい新しい探索要素や危険な地形が追加され、プレイヤーの冒険の幅がさらに広がります。",
-      "tags": [
-        "マインクラフト",
-        "ゲーム",
-        "アップデート"
-      ],
-      "url": "https://automaton-media.com/articles/newsjp/20261205-482946/",
-      "isAiEnriched": true
-    },
-    {
       "category": "domestic",
-      "title": "冬の植物園で木の実のクラフト体験、富山中央植物園で開催",
+      "title": "12月に異例の長雨、季節外れの大雨に警戒を",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-05 23:17",
-      "publishedTs": 1796480249,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261205-00000068-ann-000-1-thumb.jpg?exp=10800",
-      "summary": "富山県中央植物園で、冬の植物園を楽しむイベント「ウインターフェス」が開催されている。緑が少なくなる季節に合わせ、園内で集めた木の実などを使ったクラフト体験が来場者から人気を集めている。",
+      "publishedAt": "2026-12-05 23:45",
+      "publishedTs": 1796481930,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261205-23137021-mbcnewsv-000-1-view.jpg?exp=10800",
+      "summary": "華北付近から対馬近海にのびる前線と低気圧の影響で、12月としては異例の長雨が続く見込みです。6日（日）にかけて低気圧が山陰沖から北陸付近へ進むため、季節外れの大雨への警戒が必要です。",
       "points": [
-        "富山県中央植物園で「ウインターフェス」を開催中",
-        "園内で集めた木の実などを使ったクラフト体験を実施",
-        "緑が少ない冬ならではの植物園の楽しみ方として人気"
+        "12月としては異例の停滞前線が発生",
+        "6日にかけ低気圧が山陰沖から北陸へ進行",
+        "11日（金）まで全国的に雨の日が続く見込み"
       ],
-      "impact": "冬の閑散期になりがちな植物園で自然素材を活かした体験型イベントを行うことで、家族連れなどの集客につながっています。",
+      "impact": "師走の外出や物流への影響が懸念されるため、最新の気象情報と交通状況の確認が欠かせません。",
       "tags": [
-        "富山中央植物園",
-        "クラフト体験",
-        "冬イベント"
+        "大雨情報",
+        "天気予報",
+        "気象庁"
       ],
-      "url": "https://news.yahoo.co.jp/articles/7821cf333edbfb09690a1b14b667695efb67f1d2?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/b3ac1461956015827dc1f4dd2cc6bccfce5b7977?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3886,24 +3864,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "business",
-      "title": "YouTube、全編AI生成楽曲を課金収益の対象外へ方針発表",
+      "title": "太平洋大型クロマグロの漁獲枠が25％拡大、来年2千トン増へ",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-05 21:12",
-      "publishedTs": 1796472759,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261205-00000129-kyodonews-000-2-view.jpg?exp=10800",
-      "summary": "米YouTubeは、全体を生成AIで制作した楽曲について、定額課金の収益分配対象から除外すると発表し、人間のアーティストの権利保護姿勢を明確にしました。",
+      "publishedAt": "2026-12-05 21:13",
+      "publishedTs": 1796472806,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261205-00000067-ann-000-10-thumb.jpg?pri=l&w=450&h=253&exp=10800",
+      "summary": "太平洋クロマグロの資源管理に関する国際会議にて、日本の大型クロマグロ漁獲枠を今年と比べて約2000トン、25％拡大することが正式に決定しました。",
       "points": [
-        "全編AI生成の楽曲をサブスク収益分配から除外",
-        "人間のアーティストや歌唱者の権利保護を強化",
-        "プラットフォーム上での著作権管理基準を見直し"
+        "太平洋クロマグロの国際会議で正式決定",
+        "日本の大型魚の漁獲枠が約25％拡大",
+        "来年は今年より約2000トンの増枠へ"
       ],
-      "impact": "生成AI音楽クリエイターのマネタイズに大きな制限がかかる一方、実在アーティストの権利擁護が進む転換点となります。",
+      "impact": "国内の水揚げ量増加に伴い、クロマグロの流通量拡大や店頭価格の安定など消費者市場への好影響が期待されます。",
       "tags": [
-        "YouTube",
-        "生成AI",
-        "著作権"
+        "クロマグロ",
+        "水産業",
+        "漁獲枠"
       ],
-      "url": "https://news.yahoo.co.jp/articles/f79b5584e079ae25aa8164c47c9149eb9e8a3ac3?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/25f83a97233d1716728249c6d53c7d9101eb4079?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3929,47 +3907,25 @@ window.NEWS_DATA = {
       "isAiEnriched": true
     },
     {
-      "category": "subculture",
-      "title": "花林ソラ/原田ケンタローの新連載マンガ『闇捨て穴』第6話が少年ジャンプ＋で配信開始",
-      "source": "shonenjumpplus.com",
-      "publishedAt": "2026-12-05 01:24",
-      "publishedTs": 1796401461,
-      "image": "https://cdn-ak-img.shonenjumpplus.com/public/series-thumbnail/9253191257382258065-b256f1b0846307df8d10fb1cfc9d086d?1796361470",
-      "summary": "捨てられたモノを消し去る謎の大きな穴を巡る、新感覚のサスペンス・ファンタジー作品の最新話が公開されました。",
-      "points": [
-        "真面目な少年が学校で底の見えない穴を発見",
-        "うっかり落としたモノから現実がねじれ始める",
-        "少年ジャンプ＋にて好評連載中の注目作"
-      ],
-      "impact": "WEBマンガファンの間で、独特な世界観と先の読めない展開が大きな話題を呼んでいます。",
-      "tags": [
-        "少年ジャンプ＋",
-        "マンガ",
-        "サブカルチャー"
-      ],
-      "url": "https://shonenjumpplus.com/episode/9253191258174207852",
-      "isAiEnriched": true
-    },
-    {
       "category": "domestic",
-      "title": "中国海警局の船2隻が尖閣周辺の領海に侵入、今年21日目",
+      "title": "冬の植物園で木の実のクラフト体験、富山中央植物園で開催",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-05 23:01",
-      "publishedTs": 1796479274,
-      "image": "https://tse2.mm.bing.net/th?q=%E4%B8%AD%E5%9B%BD%E8%88%B92%E9%9A%BB%E3%81%8C%E9%A0%98%E6%B5%B7%E4%BE%B5%E5%85%A5%20%E5%B0%96%E9%96%A3%E5%91%A8%E8%BE%BA%20%E4%BB%8A%E5%B9%B421%E6%97%A5%E7%9B%AE&w=800&h=450&c=7&rs=1&p=0",
-      "summary": "5日午後8時40分ごろから、沖縄県・尖閣諸島周辺の領海に中国海警局の船2隻が相次いで侵入した。中国当局の船による尖閣周辺での領海侵入は11月27日以来で、今年に入って21日目となる。",
+      "publishedAt": "2026-12-05 23:17",
+      "publishedTs": 1796480249,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261205-00000068-ann-000-1-thumb.jpg?exp=10800",
+      "summary": "富山県中央植物園で、冬の植物園を楽しむイベント「ウインターフェス」が開催されている。緑が少なくなる季節に合わせ、園内で集めた木の実などを使ったクラフト体験が来場者から人気を集めている。",
       "points": [
-        "5日午後8時40分ごろから中国海警局の船2隻が領海侵入",
-        "場所は沖縄県・尖閣諸島周辺の領海",
-        "11月27日以来の侵入で、今年21日目の確認"
+        "富山県中央植物園で「ウインターフェス」を開催中",
+        "園内で集めた木の実などを使ったクラフト体験を実施",
+        "緑が少ない冬ならではの植物園の楽しみ方として人気"
       ],
-      "impact": "今年21日目となる領海侵入が続いており、海上保安庁による警戒監視体制の維持や海洋安全保障への関心が一段と高まります。",
+      "impact": "冬の閑散期になりがちな植物園で自然素材を活かした体験型イベントを行うことで、家族連れなどの集客につながっています。",
       "tags": [
-        "尖閣諸島",
-        "領海侵入",
-        "中国海警局"
+        "富山中央植物園",
+        "クラフト体験",
+        "冬イベント"
       ],
-      "url": "https://news.yahoo.co.jp/articles/79153dadf184fa7a9461952a020dfc619a193146?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/7821cf333edbfb09690a1b14b667695efb67f1d2?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3996,24 +3952,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "business",
-      "title": "英コメディの三輪車「スーパーバンIII」が約1474万円で落札",
+      "title": "YouTube、全編AI生成楽曲を課金収益の対象外へ方針発表",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-05 21:10",
-      "publishedTs": 1796472639,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261205-00010014-amweb-000-1-view.jpg?exp=10800",
-      "summary": "英名作ドラマに登場した黄色い三輪車「スーパーバンIII」がオークションに出品され、撮影実車と断定できない状態ながら予想の約2倍となる約1474万円で落札されました。",
+      "publishedAt": "2026-12-05 21:12",
+      "publishedTs": 1796472759,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261205-00000129-kyodonews-000-2-view.jpg?exp=10800",
+      "summary": "米YouTubeは、全体を生成AIで制作した楽曲について、定額課金の収益分配対象から除外すると発表し、人間のアーティストの権利保護姿勢を明確にしました。",
       "points": [
-        "英人気コメディに登場した三輪自動車が出品",
-        "予想落札価格の約2倍となる高値を記録",
-        "約1474万円で落札されコレクター市場で話題"
+        "全編AI生成の楽曲をサブスク収益分配から除外",
+        "人間のアーティストや歌唱者の権利保護を強化",
+        "プラットフォーム上での著作権管理基準を見直し"
       ],
-      "impact": "ポップカルチャー関連の希少ヴィンテージ車に対する投機的価値や熱烈なコレクター需要の高さを証明しました。",
+      "impact": "生成AI音楽クリエイターのマネタイズに大きな制限がかかる一方、実在アーティストの権利擁護が進む転換点となります。",
       "tags": [
-        "オークション",
-        "クラシックカー",
-        "スーパーバン"
+        "YouTube",
+        "生成AI",
+        "著作権"
       ],
-      "url": "https://news.yahoo.co.jp/articles/b8f9ee0e598d20e74a04a4a91bb80d78a8c3ff87?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/f79b5584e079ae25aa8164c47c9149eb9e8a3ac3?source=rss",
       "isAiEnriched": true
     },
     {
@@ -4040,24 +3996,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "domestic",
-      "title": "尖閣諸島周辺の領海に中国船2隻が侵入、海保が発表",
+      "title": "中国海警局の船2隻が尖閣周辺の領海に侵入、今年21日目",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-05 22:51",
-      "publishedTs": 1796478691,
-      "image": "https://tse2.mm.bing.net/th?q=%E4%B8%AD%E5%9B%BD%E8%88%B92%E9%9A%BB%E3%81%8C%E9%A0%98%E6%B5%B7%E4%BE%B5%E5%85%A5&w=800&h=450&c=7&rs=1&p=0",
-      "summary": "第11管区海上保安本部によると、5日午後8時40分ごろから、沖縄県・尖閣諸島周辺の領海に中国海警局の船2隻が相次いで侵入した。",
+      "publishedAt": "2026-12-05 23:01",
+      "publishedTs": 1796479274,
+      "image": "https://tse2.mm.bing.net/th?q=%E4%B8%AD%E5%9B%BD%E8%88%B92%E9%9A%BB%E3%81%8C%E9%A0%98%E6%B5%B7%E4%BE%B5%E5%85%A5%20%E5%B0%96%E9%96%A3%E5%91%A8%E8%BE%BA%20%E4%BB%8A%E5%B9%B421%E6%97%A5%E7%9B%AE&w=800&h=450&c=7&rs=1&p=0",
+      "summary": "5日午後8時40分ごろから、沖縄県・尖閣諸島周辺の領海に中国海警局の船2隻が相次いで侵入した。中国当局の船による尖閣周辺での領海侵入は11月27日以来で、今年に入って21日目となる。",
       "points": [
-        "5日午後8時40分ごろに中国海警局の船2隻が領海侵入",
-        "第11管区海上保安本部が状況を発表",
-        "沖縄県・尖閣諸島周辺の領海で発生"
+        "5日午後8時40分ごろから中国海警局の船2隻が領海侵入",
+        "場所は沖縄県・尖閣諸島周辺の領海",
+        "11月27日以来の侵入で、今年21日目の確認"
       ],
-      "impact": "日本周辺の海域における緊張が継続しており、今後の外交対応や現場での警戒状況が注視されます。",
+      "impact": "今年21日目となる領海侵入が続いており、海上保安庁による警戒監視体制の維持や海洋安全保障への関心が一段と高まります。",
       "tags": [
         "尖閣諸島",
-        "海上保安庁",
-        "中国船"
+        "領海侵入",
+        "中国海警局"
       ],
-      "url": "https://news.yahoo.co.jp/articles/b7f6d51602fd7a9f352f46289a471a8ccf1c3a60?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/79153dadf184fa7a9461952a020dfc619a193146?source=rss",
       "isAiEnriched": true
     },
     {
@@ -4084,24 +4040,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "business",
-      "title": "ランボルギーニ新型「レヴエルトSV」試乗、圧倒的進化を体感",
+      "title": "英コメディの三輪車「スーパーバンIII」が約1474万円で落札",
       "source": "Yahoo!ニュース",
       "publishedAt": "2026-12-05 21:10",
-      "publishedTs": 1796472600,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261205-01148564-kurumans-000-1-view.jpg?exp=10800",
-      "summary": "ランボルギーニのフラッグシップ「レヴエルト」の高性能モデル「SV」の試乗レポートが公開され、進化したV12エンジンの圧倒的な加速力と走りが絶賛されています。",
+      "publishedTs": 1796472639,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261205-00010014-amweb-000-1-view.jpg?exp=10800",
+      "summary": "英名作ドラマに登場した黄色い三輪車「スーパーバンIII」がオークションに出品され、撮影実車と断定できない状態ながら予想の約2倍となる約1474万円で落札されました。",
       "points": [
-        "フラッグシップ「レヴエルト」の高性能SVモデル",
-        "イタリア現地でメディア向け試乗会を開催",
-        "V12エンジンがもたらす異次元の走行性能"
+        "英人気コメディに登場した三輪自動車が出品",
+        "予想落札価格の約2倍となる高値を記録",
+        "約1474万円で落札されコレクター市場で話題"
       ],
-      "impact": "スーパーカー市場でのハイブリッド×V12の最高峰として、富裕層コレクターの購買意欲を一層刺激しそうです。",
+      "impact": "ポップカルチャー関連の希少ヴィンテージ車に対する投機的価値や熱烈なコレクター需要の高さを証明しました。",
       "tags": [
-        "ランボルギーニ",
-        "レヴエルト",
-        "スーパーカー"
+        "オークション",
+        "クラシックカー",
+        "スーパーバン"
       ],
-      "url": "https://news.yahoo.co.jp/articles/f3ae23fa932f355751638a0f47df5eb7f5a76664?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/b8f9ee0e598d20e74a04a4a91bb80d78a8c3ff87?source=rss",
       "isAiEnriched": true
     },
     {
@@ -4128,24 +4084,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "domestic",
-      "title": "政府、安保関連経費を現行4分野からエネルギーなど12分野へ拡充へ",
+      "title": "尖閣諸島周辺の領海に中国船2隻が侵入、海保が発表",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-05 22:13",
-      "publishedTs": 1796476416,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261205-00000167-san-000-1-view.jpg?exp=10800",
-      "summary": "政府は年末に予定する安全保障関連3文書の改定に向け、防衛力整備費を補完する「安保関連経費」を現行の4分野から12分野へ拡充する方向で調整に入った。有識者会議の議論を踏まえ強化を図る。",
+      "publishedAt": "2026-12-05 22:51",
+      "publishedTs": 1796478691,
+      "image": "https://tse2.mm.bing.net/th?q=%E4%B8%AD%E5%9B%BD%E8%88%B92%E9%9A%BB%E3%81%8C%E9%A0%98%E6%B5%B7%E4%BE%B5%E5%85%A5&w=800&h=450&c=7&rs=1&p=0",
+      "summary": "第11管区海上保安本部によると、5日午後8時40分ごろから、沖縄県・尖閣諸島周辺の領海に中国海警局の船2隻が相次いで侵入した。",
       "points": [
-        "年末の安保関連3文書改定に合わせ安保関連経費を拡充する方針",
-        "対象を現行の4分野からエネルギーなどを含む12分野へ拡大",
-        "防衛省所管の防衛力整備費を補完する体制を有識者会議踏まえ強化"
+        "5日午後8時40分ごろに中国海警局の船2隻が領海侵入",
+        "第11管区海上保安本部が状況を発表",
+        "沖縄県・尖閣諸島周辺の領海で発生"
       ],
-      "impact": "エネルギーやインフラなど幅広い分野が安保関連に位置づけられることで、関連予算や企業の事業環境に影響が及びます。",
+      "impact": "日本周辺の海域における緊張が継続しており、今後の外交対応や現場での警戒状況が注視されます。",
       "tags": [
-        "安全保障",
-        "政府",
-        "予算"
+        "尖閣諸島",
+        "海上保安庁",
+        "中国船"
       ],
-      "url": "https://news.yahoo.co.jp/articles/1418118a7428596c7603c62319c733e911a3b94b?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/b7f6d51602fd7a9f352f46289a471a8ccf1c3a60?source=rss",
       "isAiEnriched": true
     },
     {
@@ -4172,24 +4128,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "business",
-      "title": "常識覆した90年代の名車「CBR900RR」米競売に極上車登場",
+      "title": "ランボルギーニ新型「レヴエルトSV」試乗、圧倒的進化を体感",
       "source": "Yahoo!ニュース",
       "publishedAt": "2026-12-05 21:10",
       "publishedTs": 1796472600,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261205-10480810-vague-000-1-view.jpg?exp=10800",
-      "summary": "大型バイクの常識を覆す軽量設計でヒットした1993年式ホンダ「CBR900RR」の極上車が米オンライン競売に登場し、熱烈なファンの注目を集めました。",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261205-01148564-kurumans-000-1-view.jpg?exp=10800",
+      "summary": "ランボルギーニのフラッグシップ「レヴエルト」の高性能モデル「SV」の試乗レポートが公開され、進化したV12エンジンの圧倒的な加速力と走りが絶賛されています。",
       "points": [
-        "1993年式ホンダ「CBR900RR」が米オークション出品",
-        "当時の常識を覆した軽量コンパクトなスーパースポーツ",
-        "美しいトリコロールカラーの極上コンディション"
+        "フラッグシップ「レヴエルト」の高性能SVモデル",
+        "イタリア現地でメディア向け試乗会を開催",
+        "V12エンジンがもたらす異次元の走行性能"
       ],
-      "impact": "1990年代の日本製スポーツバイクの価値が世界的に再評価されており、旧車バイク市場の高騰傾向が続いています。",
+      "impact": "スーパーカー市場でのハイブリッド×V12の最高峰として、富裕層コレクターの購買意欲を一層刺激しそうです。",
       "tags": [
-        "ホンダ",
-        "CBR900RR",
-        "バイク"
+        "ランボルギーニ",
+        "レヴエルト",
+        "スーパーカー"
       ],
-      "url": "https://news.yahoo.co.jp/articles/94c3faac38b7c91bf8a0d9dca94c2d8d2a72af64?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/f3ae23fa932f355751638a0f47df5eb7f5a76664?source=rss",
       "isAiEnriched": true
     },
     {
@@ -4216,24 +4172,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "domestic",
-      "title": "西日本中心に警報級大雨の恐れ、気象庁が週間予報で注意喚起",
+      "title": "政府、安保関連経費を現行4分野からエネルギーなど12分野へ拡充へ",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-05 21:33",
-      "publishedTs": 1796473995,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261205-23137041-rsk-000-1-view.jpg?exp=10800",
-      "summary": "気象庁の週間天気予報によると、前線の活動活発化に伴い西日本を中心に8日にかけて警報級の大雨となる恐れがあり、土砂災害等への早期警戒を呼びかけています。",
+      "publishedAt": "2026-12-05 22:13",
+      "publishedTs": 1796476416,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261205-00000167-san-000-1-view.jpg?exp=10800",
+      "summary": "政府は年末に予定する安全保障関連3文書の改定に向け、防衛力整備費を補完する「安保関連経費」を現行の4分野から12分野へ拡充する方向で調整に入った。有識者会議の議論を踏まえ強化を図る。",
       "points": [
-        "気象庁が6日〜12日の週間予報を発表",
-        "前線活動により西日本で警報級大雨の可能性",
-        "早期注意情報が発表されており警戒が必要"
+        "年末の安保関連3文書改定に合わせ安保関連経費を拡充する方針",
+        "対象を現行の4分野からエネルギーなどを含む12分野へ拡大",
+        "防衛省所管の防衛力整備費を補完する体制を有識者会議踏まえ強化"
       ],
-      "impact": "交通機関の乱れや土砂災害、低地浸水のリスクがあり、週末の移動や外出計画の見直しと早めの防災準備が求められます。",
+      "impact": "エネルギーやインフラなど幅広い分野が安保関連に位置づけられることで、関連予算や企業の事業環境に影響が及びます。",
       "tags": [
-        "大雨警報",
-        "気象情報",
-        "防災"
+        "安全保障",
+        "政府",
+        "予算"
       ],
-      "url": "https://news.yahoo.co.jp/articles/b638528aef47168b2281b5ae7a38ea6bed5bf4be?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/1418118a7428596c7603c62319c733e911a3b94b?source=rss",
       "isAiEnriched": true
     },
     {
@@ -4260,24 +4216,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "business",
-      "title": "初代トヨタ・bBの極低USカスタム車両が話題",
+      "title": "常識覆した90年代の名車「CBR900RR」米競売に極上車登場",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-05 21:03",
-      "publishedTs": 1796472180,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261205-01670458-motorfan-000-1-view.jpg?exp=10800",
-      "summary": "2016年に販売終了後も根強い人気を誇る初代トヨタ・bBのカスタム車両を紹介。丸目2灯やリア11J、NOSなどを備えたUSスタイルが注目を集めています。",
+      "publishedAt": "2026-12-05 21:10",
+      "publishedTs": 1796472600,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261205-10480810-vague-000-1-view.jpg?exp=10800",
+      "summary": "大型バイクの常識を覆す軽量設計でヒットした1993年式ホンダ「CBR900RR」の極上車が米オンライン競売に登場し、熱烈なファンの注目を集めました。",
       "points": [
-        "2000年登場の初代bBベースのカスタム車",
-        "丸目2灯やNOSなど本格的なUS仕様",
-        "販売終了後もコアなファンから高い人気"
+        "1993年式ホンダ「CBR900RR」が米オークション出品",
+        "当時の常識を覆した軽量コンパクトなスーパースポーツ",
+        "美しいトリコロールカラーの極上コンディション"
       ],
-      "impact": "絶版となった人気コンパクトカーのカスタムトレンドや、マニア間での根強い需要を示す話題です。",
+      "impact": "1990年代の日本製スポーツバイクの価値が世界的に再評価されており、旧車バイク市場の高騰傾向が続いています。",
       "tags": [
-        "トヨタ",
-        "bB",
-        "カスタムカー"
+        "ホンダ",
+        "CBR900RR",
+        "バイク"
       ],
-      "url": "https://news.yahoo.co.jp/articles/e22c5eb623af4ae88c5855a6064227101c94859e?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/94c3faac38b7c91bf8a0d9dca94c2d8d2a72af64?source=rss",
       "isAiEnriched": true
     },
     {
@@ -4304,24 +4260,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "domestic",
-      "title": "自民裏金議員のパーティー開催が6割増、旧安倍派幹部ら再開",
+      "title": "西日本中心に警報級大雨の恐れ、気象庁が週間予報で注意喚起",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-05 21:00",
-      "publishedTs": 1796472001,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261205-00000128-kyodonews-000-6-view.jpg?pri=l&w=468&h=640&exp=10800",
-      "summary": "派閥裏金事件に関与した自民現職議員38人の関連団体が2025年に計132回のパーティーを開催し、特捜部捜査終結後に活動を急拡大させた実態が判明しました。",
+      "publishedAt": "2026-12-05 21:33",
+      "publishedTs": 1796473995,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261205-23137041-rsk-000-1-view.jpg?exp=10800",
+      "summary": "気象庁の週間天気予報によると、前線の活動活発化に伴い西日本を中心に8日にかけて警報級の大雨となる恐れがあり、土砂災害等への早期警戒を呼びかけています。",
       "points": [
-        "裏金関与の現職議員38人が計132回パーティー開催",
-        "捜査終結後の2025年に開催数が約6割増に急伸",
-        "旧安倍派幹部らの団体でも再開が相次ぐ"
+        "気象庁が6日〜12日の週間予報を発表",
+        "前線活動により西日本で警報級大雨の可能性",
+        "早期注意情報が発表されており警戒が必要"
       ],
-      "impact": "政治資金規正法の運用や政治倫理に対する世論の批判が高まり、今後の国会審議や選挙情勢に重大な影響を与えます。",
+      "impact": "交通機関の乱れや土砂災害、低地浸水のリスクがあり、週末の移動や外出計画の見直しと早めの防災準備が求められます。",
       "tags": [
-        "政治資金パーティー",
-        "自民党",
-        "裏金問題"
+        "大雨警報",
+        "気象情報",
+        "防災"
       ],
-      "url": "https://news.yahoo.co.jp/articles/c48a542c7fc28a4624e94f9b1930f131a1809dc7?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/b638528aef47168b2281b5ae7a38ea6bed5bf4be?source=rss",
       "isAiEnriched": true
     },
     {
@@ -4348,24 +4304,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "business",
-      "title": "国民年金の追納期限迫る、免除期間の活用でお得に",
+      "title": "初代トヨタ・bBの極低USカスタム車両が話題",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-05 20:59",
-      "publishedTs": 1796471940,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261205-00015175-toushin-000-1-view.jpg?exp=10800",
-      "summary": "2016年12月分の国民年金保険料の追納期限が2026年末に迫っています。全額免除や学生特例を受けた期間を追納することで将来の年金額を増やせます。",
+      "publishedAt": "2026-12-05 21:03",
+      "publishedTs": 1796472180,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261205-01670458-motorfan-000-1-view.jpg?exp=10800",
+      "summary": "2016年に販売終了後も根強い人気を誇る初代トヨタ・bBのカスタム車両を紹介。丸目2灯やリア11J、NOSなどを備えたUSスタイルが注目を集めています。",
       "points": [
-        "2016年12月分の追納期限は2026年12月末",
-        "全額免除期間の追納で年金が年約1万円増額",
-        "過去10年以内の免除・猶予期間が対象"
+        "2000年登場の初代bBベースのカスタム車",
+        "丸目2灯やNOSなど本格的なUS仕様",
+        "販売終了後もコアなファンから高い人気"
       ],
-      "impact": "将来受け取る受給額を増やすための重要な節約・資産形成の期限情報として確認が必要です。",
+      "impact": "絶版となった人気コンパクトカーのカスタムトレンドや、マニア間での根強い需要を示す話題です。",
       "tags": [
-        "国民年金",
-        "追納",
-        "年金制度"
+        "トヨタ",
+        "bB",
+        "カスタムカー"
       ],
-      "url": "https://news.yahoo.co.jp/articles/eaaa98048281db42a492f1d4d6177aa18c4a3d66?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/e22c5eb623af4ae88c5855a6064227101c94859e?source=rss",
       "isAiEnriched": true
     },
     {
@@ -4392,24 +4348,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "domestic",
-      "title": "防衛費増額の必要性を専門家らがシンポジウムで訴え",
+      "title": "自民裏金議員のパーティー開催が6割増、旧安倍派幹部ら再開",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-05 20:56",
-      "publishedTs": 1796471812,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261205-00000158-san-000-1-view.jpg?exp=10800",
-      "summary": "麗澤大学で開催されたシンポジウムで、元国家安全保障局次長の兼原信克氏らが登壇。陸海空の専門家が防衛費のさらなる増額の必要性を強く訴えました。",
+      "publishedAt": "2026-12-05 21:00",
+      "publishedTs": 1796472001,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261205-00000128-kyodonews-000-6-view.jpg?pri=l&w=468&h=640&exp=10800",
+      "summary": "派閥裏金事件に関与した自民現職議員38人の関連団体が2025年に計132回のパーティーを開催し、特捜部捜査終結後に活動を急拡大させた実態が判明しました。",
       "points": [
-        "麗澤国際安全保障研究センターの設立記念イベント",
-        "防衛費には70〜80兆円規模が必要との指摘",
-        "安全保障体制の強化に向けた議論が展開"
+        "裏金関与の現職議員38人が計132回パーティー開催",
+        "捜査終結後の2025年に開催数が約6割増に急伸",
+        "旧安倍派幹部らの団体でも再開が相次ぐ"
       ],
-      "impact": "今後の国家予算や安全保障政策における防衛費議論の方向性に影響を与える可能性があります。",
+      "impact": "政治資金規正法の運用や政治倫理に対する世論の批判が高まり、今後の国会審議や選挙情勢に重大な影響を与えます。",
       "tags": [
-        "防衛費",
-        "安全保障",
-        "シンポジウム"
+        "政治資金パーティー",
+        "自民党",
+        "裏金問題"
       ],
-      "url": "https://news.yahoo.co.jp/articles/bb6cec8e40dd2420a2a81b6b197b6a994d2a4045?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/c48a542c7fc28a4624e94f9b1930f131a1809dc7?source=rss",
       "isAiEnriched": true
     },
     {
@@ -4436,24 +4392,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "business",
-      "title": "109シネマズが8日・9日全館休業、新たな情報漏洩か",
+      "title": "国民年金の追納期限迫る、免除期間の活用でお得に",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-05 20:58",
-      "publishedTs": 1796471934,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261205-00000066-ann-000-1-view.jpg?exp=10800",
-      "summary": "大手シネコン「109シネマズ」は、不正アクセスの影響で約170万件の個人情報が新たに漏洩した可能性があるとして、8日と9日の全館休業を発表しました。",
+      "publishedAt": "2026-12-05 20:59",
+      "publishedTs": 1796471940,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261205-00015175-toushin-000-1-view.jpg?exp=10800",
+      "summary": "2016年12月分の国民年金保険料の追納期限が2026年末に迫っています。全額免除や学生特例を受けた期間を追納することで将来の年金額を増やせます。",
       "points": [
-        "不正アクセスによる新たな個人情報漏洩の可能性",
-        "被害拡大防止のため12月8日・9日に全館休業",
-        "東急レクリエーションが運営するシネコンチェーン"
+        "2016年12月分の追納期限は2026年12月末",
+        "全額免除期間の追納で年金が年約1万円増額",
+        "過去10年以内の免除・猶予期間が対象"
       ],
-      "impact": "エンタメ業界におけるサイバーセキュリティ対策の重要性と顧客への影響が懸念されます。",
+      "impact": "将来受け取る受給額を増やすための重要な節約・資産形成の期限情報として確認が必要です。",
       "tags": [
-        "109シネマズ",
-        "情報漏洩",
-        "不正アクセス"
+        "国民年金",
+        "追納",
+        "年金制度"
       ],
-      "url": "https://news.yahoo.co.jp/articles/a5fd7a3775b1e70a30885a4f8faf45a3e156fb1c?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/eaaa98048281db42a492f1d4d6177aa18c4a3d66?source=rss",
       "isAiEnriched": true
     },
     {
