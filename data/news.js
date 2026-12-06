@@ -1,72 +1,72 @@
 window.NEWS_DATA = {
   "date": "2026年12月7日 (月)",
-  "updatedAt": "2026-12-07 02:59",
+  "updatedAt": "2026-12-07 03:52",
   "title": "TREND NEWS",
   "keywords": [
-    "少年ジャンプ＋",
-    "ドウグマ",
-    "滝川クリステル",
-    "交通事故",
-    "小泉進次郎"
+    "シグナル2",
+    "キム・ヘス",
+    "イ・ジェフン",
+    "U-NEXT",
+    "コミックDAYS"
   ],
   "weatherCities": [
     {
       "name": "札幌",
       "region": "北海道",
       "temp": 0,
-      "code": 85,
+      "code": 3,
       "wind": 14,
       "maxTemp": 0,
       "minTemp": -4,
       "pop": 76,
       "hourly": [
         {
-          "time": "02:00",
+          "time": "03:00",
           "code": 85,
           "temp": 0,
-          "pop": 56
+          "pop": 61
         },
         {
-          "time": "05:00",
+          "time": "06:00",
+          "code": 3,
+          "temp": -2,
+          "pop": 59
+        },
+        {
+          "time": "09:00",
+          "code": 3,
+          "temp": -2,
+          "pop": 35
+        },
+        {
+          "time": "12:00",
           "code": 3,
           "temp": -1,
-          "pop": 62
+          "pop": 4
         },
         {
-          "time": "08:00",
-          "code": 3,
-          "temp": -3,
-          "pop": 44
-        },
-        {
-          "time": "11:00",
+          "time": "15:00",
           "code": 2,
-          "temp": -2,
-          "pop": 13
-        },
-        {
-          "time": "14:00",
-          "code": 3,
           "temp": -2,
           "pop": 0
         },
         {
-          "time": "17:00",
+          "time": "18:00",
           "code": 3,
-          "temp": -4,
-          "pop": 1
+          "temp": -3,
+          "pop": 8
         },
         {
-          "time": "20:00",
+          "time": "21:00",
           "code": 71,
           "temp": -3,
-          "pop": 46
+          "pop": 63
         },
         {
-          "time": "23:00",
+          "time": "00:00",
           "code": 73,
           "temp": -4,
-          "pop": 76
+          "pop": 78
         }
       ],
       "daily": [
@@ -131,67 +131,67 @@ window.NEWS_DATA = {
     {
       "name": "仙台",
       "region": "東北",
-      "temp": 7,
+      "temp": 8,
       "code": 2,
-      "wind": 4,
+      "wind": 6,
       "maxTemp": 10,
       "minTemp": 7,
       "pop": 75,
       "hourly": [
         {
-          "time": "02:00",
+          "time": "03:00",
           "code": 2,
-          "temp": 7,
+          "temp": 8,
           "pop": 0
         },
         {
-          "time": "05:00",
-          "code": 2,
-          "temp": 8,
-          "pop": 1
-        },
-        {
-          "time": "08:00",
+          "time": "06:00",
           "code": 3,
           "temp": 8,
-          "pop": 7
+          "pop": 2
         },
         {
-          "time": "11:00",
+          "time": "09:00",
+          "code": 3,
+          "temp": 8,
+          "pop": 12
+        },
+        {
+          "time": "12:00",
           "code": 2,
           "temp": 9,
-          "pop": 33
+          "pop": 43
         },
         {
-          "time": "14:00",
+          "time": "15:00",
           "code": 3,
           "temp": 10,
-          "pop": 52
+          "pop": 53
         },
         {
-          "time": "17:00",
+          "time": "18:00",
           "code": 3,
           "temp": 9,
-          "pop": 44
+          "pop": 43
         },
         {
-          "time": "20:00",
-          "code": 51,
-          "temp": 8,
-          "pop": 60
-        },
-        {
-          "time": "23:00",
+          "time": "21:00",
           "code": 3,
-          "temp": 8,
-          "pop": 75
+          "temp": 9,
+          "pop": 69
+        },
+        {
+          "time": "00:00",
+          "code": 3,
+          "temp": 9,
+          "pop": 78
         }
       ],
       "daily": [
         {
           "date": "12/7",
           "dow": "今日",
-          "code": 51,
+          "code": 3,
           "maxTemp": 10,
           "minTemp": 7,
           "pop": 75
@@ -200,7 +200,7 @@ window.NEWS_DATA = {
           "date": "12/8",
           "dow": "明日",
           "code": 63,
-          "maxTemp": 13,
+          "maxTemp": 14,
           "minTemp": 8,
           "pop": 100
         },
@@ -251,58 +251,58 @@ window.NEWS_DATA = {
       "region": "北陸",
       "temp": 12,
       "code": 2,
-      "wind": 16,
+      "wind": 17,
       "maxTemp": 14,
       "minTemp": 11,
       "pop": 33,
       "hourly": [
         {
-          "time": "02:00",
-          "code": 2,
-          "temp": 13,
-          "pop": 24
-        },
-        {
-          "time": "05:00",
+          "time": "03:00",
           "code": 2,
           "temp": 12,
-          "pop": 29
+          "pop": 31
         },
         {
-          "time": "08:00",
+          "time": "06:00",
           "code": 3,
           "temp": 12,
-          "pop": 9
+          "pop": 25
         },
         {
-          "time": "11:00",
+          "time": "09:00",
+          "code": 3,
+          "temp": 11,
+          "pop": 2
+        },
+        {
+          "time": "12:00",
           "code": 2,
-          "temp": 12,
+          "temp": 13,
           "pop": 0
         },
         {
-          "time": "14:00",
+          "time": "15:00",
           "code": 2,
           "temp": 14,
-          "pop": 1
-        },
-        {
-          "time": "17:00",
-          "code": 1,
-          "temp": 13,
           "pop": 2
         },
         {
-          "time": "20:00",
-          "code": 3,
-          "temp": 13,
-          "pop": 2
-        },
-        {
-          "time": "23:00",
+          "time": "18:00",
           "code": 2,
           "temp": 13,
-          "pop": 33
+          "pop": 2
+        },
+        {
+          "time": "21:00",
+          "code": 3,
+          "temp": 13,
+          "pop": 6
+        },
+        {
+          "time": "00:00",
+          "code": 2,
+          "temp": 13,
+          "pop": 49
         }
       ],
       "daily": [
@@ -375,52 +375,52 @@ window.NEWS_DATA = {
       "pop": 92,
       "hourly": [
         {
-          "time": "02:00",
-          "code": 2,
-          "temp": 13,
-          "pop": 76
-        },
-        {
-          "time": "05:00",
+          "time": "03:00",
           "code": 3,
           "temp": 13,
-          "pop": 58
+          "pop": 69
         },
         {
-          "time": "08:00",
+          "time": "06:00",
+          "code": 3,
+          "temp": 13,
+          "pop": 51
+        },
+        {
+          "time": "09:00",
           "code": 2,
           "temp": 13,
-          "pop": 28
+          "pop": 18
         },
         {
-          "time": "11:00",
+          "time": "12:00",
           "code": 0,
-          "temp": 15,
-          "pop": 10
+          "temp": 16,
+          "pop": 8
         },
         {
-          "time": "14:00",
-          "code": 1,
-          "temp": 17,
-          "pop": 5
+          "time": "15:00",
+          "code": 3,
+          "temp": 16,
+          "pop": 4
         },
         {
-          "time": "17:00",
+          "time": "18:00",
           "code": 2,
           "temp": 14,
-          "pop": 1
+          "pop": 6
         },
         {
-          "time": "20:00",
+          "time": "21:00",
           "code": 51,
           "temp": 13,
-          "pop": 47
+          "pop": 67
         },
         {
-          "time": "23:00",
-          "code": 53,
+          "time": "00:00",
+          "code": 55,
           "temp": 13,
-          "pop": 92
+          "pop": 100
         }
       ],
       "daily": [
@@ -486,74 +486,74 @@ window.NEWS_DATA = {
       "name": "東京",
       "region": "関東",
       "temp": 12,
-      "code": 3,
-      "wind": 4,
+      "code": 61,
+      "wind": 5,
       "maxTemp": 13,
-      "minTemp": 11,
+      "minTemp": 12,
       "pop": 100,
       "hourly": [
         {
-          "time": "02:00",
-          "code": 3,
+          "time": "03:00",
+          "code": 53,
           "temp": 12,
-          "pop": 81
+          "pop": 65
         },
         {
-          "time": "05:00",
+          "time": "06:00",
           "code": 51,
           "temp": 12,
-          "pop": 33
+          "pop": 20
         },
         {
-          "time": "08:00",
-          "code": 53,
-          "temp": 11,
+          "time": "09:00",
+          "code": 2,
+          "temp": 12,
           "pop": 8
         },
         {
-          "time": "11:00",
-          "code": 2,
-          "temp": 12,
-          "pop": 23
-        },
-        {
-          "time": "14:00",
+          "time": "12:00",
           "code": 3,
           "temp": 12,
-          "pop": 25
+          "pop": 29
         },
         {
-          "time": "17:00",
+          "time": "15:00",
+          "code": 3,
+          "temp": 13,
+          "pop": 22
+        },
+        {
+          "time": "18:00",
           "code": 3,
           "temp": 12,
-          "pop": 19
+          "pop": 18
         },
         {
-          "time": "20:00",
-          "code": 51,
+          "time": "21:00",
+          "code": 3,
           "temp": 12,
-          "pop": 14
+          "pop": 18
         },
         {
-          "time": "23:00",
-          "code": 53,
-          "temp": 11,
-          "pop": 52
+          "time": "00:00",
+          "code": 61,
+          "temp": 12,
+          "pop": 69
         }
       ],
       "daily": [
         {
           "date": "12/7",
           "dow": "今日",
-          "code": 53,
+          "code": 61,
           "maxTemp": 13,
-          "minTemp": 11,
+          "minTemp": 12,
           "pop": 100
         },
         {
           "date": "12/8",
           "dow": "明日",
-          "code": 61,
+          "code": 63,
           "maxTemp": 21,
           "minTemp": 11,
           "pop": 100
@@ -604,59 +604,59 @@ window.NEWS_DATA = {
       "name": "名古屋",
       "region": "東海",
       "temp": 13,
-      "code": 3,
-      "wind": 2,
+      "code": 53,
+      "wind": 3,
       "maxTemp": 15,
       "minTemp": 13,
       "pop": 99,
       "hourly": [
         {
-          "time": "02:00",
-          "code": 3,
-          "temp": 13,
-          "pop": 50
-        },
-        {
-          "time": "05:00",
+          "time": "03:00",
           "code": 51,
           "temp": 13,
-          "pop": 33
+          "pop": 39
         },
         {
-          "time": "08:00",
+          "time": "06:00",
+          "code": 51,
+          "temp": 13,
+          "pop": 31
+        },
+        {
+          "time": "09:00",
           "code": 3,
           "temp": 13,
-          "pop": 27
+          "pop": 24
         },
         {
-          "time": "11:00",
+          "time": "12:00",
           "code": 3,
-          "temp": 14,
-          "pop": 17
+          "temp": 15,
+          "pop": 14
         },
         {
-          "time": "14:00",
+          "time": "15:00",
           "code": 3,
           "temp": 15,
           "pop": 10
         },
         {
-          "time": "17:00",
-          "code": 51,
-          "temp": 14,
-          "pop": 15
+          "time": "18:00",
+          "code": 3,
+          "temp": 15,
+          "pop": 24
         },
         {
-          "time": "20:00",
+          "time": "21:00",
           "code": 53,
           "temp": 14,
-          "pop": 70
+          "pop": 90
         },
         {
-          "time": "23:00",
+          "time": "00:00",
           "code": 53,
           "temp": 14,
-          "pop": 99
+          "pop": 100
         }
       ],
       "daily": [
@@ -722,57 +722,57 @@ window.NEWS_DATA = {
       "name": "大阪",
       "region": "近畿",
       "temp": 15,
-      "code": 51,
-      "wind": 4,
-      "maxTemp": 19,
+      "code": 61,
+      "wind": 2,
+      "maxTemp": 18,
       "minTemp": 14,
       "pop": 100,
       "hourly": [
         {
-          "time": "02:00",
-          "code": 51,
-          "temp": 15,
-          "pop": 56
-        },
-        {
-          "time": "05:00",
+          "time": "03:00",
           "code": 53,
           "temp": 15,
-          "pop": 40
+          "pop": 45
         },
         {
-          "time": "08:00",
-          "code": 51,
+          "time": "06:00",
+          "code": 2,
+          "temp": 14,
+          "pop": 39
+        },
+        {
+          "time": "09:00",
+          "code": 2,
           "temp": 15,
-          "pop": 29
+          "pop": 24
         },
         {
-          "time": "11:00",
-          "code": 1,
+          "time": "12:00",
+          "code": 2,
           "temp": 17,
-          "pop": 13
+          "pop": 8
         },
         {
-          "time": "14:00",
+          "time": "15:00",
           "code": 3,
-          "temp": 19,
+          "temp": 18,
           "pop": 0
         },
         {
-          "time": "17:00",
-          "code": 2,
-          "temp": 18,
-          "pop": 17
-        },
-        {
-          "time": "20:00",
+          "time": "18:00",
           "code": 51,
           "temp": 16,
-          "pop": 71
+          "pop": 31
         },
         {
-          "time": "23:00",
-          "code": 51,
+          "time": "21:00",
+          "code": 53,
+          "temp": 16,
+          "pop": 88
+        },
+        {
+          "time": "00:00",
+          "code": 61,
           "temp": 16,
           "pop": 100
         }
@@ -781,15 +781,15 @@ window.NEWS_DATA = {
         {
           "date": "12/7",
           "dow": "今日",
-          "code": 63,
-          "maxTemp": 19,
+          "code": 61,
+          "maxTemp": 18,
           "minTemp": 14,
           "pop": 100
         },
         {
           "date": "12/8",
           "dow": "明日",
-          "code": 55,
+          "code": 63,
           "maxTemp": 20,
           "minTemp": 13,
           "pop": 100
@@ -839,59 +839,59 @@ window.NEWS_DATA = {
     {
       "name": "広島",
       "region": "中国",
-      "temp": 17,
-      "code": 53,
-      "wind": 7,
+      "temp": 16,
+      "code": 51,
+      "wind": 5,
       "maxTemp": 18,
-      "minTemp": 16,
+      "minTemp": 15,
       "pop": 100,
       "hourly": [
         {
-          "time": "02:00",
-          "code": 51,
-          "temp": 16,
-          "pop": 54
-        },
-        {
-          "time": "05:00",
-          "code": 51,
-          "temp": 16,
-          "pop": 75
-        },
-        {
-          "time": "08:00",
+          "time": "03:00",
           "code": 3,
           "temp": 16,
-          "pop": 40
+          "pop": 69
         },
         {
-          "time": "11:00",
-          "code": 2,
-          "temp": 17,
-          "pop": 7
+          "time": "06:00",
+          "code": 3,
+          "temp": 16,
+          "pop": 71
         },
         {
-          "time": "14:00",
+          "time": "09:00",
+          "code": 3,
+          "temp": 16,
+          "pop": 25
+        },
+        {
+          "time": "12:00",
           "code": 2,
           "temp": 18,
-          "pop": 32
+          "pop": 6
         },
         {
-          "time": "17:00",
-          "code": 53,
-          "temp": 17,
-          "pop": 82
+          "time": "15:00",
+          "code": 2,
+          "temp": 18,
+          "pop": 49
         },
         {
-          "time": "20:00",
+          "time": "18:00",
           "code": 55,
           "temp": 16,
+          "pop": 94
+        },
+        {
+          "time": "21:00",
+          "code": 61,
+          "temp": 15,
           "pop": 100
         },
         {
-          "time": "23:00",
-          "code": 53,
-          "temp": 16,
+          "time": "00:00",
+          "code": 55,
+          "temp": 15,
           "pop": 100
         }
       ],
@@ -899,16 +899,16 @@ window.NEWS_DATA = {
         {
           "date": "12/7",
           "dow": "今日",
-          "code": 63,
+          "code": 61,
           "maxTemp": 18,
-          "minTemp": 16,
+          "minTemp": 15,
           "pop": 100
         },
         {
           "date": "12/8",
           "dow": "明日",
-          "code": 53,
-          "maxTemp": 20,
+          "code": 55,
+          "maxTemp": 21,
           "minTemp": 14,
           "pop": 100
         },
@@ -958,59 +958,59 @@ window.NEWS_DATA = {
       "name": "高知",
       "region": "四国",
       "temp": 17,
-      "code": 53,
-      "wind": 6,
-      "maxTemp": 23,
+      "code": 51,
+      "wind": 4,
+      "maxTemp": 22,
       "minTemp": 17,
       "pop": 99,
       "hourly": [
         {
-          "time": "02:00",
-          "code": 55,
+          "time": "03:00",
+          "code": 2,
           "temp": 17,
-          "pop": 81
+          "pop": 80
         },
         {
-          "time": "05:00",
-          "code": 53,
+          "time": "06:00",
+          "code": 2,
           "temp": 17,
-          "pop": 69
+          "pop": 59
         },
         {
-          "time": "08:00",
-          "code": 1,
-          "temp": 18,
-          "pop": 24
+          "time": "09:00",
+          "code": 2,
+          "temp": 19,
+          "pop": 10
         },
         {
-          "time": "11:00",
-          "code": 1,
-          "temp": 22,
+          "time": "12:00",
+          "code": 2,
+          "temp": 21,
           "pop": 0
         },
         {
-          "time": "14:00",
-          "code": 2,
-          "temp": 22,
-          "pop": 16
+          "time": "15:00",
+          "code": 3,
+          "temp": 21,
+          "pop": 29
         },
         {
-          "time": "17:00",
-          "code": 51,
-          "temp": 20,
-          "pop": 72
-        },
-        {
-          "time": "20:00",
+          "time": "18:00",
           "code": 61,
           "temp": 19,
-          "pop": 99
+          "pop": 90
         },
         {
-          "time": "23:00",
+          "time": "21:00",
+          "code": 63,
+          "temp": 19,
+          "pop": 98
+        },
+        {
+          "time": "00:00",
           "code": 51,
           "temp": 19,
-          "pop": 92
+          "pop": 82
         }
       ],
       "daily": [
@@ -1018,15 +1018,15 @@ window.NEWS_DATA = {
           "date": "12/7",
           "dow": "今日",
           "code": 63,
-          "maxTemp": 23,
+          "maxTemp": 22,
           "minTemp": 17,
           "pop": 99
         },
         {
           "date": "12/8",
           "dow": "明日",
-          "code": 3,
-          "maxTemp": 23,
+          "code": 51,
+          "maxTemp": 25,
           "minTemp": 16,
           "pop": 82
         },
@@ -1075,67 +1075,67 @@ window.NEWS_DATA = {
     {
       "name": "福岡",
       "region": "九州",
-      "temp": 16,
+      "temp": 18,
       "code": 3,
-      "wind": 3,
+      "wind": 2,
       "maxTemp": 21,
       "minTemp": 16,
       "pop": 100,
       "hourly": [
         {
-          "time": "02:00",
-          "code": 51,
-          "temp": 16,
-          "pop": 78
-        },
-        {
-          "time": "05:00",
-          "code": 3,
-          "temp": 16,
-          "pop": 57
-        },
-        {
-          "time": "08:00",
+          "time": "03:00",
           "code": 3,
           "temp": 17,
-          "pop": 31
+          "pop": 76
         },
         {
-          "time": "11:00",
-          "code": 2,
-          "temp": 20,
-          "pop": 44
-        },
-        {
-          "time": "14:00",
+          "time": "06:00",
           "code": 3,
-          "temp": 20,
-          "pop": 85
+          "temp": 17,
+          "pop": 47
         },
         {
-          "time": "17:00",
+          "time": "09:00",
+          "code": 3,
+          "temp": 17,
+          "pop": 29
+        },
+        {
+          "time": "12:00",
+          "code": 2,
+          "temp": 18,
+          "pop": 55
+        },
+        {
+          "time": "15:00",
           "code": 51,
-          "temp": 21,
-          "pop": 99
+          "temp": 20,
+          "pop": 96
         },
         {
-          "time": "20:00",
-          "code": 1,
-          "temp": 21,
-          "pop": 99
+          "time": "18:00",
+          "code": 51,
+          "temp": 20,
+          "pop": 98
         },
         {
-          "time": "23:00",
+          "time": "21:00",
           "code": 1,
           "temp": 21,
-          "pop": 93
+          "pop": 98
+        },
+        {
+          "time": "00:00",
+          "code": 1,
+          "temp": 21,
+          "pop": 86
         }
       ],
       "daily": [
         {
           "date": "12/7",
           "dow": "今日",
-          "code": 55,
+          "code": 61,
           "maxTemp": 21,
           "minTemp": 16,
           "pop": 100
@@ -1194,56 +1194,56 @@ window.NEWS_DATA = {
       "name": "那覇",
       "region": "沖縄",
       "temp": 24,
-      "code": 3,
-      "wind": 13,
+      "code": 2,
+      "wind": 12,
       "maxTemp": 26,
       "minTemp": 23,
       "pop": 29,
       "hourly": [
         {
-          "time": "02:00",
+          "time": "03:00",
           "code": 3,
           "temp": 24,
-          "pop": 23
+          "pop": 18
         },
         {
-          "time": "05:00",
-          "code": 2,
-          "temp": 24,
-          "pop": 6
-        },
-        {
-          "time": "08:00",
+          "time": "06:00",
           "code": 2,
           "temp": 24,
           "pop": 2
         },
         {
-          "time": "11:00",
+          "time": "09:00",
+          "code": 2,
+          "temp": 25,
+          "pop": 2
+        },
+        {
+          "time": "12:00",
           "code": 3,
           "temp": 26,
           "pop": 0
         },
         {
-          "time": "14:00",
+          "time": "15:00",
           "code": 3,
           "temp": 26,
-          "pop": 3
+          "pop": 4
         },
         {
-          "time": "17:00",
-          "code": 2,
-          "temp": 25,
-          "pop": 1
-        },
-        {
-          "time": "20:00",
-          "code": 2,
+          "time": "18:00",
+          "code": 3,
           "temp": 24,
           "pop": 0
         },
         {
-          "time": "23:00",
+          "time": "21:00",
+          "code": 3,
+          "temp": 24,
+          "pop": 0
+        },
+        {
+          "time": "00:00",
           "code": 3,
           "temp": 24,
           "pop": 0
@@ -2038,24 +2038,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "「水ダウ」怪演エキストラが笑点出演でSNS騒然",
+      "title": "韓国ドラマ『シグナル2』がU-NEXTで日本初配信スタート",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-07 00:30",
-      "publishedTs": 1796571002,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261207-00010003-nishispo-000-1-view.jpg?exp=10800",
-      "summary": "日本テレビ系の「笑点」演芸コーナーに登場したお笑いコンビ「カンカラ」の姿に、水曜日のダウンタウンの怪演が思い出されSNSで話題となった。",
+      "publishedAt": "2026-12-07 03:40",
+      "publishedTs": 1796582400,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261207-00000311-oric-000-1-view.jpg?exp=10800",
+      "summary": "キム・ヘスら出演の人気韓国ドラマの10年ぶりとなる続編『シグナル2』が、動画配信サービス「U-NEXT」で日本初・本国同時の独占見放題配信を開始しました。",
       "points": [
-        "「笑点」の演芸コーナーにカンカラが登場",
-        "水ダウの怪演エキストラとしての姿が話題に",
-        "視聴者から驚きと納得の声が相次ぐ"
+        "キム・ヘス、イ・ジェフンらが10年ぶりに集結",
+        "U-NEXTにて本日より日本初・本国同時配信",
+        "無線機を再びキーにした新たな事件が展開"
       ],
-      "impact": "テレビ番組での強烈なインパクトがSNSを通じて改めて広く認知され、バラエティファンの注目を集めました。",
+      "impact": "名作サスペンスの続編配信により、韓流ドラマファンの間での視聴熱や関連サービスの注目度が一段と高まる見込みです。",
       "tags": [
-        "水曜日のダウンタウン",
-        "笑点",
-        "芸能"
+        "韓流ドラマ",
+        "U-NEXT",
+        "シグナル2"
       ],
-      "url": "https://news.yahoo.co.jp/articles/37d3bc7840c87c8112301abceedcf5e2e6b771d5?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/db8d00e6b66546e90b3d06bfc7df8243ad9a41c9?source=rss",
       "isAiEnriched": true
     },
     {
@@ -2148,24 +2148,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "元モー娘。生田衣梨奈、足つぼ挑戦ショットにファンから反響",
+      "title": "「水ダウ」怪演エキストラが笑点出演でSNS騒然",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-07 00:20",
-      "publishedTs": 1796570401,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261207-00010002-nishispo-000-1-view.jpg?exp=10800",
-      "summary": "元モーニング娘。の生田衣梨奈が足つぼマッサージに挑戦した様子を公開し、話題を呼んでいる。スカート姿で悶絶する様子に、ファンからは楽しみや驚きの声が多数寄せられた。",
+      "publishedAt": "2026-12-07 00:30",
+      "publishedTs": 1796571002,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261207-00010003-nishispo-000-1-view.jpg?exp=10800",
+      "summary": "日本テレビ系の「笑点」演芸コーナーに登場したお笑いコンビ「カンカラ」の姿に、水曜日のダウンタウンの怪演が思い出されSNSで話題となった。",
       "points": [
-        "元モーニング娘。の生田衣梨奈が足つぼに挑戦",
-        "スカートをたくし上げた姿や悶絶する様子が話題",
-        "SNS上でファンから多くの反響が寄せられている"
+        "「笑点」の演芸コーナーにカンカラが登場",
+        "水ダウの怪演エキストラとしての姿が話題に",
+        "視聴者から驚きと納得の声が相次ぐ"
       ],
-      "impact": "卒業後も飾らない姿を見せることでファンとの距離を縮めており、タレントとしての今後の活動にも好影響を与えそうだ。",
+      "impact": "テレビ番組での強烈なインパクトがSNSを通じて改めて広く認知され、バラエティファンの注目を集めました。",
       "tags": [
-        "生田衣梨奈",
-        "モーニング娘。",
-        "エンタメ"
+        "水曜日のダウンタウン",
+        "笑点",
+        "芸能"
       ],
-      "url": "https://news.yahoo.co.jp/articles/8e353674459514450e2c8d2864749bc6059d2195?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/37d3bc7840c87c8112301abceedcf5e2e6b771d5?source=rss",
       "isAiEnriched": true
     },
     {
@@ -2258,24 +2258,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "「ちいかわ」勇気を届けるメタリックなエールカード",
+      "title": "元モー娘。生田衣梨奈、足つぼ挑戦ショットにファンから反響",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-07 00:10",
-      "publishedTs": 1796569802,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261207-00000001-isd-000-1-view.jpg?exp=10800",
-      "summary": "人気作品「ちいかわ」のキャラクターたちがデザインされた、メタリックに輝く全25種のエールカード付きウエハースが発売決定。",
+      "publishedAt": "2026-12-07 00:20",
+      "publishedTs": 1796570401,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261207-00010002-nishispo-000-1-view.jpg?exp=10800",
+      "summary": "元モーニング娘。の生田衣梨奈が足つぼマッサージに挑戦した様子を公開し、話題を呼んでいる。スカート姿で悶絶する様子に、ファンからは楽しみや驚きの声が多数寄せられた。",
       "points": [
-        "「ちいかわ」のウエハース新商品が登場",
-        "ハチワレらのメタリックなエールカード全25種",
-        "勇気を届ける心温まるデザインが特徴"
+        "元モーニング娘。の生田衣梨奈が足つぼに挑戦",
+        "スカートをたくし上げた姿や悶絶する様子が話題",
+        "SNS上でファンから多くの反響が寄せられている"
       ],
-      "impact": "ファンの間でコレクションアイテムとしての高い需要があり、即完売店舗が出るほどの人気が予想されます。",
+      "impact": "卒業後も飾らない姿を見せることでファンとの距離を縮めており、タレントとしての今後の活動にも好影響を与えそうだ。",
       "tags": [
-        "ちいかわ",
-        "グッズ",
+        "生田衣梨奈",
+        "モーニング娘。",
         "エンタメ"
       ],
-      "url": "https://news.yahoo.co.jp/articles/b23cbf3468d6c9de0b82924dcd40203024ccbe63?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/8e353674459514450e2c8d2864749bc6059d2195?source=rss",
       "isAiEnriched": true
     },
     {
@@ -2368,24 +2368,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "フリーアナ竹内愛希、幼少期の「太ったピカチュウ」写真に反響",
+      "title": "「ちいかわ」勇気を届けるメタリックなエールカード",
       "source": "Yahoo!ニュース",
       "publishedAt": "2026-12-07 00:10",
-      "publishedTs": 1796569801,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261207-00010001-nishispo-000-1-view.jpg?exp=10800",
-      "summary": "フリーアナウンサーの竹内愛希が公開した幼少期の写真に反響が集まっている。当時の「太ったピカチュウ」のぬいぐるみを手にした姿に、ファンから「懐かしすぎる」「可愛い」といった声が上がった。",
+      "publishedTs": 1796569802,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261207-00000001-isd-000-1-view.jpg?exp=10800",
+      "summary": "人気作品「ちいかわ」のキャラクターたちがデザインされた、メタリックに輝く全25種のエールカード付きウエハースが発売決定。",
       "points": [
-        "竹内愛希アナが幼少期の写真を公開",
-        "初期の丸みのあるピカチュウのぬいぐるみが話題",
-        "「手のひらピカチュウ」「懐かしすぎる」と反響"
+        "「ちいかわ」のウエハース新商品が登場",
+        "ハチワレらのメタリックなエールカード全25種",
+        "勇気を届ける心温まるデザインが特徴"
       ],
-      "impact": "世代を超えた共通の思い出を刺激する投稿が親近感を生み、SNSを通じたファン層の拡大につながっている。",
+      "impact": "ファンの間でコレクションアイテムとしての高い需要があり、即完売店舗が出るほどの人気が予想されます。",
       "tags": [
-        "竹内愛希",
-        "ピカチュウ",
-        "アナウンサー"
+        "ちいかわ",
+        "グッズ",
+        "エンタメ"
       ],
-      "url": "https://news.yahoo.co.jp/articles/f566fd660dffc3078b9adb3083fef4a129dffea6?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/b23cbf3468d6c9de0b82924dcd40203024ccbe63?source=rss",
       "isAiEnriched": true
     },
     {
@@ -2478,24 +2478,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "アニメ『アンデッドアンラック』第2期、超ティザービジュアル公開",
+      "title": "フリーアナ竹内愛希、幼少期の「太ったピカチュウ」写真に反響",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-07 00:00",
-      "publishedTs": 1796569219,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261207-00000003-nataliec-000-1-view.jpg?exp=10800",
-      "summary": "TVアニメ『アンデッドアンラック』第2期の超ティザービジュアルが公開された。桜舞う東京を背にしたアンディと風子、台湾の街を背にしたシェンとムイが描かれており、放送は2028年を予定している。",
+      "publishedAt": "2026-12-07 00:10",
+      "publishedTs": 1796569801,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261207-00010001-nishispo-000-1-view.jpg?exp=10800",
+      "summary": "フリーアナウンサーの竹内愛希が公開した幼少期の写真に反響が集まっている。当時の「太ったピカチュウ」のぬいぐるみを手にした姿に、ファンから「懐かしすぎる」「可愛い」といった声が上がった。",
       "points": [
-        "TVアニメ第2期の超ティザービジュアルが解禁",
-        "東京のアンディ＆風子、台湾のシェン＆ムイを描写",
-        "放送時期は2028年と発表された"
+        "竹内愛希アナが幼少期の写真を公開",
+        "初期の丸みのあるピカチュウのぬいぐるみが話題",
+        "「手のひらピカチュウ」「懐かしすぎる」と反響"
       ],
-      "impact": "放送まで期間は空くものの、第2期制作とビジュアル公開によりファンの期待感が高まり、関連商品の展開も注目される。",
+      "impact": "世代を超えた共通の思い出を刺激する投稿が親近感を生み、SNSを通じたファン層の拡大につながっている。",
       "tags": [
-        "アンデッドアンラック",
-        "アニメ",
-        "ティザービジュアル"
+        "竹内愛希",
+        "ピカチュウ",
+        "アナウンサー"
       ],
-      "url": "https://news.yahoo.co.jp/articles/1d737f7fff0ebc796ce74a0b353256ae2df3c94f?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/f566fd660dffc3078b9adb3083fef4a129dffea6?source=rss",
       "isAiEnriched": true
     },
     {
@@ -2588,24 +2588,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "『超巡！超条先輩』第10話に左門召介が登場、CVは福山潤",
+      "title": "アニメ『アンデッドアンラック』第2期、超ティザービジュアル公開",
       "source": "Yahoo!ニュース",
       "publishedAt": "2026-12-07 00:00",
-      "publishedTs": 1796569214,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261207-00000002-nataliec-000-1-view.jpg?exp=10800",
-      "summary": "TVアニメ『超巡！超条先輩』の第10話に、同作者の過去作『左門くんはサモナー』の主人公・左門召介が登場する。声優は福山潤が担当し、左門の姿を確認できる先行カットも公開された。",
+      "publishedTs": 1796569219,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261207-00000003-nataliec-000-1-view.jpg?exp=10800",
+      "summary": "TVアニメ『アンデッドアンラック』第2期の超ティザービジュアルが公開された。桜舞う東京を背にしたアンディと風子、台湾の街を背にしたシェンとムイが描かれており、放送は2028年を予定している。",
       "points": [
-        "『超巡！超条先輩』第10話に左門召介がゲスト登場",
-        "沼駿氏の過去作『左門くんはサモナー』とのコラボ",
-        "左門役は福山潤が担当し、先行カットも公開"
+        "TVアニメ第2期の超ティザービジュアルが解禁",
+        "東京のアンディ＆風子、台湾のシェン＆ムイを描写",
+        "放送時期は2028年と発表された"
       ],
-      "impact": "作者の過去作ファンにとって嬉しいサプライズ演出となり、作品の話題性とSNSでの盛り上がりにつながっている。",
+      "impact": "放送まで期間は空くものの、第2期制作とビジュアル公開によりファンの期待感が高まり、関連商品の展開も注目される。",
       "tags": [
-        "超巡！超条先輩",
-        "左門くんはサモナー",
-        "福山潤"
+        "アンデッドアンラック",
+        "アニメ",
+        "ティザービジュアル"
       ],
-      "url": "https://news.yahoo.co.jp/articles/4daeaa89c78558ae48c5d23c11dfc12ea4c5eaed?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/1d737f7fff0ebc796ce74a0b353256ae2df3c94f?source=rss",
       "isAiEnriched": true
     },
     {
@@ -2698,24 +2698,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "岡田准一×松坂桃李×仲野太賀、映画『SUKIYAKI』でanan表紙",
+      "title": "『超巡！超条先輩』第10話に左門召介が登場、CVは福山潤",
       "source": "Yahoo!ニュース",
       "publishedAt": "2026-12-07 00:00",
-      "publishedTs": 1796569211,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261207-00000001-nataliee-000-1-view.jpg?exp=10800",
-      "summary": "俳優の岡田准一、松坂桃李、仲野太賀の3人が、12月16日発売の『anan』2524号の表紙に登場する。映画『SUKIYAKI 上を向いて歩こう』での共演にちなみ、作品への思いや撮影裏話を語る。",
+      "publishedTs": 1796569214,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261207-00000002-nataliec-000-1-view.jpg?exp=10800",
+      "summary": "TVアニメ『超巡！超条先輩』の第10話に、同作者の過去作『左門くんはサモナー』の主人公・左門召介が登場する。声優は福山潤が担当し、左門の姿を確認できる先行カットも公開された。",
       "points": [
-        "岡田准一・松坂桃李・仲野太賀がanan 2524号の表紙に",
-        "発売日は12月16日（マガジンハウス）",
-        "映画『SUKIYAKI』の撮影秘話や思いをロングインタビューで掲載"
+        "『超巡！超条先輩』第10話に左門召介がゲスト登場",
+        "沼駿氏の過去作『左門くんはサモナー』とのコラボ",
+        "左門役は福山潤が担当し、先行カットも公開"
       ],
-      "impact": "豪華俳優陣の共演による注目映画の本格プロモーションが始まり、公開に向けた関心が一気に高まりそうだ。",
+      "impact": "作者の過去作ファンにとって嬉しいサプライズ演出となり、作品の話題性とSNSでの盛り上がりにつながっている。",
       "tags": [
-        "SUKIYAKI",
-        "anan",
-        "岡田准一"
+        "超巡！超条先輩",
+        "左門くんはサモナー",
+        "福山潤"
       ],
-      "url": "https://news.yahoo.co.jp/articles/ae1d9a03730e9bda5c4f738210752bb64cc5edb3?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/4daeaa89c78558ae48c5d23c11dfc12ea4c5eaed?source=rss",
       "isAiEnriched": true
     },
     {
@@ -2808,24 +2808,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "『SUKIYAKI』“689トリオ”がanan表紙、素の笑顔と座談会掲載",
+      "title": "岡田准一×松坂桃李×仲野太賀、映画『SUKIYAKI』でanan表紙",
       "source": "Yahoo!ニュース",
       "publishedAt": "2026-12-07 00:00",
-      "publishedTs": 1796569202,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261207-04889279-mdpr-000-1-view.jpg?exp=10800",
-      "summary": "岡田准一、松坂桃李、仲野太賀の3人が12月16日発売の『anan』2524号の表紙を飾る。映画『SUKIYAKI』で“689トリオ”を演じる3人の素の笑顔や、熱演を振り返るロング座談会が収録される。",
+      "publishedTs": 1796569211,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261207-00000001-nataliee-000-1-view.jpg?exp=10800",
+      "summary": "俳優の岡田准一、松坂桃李、仲野太賀の3人が、12月16日発売の『anan』2524号の表紙に登場する。映画『SUKIYAKI 上を向いて歩こう』での共演にちなみ、作品への思いや撮影裏話を語る。",
       "points": [
-        "映画『SUKIYAKI』共演の3人がanan表紙に登場",
-        "“689トリオ”の素の笑顔を捉えたグラビアを掲載",
-        "作品について語り合うロング座談会も収録"
+        "岡田准一・松坂桃李・仲野太賀がanan 2524号の表紙に",
+        "発売日は12月16日（マガジンハウス）",
+        "映画『SUKIYAKI』の撮影秘話や思いをロングインタビューで掲載"
       ],
-      "impact": "映画ファンや各俳優のファンから雑誌の予約・購入が相次ぐとみられ、映画公開前の話題作りに大きく貢献する。",
+      "impact": "豪華俳優陣の共演による注目映画の本格プロモーションが始まり、公開に向けた関心が一気に高まりそうだ。",
       "tags": [
         "SUKIYAKI",
-        "松坂桃李",
-        "仲野太賀"
+        "anan",
+        "岡田准一"
       ],
-      "url": "https://news.yahoo.co.jp/articles/109e958bc1fb0ee9d5ae68a6dbf98ef572712545?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/ae1d9a03730e9bda5c4f738210752bb64cc5edb3?source=rss",
       "isAiEnriched": true
     },
     {
@@ -2918,24 +2918,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "＝LOVE・山本杏奈のうたたね姿にファン歓喜「永久保存版」",
+      "title": "『SUKIYAKI』“689トリオ”がanan表紙、素の笑顔と座談会掲載",
       "source": "Yahoo!ニュース",
       "publishedAt": "2026-12-07 00:00",
       "publishedTs": 1796569202,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261207-00010000-nishispo-000-1-view.jpg?exp=10800",
-      "summary": "アイドルグループ＝LOVEのリーダー・山本杏奈のうたたね姿が公開され、ファンの間で大きな反響を呼んでいる。独特な体勢で眠る姿に「口開けて寝てるのバブ」「永久保存版」などの声が寄せられた。",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261207-04889279-mdpr-000-1-view.jpg?exp=10800",
+      "summary": "岡田准一、松坂桃李、仲野太賀の3人が12月16日発売の『anan』2524号の表紙を飾る。映画『SUKIYAKI』で“689トリオ”を演じる3人の素の笑顔や、熱演を振り返るロング座談会が収録される。",
       "points": [
-        "＝LOVEのリーダー山本杏奈のうたたね姿が公開",
-        "「よくその体勢で寝れるな」と驚きの声",
-        "ファンから「バブ」「永久保存版」と歓喜のコメント"
+        "映画『SUKIYAKI』共演の3人がanan表紙に登場",
+        "“689トリオ”の素の笑顔を捉えたグラビアを掲載",
+        "作品について語り合うロング座談会も収録"
       ],
-      "impact": "ステージ上とは異なる無防備なオフショットがファンの心を掴み、グループ全体の注目度やSNSでの拡散力向上につながっている。",
+      "impact": "映画ファンや各俳優のファンから雑誌の予約・購入が相次ぐとみられ、映画公開前の話題作りに大きく貢献する。",
       "tags": [
-        "山本杏奈",
-        "＝LOVE",
-        "アイドル"
+        "SUKIYAKI",
+        "松坂桃李",
+        "仲野太賀"
       ],
-      "url": "https://news.yahoo.co.jp/articles/9661eb35e73412e1ba59940a68b01f88213b8983?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/109e958bc1fb0ee9d5ae68a6dbf98ef572712545?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3028,24 +3028,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "アニメ『超巡！超条先輩』第10部に『左門くんはサモナー』の左門召介が出演",
+      "title": "＝LOVE・山本杏奈のうたたね姿にファン歓喜「永久保存版」",
       "source": "Yahoo!ニュース",
       "publishedAt": "2026-12-07 00:00",
-      "publishedTs": 1796569200,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261207-00015000-animage-000-1-view.jpg?exp=10800",
-      "summary": "放送中のTVアニメ『超巡！超条先輩』第10話に『左門くんはサモナー』の左門召介の出演が決定。キャストは福山潤が担当。",
+      "publishedTs": 1796569202,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261207-00010000-nishispo-000-1-view.jpg?exp=10800",
+      "summary": "アイドルグループ＝LOVEのリーダー・山本杏奈のうたたね姿が公開され、ファンの間で大きな反響を呼んでいる。独特な体勢で眠る姿に「口開けて寝てるのバブ」「永久保存版」などの声が寄せられた。",
       "points": [
-        "TVアニメ『超巡！超条先輩』第10話の放送・配信情報",
-        "『左門くんはサモナー』の人気キャラクター・左門召介が登場",
-        "声優の福山潤が同キャラクターのキャストを担当"
+        "＝LOVEのリーダー山本杏奈のうたたね姿が公開",
+        "「よくその体勢で寝れるな」と驚きの声",
+        "ファンから「バブ」「永久保存版」と歓喜のコメント"
       ],
-      "impact": "人気作品同士のコラボやクロスオーバー要素は、アニメファンの間で話題となり視聴者の期待を高めます。",
+      "impact": "ステージ上とは異なる無防備なオフショットがファンの心を掴み、グループ全体の注目度やSNSでの拡散力向上につながっている。",
       "tags": [
-        "アニメ",
-        "超巡！超条先輩",
-        "声優"
+        "山本杏奈",
+        "＝LOVE",
+        "アイドル"
       ],
-      "url": "https://news.yahoo.co.jp/articles/24d219d9307bf6419e606879388d0d37db9edcb9?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/9661eb35e73412e1ba59940a68b01f88213b8983?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3138,24 +3138,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "フジミ模型「一式戦闘機 隼一型」本日出荷開始",
+      "title": "アニメ『超巡！超条先輩』第10部に『左門くんはサモナー』の左門召介が出演",
       "source": "Yahoo!ニュース",
       "publishedAt": "2026-12-07 00:00",
       "publishedTs": 1796569200,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261207-00000002-imphbw-000-1-view.jpg?exp=10800",
-      "summary": "フジミ模型は、日本陸軍の主力を担った一式戦闘機「隼一型」の1/72スケールプラモデルを本日12月7日に出荷開始する。",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261207-00015000-animage-000-1-view.jpg?exp=10800",
+      "summary": "放送中のTVアニメ『超巡！超条先輩』第10話に『左門くんはサモナー』の左門召介の出演が決定。キャストは福山潤が担当。",
       "points": [
-        "商品名は「1/72 日本陸軍 一式戦闘機 隼一型 “加藤隼戦闘隊”」",
-        "出荷日は12月7日",
-        "メーカー希望小売価格は2,420円"
+        "TVアニメ『超巡！超条先輩』第10話の放送・配信情報",
+        "『左門くんはサモナー』の人気キャラクター・左門召介が登場",
+        "声優の福山潤が同キャラクターのキャストを担当"
       ],
-      "impact": "ミリタリー模型ファンや第二次世界大戦時の航空機モデラーの間で注目を集める製品です。",
+      "impact": "人気作品同士のコラボやクロスオーバー要素は、アニメファンの間で話題となり視聴者の期待を高めます。",
       "tags": [
-        "プラモデル",
-        "フジミ模型",
-        "ミリタリー"
+        "アニメ",
+        "超巡！超条先輩",
+        "声優"
       ],
-      "url": "https://news.yahoo.co.jp/articles/99ef86269b04d71af6880b0874820228822f662d?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/24d219d9307bf6419e606879388d0d37db9edcb9?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3248,24 +3248,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "ハセガワ「二式水上戦闘機」再販分が本日出荷",
+      "title": "フジミ模型「一式戦闘機 隼一型」本日出荷開始",
       "source": "Yahoo!ニュース",
       "publishedAt": "2026-12-07 00:00",
       "publishedTs": 1796569200,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261207-00000001-imphbw-000-1-view.jpg?exp=10800",
-      "summary": "ハセガワは、佐世保海軍航空隊所属機を再現した1/48スケールプラモデルの再販分を本日12月7日に出荷開始する。",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261207-00000002-imphbw-000-1-view.jpg?exp=10800",
+      "summary": "フジミ模型は、日本陸軍の主力を担った一式戦闘機「隼一型」の1/72スケールプラモデルを本日12月7日に出荷開始する。",
       "points": [
-        "商品名は「中島 A6M2-N 二式水上戦闘機 “佐世保航空隊”」",
-        "本日12月7日より再販分の出荷を実施",
-        "価格は3,520円"
+        "商品名は「1/72 日本陸軍 一式戦闘機 隼一型 “加藤隼戦闘隊”」",
+        "出荷日は12月7日",
+        "メーカー希望小売価格は2,420円"
       ],
-      "impact": "人気の高い水上戦闘機のプラモデルであり、再販を待ち望んでいた模型ファン層の購買意欲を刺激します。",
+      "impact": "ミリタリー模型ファンや第二次世界大戦時の航空機モデラーの間で注目を集める製品です。",
       "tags": [
         "プラモデル",
-        "ハセガワ",
+        "フジミ模型",
         "ミリタリー"
       ],
-      "url": "https://news.yahoo.co.jp/articles/5638e18c86be2d124259389b9062c0cca826285c?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/99ef86269b04d71af6880b0874820228822f662d?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3358,24 +3358,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "「進撃の巨人３」先行アクセスが本日スタート",
+      "title": "ハセガワ「二式水上戦闘機」再販分が本日出荷",
       "source": "Yahoo!ニュース",
       "publishedAt": "2026-12-07 00:00",
       "publishedTs": 1796569200,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261207-00000001-impgmw-000-1-view.jpg?exp=10800",
-      "summary": "コーエーテクモゲームスは、人気アクションゲームの最新作「進撃の巨人３」の先行アクセスを本日12月7日より開始した。",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261207-00000001-imphbw-000-1-view.jpg?exp=10800",
+      "summary": "ハセガワは、佐世保海軍航空隊所属機を再現した1/48スケールプラモデルの再販分を本日12月7日に出荷開始する。",
       "points": [
-        "対応プラットフォームはPS5、Xbox Series X|S、Switch 2、Steam",
-        "ジャンルはタクティカルハンティングアクション",
-        "物語を最後まで描く注目の最新作"
+        "商品名は「中島 A6M2-N 二式水上戦闘機 “佐世保航空隊”」",
+        "本日12月7日より再販分の出荷を実施",
+        "価格は3,520円"
       ],
-      "impact": "人気タイトルの新作ということもあり、ゲームファンの間で大きな話題と売上への期待が高まっています。",
+      "impact": "人気の高い水上戦闘機のプラモデルであり、再販を待ち望んでいた模型ファン層の購買意欲を刺激します。",
       "tags": [
-        "ゲーム",
-        "進撃の巨人",
-        "コーエーテクモ"
+        "プラモデル",
+        "ハセガワ",
+        "ミリタリー"
       ],
-      "url": "https://news.yahoo.co.jp/articles/74af7c1fd0f25ef3f3d83626d90b1e5422d307e8?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/5638e18c86be2d124259389b9062c0cca826285c?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3468,46 +3468,46 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "アニメ「アンデラ」第2期が2028年放送決定",
+      "title": "「進撃の巨人３」先行アクセスが本日スタート",
       "source": "Yahoo!ニュース",
       "publishedAt": "2026-12-07 00:00",
       "publishedTs": 1796569200,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261207-00000334-oric-000-1-view.jpg?exp=10800",
-      "summary": "人気テレビアニメ『アンデッドアンラック』の第2期が2028年に放送されることが決定し、あわせてティザービジュアルも公開された。",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261207-00000001-impgmw-000-1-view.jpg?exp=10800",
+      "summary": "コーエーテクモゲームスは、人気アクションゲームの最新作「進撃の巨人３」の先行アクセスを本日12月7日より開始した。",
       "points": [
-        "第2期は2028年にMBSなどで放送予定",
-        "TVスペシャル「Winter編」の先の物語を展開",
-        "期待を高める新たなティザービジュアルを公開"
+        "対応プラットフォームはPS5、Xbox Series X|S、Switch 2、Steam",
+        "ジャンルはタクティカルハンティングアクション",
+        "物語を最後まで描く注目の最新作"
       ],
-      "impact": "放送時期が大きく先である一方、ファンの間では長期的なコンテンツ展開として歓喜の声が上がっています。",
+      "impact": "人気タイトルの新作ということもあり、ゲームファンの間で大きな話題と売上への期待が高まっています。",
       "tags": [
-        "アニメ",
-        "アンデッドアンラック",
-        "マンガ"
+        "ゲーム",
+        "進撃の巨人",
+        "コーエーテクモ"
       ],
-      "url": "https://news.yahoo.co.jp/articles/e0133c5d17d71126c81c0321fe2ee7ba1f87f918?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/74af7c1fd0f25ef3f3d83626d90b1e5422d307e8?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "subculture",
-      "title": "『SPY×FAMILY』第145話公開、アニメ4期＆劇場版2も決定",
-      "source": "shonenjumpplus.com",
-      "publishedAt": "2026-12-07 00:00",
-      "publishedTs": 1796569229,
-      "image": "https://cdn-ak-img.shonenjumpplus.com/public/series-thumbnail/10834108156648240732-a36361f526a0f4cddeaaffcb49b901ed?1796361470",
-      "summary": "遠藤達哉氏による『SPY×FAMILY』の第145話が少年ジャンプ＋で公開された。凄腕スパイ＜黄昏＞が仮初めの家族と挑む人気コメディで、TVアニメSeason 4と劇場版第2弾の制作も決定している。",
+      "title": "『ポッピン・ポッピン・ペナルティ』コミックDAYS第12話配信",
+      "source": "comic-days.com",
+      "publishedAt": "2026-12-06 14:21",
+      "publishedTs": 1796534503,
+      "image": "https://cdn-img.comic-days.com/public/series-thumbnail/12207421983829522259-7a68808fec1d508f8b4cf4d69a68828c?1781679426",
+      "summary": "コミックDAYSにて、あろめみ氏による過酷な運命を描くサバイバル漫画『ポッピン・ポッピン・ペナルティ』の最新第12話「配置転換」が公開されました。",
       "points": [
-        "少年ジャンプ＋にて第145話が配信",
-        "TVアニメSeason 4の放送が決定",
-        "劇場版第2弾の上映も決定し、メディア展開が拡大"
+        "死刑囚が危険な鉱石採掘に挑むサバイバルストーリー",
+        "謎の巨大遺跡「グレーモール」が舞台の展開",
+        "コミックDAYSで最新第12話が読める"
       ],
-      "impact": "原作連載と並行してアニメ新シリーズと劇場版の展開が決まり、国内外でのさらなる人気拡大と市場活性化が見込まれる。",
+      "impact": "Webマンガプラットフォームにおける話題作の更新により、独自の死刑囚サバイバルジャンルファンのエンタメ消費を刺激します。",
       "tags": [
-        "SPY×FAMILY",
-        "少年ジャンプ＋",
-        "アニメ"
+        "漫画",
+        "コミックDAYS",
+        "サバイバル"
       ],
-      "url": "https://shonenjumpplus.com/episode/9253191258174208052",
+      "url": "https://comic-days.com/episode/12207421983858385584",
       "isAiEnriched": true
     },
     {
@@ -3578,24 +3578,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "岡田准一・松坂桃李・仲野太賀が『anan』表紙",
+      "title": "アニメ「アンデラ」第2期が2028年放送決定",
       "source": "Yahoo!ニュース",
       "publishedAt": "2026-12-07 00:00",
       "publishedTs": 1796569200,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261207-00000322-oric-000-1-view.jpg?exp=10800",
-      "summary": "俳優の岡田准一、松坂桃李、仲野太賀の3人が、16日発売の女性グラビア週刊誌『anan』の表紙にレトロなジャケット姿で登場する。",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261207-00000334-oric-000-1-view.jpg?exp=10800",
+      "summary": "人気テレビアニメ『アンデッドアンラック』の第2期が2028年に放送されることが決定し、あわせてティザービジュアルも公開された。",
       "points": [
-        "12月16日発売の『anan』2524号の表紙を飾る",
-        "岡田准一、松坂桃李、仲野太賀の豪華3ショット",
-        "レトロなジャケット姿でのグラビアを披露"
+        "第2期は2028年にMBSなどで放送予定",
+        "TVスペシャル「Winter編」の先の物語を展開",
+        "期待を高める新たなティザービジュアルを公開"
       ],
-      "impact": "実力派人気俳優の共演ビジュアルは、発売前からファンやSNS上で大きな注目を集めています。",
+      "impact": "放送時期が大きく先である一方、ファンの間では長期的なコンテンツ展開として歓喜の声が上がっています。",
       "tags": [
-        "anan",
-        "岡田准一",
-        "松坂桃李"
+        "アニメ",
+        "アンデッドアンラック",
+        "マンガ"
       ],
-      "url": "https://news.yahoo.co.jp/articles/85e8c456e28d021a8c704c94df5cc9a8e04ff051?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/e0133c5d17d71126c81c0321fe2ee7ba1f87f918?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3688,24 +3688,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "『左門くんはサモナー』全話無料開放を実施",
+      "title": "岡田准一・松坂桃李・仲野太賀が『anan』表紙",
       "source": "Yahoo!ニュース",
       "publishedAt": "2026-12-07 00:00",
       "publishedTs": 1796569200,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261207-00000307-oric-000-1-view.jpg?exp=10800",
-      "summary": "アニメ『超巡！超条先輩』に『左門くんはサモナー』の主人公が登場することを記念し、原作の全話無料開放など3大企画が発表された。",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261207-00000322-oric-000-1-view.jpg?exp=10800",
+      "summary": "俳優の岡田准一、松坂桃李、仲野太賀の3人が、16日発売の女性グラビア週刊誌『anan』の表紙にレトロなジャケット姿で登場する。",
       "points": [
-        "アニメ『超巡！超条先輩』第10話に左門召介がゲスト登場",
-        "記念として『左門くんはサモナー』の全話無料開放を実施",
-        "原作者・沼駿氏による描き下ろしコラボ企画も発表"
+        "12月16日発売の『anan』2524号の表紙を飾る",
+        "岡田准一、松坂桃李、仲野太賀の豪華3ショット",
+        "レトロなジャケット姿でのグラビアを披露"
       ],
-      "impact": "原作ファンのノスタルジーを刺激し、マンガアプリの利用活性化や作品認知の拡大につながります。",
+      "impact": "実力派人気俳優の共演ビジュアルは、発売前からファンやSNS上で大きな注目を集めています。",
       "tags": [
-        "マンガ",
-        "左門くんはサモナー",
-        "超巡超条先輩"
+        "anan",
+        "岡田准一",
+        "松坂桃李"
       ],
-      "url": "https://news.yahoo.co.jp/articles/f64b194b15ee26a4c4403d6078a1fead44dce843?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/85e8c456e28d021a8c704c94df5cc9a8e04ff051?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3798,46 +3798,46 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "故・大槻義彦さんの生前2ショットに反響集まる",
+      "title": "『左門くんはサモナー』全話無料開放を実施",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-06 23:50",
-      "publishedTs": 1796568616,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-00010081-nishispo-000-1-view.jpg?exp=10800",
-      "summary": "90歳で逝去した物理学者・大槻義彦さんと、かつての「超常現象バトル」のライバルとの生前2ショット写真に多くの反響が寄せられている。",
+      "publishedAt": "2026-12-07 00:00",
+      "publishedTs": 1796569200,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261207-00000307-oric-000-1-view.jpg?exp=10800",
+      "summary": "アニメ『超巡！超条先輩』に『左門くんはサモナー』の主人公が登場することを記念し、原作の全話無料開放など3大企画が発表された。",
       "points": [
-        "物理学者の大槻義彦氏が90歳で死去",
-        "生前のライバルとの2ショット写真が話題に",
-        "ネット上では「オカルト界の潤滑油」など懐かしむ声が続出"
+        "アニメ『超巡！超条先輩』第10話に左門召介がゲスト登場",
+        "記念として『左門くんはサモナー』の全話無料開放を実施",
+        "原作者・沼駿氏による描き下ろしコラボ企画も発表"
       ],
-      "impact": "一世を風靡したテレビ番組の記憶を呼び起こし、故人の功績を偲ぶ懐古的なムーブメントが起きています。",
+      "impact": "原作ファンのノスタルジーを刺激し、マンガアプリの利用活性化や作品認知の拡大につながります。",
       "tags": [
-        "大槻義彦",
-        "訃報",
-        "オカルト"
+        "マンガ",
+        "左門くんはサモナー",
+        "超巡超条先輩"
       ],
-      "url": "https://news.yahoo.co.jp/articles/a6f021eaf8d051620cbd36d513a1d8c15c8c4f2f?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/f64b194b15ee26a4c4403d6078a1fead44dce843?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "subculture",
-      "title": "映画『装甲騎兵ボトムズ 灰色の魔女』が描くリアルな戦争",
-      "source": "anime.eiga.com",
-      "publishedAt": "2026-12-06 11:36",
-      "publishedTs": 1796524603,
-      "image": "https://media.eiga.com/images/anime/news/127934/photo/8f6caa40cdaafb49/640.jpg",
-      "summary": "氷川竜介氏のアニメコラムにて、映画『装甲騎兵ボトムズ 灰色の魔女』を特集。戦場に投げ込まれたような臨場感や、メカ戦を通じた真っ正面からの戦争描写の魅力に迫る。",
+      "title": "『SPY×FAMILY』第145話公開、アニメ4期＆劇場版2も決定",
+      "source": "shonenjumpplus.com",
+      "publishedAt": "2026-12-07 00:00",
+      "publishedTs": 1796569229,
+      "image": "https://cdn-ak-img.shonenjumpplus.com/public/series-thumbnail/10834108156648240732-a36361f526a0f4cddeaaffcb49b901ed?1796361470",
+      "summary": "遠藤達哉氏による『SPY×FAMILY』の第145話が少年ジャンプ＋で公開された。凄腕スパイ＜黄昏＞が仮初めの家族と挑む人気コメディで、TVアニメSeason 4と劇場版第2弾の制作も決定している。",
       "points": [
-        "アニメの歴史を振り返る連載コラムの第66回",
-        "映画版ボトムズの戦争およびメカ戦の描写を解説",
-        "戦場にいるような独特の没入感に焦点を当てる"
+        "少年ジャンプ＋にて第145話が配信",
+        "TVアニメSeason 4の放送が決定",
+        "劇場版第2弾の上映も決定し、メディア展開が拡大"
       ],
-      "impact": "ロボットアニメの金字塔的作品の新たな展開について、ファンの作品理解や鑑賞意欲を高めます。",
+      "impact": "原作連載と並行してアニメ新シリーズと劇場版の展開が決まり、国内外でのさらなる人気拡大と市場活性化が見込まれる。",
       "tags": [
-        "ボトムズ",
-        "アニメ",
-        "映画"
+        "SPY×FAMILY",
+        "少年ジャンプ＋",
+        "アニメ"
       ],
-      "url": "https://anime.eiga.com/news/column/hikawa_rekishi/127934/",
+      "url": "https://shonenjumpplus.com/episode/9253191258174208052",
       "isAiEnriched": true
     },
     {
@@ -3908,46 +3908,46 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "アニメ「ドラゴンボール超 ビルス」第9話カット公開",
+      "title": "故・大槻義彦さんの生前2ショットに反響集まる",
       "source": "Yahoo!ニュース",
       "publishedAt": "2026-12-06 23:50",
-      "publishedTs": 1796568609,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-00000416-oric-000-1-view.jpg?exp=10800",
-      "summary": "再構築版アニメ『ドラゴンボール超 ビルス』の第9話が放送され、姿が激変した孫悟空などのあらすじと場面カットが公開された。",
+      "publishedTs": 1796568616,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-00010081-nishispo-000-1-view.jpg?exp=10800",
+      "summary": "90歳で逝去した物理学者・大槻義彦さんと、かつての「超常現象バトル」のライバルとの生前2ショット写真に多くの反響が寄せられている。",
       "points": [
-        "フジテレビ系で第9話が放送終了",
-        "孫悟空やフリーザ様の姿が激変する衝撃の展開",
-        "放送後に公式からあらすじと場面カットが解禁"
+        "物理学者の大槻義彦氏が90歳で死去",
+        "生前のライバルとの2ショット写真が話題に",
+        "ネット上では「オカルト界の潤滑油」など懐かしむ声が続出"
       ],
-      "impact": "おなじみのキャラクターの変貌ぶりが視聴者の間で話題となり、次回以降の展開への期待値が高まっています。",
+      "impact": "一世を風靡したテレビ番組の記憶を呼び起こし、故人の功績を偲ぶ懐古的なムーブメントが起きています。",
       "tags": [
-        "ドラゴンボール",
-        "アニメ",
-        "孫悟空"
+        "大槻義彦",
+        "訃報",
+        "オカルト"
       ],
-      "url": "https://news.yahoo.co.jp/articles/1e2a8e57d61d7e8d0570048dacc81ee6091abf10?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/a6f021eaf8d051620cbd36d513a1d8c15c8c4f2f?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "subculture",
-      "title": "劇場版「タコピーの原罪」飯野慎也監督が語る「救済」と新規パート",
-      "source": "mantan-web.jp",
-      "publishedAt": "2026-12-06 10:37",
-      "publishedTs": 1796521026,
-      "image": "https://storage.mantan-web.jp/w=1280,h=720,icr=0:0.1:1:1,a=2,g=2,f=webp:auto/images/2026/12/04/20261204dog00m200116000a/001.jpg",
-      "summary": "累計180万部突破の話題作『タコピーの原罪』劇場版について、飯野慎也監督がインタビューで救済の物語に込めた思いを語りました。",
+      "title": "映画『装甲騎兵ボトムズ 灰色の魔女』が描くリアルな戦争",
+      "source": "anime.eiga.com",
+      "publishedAt": "2026-12-06 11:36",
+      "publishedTs": 1796524603,
+      "image": "https://media.eiga.com/images/anime/news/127934/photo/8f6caa40cdaafb49/640.jpg",
+      "summary": "氷川竜介氏のアニメコラムにて、映画『装甲騎兵ボトムズ 灰色の魔女』を特集。戦場に投げ込まれたような臨場感や、メカ戦を通じた真っ正面からの戦争描写の魅力に迫る。",
       "points": [
-        "過酷な現実を描く話題作が劇場アニメ化",
-        "物語の核心である「救済」と新規パート",
-        "飯野慎也監督が制作秘話を明かす"
+        "アニメの歴史を振り返る連載コラムの第66回",
+        "映画版ボトムズの戦争およびメカ戦の描写を解説",
+        "戦場にいるような独特の没入感に焦点を当てる"
       ],
-      "impact": "原作の持つ強烈なメッセージ性とダークな世界観が、劇場版ならではの表現でどのように昇華されるかファンの期待を高めます。",
+      "impact": "ロボットアニメの金字塔的作品の新たな展開について、ファンの作品理解や鑑賞意欲を高めます。",
       "tags": [
+        "ボトムズ",
         "アニメ",
-        "映画",
-        "タコピーの原罪"
+        "映画"
       ],
-      "url": "https://mantan-web.jp/article/20261204dog00m200116000a.html",
+      "url": "https://anime.eiga.com/news/column/hikawa_rekishi/127934/",
       "isAiEnriched": true
     },
     {
@@ -4018,46 +4018,46 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "岡田康太、女性トレーナーのトレーニング姿に反響",
+      "title": "アニメ「ドラゴンボール超 ビルス」第9話カット公開",
       "source": "Yahoo!ニュース",
       "publishedAt": "2026-12-06 23:50",
       "publishedTs": 1796568609,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-00010080-nishispo-000-1-view.jpg?exp=10800",
-      "summary": "お笑いタレントの岡田康太が女性ストレッチトレーナーと共演し、プランク中のシュールな様子やコミカルなやり取りが話題となっている。",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-00000416-oric-000-1-view.jpg?exp=10800",
+      "summary": "再構築版アニメ『ドラゴンボール超 ビルス』の第9話が放送され、姿が激変した孫悟空などのあらすじと場面カットが公開された。",
       "points": [
-        "お笑いタレントの岡田康太がストレッチ企画に挑戦",
-        "女性トレーナーのトレーニング中の様子がネットで注目",
-        "コミカルなリアクションに対して多くの反響が寄せられた"
+        "フジテレビ系で第9話が放送終了",
+        "孫悟空やフリーザ様の姿が激変する衝撃の展開",
+        "放送後に公式からあらすじと場面カットが解禁"
       ],
-      "impact": "SNSやウェブニュースでユーモラスなエンタメコンテンツとして拡散され、お茶の間の笑いを誘っています。",
+      "impact": "おなじみのキャラクターの変貌ぶりが視聴者の間で話題となり、次回以降の展開への期待値が高まっています。",
       "tags": [
-        "岡田康太",
-        "お笑い",
-        "SNS"
+        "ドラゴンボール",
+        "アニメ",
+        "孫悟空"
       ],
-      "url": "https://news.yahoo.co.jp/articles/82d92ae729f2b653c523010175b6dc3a4755de60?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/1e2a8e57d61d7e8d0570048dacc81ee6091abf10?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "subculture",
-      "title": "「Ｋ２ - 真船一雄」コミックDAYSで最新第534話が配信",
-      "source": "comic-days.com",
-      "publishedAt": "2026-12-06 12:18",
-      "publishedTs": 1796527088,
-      "image": "https://cdn-img.comic-days.com/public/series-thumbnail/13932016480029452682-ac964de5c372f36b73ba8a992344492e?1699347362",
-      "summary": "伝説の天才医師ドクターKの血を引く新たな物語を描いた、真船一雄による人気医療メディカルエンターテインメント漫画の最新話が公開。",
+      "title": "劇場版「タコピーの原罪」飯野慎也監督が語る「救済」と新規パート",
+      "source": "mantan-web.jp",
+      "publishedAt": "2026-12-06 10:37",
+      "publishedTs": 1796521026,
+      "image": "https://storage.mantan-web.jp/w=1280,h=720,icr=0:0.1:1:1,a=2,g=2,f=webp:auto/images/2026/12/04/20261204dog00m200116000a/001.jpg",
+      "summary": "累計180万部突破の話題作『タコピーの原罪』劇場版について、飯野慎也監督がインタビューで救済の物語に込めた思いを語りました。",
       "points": [
-        "最先端医療と奇跡のオペを描く物語",
-        "コミックDAYSで最新第534話を配信",
-        "患者の心と病に立ち向かう感動のドラマ"
+        "過酷な現実を描く話題作が劇場アニメ化",
+        "物語の核心である「救済」と新規パート",
+        "飯野慎也監督が制作秘話を明かす"
       ],
-      "impact": "医療マンガの金字塔を受け継ぐ人気作の継続的な展開は、多くのファンに毎週の読み応えを提供し続けています。",
+      "impact": "原作の持つ強烈なメッセージ性とダークな世界観が、劇場版ならではの表現でどのように昇華されるかファンの期待を高めます。",
       "tags": [
-        "漫画",
-        "医療",
-        "コミックDAYS"
+        "アニメ",
+        "映画",
+        "タコピーの原罪"
       ],
-      "url": "https://comic-days.com/episode/12207421983947538323",
+      "url": "https://mantan-web.jp/article/20261204dog00m200116000a.html",
       "isAiEnriched": true
     },
     {
@@ -4128,24 +4128,46 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "元探偵・立原啓裕の近影に「元気な姿が見られて嬉しい」",
+      "title": "岡田康太、女性トレーナーのトレーニング姿に反響",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-06 23:40",
-      "publishedTs": 1796568013,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-00010079-nishispo-000-1-view.jpg?exp=10800",
-      "summary": "人気番組の元探偵として知られるタレント・立原啓裕の現在の姿が公開され、その若々しい近影にファンから驚きと応援の声が上がっている。",
+      "publishedAt": "2026-12-06 23:50",
+      "publishedTs": 1796568609,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-00010080-nishispo-000-1-view.jpg?exp=10800",
+      "summary": "お笑いタレントの岡田康太が女性ストレッチトレーナーと共演し、プランク中のシュールな様子やコミカルなやり取りが話題となっている。",
       "points": [
-        "タレントの立原啓裕（72歳）の近影が話題に",
-        "過去の病気療養を経て、元気な姿を披露",
-        "ネット上では「小綺麗で男前」「負けたらあかん」と激励の声"
+        "お笑いタレントの岡田康太がストレッチ企画に挑戦",
+        "女性トレーナーのトレーニング中の様子がネットで注目",
+        "コミカルなリアクションに対して多くの反響が寄せられた"
       ],
-      "impact": "かつての人気番組を支えたタレントの健在ぶりが、幅広い世代のフォロワーや視聴者の間で好意的に受け止められています。",
+      "impact": "SNSやウェブニュースでユーモラスなエンタメコンテンツとして拡散され、お茶の間の笑いを誘っています。",
       "tags": [
-        "立原啓裕",
-        "ナイトスクープ",
-        "芸能人"
+        "岡田康太",
+        "お笑い",
+        "SNS"
       ],
-      "url": "https://news.yahoo.co.jp/articles/6762687a4df053490b30fb811413586b8574b06b?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/82d92ae729f2b653c523010175b6dc3a4755de60?source=rss",
+      "isAiEnriched": true
+    },
+    {
+      "category": "subculture",
+      "title": "「Ｋ２ - 真船一雄」コミックDAYSで最新第534話が配信",
+      "source": "comic-days.com",
+      "publishedAt": "2026-12-06 12:18",
+      "publishedTs": 1796527088,
+      "image": "https://cdn-img.comic-days.com/public/series-thumbnail/13932016480029452682-ac964de5c372f36b73ba8a992344492e?1699347362",
+      "summary": "伝説の天才医師ドクターKの血を引く新たな物語を描いた、真船一雄による人気医療メディカルエンターテインメント漫画の最新話が公開。",
+      "points": [
+        "最先端医療と奇跡のオペを描く物語",
+        "コミックDAYSで最新第534話を配信",
+        "患者の心と病に立ち向かう感動のドラマ"
+      ],
+      "impact": "医療マンガの金字塔を受け継ぐ人気作の継続的な展開は、多くのファンに毎週の読み応えを提供し続けています。",
+      "tags": [
+        "漫画",
+        "医療",
+        "コミックDAYS"
+      ],
+      "url": "https://comic-days.com/episode/12207421983947538323",
       "isAiEnriched": true
     },
     {
@@ -4216,24 +4238,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "横山由依、アイドル婚から2年経った近影に称賛の声",
+      "title": "元探偵・立原啓裕の近影に「元気な姿が見られて嬉しい」",
       "source": "Yahoo!ニュース",
       "publishedAt": "2026-12-06 23:40",
-      "publishedTs": 1796568002,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-00010078-nishispo-000-1-view.jpg?exp=10800",
-      "summary": "元AKB48の横山由依がアイドル婚から2年を迎え、1児の母となった現在の投稿に「理想的」「性格の良さが伝わる」と称賛が集まっている。",
+      "publishedTs": 1796568013,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-00010079-nishispo-000-1-view.jpg?exp=10800",
+      "summary": "人気番組の元探偵として知られるタレント・立原啓裕の現在の姿が公開され、その若々しい近影にファンから驚きと応援の声が上がっている。",
       "points": [
-        "元AKB48の横山由依が現在の日常や近影を投稿",
-        "結婚から2年が経過し、1児の母として奮闘中",
-        "ファンからは温かい祝福と称賛のコメントが殺到"
+        "タレントの立原啓裕（72歳）の近影が話題に",
+        "過去の病気療養を経て、元気な姿を披露",
+        "ネット上では「小綺麗で男前」「負けたらあかん」と激励の声"
       ],
-      "impact": "アイドル時代からのファンに安心感を与えつつ、母親として新たな魅力を発信する好感度の高いトピックとなっています。",
+      "impact": "かつての人気番組を支えたタレントの健在ぶりが、幅広い世代のフォロワーや視聴者の間で好意的に受け止められています。",
       "tags": [
-        "横山由依",
-        "AKB48",
-        "結婚"
+        "立原啓裕",
+        "ナイトスクープ",
+        "芸能人"
       ],
-      "url": "https://news.yahoo.co.jp/articles/e34ca79106eb5c08e52133dcf0d6c878bc2a242c?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/6762687a4df053490b30fb811413586b8574b06b?source=rss",
       "isAiEnriched": true
     },
     {
@@ -4304,24 +4326,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "YOASOBI、5大ドームツアー東京公演で大盛況",
+      "title": "横山由依、アイドル婚から2年経った近影に称賛の声",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-06 23:36",
-      "publishedTs": 1796567770,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-00000068-natalien-000-1-view.jpg?exp=10800",
-      "summary": "YOASOBIが東京ドーム公演を開催し、5大ドームを巡るアジア・オセアニアツアーの日本国内公演でファンを魅了し大成功を収めた。",
+      "publishedAt": "2026-12-06 23:40",
+      "publishedTs": 1796568002,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-00010078-nishispo-000-1-view.jpg?exp=10800",
+      "summary": "元AKB48の横山由依がアイドル婚から2年を迎え、1児の母となった現在の投稿に「理想的」「性格の良さが伝わる」と称賛が集まっている。",
       "points": [
-        "東京ドームにてワールドツアーの国内公演を実施",
-        "「宇宙船の旅」をコンセプトにした演出で魅了",
-        "メンバーも「一生忘れられないね！」と感動を語る"
+        "元AKB48の横山由依が現在の日常や近影を投稿",
+        "結婚から2年が経過し、1児の母として奮闘中",
+        "ファンからは温かい祝福と称賛のコメントが殺到"
       ],
-      "impact": "日本音楽界を牽引するアーティストとしての圧倒的なライブ動員力と音楽的求心力を改めて証明しました。",
+      "impact": "アイドル時代からのファンに安心感を与えつつ、母親として新たな魅力を発信する好感度の高いトピックとなっています。",
       "tags": [
-        "YOASOBI",
-        "ライブ",
-        "音楽"
+        "横山由依",
+        "AKB48",
+        "結婚"
       ],
-      "url": "https://news.yahoo.co.jp/articles/f2813bf9bb1f5e47ecee25dae59b0326dac69f97?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/e34ca79106eb5c08e52133dcf0d6c878bc2a242c?source=rss",
       "isAiEnriched": true
     },
     {
@@ -4392,24 +4414,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "サッカー上田綺世の妻・由布菜月がオフショット公開",
+      "title": "YOASOBI、5大ドームツアー東京公演で大盛況",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-06 23:30",
-      "publishedTs": 1796567420,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-00010077-nishispo-000-1-view.jpg?exp=10800",
-      "summary": "サッカー日本代表の上田綺世選手の妻でモデルの由布菜月が、肩ずらしコーデと赤ちゃんとのプライベート写真を公開しました。",
+      "publishedAt": "2026-12-06 23:36",
+      "publishedTs": 1796567770,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-00000068-natalien-000-1-view.jpg?exp=10800",
+      "summary": "YOASOBIが東京ドーム公演を開催し、5大ドームを巡るアジア・オセアニアツアーの日本国内公演でファンを魅了し大成功を収めた。",
       "points": [
-        "モデルの由布菜月がSNSで最新のプライベート写真を公開",
-        "トレンドの〝肩ずらしコーデ〟を着こなした姿を披露",
-        "ファンからは赤ちゃんの成長や撮影者へのコメントが寄せられた"
+        "東京ドームにてワールドツアーの国内公演を実施",
+        "「宇宙船の旅」をコンセプトにした演出で魅了",
+        "メンバーも「一生忘れられないね！」と感動を語る"
       ],
-      "impact": "アスリート妻のライフスタイルやファッションはSNSを通じて常に高い注目を集めています。",
+      "impact": "日本音楽界を牽引するアーティストとしての圧倒的なライブ動員力と音楽的求心力を改めて証明しました。",
       "tags": [
-        "由布菜月",
-        "上田綺世",
-        "芸能"
+        "YOASOBI",
+        "ライブ",
+        "音楽"
       ],
-      "url": "https://news.yahoo.co.jp/articles/a1de7d22e924ddc474ee517ae6f32c49e578c7a4?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/f2813bf9bb1f5e47ecee25dae59b0326dac69f97?source=rss",
       "isAiEnriched": true
     },
     {
@@ -4480,24 +4502,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "柔道金メダリスト角田夏実の足首＆腹出しミニT姿が話題",
+      "title": "サッカー上田綺世の妻・由布菜月がオフショット公開",
       "source": "Yahoo!ニュース",
       "publishedAt": "2026-12-06 23:30",
-      "publishedTs": 1796567413,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-00010076-nishispo-000-1-view.jpg?exp=10800",
-      "summary": "パリ五輪柔道金メダリストの角田夏実さんが、普段の柔道着姿とは異なる肉体美を露わにしたミニT姿を披露し、大きな反響を呼んでいます。",
+      "publishedTs": 1796567420,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-00010077-nishispo-000-1-view.jpg?exp=10800",
+      "summary": "サッカー日本代表の上田綺世選手の妻でモデルの由布菜月が、肩ずらしコーデと赤ちゃんとのプライベート写真を公開しました。",
       "points": [
-        "パリ五輪金メダリストの角田夏実さんがプライベートショットを公開",
-        "足首と腹部を露出したミニT姿で抜群の肉体美を披露",
-        "普段の競技姿とのギャップに驚きと絶賛の声が集まった"
+        "モデルの由布菜月がSNSで最新のプライベート写真を公開",
+        "トレンドの〝肩ずらしコーデ〟を着こなした姿を披露",
+        "ファンからは赤ちゃんの成長や撮影者へのコメントが寄せられた"
       ],
-      "impact": "アスリートの競技外で見せる意外なファッションやスタイリングは、幅広い層の関心を集めています。",
+      "impact": "アスリート妻のライフスタイルやファッションはSNSを通じて常に高い注目を集めています。",
       "tags": [
-        "角田夏実",
-        "パリ五輪",
-        "柔道"
+        "由布菜月",
+        "上田綺世",
+        "芸能"
       ],
-      "url": "https://news.yahoo.co.jp/articles/b49083f88a12930ee9e23bfc89ca7a9feaa581cd?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/a1de7d22e924ddc474ee517ae6f32c49e578c7a4?source=rss",
       "isAiEnriched": true
     }
   ]
