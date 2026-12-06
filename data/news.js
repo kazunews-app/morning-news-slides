@@ -1,13 +1,13 @@
 window.NEWS_DATA = {
   "date": "2026年12月7日 (月)",
-  "updatedAt": "2026-12-07 02:11",
+  "updatedAt": "2026-12-07 02:59",
   "title": "TREND NEWS",
   "keywords": [
-    "介護現場",
-    "物価高",
-    "燃料費高騰",
-    "海外視察",
-    "公文書隠蔽"
+    "少年ジャンプ＋",
+    "ドウグマ",
+    "滝川クリステル",
+    "交通事故",
+    "小泉進次郎"
   ],
   "weatherCities": [
     {
@@ -133,7 +133,7 @@ window.NEWS_DATA = {
       "region": "東北",
       "temp": 7,
       "code": 2,
-      "wind": 5,
+      "wind": 4,
       "maxTemp": 10,
       "minTemp": 7,
       "pop": 75,
@@ -249,9 +249,9 @@ window.NEWS_DATA = {
     {
       "name": "新潟",
       "region": "北陸",
-      "temp": 13,
+      "temp": 12,
       "code": 2,
-      "wind": 17,
+      "wind": 16,
       "maxTemp": 14,
       "minTemp": 11,
       "pop": 33,
@@ -368,8 +368,8 @@ window.NEWS_DATA = {
       "name": "金沢",
       "region": "北陸",
       "temp": 13,
-      "code": 2,
-      "wind": 9,
+      "code": 3,
+      "wind": 8,
       "maxTemp": 17,
       "minTemp": 13,
       "pop": 92,
@@ -487,7 +487,7 @@ window.NEWS_DATA = {
       "region": "関東",
       "temp": 12,
       "code": 3,
-      "wind": 5,
+      "wind": 4,
       "maxTemp": 13,
       "minTemp": 11,
       "pop": 100,
@@ -605,7 +605,7 @@ window.NEWS_DATA = {
       "region": "東海",
       "temp": 13,
       "code": 3,
-      "wind": 3,
+      "wind": 2,
       "maxTemp": 15,
       "minTemp": 13,
       "pop": 99,
@@ -723,7 +723,7 @@ window.NEWS_DATA = {
       "region": "近畿",
       "temp": 15,
       "code": 51,
-      "wind": 3,
+      "wind": 4,
       "maxTemp": 19,
       "minTemp": 14,
       "pop": 100,
@@ -839,9 +839,9 @@ window.NEWS_DATA = {
     {
       "name": "広島",
       "region": "中国",
-      "temp": 16,
-      "code": 51,
-      "wind": 6,
+      "temp": 17,
+      "code": 53,
+      "wind": 7,
       "maxTemp": 18,
       "minTemp": 16,
       "pop": 100,
@@ -958,8 +958,8 @@ window.NEWS_DATA = {
       "name": "高知",
       "region": "四国",
       "temp": 17,
-      "code": 55,
-      "wind": 5,
+      "code": 53,
+      "wind": 6,
       "maxTemp": 23,
       "minTemp": 17,
       "pop": 99,
@@ -1076,8 +1076,8 @@ window.NEWS_DATA = {
       "name": "福岡",
       "region": "九州",
       "temp": 16,
-      "code": 51,
-      "wind": 5,
+      "code": 3,
+      "wind": 3,
       "maxTemp": 21,
       "minTemp": 16,
       "pop": 100,
@@ -1195,7 +1195,7 @@ window.NEWS_DATA = {
       "region": "沖縄",
       "temp": 24,
       "code": 3,
-      "wind": 14,
+      "wind": 13,
       "maxTemp": 26,
       "minTemp": 23,
       "pop": 29,
@@ -1730,24 +1730,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "subculture",
-      "title": "因習村を絶対に破壊する少年を描く怪異絶殺マンガ",
+      "title": "少年ジャンプ＋でワイルドモンキー『ドウグマ』第2話が公開",
       "source": "shonenjumpplus.com",
-      "publishedAt": "2026-12-07 00:08",
-      "publishedTs": 1796569722,
-      "image": "https://cdn-ak-img.shonenjumpplus.com/public/series-thumbnail/9253191258174106871-e6e2b1949ff3558031bd1150f9965def?1796277245",
-      "summary": "怪異と歪んだ歴史が生み出す村の因習を、異常を殺す掌で打ち砕いていく少年の物語。少年ジャンプ＋で話題の気鋭コンビによる新作読切。",
+      "publishedAt": "2026-12-07 00:17",
+      "publishedTs": 1796570268,
+      "image": "https://cdn-ak-img.shonenjumpplus.com/public/series-thumbnail/9253191258174106758-a8e8f19eeebcfa3ab698df63173304cb?1795664539",
+      "summary": "漫画配信サービス「少年ジャンプ＋」にて、ワイルドモンキーが手掛ける話題の新作連載『ドウグマ』の第2話が新たに配信され、注目を集めています。（81文字）",
       "points": [
-        "怪異と歴史が生み出す因習がテーマ",
-        "因習村を絶対に破壊する少年が主人公",
-        "少年ジャンプ＋にて掲載された作品"
+        "少年ジャンプ＋で『ドウグマ』第2話が配信開始",
+        "作者はワイルドモンキー",
+        "アプリやWebサイトから閲覧可能"
       ],
-      "impact": "新たなダークヒーロー系マンガとしてサブカルチャーファンの間で大きな注目を集めています。",
+      "impact": "連載初期の盛り上がりを見せており、今後のストーリー展開や読者の反響次第でさらなる人気拡大が期待されます。（53文字）",
       "tags": [
         "少年ジャンプ＋",
-        "マンガ",
-        "サブカルチャー"
+        "漫画",
+        "ドウグマ"
       ],
-      "url": "https://shonenjumpplus.com/episode/9253191258174208013",
+      "url": "https://shonenjumpplus.com/episode/9253191258174208037",
       "isAiEnriched": true
     },
     {
@@ -2170,24 +2170,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "subculture",
-      "title": "[第217話]猫が営むラーメン屋を描く人気作ラーメン赤猫",
+      "title": "因習村を絶対に破壊する少年を描く怪異絶殺マンガ",
       "source": "shonenjumpplus.com",
-      "publishedAt": "2026-12-07 00:00",
-      "publishedTs": 1796569219,
-      "image": "https://cdn-ak-img.shonenjumpplus.com/public/series-thumbnail/316112896905499392-f6cccdc0e0d8fde0e0ae919fce49496b?1796361470",
-      "summary": "猫だけが営むラーメン屋に犬派の人間が面接を受け、猫のお世話係として採用される日常を描く。TVアニメ第2期も2027年1月に放送開始予定。",
+      "publishedAt": "2026-12-07 00:08",
+      "publishedTs": 1796569722,
+      "image": "https://cdn-ak-img.shonenjumpplus.com/public/series-thumbnail/9253191258174106871-e6e2b1949ff3558031bd1150f9965def?1796277245",
+      "summary": "怪異と歪んだ歴史が生み出す村の因習を、異常を殺す掌で打ち砕いていく少年の物語。少年ジャンプ＋で話題の気鋭コンビによる新作読切。",
       "points": [
-        "猫だけが営むユニークなラーメン店",
-        "犬派の主人公が猫のお世話係として奮闘",
-        "TVアニメ第2期が2027年1月に放送決定"
+        "怪異と歴史が生み出す因習がテーマ",
+        "因習村を絶対に破壊する少年が主人公",
+        "少年ジャンプ＋にて掲載された作品"
       ],
-      "impact": "癒やし系の動物アニメ・マンガとして幅広い層からの人気を維持し続けています。",
+      "impact": "新たなダークヒーロー系マンガとしてサブカルチャーファンの間で大きな注目を集めています。",
       "tags": [
-        "ラーメン赤猫",
         "少年ジャンプ＋",
-        "アニメ"
+        "マンガ",
+        "サブカルチャー"
       ],
-      "url": "https://shonenjumpplus.com/episode/9253191258174208087",
+      "url": "https://shonenjumpplus.com/episode/9253191258174208013",
       "isAiEnriched": true
     },
     {
@@ -2500,24 +2500,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "subculture",
-      "title": "[第77話]宇宙人と人間が共生する世界を描くドラマクイン",
+      "title": "『のろのろぷくぷく』第7話公開、呪い108個を祓う退魔コメディ",
       "source": "shonenjumpplus.com",
       "publishedAt": "2026-12-07 00:00",
-      "publishedTs": 1796569221,
-      "image": "https://cdn-ak-img.shonenjumpplus.com/public/rppp-thumbnail_image/9253191258152721613-5e430120f4f4bcbf363f973a7dd1a88b?1795674424",
-      "summary": "宇宙人が地球を救った後の日本を舞台に、工場で働く人間と、家族を宇宙人に殺されたという同僚の複雑な人間関係を描くSFドラマ作品。",
+      "publishedTs": 1796569241,
+      "image": "https://cdn-ak-img.shonenjumpplus.com/public/series-thumbnail/9253191257069489677-2571cd42deeda44e6e3bceee04411344?1796568909",
+      "summary": "『サチ録』の茶んた氏が贈る新連載『のろのろぷくぷく』の第7話が少年ジャンプ＋で公開された。バチ当たり巫女・すずが頭に取り憑いた黒猫・ぷくと共に108個の呪いを祓う不条理退魔コメディ。",
       "points": [
-        "宇宙人と人間が共に暮らす日本が舞台",
-        "工場勤務の主人公と複雑な過去を持つ同僚",
-        "少年ジャンプ＋の人気連載エピソード"
+        "少年ジャンプ＋にて第7話が配信",
+        "バチ当たり巫女と黒猫が108個の呪いに挑む",
+        "『サチ録』の茶んた氏による不条理退魔コメディ"
       ],
-      "impact": "SF的な世界観とリアルな人間ドラマの融合が読者の間で高い評価を得ています。",
+      "impact": "前作からのファンを中心に独特なコメディセンスが話題となっており、今後の連載展開にも注目が集まっている。",
       "tags": [
+        "のろのろぷくぷく",
         "少年ジャンプ＋",
-        "SF",
-        "マンガ"
+        "漫画"
       ],
-      "url": "https://shonenjumpplus.com/episode/9253191258174208102",
+      "url": "https://shonenjumpplus.com/episode/9253191258174208138",
       "isAiEnriched": true
     },
     {
@@ -2610,24 +2610,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "subculture",
-      "title": "『CLAYMORE』八木教広の新作剣戟ファンタジーが少年ジャンプ＋で公開",
+      "title": "[第217話]猫が営むラーメン屋を描く人気作ラーメン赤猫",
       "source": "shonenjumpplus.com",
-      "publishedAt": "2026-12-07 00:14",
-      "publishedTs": 1796570092,
-      "image": "https://cdn-ak-img.shonenjumpplus.com/public/series-thumbnail/9253191257689593180-c805b25d080d8be92ebe94f118b49a6a?1796367777",
-      "summary": "『CLAYMORE』の八木教広による新作美麗剣戟ファンタジー『Sword6』が少年ジャンプ＋に登場。王女にして騎士団長の帰路を描く。",
+      "publishedAt": "2026-12-07 00:00",
+      "publishedTs": 1796569219,
+      "image": "https://cdn-ak-img.shonenjumpplus.com/public/series-thumbnail/316112896905499392-f6cccdc0e0d8fde0e0ae919fce49496b?1796361470",
+      "summary": "猫だけが営むラーメン屋に犬派の人間が面接を受け、猫のお世話係として採用される日常を描く。TVアニメ第2期も2027年1月に放送開始予定。",
       "points": [
-        "一国の王女にして騎士団長のブリュンヒルデが主人公",
-        "宿敵を倒した帰路に空から謎の光る魚が降り注ぐ展開",
-        "コミックス第1巻が2月4日に発売予定"
+        "猫だけが営むユニークなラーメン店",
+        "犬派の主人公が猫のお世話係として奮闘",
+        "TVアニメ第2期が2027年1月に放送決定"
       ],
-      "impact": "人気作家の新作読み切りや連載開始は、ファン層を中心にマンガ市場やSNSで大きな注目を集める要素となります。",
+      "impact": "癒やし系の動物アニメ・マンガとして幅広い層からの人気を維持し続けています。",
       "tags": [
-        "マンガ",
+        "ラーメン赤猫",
         "少年ジャンプ＋",
-        "八木教広"
+        "アニメ"
       ],
-      "url": "https://shonenjumpplus.com/episode/9253191258174208126",
+      "url": "https://shonenjumpplus.com/episode/9253191258174208087",
       "isAiEnriched": true
     },
     {
@@ -2830,24 +2830,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "subculture",
-      "title": "『のろのろぷくぷく』第7話公開、呪い108個を祓う退魔コメディ",
+      "title": "[第77話]宇宙人と人間が共生する世界を描くドラマクイン",
       "source": "shonenjumpplus.com",
       "publishedAt": "2026-12-07 00:00",
-      "publishedTs": 1796569241,
-      "image": "https://cdn-ak-img.shonenjumpplus.com/public/series-thumbnail/9253191257069489677-2571cd42deeda44e6e3bceee04411344?1796568909",
-      "summary": "『サチ録』の茶んた氏が贈る新連載『のろのろぷくぷく』の第7話が少年ジャンプ＋で公開された。バチ当たり巫女・すずが頭に取り憑いた黒猫・ぷくと共に108個の呪いを祓う不条理退魔コメディ。",
+      "publishedTs": 1796569221,
+      "image": "https://cdn-ak-img.shonenjumpplus.com/public/rppp-thumbnail_image/9253191258152721613-5e430120f4f4bcbf363f973a7dd1a88b?1795674424",
+      "summary": "宇宙人が地球を救った後の日本を舞台に、工場で働く人間と、家族を宇宙人に殺されたという同僚の複雑な人間関係を描くSFドラマ作品。",
       "points": [
-        "少年ジャンプ＋にて第7話が配信",
-        "バチ当たり巫女と黒猫が108個の呪いに挑む",
-        "『サチ録』の茶んた氏による不条理退魔コメディ"
+        "宇宙人と人間が共に暮らす日本が舞台",
+        "工場勤務の主人公と複雑な過去を持つ同僚",
+        "少年ジャンプ＋の人気連載エピソード"
       ],
-      "impact": "前作からのファンを中心に独特なコメディセンスが話題となっており、今後の連載展開にも注目が集まっている。",
+      "impact": "SF的な世界観とリアルな人間ドラマの融合が読者の間で高い評価を得ています。",
       "tags": [
-        "のろのろぷくぷく",
         "少年ジャンプ＋",
-        "漫画"
+        "SF",
+        "マンガ"
       ],
-      "url": "https://shonenjumpplus.com/episode/9253191258174208138",
+      "url": "https://shonenjumpplus.com/episode/9253191258174208102",
       "isAiEnriched": true
     },
     {
@@ -2940,24 +2940,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "subculture",
-      "title": "RimWorldでマルウェア混入Modが横行 注意喚起",
-      "source": "AUTOMATON",
-      "publishedAt": "2026-12-06 15:42",
-      "publishedTs": 1796539347,
-      "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483056-header.jpg",
-      "summary": "人気シミュレーションゲーム『RimWorld』のSteamワークショップにて、再アップロードを装った悪質なマルウェア入りModの投稿が相次いで報告されています。",
+      "title": "『CLAYMORE』八木教広の新作剣戟ファンタジーが少年ジャンプ＋で公開",
+      "source": "shonenjumpplus.com",
+      "publishedAt": "2026-12-07 00:14",
+      "publishedTs": 1796570092,
+      "image": "https://cdn-ak-img.shonenjumpplus.com/public/series-thumbnail/9253191257689593180-c805b25d080d8be92ebe94f118b49a6a?1796367777",
+      "summary": "『CLAYMORE』の八木教広による新作美麗剣戟ファンタジー『Sword6』が少年ジャンプ＋に登場。王女にして騎士団長の帰路を描く。",
       "points": [
-        "RimWorldのModにマルウェア混入の報告が相次ぐ",
-        "Mod再アップロードを装う偽物がSteam上で横行",
-        "導入済みModの作成者や内容の再確認が推奨される"
+        "一国の王女にして騎士団長のブリュンヒルデが主人公",
+        "宿敵を倒した帰路に空から謎の光る魚が降り注ぐ展開",
+        "コミックス第1巻が2月4日に発売予定"
       ],
-      "impact": "PCゲーマーやMod利用者は不正プログラム感染を防ぐため導入時の安全確認が必要です。",
+      "impact": "人気作家の新作読み切りや連載開始は、ファン層を中心にマンガ市場やSNSで大きな注目を集める要素となります。",
       "tags": [
-        "RimWorld",
-        "セキュリティ",
-        "ゲームMod"
+        "マンガ",
+        "少年ジャンプ＋",
+        "八木教広"
       ],
-      "url": "https://automaton-media.com/articles/newsjp/20261206-483056/",
+      "url": "https://shonenjumpplus.com/episode/9253191258174208126",
       "isAiEnriched": true
     },
     {
@@ -3050,24 +3050,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "subculture",
-      "title": "『ケントゥリア』第109話公開、奴隷船から始まるダークファンタジー",
-      "source": "shonenjumpplus.com",
-      "publishedAt": "2026-12-07 00:03",
-      "publishedTs": 1796569384,
-      "image": "https://cdn-ak-img.shonenjumpplus.com/public/series-thumbnail/17106371852950196659-77adc6b52c2e96c4c3a952147b90e050?1796361470",
-      "summary": "暗森透氏による人気連載『ケントゥリア』の最新109話が少年ジャンプ＋で公開された。奴隷船に密航した少年ユリアンが、自由を求めて過酷な運命に立ち向かう新時代ダークファンタジーバトル。",
+      "title": "RimWorldでマルウェア混入Modが横行 注意喚起",
+      "source": "AUTOMATON",
+      "publishedAt": "2026-12-06 15:42",
+      "publishedTs": 1796539347,
+      "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483056-header.jpg",
+      "summary": "人気シミュレーションゲーム『RimWorld』のSteamワークショップにて、再アップロードを装った悪質なマルウェア入りModの投稿が相次いで報告されています。",
       "points": [
-        "少年ジャンプ＋にて第109話が更新",
-        "奴隷船に密航したユリアンが自由を切望する物語",
-        "コミックス11巻は1月4日に発売予定"
+        "RimWorldのModにマルウェア混入の報告が相次ぐ",
+        "Mod再アップロードを装う偽物がSteam上で横行",
+        "導入済みModの作成者や内容の再確認が推奨される"
       ],
-      "impact": "重厚な世界観とバトル展開が読者の支持を集めており、単行本新刊の発売に向けてさらなる盛り上がりが期待される。",
+      "impact": "PCゲーマーやMod利用者は不正プログラム感染を防ぐため導入時の安全確認が必要です。",
       "tags": [
-        "ケントゥリア",
-        "少年ジャンプ＋",
-        "漫画"
+        "RimWorld",
+        "セキュリティ",
+        "ゲームMod"
       ],
-      "url": "https://shonenjumpplus.com/episode/9253191258174208069",
+      "url": "https://automaton-media.com/articles/newsjp/20261206-483056/",
       "isAiEnriched": true
     },
     {
@@ -3160,24 +3160,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "subculture",
-      "title": "謎解きと考察が魅力のビジュアルノベル『MYTH-ミス-』",
-      "source": "AUTOMATON",
-      "publishedAt": "2026-12-06 14:43",
-      "publishedTs": 1796535825,
-      "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483049-image1.jpg",
-      "summary": "猟奇的な描写や複雑な物語が特徴のビジュアルノベル『MYTH-ミス-』。描かれるエピソードからどのように物語を解釈し、深く考察していくかが作品最大の醍醐味となっています。",
+      "title": "『ケントゥリア』第109話公開、奴隷船から始まるダークファンタジー",
+      "source": "shonenjumpplus.com",
+      "publishedAt": "2026-12-07 00:03",
+      "publishedTs": 1796569384,
+      "image": "https://cdn-ak-img.shonenjumpplus.com/public/series-thumbnail/17106371852950196659-77adc6b52c2e96c4c3a952147b90e050?1796361470",
+      "summary": "暗森透氏による人気連載『ケントゥリア』の最新109話が少年ジャンプ＋で公開された。奴隷船に密航した少年ユリアンが、自由を求めて過酷な運命に立ち向かう新時代ダークファンタジーバトル。",
       "points": [
-        "猟奇的な描写と複雑な物語が特徴のノベルゲーム",
-        "プレイヤー自身の解釈や考察を楽しめる",
-        "世界の真相に迫る謎解きの面白さが詰まっている"
+        "少年ジャンプ＋にて第109話が更新",
+        "奴隷船に密航したユリアンが自由を切望する物語",
+        "コミックス11巻は1月4日に発売予定"
       ],
-      "impact": "インディーゲームや謎解き要素のあるノベルゲームファンの間で、深い考察を楽しめる作品として注目されています。",
+      "impact": "重厚な世界観とバトル展開が読者の支持を集めており、単行本新刊の発売に向けてさらなる盛り上がりが期待される。",
       "tags": [
-        "ゲーム",
-        "サブカルチャー",
-        "ビジュアルノベル"
+        "ケントゥリア",
+        "少年ジャンプ＋",
+        "漫画"
       ],
-      "url": "https://automaton-media.com/articles/special-column/20261206-483049/",
+      "url": "https://shonenjumpplus.com/episode/9253191258174208069",
       "isAiEnriched": true
     },
     {
@@ -3270,24 +3270,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "subculture",
-      "title": "『SPY×FAMILY』第145話公開、アニメ4期＆劇場版2も決定",
-      "source": "shonenjumpplus.com",
-      "publishedAt": "2026-12-07 00:00",
-      "publishedTs": 1796569229,
-      "image": "https://cdn-ak-img.shonenjumpplus.com/public/series-thumbnail/10834108156648240732-a36361f526a0f4cddeaaffcb49b901ed?1796361470",
-      "summary": "遠藤達哉氏による『SPY×FAMILY』の第145話が少年ジャンプ＋で公開された。凄腕スパイ＜黄昏＞が仮初めの家族と挑む人気コメディで、TVアニメSeason 4と劇場版第2弾の制作も決定している。",
+      "title": "謎解きと考察が魅力のビジュアルノベル『MYTH-ミス-』",
+      "source": "AUTOMATON",
+      "publishedAt": "2026-12-06 14:43",
+      "publishedTs": 1796535825,
+      "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483049-image1.jpg",
+      "summary": "猟奇的な描写や複雑な物語が特徴のビジュアルノベル『MYTH-ミス-』。描かれるエピソードからどのように物語を解釈し、深く考察していくかが作品最大の醍醐味となっています。",
       "points": [
-        "少年ジャンプ＋にて第145話が配信",
-        "TVアニメSeason 4の放送が決定",
-        "劇場版第2弾の上映も決定し、メディア展開が拡大"
+        "猟奇的な描写と複雑な物語が特徴のノベルゲーム",
+        "プレイヤー自身の解釈や考察を楽しめる",
+        "世界の真相に迫る謎解きの面白さが詰まっている"
       ],
-      "impact": "原作連載と並行してアニメ新シリーズと劇場版の展開が決まり、国内外でのさらなる人気拡大と市場活性化が見込まれる。",
+      "impact": "インディーゲームや謎解き要素のあるノベルゲームファンの間で、深い考察を楽しめる作品として注目されています。",
       "tags": [
-        "SPY×FAMILY",
-        "少年ジャンプ＋",
-        "アニメ"
+        "ゲーム",
+        "サブカルチャー",
+        "ビジュアルノベル"
       ],
-      "url": "https://shonenjumpplus.com/episode/9253191258174208052",
+      "url": "https://automaton-media.com/articles/special-column/20261206-483049/",
       "isAiEnriched": true
     },
     {
@@ -3490,24 +3490,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "subculture",
-      "title": "SteamセールでバイオRE:2が80％オフ ネクロダンサーは170円",
-      "source": "AUTOMATON",
-      "publishedAt": "2026-12-06 12:25",
-      "publishedTs": 1796527518,
-      "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483034-001.jpg",
-      "summary": "Steamにて割引率の高いPCゲームのセールがスタートしました。『バイオハザード RE:2』が798円、『Crypt of the NecroDancer』が90％オフの170円などで販売されています。",
+      "title": "『SPY×FAMILY』第145話公開、アニメ4期＆劇場版2も決定",
+      "source": "shonenjumpplus.com",
+      "publishedAt": "2026-12-07 00:00",
+      "publishedTs": 1796569229,
+      "image": "https://cdn-ak-img.shonenjumpplus.com/public/series-thumbnail/10834108156648240732-a36361f526a0f4cddeaaffcb49b901ed?1796361470",
+      "summary": "遠藤達哉氏による『SPY×FAMILY』の第145話が少年ジャンプ＋で公開された。凄腕スパイ＜黄昏＞が仮初めの家族と挑む人気コメディで、TVアニメSeason 4と劇場版第2弾の制作も決定している。",
       "points": [
-        "Steamにて注目タイトルの高割引率セールが開催中",
-        "『バイオハザード RE:2』が80％オフの798円で登場",
-        "『ネクロダンサー』は90％オフの170円と破格の安さ"
+        "少年ジャンプ＋にて第145話が配信",
+        "TVアニメSeason 4の放送が決定",
+        "劇場版第2弾の上映も決定し、メディア展開が拡大"
       ],
-      "impact": "年末年始に向けて手頃な価格でPCゲームをまとめ買いする絶好の機会となり、ゲーマーの消費を後押ししそうです。",
+      "impact": "原作連載と並行してアニメ新シリーズと劇場版の展開が決まり、国内外でのさらなる人気拡大と市場活性化が見込まれる。",
       "tags": [
-        "Steam",
-        "ゲームセール",
-        "PCゲーム"
+        "SPY×FAMILY",
+        "少年ジャンプ＋",
+        "アニメ"
       ],
-      "url": "https://automaton-media.com/articles/newsjp/20261206-483034/",
+      "url": "https://shonenjumpplus.com/episode/9253191258174208052",
       "isAiEnriched": true
     },
     {
@@ -3600,46 +3600,46 @@ window.NEWS_DATA = {
     },
     {
       "category": "subculture",
-      "title": "精霊とお宿を再建するシミュレーションRPG『Mononoke Inn』発表",
+      "title": "SteamセールでバイオRE:2が80％オフ ネクロダンサーは170円",
       "source": "AUTOMATON",
-      "publishedAt": "2026-12-06 11:21",
-      "publishedTs": 1796523668,
-      "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483029-001.jpg",
-      "summary": "No More Robotsは、精霊を従えて「もののけ旅館」を経営するシミュレーションRPG『Mononoke Inn』を発表しました。小さなお手伝いさんたちと協力し、料理や掃除、おもてなしを通じて寂れた旅館を蘇らせます。",
+      "publishedAt": "2026-12-06 12:25",
+      "publishedTs": 1796527518,
+      "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483034-001.jpg",
+      "summary": "Steamにて割引率の高いPCゲームのセールがスタートしました。『バイオハザード RE:2』が798円、『Crypt of the NecroDancer』が90％オフの170円などで販売されています。",
       "points": [
-        "精霊を従えて旅館を経営するシミュレーションRPG",
-        "小さなお手伝いさんたちと料理や掃除で協力",
-        "寂れたもののけ旅館を盛り上げて蘇らせる内容"
+        "Steamにて注目タイトルの高割引率セールが開催中",
+        "『バイオハザード RE:2』が80％オフの798円で登場",
+        "『ネクロダンサー』は90％オフの170円と破格の安さ"
       ],
-      "impact": "インディーゲーム市場において、独自の和風ファンタジーと経営要素を組み合わせた新作として注目を集めそうです。",
+      "impact": "年末年始に向けて手頃な価格でPCゲームをまとめ買いする絶好の機会となり、ゲーマーの消費を後押ししそうです。",
       "tags": [
-        "ゲーム",
-        "シミュレーション",
-        "新作発表"
+        "Steam",
+        "ゲームセール",
+        "PCゲーム"
       ],
-      "url": "https://automaton-media.com/articles/newsjp/20261206-483029/",
+      "url": "https://automaton-media.com/articles/newsjp/20261206-483034/",
       "isAiEnriched": true
     },
     {
       "category": "domestic",
-      "title": "東京・六本木のイルミネーションが賑わう、スマホ撮影などで大混雑",
+      "title": "滝川クリステルさんが車で衝突事故 警備員重傷、息子も軽傷",
       "source": "Yahoo!ニュース",
       "publishedAt": "2026-12-06 23:30",
-      "publishedTs": 1796567429,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-00000051-ann-000-1-thumb.jpg?exp=10800",
-      "summary": "12月最初の週末を迎えた東京・六本木のけやき坂イルミネーションは、幻想的な光と東京タワーの絶景を楽しむ多くの人でにぎわった。",
+      "publishedTs": 1796567450,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-00000053-ann-000-1-thumb.jpg?exp=10800",
+      "summary": "滝川クリステルさんが駐車場で車を運転中に事故を起こし、警備員の男性が骨折の重傷、同乗の息子が軽傷を負いました。所属事務所が謝罪を発表しています。（72文字）",
       "points": [
-        "12月最初の週末に東京・六本木のけやき坂がイルミネーションで賑わう",
-        "青と白の光や東京タワーの絶景に多くの人が歓声を上げる",
-        "現場ではスマートフォンで撮影する人などで大混雑が発生"
+        "スーパーの駐車場で警備員と息子に車が衝突",
+        "男性警備員が骨盤骨折の大けが、息子は軽傷",
+        "現場には夫の小泉防衛大臣も駆けつけ、事務所が謝罪"
       ],
-      "impact": "冬の風物詩の本格的なシーズンインは、観光業や飲食業界の活性化につながる一方で、混雑時の安全対策が求められます。",
+      "impact": "著名人による駐車場での人身事故として大きな関心を集めており、施設内運転時の安全確認の重要性が再認識されています。（56文字）",
       "tags": [
-        "イルミネーション",
-        "東京",
-        "季節"
+        "事故",
+        "滝川クリステル",
+        "ニュース"
       ],
-      "url": "https://news.yahoo.co.jp/articles/b711543168e7a7072b411fcc93a3c78b1a74a09f?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/4161976074c88763e39b20ca8119f196b4876bdf?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3710,46 +3710,46 @@ window.NEWS_DATA = {
     },
     {
       "category": "subculture",
-      "title": "映画『装甲騎兵ボトムズ 灰色の魔女』が描くリアルな戦争",
-      "source": "anime.eiga.com",
-      "publishedAt": "2026-12-06 11:36",
-      "publishedTs": 1796524603,
-      "image": "https://media.eiga.com/images/anime/news/127934/photo/8f6caa40cdaafb49/640.jpg",
-      "summary": "氷川竜介氏のアニメコラムにて、映画『装甲騎兵ボトムズ 灰色の魔女』を特集。戦場に投げ込まれたような臨場感や、メカ戦を通じた真っ正面からの戦争描写の魅力に迫る。",
+      "title": "精霊とお宿を再建するシミュレーションRPG『Mononoke Inn』発表",
+      "source": "AUTOMATON",
+      "publishedAt": "2026-12-06 11:21",
+      "publishedTs": 1796523668,
+      "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483029-001.jpg",
+      "summary": "No More Robotsは、精霊を従えて「もののけ旅館」を経営するシミュレーションRPG『Mononoke Inn』を発表しました。小さなお手伝いさんたちと協力し、料理や掃除、おもてなしを通じて寂れた旅館を蘇らせます。",
       "points": [
-        "アニメの歴史を振り返る連載コラムの第66回",
-        "映画版ボトムズの戦争およびメカ戦の描写を解説",
-        "戦場にいるような独特の没入感に焦点を当てる"
+        "精霊を従えて旅館を経営するシミュレーションRPG",
+        "小さなお手伝いさんたちと料理や掃除で協力",
+        "寂れたもののけ旅館を盛り上げて蘇らせる内容"
       ],
-      "impact": "ロボットアニメの金字塔的作品の新たな展開について、ファンの作品理解や鑑賞意欲を高めます。",
+      "impact": "インディーゲーム市場において、独自の和風ファンタジーと経営要素を組み合わせた新作として注目を集めそうです。",
       "tags": [
-        "ボトムズ",
-        "アニメ",
-        "映画"
+        "ゲーム",
+        "シミュレーション",
+        "新作発表"
       ],
-      "url": "https://anime.eiga.com/news/column/hikawa_rekishi/127934/",
+      "url": "https://automaton-media.com/articles/newsjp/20261206-483029/",
       "isAiEnriched": true
     },
     {
       "category": "domestic",
-      "title": "贈答用コチョウランの出荷が最盛期",
+      "title": "東京・六本木のイルミネーションが賑わう、スマホ撮影などで大混雑",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-06 23:14",
-      "publishedTs": 1796566479,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-00000048-ann-000-1-thumb.jpg?exp=10800",
-      "summary": "宇都宮市の生産農家で、贈り物として人気の贈答用コチョウランの出荷作業が最盛期を迎えています。色鮮やかな花々と「幸福が飛んでくる」という花言葉が特徴です。",
+      "publishedAt": "2026-12-06 23:30",
+      "publishedTs": 1796567429,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-00000051-ann-000-1-thumb.jpg?exp=10800",
+      "summary": "12月最初の週末を迎えた東京・六本木のけやき坂イルミネーションは、幻想的な光と東京タワーの絶景を楽しむ多くの人でにぎわった。",
       "points": [
-        "宇都宮市の生産農家でコチョウランの出荷が最盛期",
-        "白や青、紫色など色鮮やかな品種が揃う",
-        "花言葉は「幸福が飛んでくる」で贈り物に定番人気"
+        "12月最初の週末に東京・六本木のけやき坂がイルミネーションで賑わう",
+        "青と白の光や東京タワーの絶景に多くの人が歓声を上げる",
+        "現場ではスマートフォンで撮影する人などで大混雑が発生"
       ],
-      "impact": "年末の贈答シーズンに向けて、市場やフラワーギフトの需要が高まる時期のタイムリーな話題として注目されます。",
+      "impact": "冬の風物詩の本格的なシーズンインは、観光業や飲食業界の活性化につながる一方で、混雑時の安全対策が求められます。",
       "tags": [
-        "コチョウラン",
-        "花言葉",
-        "宇都宮市"
+        "イルミネーション",
+        "東京",
+        "季節"
       ],
-      "url": "https://news.yahoo.co.jp/articles/6fe051d7c2f1531be8c259eaed24a39d27d18b37?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/b711543168e7a7072b411fcc93a3c78b1a74a09f?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3820,46 +3820,46 @@ window.NEWS_DATA = {
     },
     {
       "category": "subculture",
-      "title": "劇場版「タコピーの原罪」飯野慎也監督が語る「救済」と新規パート",
-      "source": "mantan-web.jp",
-      "publishedAt": "2026-12-06 10:37",
-      "publishedTs": 1796521026,
-      "image": "https://storage.mantan-web.jp/w=1280,h=720,icr=0:0.1:1:1,a=2,g=2,f=webp:auto/images/2026/12/04/20261204dog00m200116000a/001.jpg",
-      "summary": "累計180万部突破の話題作『タコピーの原罪』劇場版について、飯野慎也監督がインタビューで救済の物語に込めた思いを語りました。",
+      "title": "映画『装甲騎兵ボトムズ 灰色の魔女』が描くリアルな戦争",
+      "source": "anime.eiga.com",
+      "publishedAt": "2026-12-06 11:36",
+      "publishedTs": 1796524603,
+      "image": "https://media.eiga.com/images/anime/news/127934/photo/8f6caa40cdaafb49/640.jpg",
+      "summary": "氷川竜介氏のアニメコラムにて、映画『装甲騎兵ボトムズ 灰色の魔女』を特集。戦場に投げ込まれたような臨場感や、メカ戦を通じた真っ正面からの戦争描写の魅力に迫る。",
       "points": [
-        "過酷な現実を描く話題作が劇場アニメ化",
-        "物語の核心である「救済」と新規パート",
-        "飯野慎也監督が制作秘話を明かす"
+        "アニメの歴史を振り返る連載コラムの第66回",
+        "映画版ボトムズの戦争およびメカ戦の描写を解説",
+        "戦場にいるような独特の没入感に焦点を当てる"
       ],
-      "impact": "原作の持つ強烈なメッセージ性とダークな世界観が、劇場版ならではの表現でどのように昇華されるかファンの期待を高めます。",
+      "impact": "ロボットアニメの金字塔的作品の新たな展開について、ファンの作品理解や鑑賞意欲を高めます。",
       "tags": [
+        "ボトムズ",
         "アニメ",
-        "映画",
-        "タコピーの原罪"
+        "映画"
       ],
-      "url": "https://mantan-web.jp/article/20261204dog00m200116000a.html",
+      "url": "https://anime.eiga.com/news/column/hikawa_rekishi/127934/",
       "isAiEnriched": true
     },
     {
       "category": "domestic",
-      "title": "中央線快速で人身事故が発生し運転見合わせ",
+      "title": "贈答用コチョウランの出荷が最盛期",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-06 22:55",
-      "publishedTs": 1796565300,
-      "image": "https://tse2.mm.bing.net/th?q=%E4%B8%AD%E5%A4%AE%E7%B7%9A%20%E3%81%A7%E4%BA%BA%E8%BA%AB%E4%BA%8B%E6%95%85%20%E9%81%8B%E8%BB%A2%E8%A6%8B%E5%90%88%E3%82%8F%E3%81%9B&w=800&h=450&c=7&rs=1&p=0",
-      "summary": "八王子駅と西八王子駅の間で発生した人身事故の影響により、中央線快速は運転を見合わせています。現在、現地では振替輸送が実施されています。",
+      "publishedAt": "2026-12-06 23:14",
+      "publishedTs": 1796566479,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-00000048-ann-000-1-thumb.jpg?exp=10800",
+      "summary": "宇都宮市の生産農家で、贈り物として人気の贈答用コチョウランの出荷作業が最盛期を迎えています。色鮮やかな花々と「幸福が飛んでくる」という花言葉が特徴です。",
       "points": [
-        "八王子～西八王子駅間で人身事故が発生",
-        "中央線快速が全線または一部区間で運転見合わせ",
-        "利用客向けに振替輸送を実施中"
+        "宇都宮市の生産農家でコチョウランの出荷が最盛期",
+        "白や青、紫色など色鮮やかな品種が揃う",
+        "花言葉は「幸福が飛んでくる」で贈り物に定番人気"
       ],
-      "impact": "首都圏の主要な通勤・通学路線であるため、帰宅ラッシュの時間帯などに多くの乗客の移動やスケジュールへ深刻な影響が出ています。",
+      "impact": "年末の贈答シーズンに向けて、市場やフラワーギフトの需要が高まる時期のタイムリーな話題として注目されます。",
       "tags": [
-        "中央線快速",
-        "人身事故",
-        "運行情報"
+        "コチョウラン",
+        "花言葉",
+        "宇都宮市"
       ],
-      "url": "https://news.yahoo.co.jp/articles/84155e779c262eb4a2330f3908eac03d86c6b5ae?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/6fe051d7c2f1531be8c259eaed24a39d27d18b37?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3930,46 +3930,46 @@ window.NEWS_DATA = {
     },
     {
       "category": "subculture",
-      "title": "「Ｋ２ - 真船一雄」コミックDAYSで最新第534話が配信",
-      "source": "comic-days.com",
-      "publishedAt": "2026-12-06 12:18",
-      "publishedTs": 1796527088,
-      "image": "https://cdn-img.comic-days.com/public/series-thumbnail/13932016480029452682-ac964de5c372f36b73ba8a992344492e?1699347362",
-      "summary": "伝説の天才医師ドクターKの血を引く新たな物語を描いた、真船一雄による人気医療メディカルエンターテインメント漫画の最新話が公開。",
+      "title": "劇場版「タコピーの原罪」飯野慎也監督が語る「救済」と新規パート",
+      "source": "mantan-web.jp",
+      "publishedAt": "2026-12-06 10:37",
+      "publishedTs": 1796521026,
+      "image": "https://storage.mantan-web.jp/w=1280,h=720,icr=0:0.1:1:1,a=2,g=2,f=webp:auto/images/2026/12/04/20261204dog00m200116000a/001.jpg",
+      "summary": "累計180万部突破の話題作『タコピーの原罪』劇場版について、飯野慎也監督がインタビューで救済の物語に込めた思いを語りました。",
       "points": [
-        "最先端医療と奇跡のオペを描く物語",
-        "コミックDAYSで最新第534話を配信",
-        "患者の心と病に立ち向かう感動のドラマ"
+        "過酷な現実を描く話題作が劇場アニメ化",
+        "物語の核心である「救済」と新規パート",
+        "飯野慎也監督が制作秘話を明かす"
       ],
-      "impact": "医療マンガの金字塔を受け継ぐ人気作の継続的な展開は、多くのファンに毎週の読み応えを提供し続けています。",
+      "impact": "原作の持つ強烈なメッセージ性とダークな世界観が、劇場版ならではの表現でどのように昇華されるかファンの期待を高めます。",
       "tags": [
-        "漫画",
-        "医療",
-        "コミックDAYS"
+        "アニメ",
+        "映画",
+        "タコピーの原罪"
       ],
-      "url": "https://comic-days.com/episode/12207421983947538323",
+      "url": "https://mantan-web.jp/article/20261204dog00m200116000a.html",
       "isAiEnriched": true
     },
     {
       "category": "domestic",
-      "title": "岐阜の「しまむら」で強盗事件、現金奪い逃走",
+      "title": "中央線快速で人身事故が発生し運転見合わせ",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-06 22:43",
-      "publishedTs": 1796564605,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-90049695-tokaiv-000-1-thumb.jpg?exp=10800",
-      "summary": "岐阜県安八町の衣料品店「しまむら安八店」に刃物のような男が押し入り、女性店員を脅して現金約18万円を奪って逃走しました。客や店員にけがはありません。",
+      "publishedAt": "2026-12-06 22:55",
+      "publishedTs": 1796565300,
+      "image": "https://tse2.mm.bing.net/th?q=%E4%B8%AD%E5%A4%AE%E7%B7%9A%20%E3%81%A7%E4%BA%BA%E8%BA%AB%E4%BA%8B%E6%95%85%20%E9%81%8B%E8%BB%A2%E8%A6%8B%E5%90%88%E3%82%8F%E3%81%9B&w=800&h=450&c=7&rs=1&p=0",
+      "summary": "八王子駅と西八王子駅の間で発生した人身事故の影響により、中央線快速は運転を見合わせています。現在、現地では振替輸送が実施されています。",
       "points": [
-        "岐阜県安八町の「しまむら安八店」で強盗事件が発生",
-        "男が刃物のようなもので女性店員を脅し現金約18万円を奪う",
-        "店員や客など計9人ほどにけが人はなかった"
+        "八王子～西八王子駅間で人身事故が発生",
+        "中央線快速が全線または一部区間で運転見合わせ",
+        "利用客向けに振替輸送を実施中"
       ],
-      "impact": "安全な小売店舗で発生した強盗事件であり、地域の防犯意識の高まりや早期の犯人検挙に向けた警察の捜査に注目が集まります。",
+      "impact": "首都圏の主要な通勤・通学路線であるため、帰宅ラッシュの時間帯などに多くの乗客の移動やスケジュールへ深刻な影響が出ています。",
       "tags": [
-        "しまむら",
-        "強盗事件",
-        "岐阜県"
+        "中央線快速",
+        "人身事故",
+        "運行情報"
       ],
-      "url": "https://news.yahoo.co.jp/articles/eaacdf2143592e4c52f04ca7ea669a4ccab2bb1d?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/84155e779c262eb4a2330f3908eac03d86c6b5ae?source=rss",
       "isAiEnriched": true
     },
     {
@@ -4040,46 +4040,46 @@ window.NEWS_DATA = {
     },
     {
       "category": "subculture",
-      "title": "『紅葉と紅葉』第10話：美少女になった男子との恋模様",
-      "source": "manga-one.com",
-      "publishedAt": "2026-12-06 02:21",
-      "publishedTs": 1796491260,
-      "image": "https://app.manga-one.com/secure/1793857186/webp/chapter/361840.webp?hash=z38AxyvsIyUcUkcmtummnQ&expires=1882915200",
-      "summary": "高校で“王子様”と呼ばれる美少女・紺野青と、彼女に告白を続ける男子・橙山紅葉の物語。女の子が好きだと言って振ったはずの青の前に、可愛すぎる女の子になった紅葉が現れる。",
+      "title": "「Ｋ２ - 真船一雄」コミックDAYSで最新第534話が配信",
+      "source": "comic-days.com",
+      "publishedAt": "2026-12-06 12:18",
+      "publishedTs": 1796527088,
+      "image": "https://cdn-img.comic-days.com/public/series-thumbnail/13932016480029452682-ac964de5c372f36b73ba8a992344492e?1699347362",
+      "summary": "伝説の天才医師ドクターKの血を引く新たな物語を描いた、真船一雄による人気医療メディカルエンターテインメント漫画の最新話が公開。",
       "points": [
-        "高校の美少女・紺野青に何度も告白する橙山紅葉",
-        "「女の子が好き」と振られた紅葉が美少女の姿で登場",
-        "漫画アプリ「マンガワン」で第10話が配信中"
+        "最先端医療と奇跡のオペを描く物語",
+        "コミックDAYSで最新第534話を配信",
+        "患者の心と病に立ち向かう感動のドラマ"
       ],
-      "impact": "ユニークな設定とキャラクターの魅力で、Web漫画ファンの間で注目を集める作品となっています。",
+      "impact": "医療マンガの金字塔を受け継ぐ人気作の継続的な展開は、多くのファンに毎週の読み応えを提供し続けています。",
       "tags": [
         "漫画",
-        "マンガワン",
-        "サブカルチャー"
+        "医療",
+        "コミックDAYS"
       ],
-      "url": "https://manga-one.com/manga/28342/chapter/361840",
+      "url": "https://comic-days.com/episode/12207421983947538323",
       "isAiEnriched": true
     },
     {
       "category": "domestic",
-      "title": "滝川クリステルさんの事故めぐり、小泉防衛相がSNSで謝罪",
+      "title": "岐阜の「しまむら」で強盗事件、現金奪い逃走",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-06 22:28",
-      "publishedTs": 1796563682,
-      "image": "https://tse2.mm.bing.net/th?q=%E6%BB%9D%E5%B7%9D%E3%81%95%E3%82%93%E4%BA%8B%E6%95%85%E3%81%A7%E5%B0%8F%E6%B3%89%E9%98%B2%E8%A1%9B%E7%9B%B8%20X%E3%81%A7%20%E3%81%8A%E3%82%8F%E3%81%B3&w=800&h=450&c=7&rs=1&p=0",
-      "summary": "妻である滝川クリステルさんが起こした駐車場での人身事故を受け、小泉進次郎防衛相が自身の公式Xアカウントを更新し、被害に遭われた方へ向けて心からの謝罪と見舞いの言葉を述べました。",
+      "publishedAt": "2026-12-06 22:43",
+      "publishedTs": 1796564605,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-90049695-tokaiv-000-1-thumb.jpg?exp=10800",
+      "summary": "岐阜県安八町の衣料品店「しまむら安八店」に刃物のような男が押し入り、女性店員を脅して現金約18万円を奪って逃走しました。客や店員にけがはありません。",
       "points": [
-        "妻の事故を受けて小泉防衛相がSNSでコメント",
-        "被害者への真摯な対応と謝罪の意を表明",
-        "公人としての迅速な情報発信と説明責任"
+        "岐阜県安八町の「しまむら安八店」で強盗事件が発生",
+        "男が刃物のようなもので女性店員を脅し現金約18万円を奪う",
+        "店員や客など計9人ほどにけが人はなかった"
       ],
-      "impact": "政治家の家族に起きたトラブルに対する発信として、メディアや世論の関心を集めています。",
+      "impact": "安全な小売店舗で発生した強盗事件であり、地域の防犯意識の高まりや早期の犯人検挙に向けた警察の捜査に注目が集まります。",
       "tags": [
-        "国内",
-        "政治",
-        "事故"
+        "しまむら",
+        "強盗事件",
+        "岐阜県"
       ],
-      "url": "https://news.yahoo.co.jp/articles/d09f298b5ef297b4f1df18699b45a5ec904b365c?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/eaacdf2143592e4c52f04ca7ea669a4ccab2bb1d?source=rss",
       "isAiEnriched": true
     },
     {
@@ -4150,24 +4150,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "domestic",
-      "title": "会期末迫る国会、消費減税や定数削減巡り与野党が攻防",
+      "title": "滝川クリステルさんの事故めぐり、小泉防衛相がSNSで謝罪",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-06 22:26",
-      "publishedTs": 1796563597,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-00000045-ann-000-1-thumb.jpg?exp=10800",
-      "summary": "臨時国会が12月12日の会期末を迎える中、消費減税法案や衆院議員定数削減法案の成立を巡り、閣僚の政治とカネの問題なども絡み合って与野党の激しい駆け引きが続いています。",
+      "publishedAt": "2026-12-06 22:28",
+      "publishedTs": 1796563682,
+      "image": "https://tse2.mm.bing.net/th?q=%E6%BB%9D%E5%B7%9D%E3%81%95%E3%82%93%E4%BA%8B%E6%95%85%E3%81%A7%E5%B0%8F%E6%B3%89%E9%98%B2%E8%A1%9B%E7%9B%B8%20X%E3%81%A7%20%E3%81%8A%E3%82%8F%E3%81%B3&w=800&h=450&c=7&rs=1&p=0",
+      "summary": "妻である滝川クリステルさんが起こした駐車場での人身事故を受け、小泉進次郎防衛相が自身の公式Xアカウントを更新し、被害に遭われた方へ向けて心からの謝罪と見舞いの言葉を述べました。",
       "points": [
-        "12月12日の会期末に向け重要法案の審議が佳境",
-        "消費減税法案と衆院定数削減法案を巡る与野党の対立",
-        "閣僚のパーティー問題など新事実浮上も影響"
+        "妻の事故を受けて小泉防衛相がSNSでコメント",
+        "被害者への真摯な対応と謝罪の意を表明",
+        "公人としての迅速な情報発信と説明責任"
       ],
-      "impact": "今後の経済政策や政治情勢の行方を左右する重要な国会動向となります。",
+      "impact": "政治家の家族に起きたトラブルに対する発信として、メディアや世論の関心を集めています。",
       "tags": [
         "国内",
         "政治",
-        "経済政策"
+        "事故"
       ],
-      "url": "https://news.yahoo.co.jp/articles/6e1dcdb10ce451d7830135575b43ac24129b84fd?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/d09f298b5ef297b4f1df18699b45a5ec904b365c?source=rss",
       "isAiEnriched": true
     },
     {
@@ -4238,24 +4238,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "domestic",
-      "title": "茨城県議選で与野党幹部が熱弁、選挙サンデーで支持訴え",
+      "title": "会期末迫る国会、消費減税や定数削減巡り与野党が攻防",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-06 21:52",
-      "publishedTs": 1796561574,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-00000140-san-000-1-view.jpg?exp=10800",
-      "summary": "13日投開票を控える茨城県議選の期間中で唯一の日曜日となった6日、自民、国民、共産などの与野党幹部が県内各地に駆けつけ、休日を過ごす有権者に向けて激しい支持拡大の訴えを行いました。",
+      "publishedAt": "2026-12-06 22:26",
+      "publishedTs": 1796563597,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-00000045-ann-000-1-thumb.jpg?exp=10800",
+      "summary": "臨時国会が12月12日の会期末を迎える中、消費減税法案や衆院議員定数削減法案の成立を巡り、閣僚の政治とカネの問題なども絡み合って与野党の激しい駆け引きが続いています。",
       "points": [
-        "茨城県議選が13日の投開票に向けて終盤戦へ突入",
-        "選挙期間中唯一の日曜日に与野党幹部が続々と応援に",
-        "有権者に向けて各党の政策やアピール合戦が展開"
+        "12月12日の会期末に向け重要法案の審議が佳境",
+        "消費減税法案と衆院定数削減法案を巡る与野党の対立",
+        "閣僚のパーティー問題など新事実浮上も影響"
       ],
-      "impact": "今後の国政選挙への前哨戦としても注目される地方選挙の動向を示します。",
+      "impact": "今後の経済政策や政治情勢の行方を左右する重要な国会動向となります。",
       "tags": [
         "国内",
         "政治",
-        "選挙"
+        "経済政策"
       ],
-      "url": "https://news.yahoo.co.jp/articles/d86da37eee840fe4638f4b28ee0db1ac4e769300?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/6e1dcdb10ce451d7830135575b43ac24129b84fd?source=rss",
       "isAiEnriched": true
     },
     {
@@ -4326,24 +4326,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "domestic",
-      "title": "西日本中心に大雨、熊本や佐賀で土砂崩れや浸水が発生",
+      "title": "茨城県議選で与野党幹部が熱弁、選挙サンデーで支持訴え",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-06 21:02",
-      "publishedTs": 1796558577,
-      "image": "https://tse2.mm.bing.net/th?q=%E7%86%8A%E6%9C%AC%E3%81%A8%E4%BD%90%E8%B3%80%20%E5%9C%9F%E7%A0%82%E5%B4%A9%E3%82%8C%E3%82%84%E6%B5%B8%E6%B0%B4%20%E8%A5%BF%E6%97%A5%E6%9C%AC%E4%B8%AD%E5%BF%83%E3%81%AB%E5%A4%A7%E9%9B%A8%20%E4%BA%BA%E7%9A%84%E8%A2%AB%E5%AE%B3%E3%81%AA%E3%81%97&w=800&h=450&c=7&rs=1&p=0",
-      "summary": "西日本を襲った大雨の影響で熊本県や佐賀県で土砂崩れや浸水被害が発生したが、幸いにも人的被害は報告されていない。",
+      "publishedAt": "2026-12-06 21:52",
+      "publishedTs": 1796561574,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-00000140-san-000-1-view.jpg?exp=10800",
+      "summary": "13日投開票を控える茨城県議選の期間中で唯一の日曜日となった6日、自民、国民、共産などの与野党幹部が県内各地に駆けつけ、休日を過ごす有権者に向けて激しい支持拡大の訴えを行いました。",
       "points": [
-        "西日本を中心とした大雨の影響による災害",
-        "熊本県で土砂崩れ、佐賀県で河川の氾濫による浸水が発生",
-        "住民の救助活動が行われ、人的被害はなし"
+        "茨城県議選が13日の投開票に向けて終盤戦へ突入",
+        "選挙期間中唯一の日曜日に与野党幹部が続々と応援に",
+        "有権者に向けて各党の政策やアピール合戦が展開"
       ],
-      "impact": "局地的な大雨によるインフラへの影響や、今後の気象情報に対する警戒の重要性を再認識させられます。",
+      "impact": "今後の国政選挙への前哨戦としても注目される地方選挙の動向を示します。",
       "tags": [
-        "大雨",
-        "災害",
-        "気象情報"
+        "国内",
+        "政治",
+        "選挙"
       ],
-      "url": "https://news.yahoo.co.jp/articles/e940478543808714e454b73375fd5de747df8787?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/d86da37eee840fe4638f4b28ee0db1ac4e769300?source=rss",
       "isAiEnriched": true
     },
     {
@@ -4414,24 +4414,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "domestic",
-      "title": "米側、11月の会合で日本の防衛費規模に不満を伝達",
+      "title": "西日本中心に大雨、熊本や佐賀で土砂崩れや浸水が発生",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-06 21:00",
-      "publishedTs": 1796558403,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-00000100-kyodonews-000-5-view.jpg?pri=l&w=640&h=422&exp=10800",
-      "summary": "米国防総省の高官が11月の非公開会合で、日本が検討する27年度からの防衛費総額の規模について不十分であるとの認識を示した。",
+      "publishedAt": "2026-12-06 21:02",
+      "publishedTs": 1796558577,
+      "image": "https://tse2.mm.bing.net/th?q=%E7%86%8A%E6%9C%AC%E3%81%A8%E4%BD%90%E8%B3%80%20%E5%9C%9F%E7%A0%82%E5%B4%A9%E3%82%8C%E3%82%84%E6%B5%B8%E6%B0%B4%20%E8%A5%BF%E6%97%A5%E6%9C%AC%E4%B8%AD%E5%BF%83%E3%81%AB%E5%A4%A7%E9%9B%A8%20%E4%BA%BA%E7%9A%84%E8%A2%AB%E5%AE%B3%E3%81%AA%E3%81%97&w=800&h=450&c=7&rs=1&p=0",
+      "summary": "西日本を襲った大雨の影響で熊本県や佐賀県で土砂崩れや浸水被害が発生したが、幸いにも人的被害は報告されていない。",
       "points": [
-        "11月下旬に米国防総省高官と日本政府当局者が会合を実施",
-        "2027年度からの5年間の防衛費総額について協議",
-        "日本側が検討する規模に対して米国側が不満を伝達"
+        "西日本を中心とした大雨の影響による災害",
+        "熊本県で土砂崩れ、佐賀県で河川の氾濫による浸水が発生",
+        "住民の救助活動が行われ、人的被害はなし"
       ],
-      "impact": "今後の日米安全保障協力や日本の防衛予算編成の行方に大きな影響を与える可能性があります。",
+      "impact": "局地的な大雨によるインフラへの影響や、今後の気象情報に対する警戒の重要性を再認識させられます。",
       "tags": [
-        "防衛費",
-        "アメリカ",
-        "政治"
+        "大雨",
+        "災害",
+        "気象情報"
       ],
-      "url": "https://news.yahoo.co.jp/articles/d1739f7d806ba787390d2510b8cc6cb831a181c2?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/e940478543808714e454b73375fd5de747df8787?source=rss",
       "isAiEnriched": true
     },
     {
