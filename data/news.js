@@ -1,13 +1,13 @@
 window.NEWS_DATA = {
   "date": "2026年12月7日 (月)",
-  "updatedAt": "2026-12-07 01:17",
+  "updatedAt": "2026-12-07 02:11",
   "title": "TREND NEWS",
   "keywords": [
-    "因習村",
-    "水曜日のダウンタウン",
-    "ラーメン赤猫",
-    "ダンロップ",
-    "ちいかわ"
+    "介護現場",
+    "物価高",
+    "燃料費高騰",
+    "海外視察",
+    "公文書隠蔽"
   ],
   "weatherCities": [
     {
@@ -15,58 +15,58 @@ window.NEWS_DATA = {
       "region": "北海道",
       "temp": 0,
       "code": 85,
-      "wind": 10,
+      "wind": 14,
       "maxTemp": 0,
       "minTemp": -4,
       "pop": 76,
       "hourly": [
         {
-          "time": "01:00",
+          "time": "02:00",
           "code": 85,
-          "temp": -1,
-          "pop": 50
+          "temp": 0,
+          "pop": 56
         },
         {
-          "time": "04:00",
+          "time": "05:00",
           "code": 3,
-          "temp": 0,
+          "temp": -1,
           "pop": 62
         },
         {
-          "time": "07:00",
+          "time": "08:00",
           "code": 3,
           "temp": -3,
-          "pop": 53
+          "pop": 44
         },
         {
-          "time": "10:00",
+          "time": "11:00",
+          "code": 2,
+          "temp": -2,
+          "pop": 13
+        },
+        {
+          "time": "14:00",
           "code": 3,
           "temp": -2,
-          "pop": 24
-        },
-        {
-          "time": "13:00",
-          "code": 3,
-          "temp": -1,
           "pop": 0
         },
         {
-          "time": "16:00",
-          "code": 2,
+          "time": "17:00",
+          "code": 3,
           "temp": -4,
-          "pop": 0
+          "pop": 1
         },
         {
-          "time": "19:00",
-          "code": 3,
-          "temp": -3,
-          "pop": 24
-        },
-        {
-          "time": "22:00",
+          "time": "20:00",
           "code": 71,
+          "temp": -3,
+          "pop": 46
+        },
+        {
+          "time": "23:00",
+          "code": 73,
           "temp": -4,
-          "pop": 72
+          "pop": 76
         }
       ],
       "daily": [
@@ -133,58 +133,58 @@ window.NEWS_DATA = {
       "region": "東北",
       "temp": 7,
       "code": 2,
-      "wind": 4,
-      "maxTemp": 9,
+      "wind": 5,
+      "maxTemp": 10,
       "minTemp": 7,
       "pop": 75,
       "hourly": [
         {
-          "time": "01:00",
+          "time": "02:00",
           "code": 2,
           "temp": 7,
           "pop": 0
         },
         {
-          "time": "04:00",
+          "time": "05:00",
           "code": 2,
-          "temp": 7,
-          "pop": 0
+          "temp": 8,
+          "pop": 1
         },
         {
-          "time": "07:00",
-          "code": 3,
-          "temp": 7,
-          "pop": 4
-        },
-        {
-          "time": "10:00",
+          "time": "08:00",
           "code": 3,
           "temp": 8,
-          "pop": 22
+          "pop": 7
         },
         {
-          "time": "13:00",
+          "time": "11:00",
+          "code": 2,
+          "temp": 9,
+          "pop": 33
+        },
+        {
+          "time": "14:00",
+          "code": 3,
+          "temp": 10,
+          "pop": 52
+        },
+        {
+          "time": "17:00",
           "code": 3,
           "temp": 9,
-          "pop": 49
+          "pop": 44
         },
         {
-          "time": "16:00",
-          "code": 3,
-          "temp": 9,
-          "pop": 50
+          "time": "20:00",
+          "code": 51,
+          "temp": 8,
+          "pop": 60
         },
         {
-          "time": "19:00",
+          "time": "23:00",
           "code": 3,
           "temp": 8,
-          "pop": 50
-        },
-        {
-          "time": "22:00",
-          "code": 3,
-          "temp": 8,
-          "pop": 73
+          "pop": 75
         }
       ],
       "daily": [
@@ -192,31 +192,31 @@ window.NEWS_DATA = {
           "date": "12/7",
           "dow": "今日",
           "code": 51,
-          "maxTemp": 9,
+          "maxTemp": 10,
           "minTemp": 7,
           "pop": 75
         },
         {
           "date": "12/8",
           "dow": "明日",
-          "code": 61,
-          "maxTemp": 12,
+          "code": 63,
+          "maxTemp": 13,
           "minTemp": 8,
           "pop": 100
         },
         {
           "date": "12/9",
           "dow": "水",
-          "code": 51,
+          "code": 2,
           "maxTemp": 11,
-          "minTemp": 5,
+          "minTemp": 4,
           "pop": 29
         },
         {
           "date": "12/10",
           "dow": "木",
           "code": 55,
-          "maxTemp": 5,
+          "maxTemp": 4,
           "minTemp": 3,
           "pop": 66
         },
@@ -252,57 +252,57 @@ window.NEWS_DATA = {
       "temp": 13,
       "code": 2,
       "wind": 17,
-      "maxTemp": 15,
+      "maxTemp": 14,
       "minTemp": 11,
       "pop": 33,
       "hourly": [
         {
-          "time": "01:00",
+          "time": "02:00",
+          "code": 2,
+          "temp": 13,
+          "pop": 24
+        },
+        {
+          "time": "05:00",
+          "code": 2,
+          "temp": 12,
+          "pop": 29
+        },
+        {
+          "time": "08:00",
+          "code": 3,
+          "temp": 12,
+          "pop": 9
+        },
+        {
+          "time": "11:00",
+          "code": 2,
+          "temp": 12,
+          "pop": 0
+        },
+        {
+          "time": "14:00",
+          "code": 2,
+          "temp": 14,
+          "pop": 1
+        },
+        {
+          "time": "17:00",
+          "code": 1,
+          "temp": 13,
+          "pop": 2
+        },
+        {
+          "time": "20:00",
           "code": 3,
           "temp": 13,
-          "pop": 13
-        },
-        {
-          "time": "04:00",
-          "code": 2,
-          "temp": 12,
-          "pop": 32
-        },
-        {
-          "time": "07:00",
-          "code": 2,
-          "temp": 12,
-          "pop": 18
-        },
-        {
-          "time": "10:00",
-          "code": 2,
-          "temp": 11,
-          "pop": 0
-        },
-        {
-          "time": "13:00",
-          "code": 2,
-          "temp": 14,
-          "pop": 0
-        },
-        {
-          "time": "16:00",
-          "code": 1,
-          "temp": 14,
           "pop": 2
         },
         {
-          "time": "19:00",
+          "time": "23:00",
           "code": 2,
           "temp": 13,
-          "pop": 2
-        },
-        {
-          "time": "22:00",
-          "code": 2,
-          "temp": 13,
-          "pop": 17
+          "pop": 33
         }
       ],
       "daily": [
@@ -310,7 +310,7 @@ window.NEWS_DATA = {
           "date": "12/7",
           "dow": "今日",
           "code": 3,
-          "maxTemp": 15,
+          "maxTemp": 14,
           "minTemp": 11,
           "pop": 33
         },
@@ -319,15 +319,15 @@ window.NEWS_DATA = {
           "dow": "明日",
           "code": 63,
           "maxTemp": 14,
-          "minTemp": 12,
+          "minTemp": 11,
           "pop": 100
         },
         {
           "date": "12/9",
           "dow": "水",
           "code": 53,
-          "maxTemp": 12,
-          "minTemp": 8,
+          "maxTemp": 11,
+          "minTemp": 7,
           "pop": 59
         },
         {
@@ -369,66 +369,66 @@ window.NEWS_DATA = {
       "region": "北陸",
       "temp": 13,
       "code": 2,
-      "wind": 6,
-      "maxTemp": 16,
+      "wind": 9,
+      "maxTemp": 17,
       "minTemp": 13,
       "pop": 92,
       "hourly": [
         {
-          "time": "01:00",
+          "time": "02:00",
+          "code": 2,
+          "temp": 13,
+          "pop": 76
+        },
+        {
+          "time": "05:00",
+          "code": 3,
+          "temp": 13,
+          "pop": 58
+        },
+        {
+          "time": "08:00",
+          "code": 2,
+          "temp": 13,
+          "pop": 28
+        },
+        {
+          "time": "11:00",
+          "code": 0,
+          "temp": 15,
+          "pop": 10
+        },
+        {
+          "time": "14:00",
+          "code": 1,
+          "temp": 17,
+          "pop": 5
+        },
+        {
+          "time": "17:00",
+          "code": 2,
+          "temp": 14,
+          "pop": 1
+        },
+        {
+          "time": "20:00",
           "code": 51,
           "temp": 13,
-          "pop": 83
+          "pop": 47
         },
         {
-          "time": "04:00",
-          "code": 3,
-          "temp": 13,
-          "pop": 63
-        },
-        {
-          "time": "07:00",
-          "code": 2,
-          "temp": 13,
-          "pop": 40
-        },
-        {
-          "time": "10:00",
-          "code": 1,
-          "temp": 14,
-          "pop": 13
-        },
-        {
-          "time": "13:00",
-          "code": 1,
-          "temp": 16,
-          "pop": 6
-        },
-        {
-          "time": "16:00",
-          "code": 3,
-          "temp": 15,
-          "pop": 2
-        },
-        {
-          "time": "19:00",
-          "code": 2,
-          "temp": 14,
-          "pop": 23
-        },
-        {
-          "time": "22:00",
+          "time": "23:00",
           "code": 53,
           "temp": 13,
-          "pop": 81
+          "pop": 92
         }
       ],
       "daily": [
         {
           "date": "12/7",
           "dow": "今日",
-          "code": 53,
-          "maxTemp": 16,
+          "code": 61,
+          "maxTemp": 17,
           "minTemp": 13,
           "pop": 92
         },
@@ -445,13 +445,13 @@ window.NEWS_DATA = {
           "dow": "水",
           "code": 53,
           "maxTemp": 10,
-          "minTemp": 9,
+          "minTemp": 8,
           "pop": 93
         },
         {
           "date": "12/10",
           "dow": "木",
-          "code": 80,
+          "code": 53,
           "maxTemp": 10,
           "minTemp": 8,
           "pop": 82
@@ -487,58 +487,58 @@ window.NEWS_DATA = {
       "region": "関東",
       "temp": 12,
       "code": 3,
-      "wind": 4,
-      "maxTemp": 12,
+      "wind": 5,
+      "maxTemp": 13,
       "minTemp": 11,
       "pop": 100,
       "hourly": [
         {
-          "time": "01:00",
-          "code": 51,
+          "time": "02:00",
+          "code": 3,
           "temp": 12,
-          "pop": 97
+          "pop": 81
         },
         {
-          "time": "04:00",
+          "time": "05:00",
+          "code": 51,
+          "temp": 12,
+          "pop": 33
+        },
+        {
+          "time": "08:00",
           "code": 53,
-          "temp": 12,
-          "pop": 50
+          "temp": 11,
+          "pop": 8
         },
         {
-          "time": "07:00",
-          "code": 51,
-          "temp": 12,
-          "pop": 12
-        },
-        {
-          "time": "10:00",
+          "time": "11:00",
           "code": 2,
+          "temp": 12,
+          "pop": 23
+        },
+        {
+          "time": "14:00",
+          "code": 3,
+          "temp": 12,
+          "pop": 25
+        },
+        {
+          "time": "17:00",
+          "code": 3,
+          "temp": 12,
+          "pop": 19
+        },
+        {
+          "time": "20:00",
+          "code": 51,
           "temp": 12,
           "pop": 14
         },
         {
-          "time": "13:00",
-          "code": 51,
-          "temp": 12,
-          "pop": 29
-        },
-        {
-          "time": "16:00",
-          "code": 3,
-          "temp": 12,
-          "pop": 20
-        },
-        {
-          "time": "19:00",
-          "code": 3,
-          "temp": 12,
-          "pop": 16
-        },
-        {
-          "time": "22:00",
-          "code": 51,
-          "temp": 12,
-          "pop": 32
+          "time": "23:00",
+          "code": 53,
+          "temp": 11,
+          "pop": 52
         }
       ],
       "daily": [
@@ -546,15 +546,15 @@ window.NEWS_DATA = {
           "date": "12/7",
           "dow": "今日",
           "code": 53,
-          "maxTemp": 12,
+          "maxTemp": 13,
           "minTemp": 11,
           "pop": 100
         },
         {
           "date": "12/8",
           "dow": "明日",
-          "code": 63,
-          "maxTemp": 17,
+          "code": 61,
+          "maxTemp": 21,
           "minTemp": 11,
           "pop": 100
         },
@@ -563,14 +563,14 @@ window.NEWS_DATA = {
           "dow": "水",
           "code": 61,
           "maxTemp": 13,
-          "minTemp": 10,
+          "minTemp": 9,
           "pop": 92
         },
         {
           "date": "12/10",
           "dow": "木",
-          "code": 61,
-          "maxTemp": 10,
+          "code": 53,
+          "maxTemp": 9,
           "minTemp": 7,
           "pop": 84
         },
@@ -604,74 +604,74 @@ window.NEWS_DATA = {
       "name": "名古屋",
       "region": "東海",
       "temp": 13,
-      "code": 2,
-      "wind": 2,
-      "maxTemp": 16,
+      "code": 3,
+      "wind": 3,
+      "maxTemp": 15,
       "minTemp": 13,
       "pop": 99,
       "hourly": [
         {
-          "time": "01:00",
-          "code": 2,
-          "temp": 13,
-          "pop": 63
-        },
-        {
-          "time": "04:00",
-          "code": 53,
-          "temp": 13,
-          "pop": 34
-        },
-        {
-          "time": "07:00",
-          "code": 2,
-          "temp": 13,
-          "pop": 29
-        },
-        {
-          "time": "10:00",
-          "code": 1,
-          "temp": 14,
-          "pop": 21
-        },
-        {
-          "time": "13:00",
+          "time": "02:00",
           "code": 3,
-          "temp": 16,
-          "pop": 12
+          "temp": 13,
+          "pop": 50
         },
         {
-          "time": "16:00",
-          "code": 2,
-          "temp": 16,
-          "pop": 11
-        },
-        {
-          "time": "19:00",
+          "time": "05:00",
           "code": 51,
-          "temp": 15,
-          "pop": 44
+          "temp": 13,
+          "pop": 33
         },
         {
-          "time": "22:00",
-          "code": 61,
+          "time": "08:00",
+          "code": 3,
+          "temp": 13,
+          "pop": 27
+        },
+        {
+          "time": "11:00",
+          "code": 3,
           "temp": 14,
-          "pop": 98
+          "pop": 17
+        },
+        {
+          "time": "14:00",
+          "code": 3,
+          "temp": 15,
+          "pop": 10
+        },
+        {
+          "time": "17:00",
+          "code": 51,
+          "temp": 14,
+          "pop": 15
+        },
+        {
+          "time": "20:00",
+          "code": 53,
+          "temp": 14,
+          "pop": 70
+        },
+        {
+          "time": "23:00",
+          "code": 53,
+          "temp": 14,
+          "pop": 99
         }
       ],
       "daily": [
         {
           "date": "12/7",
           "dow": "今日",
-          "code": 63,
-          "maxTemp": 16,
+          "code": 61,
+          "maxTemp": 15,
           "minTemp": 13,
           "pop": 99
         },
         {
           "date": "12/8",
           "dow": "明日",
-          "code": 65,
+          "code": 63,
           "maxTemp": 20,
           "minTemp": 13,
           "pop": 100
@@ -679,7 +679,7 @@ window.NEWS_DATA = {
         {
           "date": "12/9",
           "dow": "水",
-          "code": 61,
+          "code": 53,
           "maxTemp": 15,
           "minTemp": 11,
           "pop": 39
@@ -687,7 +687,7 @@ window.NEWS_DATA = {
         {
           "date": "12/10",
           "dow": "木",
-          "code": 81,
+          "code": 61,
           "maxTemp": 13,
           "minTemp": 10,
           "pop": 78
@@ -722,59 +722,59 @@ window.NEWS_DATA = {
       "name": "大阪",
       "region": "近畿",
       "temp": 15,
-      "code": 2,
+      "code": 51,
       "wind": 3,
-      "maxTemp": 18,
-      "minTemp": 15,
+      "maxTemp": 19,
+      "minTemp": 14,
       "pop": 100,
       "hourly": [
         {
-          "time": "01:00",
-          "code": 2,
+          "time": "02:00",
+          "code": 51,
           "temp": 15,
+          "pop": 56
+        },
+        {
+          "time": "05:00",
+          "code": 53,
+          "temp": 15,
+          "pop": 40
+        },
+        {
+          "time": "08:00",
+          "code": 51,
+          "temp": 15,
+          "pop": 29
+        },
+        {
+          "time": "11:00",
+          "code": 1,
+          "temp": 17,
+          "pop": 13
+        },
+        {
+          "time": "14:00",
+          "code": 3,
+          "temp": 19,
+          "pop": 0
+        },
+        {
+          "time": "17:00",
+          "code": 2,
+          "temp": 18,
+          "pop": 17
+        },
+        {
+          "time": "20:00",
+          "code": 51,
+          "temp": 16,
           "pop": 71
         },
         {
-          "time": "04:00",
-          "code": 61,
-          "temp": 15,
-          "pop": 41
-        },
-        {
-          "time": "07:00",
-          "code": 51,
-          "temp": 15,
-          "pop": 35
-        },
-        {
-          "time": "10:00",
+          "time": "23:00",
           "code": 51,
           "temp": 16,
-          "pop": 18
-        },
-        {
-          "time": "13:00",
-          "code": 1,
-          "temp": 18,
-          "pop": 3
-        },
-        {
-          "time": "16:00",
-          "code": 1,
-          "temp": 18,
-          "pop": 6
-        },
-        {
-          "time": "19:00",
-          "code": 51,
-          "temp": 16,
-          "pop": 50
-        },
-        {
-          "time": "22:00",
-          "code": 61,
-          "temp": 16,
-          "pop": 96
+          "pop": 100
         }
       ],
       "daily": [
@@ -782,16 +782,16 @@ window.NEWS_DATA = {
           "date": "12/7",
           "dow": "今日",
           "code": 63,
-          "maxTemp": 18,
-          "minTemp": 15,
+          "maxTemp": 19,
+          "minTemp": 14,
           "pop": 100
         },
         {
           "date": "12/8",
           "dow": "明日",
-          "code": 63,
+          "code": 55,
           "maxTemp": 20,
-          "minTemp": 14,
+          "minTemp": 13,
           "pop": 100
         },
         {
@@ -805,7 +805,7 @@ window.NEWS_DATA = {
         {
           "date": "12/10",
           "dow": "木",
-          "code": 81,
+          "code": 53,
           "maxTemp": 15,
           "minTemp": 10,
           "pop": 59
@@ -840,57 +840,57 @@ window.NEWS_DATA = {
       "name": "広島",
       "region": "中国",
       "temp": 16,
-      "code": 3,
-      "wind": 5,
-      "maxTemp": 19,
+      "code": 51,
+      "wind": 6,
+      "maxTemp": 18,
       "minTemp": 16,
       "pop": 100,
       "hourly": [
         {
-          "time": "01:00",
+          "time": "02:00",
           "code": 51,
           "temp": 16,
-          "pop": 36
+          "pop": 54
         },
         {
-          "time": "04:00",
-          "code": 63,
-          "temp": 16,
-          "pop": 74
-        },
-        {
-          "time": "07:00",
+          "time": "05:00",
           "code": 51,
           "temp": 16,
-          "pop": 58
+          "pop": 75
         },
         {
-          "time": "10:00",
+          "time": "08:00",
+          "code": 3,
+          "temp": 16,
+          "pop": 40
+        },
+        {
+          "time": "11:00",
           "code": 2,
           "temp": 17,
-          "pop": 14
+          "pop": 7
         },
         {
-          "time": "13:00",
-          "code": 2,
-          "temp": 19,
-          "pop": 16
-        },
-        {
-          "time": "16:00",
+          "time": "14:00",
           "code": 2,
           "temp": 18,
-          "pop": 65
+          "pop": 32
         },
         {
-          "time": "19:00",
+          "time": "17:00",
           "code": 53,
           "temp": 17,
-          "pop": 99
+          "pop": 82
         },
         {
-          "time": "22:00",
-          "code": 61,
+          "time": "20:00",
+          "code": 55,
+          "temp": 16,
+          "pop": 100
+        },
+        {
+          "time": "23:00",
+          "code": 53,
           "temp": 16,
           "pop": 100
         }
@@ -900,7 +900,7 @@ window.NEWS_DATA = {
           "date": "12/7",
           "dow": "今日",
           "code": 63,
-          "maxTemp": 19,
+          "maxTemp": 18,
           "minTemp": 16,
           "pop": 100
         },
@@ -909,15 +909,15 @@ window.NEWS_DATA = {
           "dow": "明日",
           "code": 53,
           "maxTemp": 20,
-          "minTemp": 16,
+          "minTemp": 14,
           "pop": 100
         },
         {
           "date": "12/9",
           "dow": "水",
-          "code": 80,
-          "maxTemp": 17,
-          "minTemp": 11,
+          "code": 51,
+          "maxTemp": 14,
+          "minTemp": 10,
           "pop": 50
         },
         {
@@ -957,60 +957,60 @@ window.NEWS_DATA = {
     {
       "name": "高知",
       "region": "四国",
-      "temp": 18,
-      "code": 63,
+      "temp": 17,
+      "code": 55,
       "wind": 5,
       "maxTemp": 23,
       "minTemp": 17,
       "pop": 99,
       "hourly": [
         {
-          "time": "01:00",
-          "code": 63,
-          "temp": 18,
-          "pop": 79
+          "time": "02:00",
+          "code": 55,
+          "temp": 17,
+          "pop": 81
         },
         {
-          "time": "04:00",
+          "time": "05:00",
           "code": 53,
           "temp": 17,
-          "pop": 76
+          "pop": 69
         },
         {
-          "time": "07:00",
+          "time": "08:00",
           "code": 1,
           "temp": 18,
-          "pop": 43
+          "pop": 24
         },
         {
-          "time": "10:00",
-          "code": 0,
-          "temp": 21,
-          "pop": 2
-        },
-        {
-          "time": "13:00",
+          "time": "11:00",
           "code": 1,
-          "temp": 23,
-          "pop": 6
+          "temp": 22,
+          "pop": 0
         },
         {
-          "time": "16:00",
+          "time": "14:00",
           "code": 2,
-          "temp": 21,
-          "pop": 49
+          "temp": 22,
+          "pop": 16
         },
         {
-          "time": "19:00",
+          "time": "17:00",
           "code": 51,
           "temp": 20,
-          "pop": 97
+          "pop": 72
         },
         {
-          "time": "22:00",
+          "time": "20:00",
           "code": 61,
-          "temp": 20,
-          "pop": 96
+          "temp": 19,
+          "pop": 99
+        },
+        {
+          "time": "23:00",
+          "code": 51,
+          "temp": 19,
+          "pop": 92
         }
       ],
       "daily": [
@@ -1027,15 +1027,15 @@ window.NEWS_DATA = {
           "dow": "明日",
           "code": 3,
           "maxTemp": 23,
-          "minTemp": 18,
+          "minTemp": 16,
           "pop": 82
         },
         {
           "date": "12/9",
           "dow": "水",
-          "code": 53,
+          "code": 55,
           "maxTemp": 18,
-          "minTemp": 14,
+          "minTemp": 13,
           "pop": 71
         },
         {
@@ -1075,69 +1075,69 @@ window.NEWS_DATA = {
     {
       "name": "福岡",
       "region": "九州",
-      "temp": 18,
-      "code": 2,
-      "wind": 6,
-      "maxTemp": 22,
-      "minTemp": 17,
+      "temp": 16,
+      "code": 51,
+      "wind": 5,
+      "maxTemp": 21,
+      "minTemp": 16,
       "pop": 100,
       "hourly": [
         {
-          "time": "01:00",
+          "time": "02:00",
           "code": 51,
-          "temp": 18,
-          "pop": 77
+          "temp": 16,
+          "pop": 78
         },
         {
-          "time": "04:00",
+          "time": "05:00",
+          "code": 3,
+          "temp": 16,
+          "pop": 57
+        },
+        {
+          "time": "08:00",
           "code": 3,
           "temp": 17,
-          "pop": 68
+          "pop": 31
         },
         {
-          "time": "07:00",
-          "code": 3,
-          "temp": 17,
-          "pop": 39
-        },
-        {
-          "time": "10:00",
-          "code": 1,
-          "temp": 18,
-          "pop": 34
-        },
-        {
-          "time": "13:00",
+          "time": "11:00",
           "code": 2,
-          "temp": 21,
-          "pop": 69
+          "temp": 20,
+          "pop": 44
         },
         {
-          "time": "16:00",
+          "time": "14:00",
           "code": 3,
-          "temp": 21,
-          "pop": 100
+          "temp": 20,
+          "pop": 85
         },
         {
-          "time": "19:00",
+          "time": "17:00",
+          "code": 51,
+          "temp": 21,
+          "pop": 99
+        },
+        {
+          "time": "20:00",
           "code": 1,
           "temp": 21,
           "pop": 99
         },
         {
-          "time": "22:00",
+          "time": "23:00",
           "code": 1,
           "temp": 21,
-          "pop": 96
+          "pop": 93
         }
       ],
       "daily": [
         {
           "date": "12/7",
           "dow": "今日",
-          "code": 51,
-          "maxTemp": 22,
-          "minTemp": 17,
+          "code": 55,
+          "maxTemp": 21,
+          "minTemp": 16,
           "pop": 100
         },
         {
@@ -1152,8 +1152,8 @@ window.NEWS_DATA = {
           "date": "12/9",
           "dow": "水",
           "code": 51,
-          "maxTemp": 18,
-          "minTemp": 14,
+          "maxTemp": 16,
+          "minTemp": 13,
           "pop": 39
         },
         {
@@ -1194,56 +1194,56 @@ window.NEWS_DATA = {
       "name": "那覇",
       "region": "沖縄",
       "temp": 24,
-      "code": 2,
+      "code": 3,
       "wind": 14,
       "maxTemp": 26,
       "minTemp": 23,
       "pop": 29,
       "hourly": [
         {
-          "time": "01:00",
-          "code": 2,
-          "temp": 23,
-          "pop": 28
+          "time": "02:00",
+          "code": 3,
+          "temp": 24,
+          "pop": 23
         },
         {
-          "time": "04:00",
+          "time": "05:00",
           "code": 2,
           "temp": 24,
-          "pop": 12
+          "pop": 6
         },
         {
-          "time": "07:00",
+          "time": "08:00",
           "code": 2,
           "temp": 24,
-          "pop": 1
+          "pop": 2
         },
         {
-          "time": "10:00",
+          "time": "11:00",
           "code": 3,
           "temp": 26,
-          "pop": 1
+          "pop": 0
         },
         {
-          "time": "13:00",
+          "time": "14:00",
           "code": 3,
-          "temp": 26,
-          "pop": 1
-        },
-        {
-          "time": "16:00",
-          "code": 51,
           "temp": 26,
           "pop": 3
         },
         {
-          "time": "19:00",
-          "code": 3,
+          "time": "17:00",
+          "code": 2,
+          "temp": 25,
+          "pop": 1
+        },
+        {
+          "time": "20:00",
+          "code": 2,
           "temp": 24,
           "pop": 0
         },
         {
-          "time": "22:00",
+          "time": "23:00",
           "code": 3,
           "temp": 24,
           "pop": 0
@@ -1620,24 +1620,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "subculture",
-      "title": "『のろのろぷくぷく』第7話公開、呪い108個を祓う退魔コメディ",
-      "source": "shonenjumpplus.com",
-      "publishedAt": "2026-12-07 00:00",
-      "publishedTs": 1796569241,
-      "image": "https://cdn-ak-img.shonenjumpplus.com/public/series-thumbnail/9253191257069489677-2571cd42deeda44e6e3bceee04411344?1796568909",
-      "summary": "『サチ録』の茶んた氏が贈る新連載『のろのろぷくぷく』の第7話が少年ジャンプ＋で公開された。バチ当たり巫女・すずが頭に取り憑いた黒猫・ぷくと共に108個の呪いを祓う不条理退魔コメディ。",
+      "title": "40代が振り返る2010年代前半オタクカルチャーの記憶",
+      "source": "anond.hatelabo.jp",
+      "publishedAt": "2026-12-06 16:42",
+      "publishedTs": 1796542974,
+      "image": "https://b.hatena.ne.jp/entry/image/https://anond.hatelabo.jp/20261206111221",
+      "summary": "ふとしたきっかけで2000〜2010年代前半のアニメやwebカルチャーを見返し、当時の若かりし頃の勢いや思い出に浸る個人の感慨をつづる。",
       "points": [
-        "少年ジャンプ＋にて第7話が配信",
-        "バチ当たり巫女と黒猫が108個の呪いに挑む",
-        "『サチ録』の茶んた氏による不条理退魔コメディ"
+        "2010年代前半のアニメやweb作品を回顧",
+        "当時のテック系やオタクシーンの勢いを回想",
+        "年齢を重ねてからのノスタルジーを表現"
       ],
-      "impact": "前作からのファンを中心に独特なコメディセンスが話題となっており、今後の連載展開にも注目が集まっている。",
+      "impact": "同世代のネットユーザーの間で当時を懐かしむ共感や活発な議論を生んでいます。",
       "tags": [
-        "のろのろぷくぷく",
-        "少年ジャンプ＋",
-        "漫画"
+        "ネットワーキング",
+        "カルチャー",
+        "エッセイ"
       ],
-      "url": "https://shonenjumpplus.com/episode/9253191258174208138",
+      "url": "https://anond.hatelabo.jp/20261206164212",
       "isAiEnriched": true
     },
     {
@@ -2060,24 +2060,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "subculture",
-      "title": "[第77話]宇宙人と人間が共生する世界を描くドラマクイン",
-      "source": "shonenjumpplus.com",
-      "publishedAt": "2026-12-07 00:00",
-      "publishedTs": 1796569221,
-      "image": "https://cdn-ak-img.shonenjumpplus.com/public/rppp-thumbnail_image/9253191258152721613-5e430120f4f4bcbf363f973a7dd1a88b?1795674424",
-      "summary": "宇宙人が地球を救った後の日本を舞台に、工場で働く人間と、家族を宇宙人に殺されたという同僚の複雑な人間関係を描くSFドラマ作品。",
+      "title": "『ふたりバス』第55話「おびたねつ」サンデーうぇぶりで公開",
+      "source": "sunday-webry.com",
+      "publishedAt": "2026-12-07 00:03",
+      "publishedTs": 1796569408,
+      "image": "https://cdn-img.www.sunday-webry.com/public/series-thumbnail/2551460909779923229-c3c6f084b99943531894de73bfb97468?1762226656",
+      "summary": "豊林サカネ氏による『ふたりバス』の第55話「おびたねつ」がサンデーうぇぶりで公開された。人口約3000人の田舎町を舞台に、同じバスで通学する幼馴染の二人が織りなすラブ未満コメディ。",
       "points": [
-        "宇宙人と人間が共に暮らす日本が舞台",
-        "工場勤務の主人公と複雑な過去を持つ同僚",
-        "少年ジャンプ＋の人気連載エピソード"
+        "サンデーうぇぶりにて第55話「おびたねつ」が更新",
+        "田舎町の通学バスを舞台にした青春物語",
+        "疎遠だった同級生二人の関係を描くラブ未満コメディ"
       ],
-      "impact": "SF的な世界観とリアルな人間ドラマの融合が読者の間で高い評価を得ています。",
+      "impact": "日常の繊細な距離感を描く作風が読者の共感を呼んでおり、サンデーうぇぶりの人気作品として定着している。",
       "tags": [
-        "少年ジャンプ＋",
-        "SF",
-        "マンガ"
+        "ふたりバス",
+        "サンデーうぇぶり",
+        "漫画"
       ],
-      "url": "https://shonenjumpplus.com/episode/9253191258174208102",
+      "url": "https://www.sunday-webry.com/episode/12207421984611105469",
       "isAiEnriched": true
     },
     {
@@ -2346,24 +2346,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "business",
-      "title": "全保連が3期連続の増配を発表、配当利回りは4.34％に上昇",
+      "title": "燃料費と物価高が介護現場を直撃、深刻な経営実態",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-06 22:35",
-      "publishedTs": 1796564125,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-02076515-dzai-000-1-view.jpg?exp=10800",
-      "summary": "全保連（5845）は2027年3月期の配当予想を修正し、前期比18円増の1株あたり58円とする3期連続の増配を発表しました。年間配当は3年で1.9倍となり、予想配当利回りは4.34％に向上しています。",
+      "publishedAt": "2026-12-06 23:30",
+      "publishedTs": 1796567452,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-00000052-ann-000-1-thumb.jpg?exp=10800",
+      "summary": "燃料費の高騰や物価高が介護現場の経営を直撃しています。ガソリン補助金の縮小も追い打ちとなり、現場では1円でもコストを削るための厳しい努力が続けられています。",
       "points": [
-        "2027年3月期の年間配当を前期比18円増の58円に修正",
-        "3期連続の増配となり、年間配当は3年で1.9倍に増加",
-        "発表により予想配当利回りは4.34％にアップ"
+        "燃料費の高騰と物価高による経営圧迫",
+        "ガソリン補助金縮小がさらなる負担に",
+        "コスト削減に向け奔走する現場の現実"
       ],
-      "impact": "株主還元を強化する姿勢が鮮明となり、高配当銘柄を探す個人投資家からの注目度が高まりそうです。",
+      "impact": "福祉サービスの維持や質への影響が懸念され、介護事業者の持続可能な運営支援が急務となっています。",
       "tags": [
-        "全保連",
-        "増配",
-        "高配当株"
+        "介護",
+        "物価高",
+        "経済"
       ],
-      "url": "https://news.yahoo.co.jp/articles/7d679c8ed35e5b234cdb9acbdee676eb75110752?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/3391e78b409d7e07fa467efb7247c20e5f84d152?source=rss",
       "isAiEnriched": true
     },
     {
@@ -2456,24 +2456,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "business",
-      "title": "新型パジェロの荷室に隠された工夫とは？車中泊もこなす高いアレンジ性",
+      "title": "全保連が3期連続の増配を発表、配当利回りは4.34％に上昇",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-06 22:30",
-      "publishedTs": 1796563845,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-00000012-bestcar-000-1-view.jpg?exp=10800",
-      "summary": "新型パジェロのラゲッジスペースには、単なる広さだけでなく使い勝手を高める意外なギミックが備わっています。3列SUVとしての積載性に加え、車中泊にも対応できる優れたアレンジ性が魅力です。",
+      "publishedAt": "2026-12-06 22:35",
+      "publishedTs": 1796564125,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-02076515-dzai-000-1-view.jpg?exp=10800",
+      "summary": "全保連（5845）は2027年3月期の配当予想を修正し、前期比18円増の1株あたり58円とする3期連続の増配を発表しました。年間配当は3年で1.9倍となり、予想配当利回りは4.34％に向上しています。",
       "points": [
-        "新型パジェロの荷室に使い勝手を高めるマル秘ギミックを搭載",
-        "3列SUVとしての実用性と積載性を両立",
-        "荷物の積み方や車中泊まで想定した高いアレンジ性を実現"
+        "2027年3月期の年間配当を前期比18円増の58円に修正",
+        "3期連続の増配となり、年間配当は3年で1.9倍に増加",
+        "発表により予想配当利回りは4.34％にアップ"
       ],
-      "impact": "アウトドアや車中泊ブームが続く中、実用性と遊び心を兼ね備えたSUVとしてファミリー層からの支持を集めそうです。",
+      "impact": "株主還元を強化する姿勢が鮮明となり、高配当銘柄を探す個人投資家からの注目度が高まりそうです。",
       "tags": [
-        "新型パジェロ",
-        "SUV",
-        "車中泊"
+        "全保連",
+        "増配",
+        "高配当株"
       ],
-      "url": "https://news.yahoo.co.jp/articles/6c8409b1aa50fcb0ce5a8407f993bb63354ec664?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/7d679c8ed35e5b234cdb9acbdee676eb75110752?source=rss",
       "isAiEnriched": true
     },
     {
@@ -2500,24 +2500,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "subculture",
-      "title": "40代が振り返る2010年代前半オタクカルチャーの記憶",
-      "source": "anond.hatelabo.jp",
-      "publishedAt": "2026-12-06 16:42",
-      "publishedTs": 1796542974,
-      "image": "https://b.hatena.ne.jp/entry/image/https://anond.hatelabo.jp/20261206111221",
-      "summary": "ふとしたきっかけで2000〜2010年代前半のアニメやwebカルチャーを見返し、当時の若かりし頃の勢いや思い出に浸る個人の感慨をつづる。",
+      "title": "[第77話]宇宙人と人間が共生する世界を描くドラマクイン",
+      "source": "shonenjumpplus.com",
+      "publishedAt": "2026-12-07 00:00",
+      "publishedTs": 1796569221,
+      "image": "https://cdn-ak-img.shonenjumpplus.com/public/rppp-thumbnail_image/9253191258152721613-5e430120f4f4bcbf363f973a7dd1a88b?1795674424",
+      "summary": "宇宙人が地球を救った後の日本を舞台に、工場で働く人間と、家族を宇宙人に殺されたという同僚の複雑な人間関係を描くSFドラマ作品。",
       "points": [
-        "2010年代前半のアニメやweb作品を回顧",
-        "当時のテック系やオタクシーンの勢いを回想",
-        "年齢を重ねてからのノスタルジーを表現"
+        "宇宙人と人間が共に暮らす日本が舞台",
+        "工場勤務の主人公と複雑な過去を持つ同僚",
+        "少年ジャンプ＋の人気連載エピソード"
       ],
-      "impact": "同世代のネットユーザーの間で当時を懐かしむ共感や活発な議論を生んでいます。",
+      "impact": "SF的な世界観とリアルな人間ドラマの融合が読者の間で高い評価を得ています。",
       "tags": [
-        "ネットワーキング",
-        "カルチャー",
-        "エッセイ"
+        "少年ジャンプ＋",
+        "SF",
+        "マンガ"
       ],
-      "url": "https://anond.hatelabo.jp/20261206164212",
+      "url": "https://shonenjumpplus.com/episode/9253191258174208102",
       "isAiEnriched": true
     },
     {
@@ -2566,24 +2566,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "business",
-      "title": "エイケン工業が記念配当による増配を発表、配当利回りは4.37％に",
+      "title": "新型パジェロの荷室に隠された工夫とは？車中泊もこなす高いアレンジ性",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-06 22:05",
-      "publishedTs": 1796562326,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-02076509-dzai-000-1-view.jpg?exp=10800",
-      "summary": "エイケン工業は2027年10月期の配当予想を修正し、記念配当の実施により前期比15円増の1株あたり125円とする増配を発表しました。年間配当は1年で13.6％増加し、利回りは4.37％に達します。",
+      "publishedAt": "2026-12-06 22:30",
+      "publishedTs": 1796563845,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-00000012-bestcar-000-1-view.jpg?exp=10800",
+      "summary": "新型パジェロのラゲッジスペースには、単なる広さだけでなく使い勝手を高める意外なギミックが備わっています。3列SUVとしての積載性に加え、車中泊にも対応できる優れたアレンジ性が魅力です。",
       "points": [
-        "2027年10月期の配当を前期比15円増の125円に増配",
-        "記念配当の実施により年間配当が1年で13.6％増加",
-        "予想配当利回りは4.37％に上昇"
+        "新型パジェロの荷室に使い勝手を高めるマル秘ギミックを搭載",
+        "3列SUVとしての実用性と積載性を両立",
+        "荷物の積み方や車中泊まで想定した高いアレンジ性を実現"
       ],
-      "impact": "記念配当による実質的な株主還元の拡充が好感され、配当利回りを重視する投資家の関心を集める材料となります。",
+      "impact": "アウトドアや車中泊ブームが続く中、実用性と遊び心を兼ね備えたSUVとしてファミリー層からの支持を集めそうです。",
       "tags": [
-        "エイケン工業",
-        "増配",
-        "記念配当"
+        "新型パジェロ",
+        "SUV",
+        "車中泊"
       ],
-      "url": "https://news.yahoo.co.jp/articles/160a046b6fae9618e0aa9d668135683dee071bdb?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/6c8409b1aa50fcb0ce5a8407f993bb63354ec664?source=rss",
       "isAiEnriched": true
     },
     {
@@ -2676,24 +2676,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "business",
-      "title": "焼肉1人前の価格差、千葉市と和歌山市で約3.6倍",
+      "title": "エイケン工業が記念配当による増配を発表、配当利回りは4.37％に",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-06 22:03",
-      "publishedTs": 1796562180,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-00015169-toushin-000-1-view.jpg?exp=10800",
-      "summary": "総務省の調査によると、2026年10月の外食焼肉1人前価格は千葉市が1958円で全国最も高く、最も安い和歌山市の539円とは約3.6倍の大きな開きがあることが分かりました。",
+      "publishedAt": "2026-12-06 22:05",
+      "publishedTs": 1796562326,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-02076509-dzai-000-1-view.jpg?exp=10800",
+      "summary": "エイケン工業は2027年10月期の配当予想を修正し、記念配当の実施により前期比15円増の1株あたり125円とする増配を発表しました。年間配当は1年で13.6％増加し、利回りは4.37％に達します。",
       "points": [
-        "県庁所在市における外食焼肉価格の実態調査",
-        "最高値は千葉市の1958円、最安値は和歌山市の539円",
-        "地域による物価や外食費用の格差が鮮明に"
+        "2027年10月期の配当を前期比15円増の125円に増配",
+        "記念配当の実施により年間配当が1年で13.6％増加",
+        "予想配当利回りは4.37％に上昇"
       ],
-      "impact": "地域ごとの外食価格の傾向や物価の差を把握する重要な指標となります。",
+      "impact": "記念配当による実質的な株主還元の拡充が好感され、配当利回りを重視する投資家の関心を集める材料となります。",
       "tags": [
-        "ビジネス",
-        "物価",
-        "統計"
+        "エイケン工業",
+        "増配",
+        "記念配当"
       ],
-      "url": "https://news.yahoo.co.jp/articles/87e790890eed58c45bd4997cb75b0aa0e5035b5c?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/160a046b6fae9618e0aa9d668135683dee071bdb?source=rss",
       "isAiEnriched": true
     },
     {
@@ -2786,24 +2786,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "business",
-      "title": "ロッキード、F-117塗装作業のタイムラプス動画公開",
+      "title": "焼肉1人前の価格差、千葉市と和歌山市で約3.6倍",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-06 21:48",
-      "publishedTs": 1796561297,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-00015001-awire-000-1-view.jpg?exp=10800",
-      "summary": "米ロッキード・マーチン社が、ステルス攻撃機F-117ナイトホークの塗装作業の様子を収めたタイムラプス動画を公開し、航空ファンやミリタリー愛好家の間で話題となっています。",
+      "publishedAt": "2026-12-06 22:03",
+      "publishedTs": 1796562180,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-00015169-toushin-000-1-view.jpg?exp=10800",
+      "summary": "総務省の調査によると、2026年10月の外食焼肉1人前価格は千葉市が1958円で全国最も高く、最も安い和歌山市の539円とは約3.6倍の大きな開きがあることが分かりました。",
       "points": [
-        "ステルス攻撃機F-117の塗装作業映像をSNSで公開",
-        "機体はスミソニアン国立航空宇宙博物館へ収蔵予定",
-        "貴重な作業工程が短い動画で視覚的に楽しめる"
+        "県庁所在市における外食焼肉価格の実態調査",
+        "最高値は千葉市の1958円、最安値は和歌山市の539円",
+        "地域による物価や外食費用の格差が鮮明に"
       ],
-      "impact": "軍用機のメンテナンスや歴史的機体の保存活動に関心を持つ層にアピールします。",
+      "impact": "地域ごとの外食価格の傾向や物価の差を把握する重要な指標となります。",
       "tags": [
         "ビジネス",
-        "航空",
-        "防衛"
+        "物価",
+        "統計"
       ],
-      "url": "https://news.yahoo.co.jp/articles/f6b4a99645a36ed26fe83bd10f7b19ad2e24989d?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/87e790890eed58c45bd4997cb75b0aa0e5035b5c?source=rss",
       "isAiEnriched": true
     },
     {
@@ -2830,46 +2830,46 @@ window.NEWS_DATA = {
     },
     {
       "category": "subculture",
-      "title": "『ケントゥリア』第109話公開、奴隷船から始まるダークファンタジー",
+      "title": "『のろのろぷくぷく』第7話公開、呪い108個を祓う退魔コメディ",
       "source": "shonenjumpplus.com",
-      "publishedAt": "2026-12-07 00:03",
-      "publishedTs": 1796569384,
-      "image": "https://cdn-ak-img.shonenjumpplus.com/public/series-thumbnail/17106371852950196659-77adc6b52c2e96c4c3a952147b90e050?1796361470",
-      "summary": "暗森透氏による人気連載『ケントゥリア』の最新109話が少年ジャンプ＋で公開された。奴隷船に密航した少年ユリアンが、自由を求めて過酷な運命に立ち向かう新時代ダークファンタジーバトル。",
+      "publishedAt": "2026-12-07 00:00",
+      "publishedTs": 1796569241,
+      "image": "https://cdn-ak-img.shonenjumpplus.com/public/series-thumbnail/9253191257069489677-2571cd42deeda44e6e3bceee04411344?1796568909",
+      "summary": "『サチ録』の茶んた氏が贈る新連載『のろのろぷくぷく』の第7話が少年ジャンプ＋で公開された。バチ当たり巫女・すずが頭に取り憑いた黒猫・ぷくと共に108個の呪いを祓う不条理退魔コメディ。",
       "points": [
-        "少年ジャンプ＋にて第109話が更新",
-        "奴隷船に密航したユリアンが自由を切望する物語",
-        "コミックス11巻は1月4日に発売予定"
+        "少年ジャンプ＋にて第7話が配信",
+        "バチ当たり巫女と黒猫が108個の呪いに挑む",
+        "『サチ録』の茶んた氏による不条理退魔コメディ"
       ],
-      "impact": "重厚な世界観とバトル展開が読者の支持を集めており、単行本新刊の発売に向けてさらなる盛り上がりが期待される。",
+      "impact": "前作からのファンを中心に独特なコメディセンスが話題となっており、今後の連載展開にも注目が集まっている。",
       "tags": [
-        "ケントゥリア",
+        "のろのろぷくぷく",
         "少年ジャンプ＋",
         "漫画"
       ],
-      "url": "https://shonenjumpplus.com/episode/9253191258174208069",
+      "url": "https://shonenjumpplus.com/episode/9253191258174208138",
       "isAiEnriched": true
     },
     {
       "category": "domestic",
-      "title": "岐阜のしまむら安八店に強盗、男が刃物持ち現金18万円奪い逃走",
+      "title": "福岡県議会的高額海外視察、公文書書き換えの実態",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-07 01:08",
-      "publishedTs": 1796573293,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261207-23137883-cbcv-000-1-thumb.jpg?exp=10800",
-      "summary": "岐阜県安八町の衣料品店「しまむら安八店」に刃物を持った男が押し入り、現金約18万円を奪って逃走。従業員と客にけがはなかった。",
+      "publishedAt": "2026-12-07 01:30",
+      "publishedTs": 1796574639,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261207-90206072-ann-000-1-view.jpg?exp=10800",
+      "summary": "福岡県議会の高額な海外視察を巡り、宿泊費などを隠すために公文書が書き換えられていた問題が判明しました。現地取材では高級ランチや不透明な委託実態が明らかになっています。",
       "points": [
-        "岐阜県安八町のしまむら安八店で発生",
-        "男が刃物のようなものを持ってレジから現金約18万円を強奪",
-        "従業員と客に負傷者はなし、警察が逃げた男の行方を追う"
+        "高額な海外視察費用と公文書書き換え問題",
+        "現地取材で判明した高級ランチ等の優遇実態",
+        "情報公開請求による詳細資料の分析結果"
       ],
-      "impact": "身近な店舗を狙った強盗事件の発生は、地域の防犯意識を高め、店舗の安全対策見直しへの関心を強めます。",
+      "impact": "地方議員の海外視察に対する透明性の確保と、厳格な監査体制の強化を求める声が一段と高まっています。",
       "tags": [
-        "事件",
-        "強盗",
-        "岐阜県"
+        "政治",
+        "福岡県議会",
+        "不祥事"
       ],
-      "url": "https://news.yahoo.co.jp/articles/0b9dc738620a9786282a690fbc1ba5e6510dde6e?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/6d39cf275b8ed04acb95d4f59a30157e8ad0ea89?source=rss",
       "isAiEnriched": true
     },
     {
@@ -2896,24 +2896,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "business",
-      "title": "ドン ペリニヨン2018年ヴィンテージと継承の節目",
+      "title": "ロッキード、F-117塗装作業のタイムラプス動画公開",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-06 21:40",
-      "publishedTs": 1796560808,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-00010004-gqjapan-000-1-view.jpg?exp=10800",
-      "summary": "ドン ペリニヨン ヴィンテージ2018がリリースされ、2017年とともに醸造最高責任者の世代交代という重要な節目を象徴するシャンパーニュの魅力と背景が語られています。",
+      "publishedAt": "2026-12-06 21:48",
+      "publishedTs": 1796561297,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-00015001-awire-000-1-view.jpg?exp=10800",
+      "summary": "米ロッキード・マーチン社が、ステルス攻撃機F-117ナイトホークの塗装作業の様子を収めたタイムラプス動画を公開し、航空ファンやミリタリー愛好家の間で話題となっています。",
       "points": [
-        "ドン ペリニヨン ヴィンテージ2018が新発売",
-        "2017年と並び、醸造責任者の継承期を代表する銘柄",
-        "ヴァンサン・シャプロンの哲学が反映された味わい"
+        "ステルス攻撃機F-117の塗装作業映像をSNSで公開",
+        "機体はスミソニアン国立航空宇宙博物館へ収蔵予定",
+        "貴重な作業工程が短い動画で視覚的に楽しめる"
       ],
-      "impact": "高級酒市場やワイン愛好家の間でのブランド動向に大きな影響を与えます。",
+      "impact": "軍用機のメンテナンスや歴史的機体の保存活動に関心を持つ層にアピールします。",
       "tags": [
         "ビジネス",
-        "高級酒",
-        "グルメ"
+        "航空",
+        "防衛"
       ],
-      "url": "https://news.yahoo.co.jp/articles/ee16a7df8604f29fc33e50661143472b9740fc93?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/f6b4a99645a36ed26fe83bd10f7b19ad2e24989d?source=rss",
       "isAiEnriched": true
     },
     {
@@ -2962,24 +2962,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "domestic",
-      "title": "前橋市で地下水路のクマが脱走、男女2人を襲い負傷させる",
+      "title": "岐阜のしまむら安八店に強盗、男が刃物持ち現金18万円奪い逃走",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-07 00:48",
-      "publishedTs": 1796572095,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261207-90206071-ann-000-1-view.jpg?exp=10800",
-      "summary": "群馬県前橋市で約2週間地下水路に隠れていたクマが板を破って逃走。その後、男女2人を次々と襲ってけがをさせ、警戒が続く。",
+      "publishedAt": "2026-12-07 01:08",
+      "publishedTs": 1796573293,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261207-23137883-cbcv-000-1-thumb.jpg?exp=10800",
+      "summary": "岐阜県安八町の衣料品店「しまむら安八店」に刃物を持った男が押し入り、現金約18万円を奪って逃走。従業員と客にけがはなかった。",
       "points": [
-        "約2週間地下水路に身を隠していたクマが脱走",
-        "水路を塞いでいた木の板を突き破って外へ飛び出す",
-        "その後、男女2人を襲い負傷させる被害が発生"
+        "岐阜県安八町のしまむら安八店で発生",
+        "男が刃物のようなものを持ってレジから現金約18万円を強奪",
+        "従業員と客に負傷者はなし、警察が逃げた男の行方を追う"
       ],
-      "impact": "市街地周辺での野生動物との遭遇や被害は、住民の安全確保や自治体の対応策に深刻な影響を与えます。",
+      "impact": "身近な店舗を狙った強盗事件の発生は、地域の防犯意識を高め、店舗の安全対策見直しへの関心を強めます。",
       "tags": [
-        "クマ",
-        "群馬県",
-        "鳥獣被害"
+        "事件",
+        "強盗",
+        "岐阜県"
       ],
-      "url": "https://news.yahoo.co.jp/articles/e54fac792909067cef7ce6038860dfbcfebce096?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/0b9dc738620a9786282a690fbc1ba5e6510dde6e?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3006,24 +3006,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "business",
-      "title": "部品交換でも直らない機械の修理、Claudeが解決の糸口に",
+      "title": "ドン ペリニヨン2018年ヴィンテージと継承の節目",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-06 21:31",
-      "publishedTs": 1796560261,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-00000009-biz_lifeh-000-1-view.jpg?exp=10800",
-      "summary": "故障した機器の修理で複数の部品を交換しても直らなかったトラブルにおいて、AIアシスタントの「Claude」を活用したところ、的確な分析によって解決に至った体験談が紹介されています。",
+      "publishedAt": "2026-12-06 21:40",
+      "publishedTs": 1796560808,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-00010004-gqjapan-000-1-view.jpg?exp=10800",
+      "summary": "ドン ペリニヨン ヴィンテージ2018がリリースされ、2017年とともに醸造最高責任者の世代交代という重要な節目を象徴するシャンパーニュの魅力と背景が語られています。",
       "points": [
-        "機械の故障修理で部品交換が効かずに難航",
-        "AIツール「Claude」にログや状況を入力して相談",
-        "AIの多角的な分析により原因究明と解決に成功"
+        "ドン ペリニヨン ヴィンテージ2018が新発売",
+        "2017年と並び、醸造責任者の継承期を代表する銘柄",
+        "ヴァンサン・シャプロンの哲学が反映された味わい"
       ],
-      "impact": "トラブルシューティングにおけるAI活用の可能性と実用性の高さを示しています。",
+      "impact": "高級酒市場やワイン愛好家の間でのブランド動向に大きな影響を与えます。",
       "tags": [
         "ビジネス",
-        "AI",
-        "テクノロジー"
+        "高級酒",
+        "グルメ"
       ],
-      "url": "https://news.yahoo.co.jp/articles/830c3f92b02d6093963f61484933ab9f5ef82c09?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/ee16a7df8604f29fc33e50661143472b9740fc93?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3050,46 +3050,46 @@ window.NEWS_DATA = {
     },
     {
       "category": "subculture",
-      "title": "『ふたりバス』第55話「おびたねつ」サンデーうぇぶりで公開",
-      "source": "sunday-webry.com",
+      "title": "『ケントゥリア』第109話公開、奴隷船から始まるダークファンタジー",
+      "source": "shonenjumpplus.com",
       "publishedAt": "2026-12-07 00:03",
-      "publishedTs": 1796569408,
-      "image": "https://cdn-img.www.sunday-webry.com/public/series-thumbnail/2551460909779923229-c3c6f084b99943531894de73bfb97468?1762226656",
-      "summary": "豊林サカネ氏による『ふたりバス』の第55話「おびたねつ」がサンデーうぇぶりで公開された。人口約3000人の田舎町を舞台に、同じバスで通学する幼馴染の二人が織りなすラブ未満コメディ。",
+      "publishedTs": 1796569384,
+      "image": "https://cdn-ak-img.shonenjumpplus.com/public/series-thumbnail/17106371852950196659-77adc6b52c2e96c4c3a952147b90e050?1796361470",
+      "summary": "暗森透氏による人気連載『ケントゥリア』の最新109話が少年ジャンプ＋で公開された。奴隷船に密航した少年ユリアンが、自由を求めて過酷な運命に立ち向かう新時代ダークファンタジーバトル。",
       "points": [
-        "サンデーうぇぶりにて第55話「おびたねつ」が更新",
-        "田舎町の通学バスを舞台にした青春物語",
-        "疎遠だった同級生二人の関係を描くラブ未満コメディ"
+        "少年ジャンプ＋にて第109話が更新",
+        "奴隷船に密航したユリアンが自由を切望する物語",
+        "コミックス11巻は1月4日に発売予定"
       ],
-      "impact": "日常の繊細な距離感を描く作風が読者の共感を呼んでおり、サンデーうぇぶりの人気作品として定着している。",
+      "impact": "重厚な世界観とバトル展開が読者の支持を集めており、単行本新刊の発売に向けてさらなる盛り上がりが期待される。",
       "tags": [
-        "ふたりバス",
-        "サンデーうぇぶり",
+        "ケントゥリア",
+        "少年ジャンプ＋",
         "漫画"
       ],
-      "url": "https://www.sunday-webry.com/episode/12207421984611105469",
+      "url": "https://shonenjumpplus.com/episode/9253191258174208069",
       "isAiEnriched": true
     },
     {
       "category": "domestic",
-      "title": "中央線快速、人身事故の影響で一時運転見合わせ",
+      "title": "前橋市で地下水路のクマが脱走、男女2人を襲い負傷させる",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-07 00:05",
-      "publishedTs": 1796569500,
-      "image": "https://tse2.mm.bing.net/th?q=%E4%B8%AD%E5%A4%AE%E7%B7%9A%20%E3%81%A7%E4%BA%BA%E8%BA%AB%E4%BA%8B%E6%95%85%20%E9%81%8B%E8%BB%A2%E5%86%8D%E9%96%8B&w=800&h=450&c=7&rs=1&p=0",
-      "summary": "八王子～西八王子駅間での人身事故により運転を見合わせていた中央線快速は、深夜に運転を再開したもののダイヤ乱れが続いている。",
+      "publishedAt": "2026-12-07 00:48",
+      "publishedTs": 1796572095,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261207-90206071-ann-000-1-view.jpg?exp=10800",
+      "summary": "群馬県前橋市で約2週間地下水路に隠れていたクマが板を破って逃走。その後、男女2人を次々と襲ってけがをさせ、警戒が続く。",
       "points": [
-        "八王子～西八王子駅間で人身事故が発生",
-        "23:58頃に運転が再開された",
-        "現在もダイヤの乱れが継続中"
+        "約2週間地下水路に身を隠していたクマが脱走",
+        "水路を塞いでいた木の板を突き破って外へ飛び出す",
+        "その後、男女2人を襲い負傷させる被害が発生"
       ],
-      "impact": "夜間遅くの帰宅や移動の足に大きな影響が出ており、利用者は最新の運行情報の確認が必要です。",
+      "impact": "市街地周辺での野生動物との遭遇や被害は、住民の安全確保や自治体の対応策に深刻な影響を与えます。",
       "tags": [
-        "中央線",
-        "人身事故",
-        "運行情報"
+        "クマ",
+        "群馬県",
+        "鳥獣被害"
       ],
-      "url": "https://news.yahoo.co.jp/articles/8b93386e510ac71ed1388894b75eca9f1a5dcb0b?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/e54fac792909067cef7ce6038860dfbcfebce096?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3116,24 +3116,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "business",
-      "title": "桐谷さん推奨の1・2月株主優待株2銘柄、高利回りのトーホーなど",
+      "title": "部品交換でも直らない機械の修理、Claudeが解決の糸口に",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-06 21:20",
-      "publishedTs": 1796559629,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-02076326-dzai-000-1-view.jpg?exp=10800",
-      "summary": "優待名人・桐谷広人さんが2027年1月・2月に権利確定するおすすめ優待株として「トーホー」と「コシダカ」を紹介。高利回りや長期保有のメリットが魅力となっている。",
+      "publishedAt": "2026-12-06 21:31",
+      "publishedTs": 1796560261,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-00000009-biz_lifeh-000-1-view.jpg?exp=10800",
+      "summary": "故障した機器の修理で複数の部品を交換しても直らなかったトラブルにおいて、AIアシスタントの「Claude」を活用したところ、的確な分析によって解決に至った体験談が紹介されています。",
       "points": [
-        "「トーホー」は配当と優待の合計利回りが5％超",
-        "「コシダカ」は長期保有で優待券の額面が2倍に",
-        "1月・2月の権利確定に向けた個人投資家の注目銘柄"
+        "機械の故障修理で部品交換が効かずに難航",
+        "AIツール「Claude」にログや状況を入力して相談",
+        "AIの多角的な分析により原因究明と解決に成功"
       ],
-      "impact": "物価高が続く中、生活防衛や資産形成の一環として個人投資家の優待株投資への関心が高まります。",
+      "impact": "トラブルシューティングにおけるAI活用の可能性と実用性の高さを示しています。",
       "tags": [
-        "株主優待",
-        "桐谷広人",
-        "投資"
+        "ビジネス",
+        "AI",
+        "テクノロジー"
       ],
-      "url": "https://news.yahoo.co.jp/articles/2e5d0f6ceb268a47ad872d6a93b6f0d26316a0bc?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/830c3f92b02d6093963f61484933ab9f5ef82c09?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3182,24 +3182,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "domestic",
-      "title": "世田谷一家殺害など未解決4事件、懸賞金を延長",
+      "title": "中央線快速、人身事故の影響で一時運転見合わせ",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-07 00:01",
-      "publishedTs": 1796569296,
-      "image": "https://tse2.mm.bing.net/th?q=%E4%B8%96%E7%94%B0%E8%B0%B7%E4%B8%80%E5%AE%B6%E6%AE%BA%E5%AE%B3%E3%81%AE%E6%87%B8%E8%B3%9E%E5%BB%B6%E9%95%B7%20%E6%9C%AA%E8%A7%A3%E6%B1%BA4%E4%BA%8B%E4%BB%B6%20%E8%AD%A6%E5%AF%9F%E5%BA%81&w=800&h=450&c=7&rs=1&p=0",
-      "summary": "警察庁は7日、2000年の世田谷一家殺害事件を含む未解決の重要4事件について、捜査特別報奨金の受付期間を延長すると発表した。",
+      "publishedAt": "2026-12-07 00:05",
+      "publishedTs": 1796569500,
+      "image": "https://tse2.mm.bing.net/th?q=%E4%B8%AD%E5%A4%AE%E7%B7%9A%20%E3%81%A7%E4%BA%BA%E8%BA%AB%E4%BA%8B%E6%95%85%20%E9%81%8B%E8%BB%A2%E5%86%8D%E9%96%8B&w=800&h=450&c=7&rs=1&p=0",
+      "summary": "八王子～西八王子駅間での人身事故により運転を見合わせていた中央線快速は、深夜に運転を再開したもののダイヤ乱れが続いている。",
       "points": [
-        "対象には2000年の世田谷一家殺害事件が含まれる",
-        "公的懸賞金（捜査特別報奨金）の受付を延長",
-        "未解決事件の早期解決に向けた情報提供を呼びかけ"
+        "八王子～西八王子駅間で人身事故が発生",
+        "23:58頃に運転が再開された",
+        "現在もダイヤの乱れが継続中"
       ],
-      "impact": "情報提供のハードルを下げ、事件解決の糸口を掴むための警察の強い姿勢を示しています。",
+      "impact": "夜間遅くの帰宅や移動の足に大きな影響が出ており、利用者は最新の運行情報の確認が必要です。",
       "tags": [
-        "事件",
-        "警察庁",
-        "懸賞金"
+        "中央線",
+        "人身事故",
+        "運行情報"
       ],
-      "url": "https://news.yahoo.co.jp/articles/35d5322d205ac734f6e2730c95de29d57243ebf6?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/8b93386e510ac71ed1388894b75eca9f1a5dcb0b?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3226,24 +3226,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "business",
-      "title": "ブランパン、十二星座と天体周期を融合した新作天文複雑時計を発表",
+      "title": "桐谷さん推奨の1・2月株主優待株2銘柄、高利回りのトーホーなど",
       "source": "Yahoo!ニュース",
       "publishedAt": "2026-12-06 21:20",
-      "publishedTs": 1796559601,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-00010000-watchnavi-000-1-view.jpg?exp=10800",
-      "summary": "高級時計ブランド「ブランパン」が、西洋の十二星座と天体の周期を融合させた新作「レディバード カラーズ ゾディアック」を発表。新開発ムーブメントと希少なパールを採用している。",
+      "publishedTs": 1796559629,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-02076326-dzai-000-1-view.jpg?exp=10800",
+      "summary": "優待名人・桐谷広人さんが2027年1月・2月に権利確定するおすすめ優待株として「トーホー」と「コシダカ」を紹介。高利回りや長期保有のメリットが魅力となっている。",
       "points": [
-        "女性用機械式時計を牽引するブランパンの新作",
-        "新開発キャリバーと希少なナクレパールが融合",
-        "西洋の十二星座と天体周期を表現した天文複雑時計"
+        "「トーホー」は配当と優待の合計利回りが5％超",
+        "「コシダカ」は長期保有で優待券の額面が2倍に",
+        "1月・2月の権利確定に向けた個人投資家の注目銘柄"
       ],
-      "impact": "高級時計市場における女性向け複雑機構モデルの需要や、職人技術への評価がさらに高まりそうです。",
+      "impact": "物価高が続く中、生活防衛や資産形成の一環として個人投資家の優待株投資への関心が高まります。",
       "tags": [
-        "ブランパン",
-        "高級時計",
-        "新作"
+        "株主優待",
+        "桐谷広人",
+        "投資"
       ],
-      "url": "https://news.yahoo.co.jp/articles/9d5798ac68cfc8b28fc1abd4a2b31bc4e43c7fab?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/2e5d0f6ceb268a47ad872d6a93b6f0d26316a0bc?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3292,24 +3292,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "domestic",
-      "title": "クマ襲撃で前橋市長が陳謝「わな突破され残念」",
+      "title": "世田谷一家殺害など未解決4事件、懸賞金を延長",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-06 23:50",
-      "publishedTs": 1796568655,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-00000049-ann-000-1-thumb.jpg?exp=10800",
-      "summary": "前橋市で地下水路から逃げ出したクマに襲われ2人が負傷した件をめぐり、小川市長は捕獲失敗を認め、記者会見で陳謝した。",
+      "publishedAt": "2026-12-07 00:01",
+      "publishedTs": 1796569296,
+      "image": "https://tse2.mm.bing.net/th?q=%E4%B8%96%E7%94%B0%E8%B0%B7%E4%B8%80%E5%AE%B6%E6%AE%BA%E5%AE%B3%E3%81%AE%E6%87%B8%E8%B3%9E%E5%BB%B6%E9%95%B7%20%E6%9C%AA%E8%A7%A3%E6%B1%BA4%E4%BA%8B%E4%BB%B6%20%E8%AD%A6%E5%AF%9F%E5%BA%81&w=800&h=450&c=7&rs=1&p=0",
+      "summary": "警察庁は7日、2000年の世田谷一家殺害事件を含む未解決の重要4事件について、捜査特別報奨金の受付期間を延長すると発表した。",
       "points": [
-        "地下水路から逃げ出したクマが市民を襲撃",
-        "2名が負傷する事態に発展",
-        "市長が当初の捕獲計画の不備を認め陳謝"
+        "対象には2000年の世田谷一家殺害事件が含まれる",
+        "公的懸賞金（捜査特別報奨金）の受付を延長",
+        "未解決事件の早期解決に向けた情報提供を呼びかけ"
       ],
-      "impact": "野生鳥獣の市街地出没に対する自治体の危機管理や安全対策の重要性が改めて問われています。",
+      "impact": "情報提供のハードルを下げ、事件解決の糸口を掴むための警察の強い姿勢を示しています。",
       "tags": [
-        "前橋市",
-        "クマ",
-        "鳥獣被害"
+        "事件",
+        "警察庁",
+        "懸賞金"
       ],
-      "url": "https://news.yahoo.co.jp/articles/bc836844c69c091099abf7726580fae565bf066e?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/35d5322d205ac734f6e2730c95de29d57243ebf6?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3336,24 +3336,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "business",
-      "title": "65歳以上の「貯蓄300万円未満」は何％？物価高で増すシニアの経済不安",
+      "title": "ブランパン、十二星座と天体周期を融合した新作天文複雑時計を発表",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-06 21:19",
-      "publishedTs": 1796559540,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-00015165-toushin-000-1-view.jpg?exp=10800",
-      "summary": "物価高や出費が重なる中、65歳以上のシニア世代で経済的な不安が高まっている。主な要因は「物価高」と「収入や貯蓄の少なさ」であり、老後資金の維持が課題となっている。",
+      "publishedAt": "2026-12-06 21:20",
+      "publishedTs": 1796559601,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-00010000-watchnavi-000-1-view.jpg?exp=10800",
+      "summary": "高級時計ブランド「ブランパン」が、西洋の十二星座と天体の周期を融合させた新作「レディバード カラーズ ゾディアック」を発表。新開発ムーブメントと希少なパールを採用している。",
       "points": [
-        "シニアの経済的不安は物価高と貯蓄不足が主因",
-        "65歳以上の貯蓄300万円未満の割合に注目が集まる",
-        "年末など出費が増える時期は家計への負担が顕著に"
+        "女性用機械式時計を牽引するブランパンの新作",
+        "新開発キャリバーと希少なナクレパールが融合",
+        "西洋の十二星座と天体周期を表現した天文複雑時計"
       ],
-      "impact": "高齢化社会における老後資金の確保や、現役世代からの計画的な資産形成の重要性が再認識されます。",
+      "impact": "高級時計市場における女性向け複雑機構モデルの需要や、職人技術への評価がさらに高まりそうです。",
       "tags": [
-        "老後資金",
-        "物価高",
-        "貯蓄"
+        "ブランパン",
+        "高級時計",
+        "新作"
       ],
-      "url": "https://news.yahoo.co.jp/articles/63dce82510fafd08952a912092745952e515f527?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/9d5798ac68cfc8b28fc1abd4a2b31bc4e43c7fab?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3402,24 +3402,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "domestic",
-      "title": "12月として異例の大雨が九州北部を襲う、各地で道路冠水や夏日も",
+      "title": "クマ襲撃で前橋市長が陳謝「わな突破され残念」",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-06 23:30",
-      "publishedTs": 1796567454,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-00000050-ann-000-1-thumb.jpg?exp=10800",
-      "summary": "12月としては異例の大雨と落雷が九州北部を襲い、24時間雨量が200ミリ超を記録。道路冠水やマラソン中止、夏日も相次いだ。",
+      "publishedAt": "2026-12-06 23:50",
+      "publishedTs": 1796568655,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-00000049-ann-000-1-thumb.jpg?exp=10800",
+      "summary": "前橋市で地下水路から逃げ出したクマに襲われ2人が負傷した件をめぐり、小川市長は捕獲失敗を認め、記者会見で陳謝した。",
       "points": [
-        "九州北部を中心に12月としては異例の大雨と落雷を記録",
-        "複数の地点で24時間雨量が200ミリを超える大雨に",
-        "各地で道路冠水が相次ぎ、マラソン大会が中止になるなど影響"
+        "地下水路から逃げ出したクマが市民を襲撃",
+        "2名が負傷する事態に発展",
+        "市長が当初の捕獲計画の不備を認め陳謝"
       ],
-      "impact": "異常気象による冬の大雨や気温の乱高下は、交通網の混乱や農水産業、週末のイベント等に大きな影響を及ぼします。",
+      "impact": "野生鳥獣の市街地出没に対する自治体の危機管理や安全対策の重要性が改めて問われています。",
       "tags": [
-        "天気",
-        "大雨",
-        "異常気象"
+        "前橋市",
+        "クマ",
+        "鳥獣被害"
       ],
-      "url": "https://news.yahoo.co.jp/articles/50d1c32795a4324ce3825bf5c794180e18b90c04?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/bc836844c69c091099abf7726580fae565bf066e?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3446,24 +3446,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "business",
-      "title": "ディオール2026年秋冬ボトムス最前線、クチュールとパンクが交錯",
+      "title": "65歳以上の「貯蓄300万円未満」は何％？物価高で増すシニアの経済不安",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-06 21:11",
-      "publishedTs": 1796559076,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-00010003-gqjapan-000-1-view.jpg?exp=10800",
-      "summary": "ジョナサン・アンダーソンの感性が光るディオールの2026年秋冬コレクション。ボトムスはワイドとスリムの両軸で、クチュールの美学にパンクスピリットを効かせた個性的な展開となっている。",
+      "publishedAt": "2026-12-06 21:19",
+      "publishedTs": 1796559540,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-00015165-toushin-000-1-view.jpg?exp=10800",
+      "summary": "物価高や出費が重なる中、65歳以上のシニア世代で経済的な不安が高まっている。主な要因は「物価高」と「収入や貯蓄の少なさ」であり、老後資金の維持が課題となっている。",
       "points": [
-        "ジョナサン・アンダーソンによるディオールの今季新作",
-        "ワイドとスリムの2つのシルエットを軸に展開",
-        "エレガンスとパンク精神が融合したデザイン"
+        "シニアの経済的不安は物価高と貯蓄不足が主因",
+        "65歳以上の貯蓄300万円未満の割合に注目が集まる",
+        "年末など出費が増える時期は家計への負担が顕著に"
       ],
-      "impact": "ラグジュアリーファッションのトレンドとして、多様なシルエットとミックススタイルの人気が続きそうです。",
+      "impact": "高齢化社会における老後資金の確保や、現役世代からの計画的な資産形成の重要性が再認識されます。",
       "tags": [
-        "ディオール",
-        "ファッション",
-        "秋冬コレクション"
+        "老後資金",
+        "物価高",
+        "貯蓄"
       ],
-      "url": "https://news.yahoo.co.jp/articles/4b6cdbb17d5982eb30785e8cd4dbf61af2eba144?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/63dce82510fafd08952a912092745952e515f527?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3490,46 +3490,46 @@ window.NEWS_DATA = {
     },
     {
       "category": "subculture",
-      "title": "映画『装甲騎兵ボトムズ 灰色の魔女』が描くリアルな戦争",
-      "source": "anime.eiga.com",
-      "publishedAt": "2026-12-06 11:36",
-      "publishedTs": 1796524603,
-      "image": "https://media.eiga.com/images/anime/news/127934/photo/8f6caa40cdaafb49/640.jpg",
-      "summary": "氷川竜介氏のアニメコラムにて、映画『装甲騎兵ボトムズ 灰色の魔女』を特集。戦場に投げ込まれたような臨場感や、メカ戦を通じた真っ正面からの戦争描写の魅力に迫る。",
+      "title": "SteamセールでバイオRE:2が80％オフ ネクロダンサーは170円",
+      "source": "AUTOMATON",
+      "publishedAt": "2026-12-06 12:25",
+      "publishedTs": 1796527518,
+      "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483034-001.jpg",
+      "summary": "Steamにて割引率の高いPCゲームのセールがスタートしました。『バイオハザード RE:2』が798円、『Crypt of the NecroDancer』が90％オフの170円などで販売されています。",
       "points": [
-        "アニメの歴史を振り返る連載コラムの第66回",
-        "映画版ボトムズの戦争およびメカ戦の描写を解説",
-        "戦場にいるような独特の没入感に焦点を当てる"
+        "Steamにて注目タイトルの高割引率セールが開催中",
+        "『バイオハザード RE:2』が80％オフの798円で登場",
+        "『ネクロダンサー』は90％オフの170円と破格の安さ"
       ],
-      "impact": "ロボットアニメの金字塔的作品の新たな展開について、ファンの作品理解や鑑賞意欲を高めます。",
+      "impact": "年末年始に向けて手頃な価格でPCゲームをまとめ買いする絶好の機会となり、ゲーマーの消費を後押ししそうです。",
       "tags": [
-        "ボトムズ",
-        "アニメ",
-        "映画"
+        "Steam",
+        "ゲームセール",
+        "PCゲーム"
       ],
-      "url": "https://anime.eiga.com/news/column/hikawa_rekishi/127934/",
+      "url": "https://automaton-media.com/articles/newsjp/20261206-483034/",
       "isAiEnriched": true
     },
     {
       "category": "domestic",
-      "title": "東京・六本木のイルミネーションが賑わう、スマホ撮影などで大混雑",
+      "title": "12月として異例の大雨が九州北部を襲う、各地で道路冠水や夏日も",
       "source": "Yahoo!ニュース",
       "publishedAt": "2026-12-06 23:30",
-      "publishedTs": 1796567429,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-00000051-ann-000-1-thumb.jpg?exp=10800",
-      "summary": "12月最初の週末を迎えた東京・六本木のけやき坂イルミネーションは、幻想的な光と東京タワーの絶景を楽しむ多くの人でにぎわった。",
+      "publishedTs": 1796567454,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-00000050-ann-000-1-thumb.jpg?exp=10800",
+      "summary": "12月としては異例の大雨と落雷が九州北部を襲い、24時間雨量が200ミリ超を記録。道路冠水やマラソン中止、夏日も相次いだ。",
       "points": [
-        "12月最初の週末に東京・六本木のけやき坂がイルミネーションで賑わう",
-        "青と白の光や東京タワーの絶景に多くの人が歓声を上げる",
-        "現場ではスマートフォンで撮影する人などで大混雑が発生"
+        "九州北部を中心に12月としては異例の大雨と落雷を記録",
+        "複数の地点で24時間雨量が200ミリを超える大雨に",
+        "各地で道路冠水が相次ぎ、マラソン大会が中止になるなど影響"
       ],
-      "impact": "冬の風物詩の本格的なシーズンインは、観光業や飲食業界の活性化につながる一方で、混雑時の安全対策が求められます。",
+      "impact": "異常気象による冬の大雨や気温の乱高下は、交通網の混乱や農水産業、週末のイベント等に大きな影響を及ぼします。",
       "tags": [
-        "イルミネーション",
-        "東京",
-        "季節"
+        "天気",
+        "大雨",
+        "異常気象"
       ],
-      "url": "https://news.yahoo.co.jp/articles/b711543168e7a7072b411fcc93a3c78b1a74a09f?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/50d1c32795a4324ce3825bf5c794180e18b90c04?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3556,24 +3556,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "business",
-      "title": "メルセデス・ベンツ新型「CLA 250＋」試乗、272馬力×後輪駆動の走り",
+      "title": "ディオール2026年秋冬ボトムス最前線、クチュールとパンクが交錯",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-06 21:10",
-      "publishedTs": 1796559000,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-01149616-kurumans-000-1-view.jpg?exp=10800",
-      "summary": "2026年7月に日本で3代目が発売されたメルセデス・ベンツの新型4ドアクーペ「CLA 250＋ with EQ Technology」の試乗レポート。272馬力と後輪駆動を採用し、高い走行性能を備える。",
+      "publishedAt": "2026-12-06 21:11",
+      "publishedTs": 1796559076,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-00010003-gqjapan-000-1-view.jpg?exp=10800",
+      "summary": "ジョナサン・アンダーソンの感性が光るディオールの2026年秋冬コレクション。ボトムスはワイドとスリムの両軸で、クチュールの美学にパンクスピリットを効かせた個性的な展開となっている。",
       "points": [
-        "2026年7月に日本発売された3代目新型CLA",
-        "272馬力のパワーと後輪駆動（FR）を採用",
-        "EQテクノロジーを搭載した4ドアクーペの完成度に注目"
+        "ジョナサン・アンダーソンによるディオールの今季新作",
+        "ワイドとスリムの2つのシルエットを軸に展開",
+        "エレガンスとパンク精神が融合したデザイン"
       ],
-      "impact": "電動化が進む輸入車市場において、走りの楽しさを追求したコンパクトクーペの選択肢として注目されます。",
+      "impact": "ラグジュアリーファッションのトレンドとして、多様なシルエットとミックススタイルの人気が続きそうです。",
       "tags": [
-        "メルセデス・ベンツ",
-        "新型車",
-        "試乗"
+        "ディオール",
+        "ファッション",
+        "秋冬コレクション"
       ],
-      "url": "https://news.yahoo.co.jp/articles/49d9d1030d435064c2824e24145bec2f42093f85?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/4b6cdbb17d5982eb30785e8cd4dbf61af2eba144?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3600,46 +3600,46 @@ window.NEWS_DATA = {
     },
     {
       "category": "subculture",
-      "title": "SteamセールでバイオRE:2が80％オフ ネクロダンサーは170円",
+      "title": "精霊とお宿を再建するシミュレーションRPG『Mononoke Inn』発表",
       "source": "AUTOMATON",
-      "publishedAt": "2026-12-06 12:25",
-      "publishedTs": 1796527518,
-      "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483034-001.jpg",
-      "summary": "Steamにて割引率の高いPCゲームのセールがスタートしました。『バイオハザード RE:2』が798円、『Crypt of the NecroDancer』が90％オフの170円などで販売されています。",
+      "publishedAt": "2026-12-06 11:21",
+      "publishedTs": 1796523668,
+      "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483029-001.jpg",
+      "summary": "No More Robotsは、精霊を従えて「もののけ旅館」を経営するシミュレーションRPG『Mononoke Inn』を発表しました。小さなお手伝いさんたちと協力し、料理や掃除、おもてなしを通じて寂れた旅館を蘇らせます。",
       "points": [
-        "Steamにて注目タイトルの高割引率セールが開催中",
-        "『バイオハザード RE:2』が80％オフの798円で登場",
-        "『ネクロダンサー』は90％オフの170円と破格の安さ"
+        "精霊を従えて旅館を経営するシミュレーションRPG",
+        "小さなお手伝いさんたちと料理や掃除で協力",
+        "寂れたもののけ旅館を盛り上げて蘇らせる内容"
       ],
-      "impact": "年末年始に向けて手頃な価格でPCゲームをまとめ買いする絶好の機会となり、ゲーマーの消費を後押ししそうです。",
+      "impact": "インディーゲーム市場において、独自の和風ファンタジーと経営要素を組み合わせた新作として注目を集めそうです。",
       "tags": [
-        "Steam",
-        "ゲームセール",
-        "PCゲーム"
+        "ゲーム",
+        "シミュレーション",
+        "新作発表"
       ],
-      "url": "https://automaton-media.com/articles/newsjp/20261206-483034/",
+      "url": "https://automaton-media.com/articles/newsjp/20261206-483029/",
       "isAiEnriched": true
     },
     {
       "category": "domestic",
-      "title": "贈答用コチョウランの出荷が最盛期",
+      "title": "東京・六本木のイルミネーションが賑わう、スマホ撮影などで大混雑",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-06 23:14",
-      "publishedTs": 1796566479,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-00000048-ann-000-1-thumb.jpg?exp=10800",
-      "summary": "宇都宮市の生産農家で、贈り物として人気の贈答用コチョウランの出荷作業が最盛期を迎えています。色鮮やかな花々と「幸福が飛んでくる」という花言葉が特徴です。",
+      "publishedAt": "2026-12-06 23:30",
+      "publishedTs": 1796567429,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-00000051-ann-000-1-thumb.jpg?exp=10800",
+      "summary": "12月最初の週末を迎えた東京・六本木のけやき坂イルミネーションは、幻想的な光と東京タワーの絶景を楽しむ多くの人でにぎわった。",
       "points": [
-        "宇都宮市の生産農家でコチョウランの出荷が最盛期",
-        "白や青、紫色など色鮮やかな品種が揃う",
-        "花言葉は「幸福が飛んでくる」で贈り物に定番人気"
+        "12月最初の週末に東京・六本木のけやき坂がイルミネーションで賑わう",
+        "青と白の光や東京タワーの絶景に多くの人が歓声を上げる",
+        "現場ではスマートフォンで撮影する人などで大混雑が発生"
       ],
-      "impact": "年末の贈答シーズンに向けて、市場やフラワーギフトの需要が高まる時期のタイムリーな話題として注目されます。",
+      "impact": "冬の風物詩の本格的なシーズンインは、観光業や飲食業界の活性化につながる一方で、混雑時の安全対策が求められます。",
       "tags": [
-        "コチョウラン",
-        "花言葉",
-        "宇都宮市"
+        "イルミネーション",
+        "東京",
+        "季節"
       ],
-      "url": "https://news.yahoo.co.jp/articles/6fe051d7c2f1531be8c259eaed24a39d27d18b37?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/b711543168e7a7072b411fcc93a3c78b1a74a09f?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3666,24 +3666,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "business",
-      "title": "ホンダ発ベンチャーの3輪特定小型原付「ストリーモ」とは",
+      "title": "メルセデス・ベンツ新型「CLA 250＋」試乗、272馬力×後輪駆動の走り",
       "source": "Yahoo!ニュース",
       "publishedAt": "2026-12-06 21:10",
       "publishedTs": 1796559000,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-10480830-vague-000-1-view.jpg?exp=10800",
-      "summary": "ホンダ発のベンチャー企業が開発した、免許不要で乗れる3輪タイプの特定小型原動機付自転車「ストリーモ」の特徴やSNSでの反響について紹介する。",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-01149616-kurumans-000-1-view.jpg?exp=10800",
+      "summary": "2026年7月に日本で3代目が発売されたメルセデス・ベンツの新型4ドアクーペ「CLA 250＋ with EQ Technology」の試乗レポート。272馬力と後輪駆動を採用し、高い走行性能を備える。",
       "points": [
-        "ホンダ出身の開発者が手がけた電動モビリティ",
-        "信号待ちでも足をつかずにピタッと停止可能",
-        "免許不要で手軽に乗れる点に注目が集まる"
+        "2026年7月に日本発売された3代目新型CLA",
+        "272馬力のパワーと後輪駆動（FR）を採用",
+        "EQテクノロジーを搭載した4ドアクーペの完成度に注目"
       ],
-      "impact": "新たな移動手段としての利便性や、都市部のマイクロモビリティ市場への影響に注目が集まっています。",
+      "impact": "電動化が進む輸入車市場において、走りの楽しさを追求したコンパクトクーペの選択肢として注目されます。",
       "tags": [
-        "ホンダ",
-        "ストリーモ",
-        "特定小型原付"
+        "メルセデス・ベンツ",
+        "新型車",
+        "試乗"
       ],
-      "url": "https://news.yahoo.co.jp/articles/388c8eb031aba41a4d575cf07ee4555694ace825?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/49d9d1030d435064c2824e24145bec2f42093f85?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3710,46 +3710,46 @@ window.NEWS_DATA = {
     },
     {
       "category": "subculture",
-      "title": "精霊とお宿を再建するシミュレーションRPG『Mononoke Inn』発表",
-      "source": "AUTOMATON",
-      "publishedAt": "2026-12-06 11:21",
-      "publishedTs": 1796523668,
-      "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483029-001.jpg",
-      "summary": "No More Robotsは、精霊を従えて「もののけ旅館」を経営するシミュレーションRPG『Mononoke Inn』を発表しました。小さなお手伝いさんたちと協力し、料理や掃除、おもてなしを通じて寂れた旅館を蘇らせます。",
+      "title": "映画『装甲騎兵ボトムズ 灰色の魔女』が描くリアルな戦争",
+      "source": "anime.eiga.com",
+      "publishedAt": "2026-12-06 11:36",
+      "publishedTs": 1796524603,
+      "image": "https://media.eiga.com/images/anime/news/127934/photo/8f6caa40cdaafb49/640.jpg",
+      "summary": "氷川竜介氏のアニメコラムにて、映画『装甲騎兵ボトムズ 灰色の魔女』を特集。戦場に投げ込まれたような臨場感や、メカ戦を通じた真っ正面からの戦争描写の魅力に迫る。",
       "points": [
-        "精霊を従えて旅館を経営するシミュレーションRPG",
-        "小さなお手伝いさんたちと料理や掃除で協力",
-        "寂れたもののけ旅館を盛り上げて蘇らせる内容"
+        "アニメの歴史を振り返る連載コラムの第66回",
+        "映画版ボトムズの戦争およびメカ戦の描写を解説",
+        "戦場にいるような独特の没入感に焦点を当てる"
       ],
-      "impact": "インディーゲーム市場において、独自の和風ファンタジーと経営要素を組み合わせた新作として注目を集めそうです。",
+      "impact": "ロボットアニメの金字塔的作品の新たな展開について、ファンの作品理解や鑑賞意欲を高めます。",
       "tags": [
-        "ゲーム",
-        "シミュレーション",
-        "新作発表"
+        "ボトムズ",
+        "アニメ",
+        "映画"
       ],
-      "url": "https://automaton-media.com/articles/newsjp/20261206-483029/",
+      "url": "https://anime.eiga.com/news/column/hikawa_rekishi/127934/",
       "isAiEnriched": true
     },
     {
       "category": "domestic",
-      "title": "中央線快速で人身事故が発生し運転見合わせ",
+      "title": "贈答用コチョウランの出荷が最盛期",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-06 22:55",
-      "publishedTs": 1796565300,
-      "image": "https://tse2.mm.bing.net/th?q=%E4%B8%AD%E5%A4%AE%E7%B7%9A%20%E3%81%A7%E4%BA%BA%E8%BA%AB%E4%BA%8B%E6%95%85%20%E9%81%8B%E8%BB%A2%E8%A6%8B%E5%90%88%E3%82%8F%E3%81%9B&w=800&h=450&c=7&rs=1&p=0",
-      "summary": "八王子駅と西八王子駅の間で発生した人身事故の影響により、中央線快速は運転を見合わせています。現在、現地では振替輸送が実施されています。",
+      "publishedAt": "2026-12-06 23:14",
+      "publishedTs": 1796566479,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-00000048-ann-000-1-thumb.jpg?exp=10800",
+      "summary": "宇都宮市の生産農家で、贈り物として人気の贈答用コチョウランの出荷作業が最盛期を迎えています。色鮮やかな花々と「幸福が飛んでくる」という花言葉が特徴です。",
       "points": [
-        "八王子～西八王子駅間で人身事故が発生",
-        "中央線快速が全線または一部区間で運転見合わせ",
-        "利用客向けに振替輸送を実施中"
+        "宇都宮市の生産農家でコチョウランの出荷が最盛期",
+        "白や青、紫色など色鮮やかな品種が揃う",
+        "花言葉は「幸福が飛んでくる」で贈り物に定番人気"
       ],
-      "impact": "首都圏の主要な通勤・通学路線であるため、帰宅ラッシュの時間帯などに多くの乗客の移動やスケジュールへ深刻な影響が出ています。",
+      "impact": "年末の贈答シーズンに向けて、市場やフラワーギフトの需要が高まる時期のタイムリーな話題として注目されます。",
       "tags": [
-        "中央線快速",
-        "人身事故",
-        "運行情報"
+        "コチョウラン",
+        "花言葉",
+        "宇都宮市"
       ],
-      "url": "https://news.yahoo.co.jp/articles/84155e779c262eb4a2330f3908eac03d86c6b5ae?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/6fe051d7c2f1531be8c259eaed24a39d27d18b37?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3776,24 +3776,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "business",
-      "title": "ネスレ日本、サンタ型「キットカット」でクリスマス訴求",
+      "title": "ホンダ発ベンチャーの3輪特定小型原付「ストリーモ」とは",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-06 21:06",
-      "publishedTs": 1796558808,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-00010002-shokuhin-000-1-view.jpg?exp=10800",
-      "summary": "ネスレ日本がサンタ型「キットカット」を通じて手軽にクリスマス気分を楽しめることをアピールし、クリスマスマーケットに初出店した。",
+      "publishedAt": "2026-12-06 21:10",
+      "publishedTs": 1796559000,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-10480830-vague-000-1-view.jpg?exp=10800",
+      "summary": "ホンダ発のベンチャー企業が開発した、免許不要で乗れる3輪タイプの特定小型原動機付自転車「ストリーモ」の特徴やSNSでの反響について紹介する。",
       "points": [
-        "サンタ型の「キットカット ホリデイサンタ」を展開",
-        "手軽にクリスマス気分を楽しめる点を訴求",
-        "クリスマスマーケットへの初出店で認知拡大を図る"
+        "ホンダ出身の開発者が手がけた電動モビリティ",
+        "信号待ちでも足をつかずにピタッと停止可能",
+        "免許不要で手軽に乗れる点に注目が集まる"
       ],
-      "impact": "冬のギフト市場やイベント需要におけるチョコレート製品の販売戦略に注目が集まります。",
+      "impact": "新たな移動手段としての利便性や、都市部のマイクロモビリティ市場への影響に注目が集まっています。",
       "tags": [
-        "ネスレ日本",
-        "キットカット",
-        "クリスマス"
+        "ホンダ",
+        "ストリーモ",
+        "特定小型原付"
       ],
-      "url": "https://news.yahoo.co.jp/articles/14691ef16c234b4a0587cb9eceb819499a74f3f6?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/388c8eb031aba41a4d575cf07ee4555694ace825?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3842,24 +3842,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "domestic",
-      "title": "岐阜の「しまむら」で強盗事件、現金奪い逃走",
+      "title": "中央線快速で人身事故が発生し運転見合わせ",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-06 22:43",
-      "publishedTs": 1796564605,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-90049695-tokaiv-000-1-thumb.jpg?exp=10800",
-      "summary": "岐阜県安八町の衣料品店「しまむら安八店」に刃物のような男が押し入り、女性店員を脅して現金約18万円を奪って逃走しました。客や店員にけがはありません。",
+      "publishedAt": "2026-12-06 22:55",
+      "publishedTs": 1796565300,
+      "image": "https://tse2.mm.bing.net/th?q=%E4%B8%AD%E5%A4%AE%E7%B7%9A%20%E3%81%A7%E4%BA%BA%E8%BA%AB%E4%BA%8B%E6%95%85%20%E9%81%8B%E8%BB%A2%E8%A6%8B%E5%90%88%E3%82%8F%E3%81%9B&w=800&h=450&c=7&rs=1&p=0",
+      "summary": "八王子駅と西八王子駅の間で発生した人身事故の影響により、中央線快速は運転を見合わせています。現在、現地では振替輸送が実施されています。",
       "points": [
-        "岐阜県安八町の「しまむら安八店」で強盗事件が発生",
-        "男が刃物のようなもので女性店員を脅し現金約18万円を奪う",
-        "店員や客など計9人ほどにけが人はなかった"
+        "八王子～西八王子駅間で人身事故が発生",
+        "中央線快速が全線または一部区間で運転見合わせ",
+        "利用客向けに振替輸送を実施中"
       ],
-      "impact": "安全な小売店舗で発生した強盗事件であり、地域の防犯意識の高まりや早期の犯人検挙に向けた警察の捜査に注目が集まります。",
+      "impact": "首都圏の主要な通勤・通学路線であるため、帰宅ラッシュの時間帯などに多くの乗客の移動やスケジュールへ深刻な影響が出ています。",
       "tags": [
-        "しまむら",
-        "強盗事件",
-        "岐阜県"
+        "中央線快速",
+        "人身事故",
+        "運行情報"
       ],
-      "url": "https://news.yahoo.co.jp/articles/eaacdf2143592e4c52f04ca7ea669a4ccab2bb1d?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/84155e779c262eb4a2330f3908eac03d86c6b5ae?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3886,24 +3886,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "business",
-      "title": "懐かしのアメ車テイスト！7人乗りハイエースキャンパー",
+      "title": "ネスレ日本、サンタ型「キットカット」でクリスマス訴求",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-06 21:03",
-      "publishedTs": 1796558580,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-01693581-motorfan-000-1-view.jpg?exp=10800",
-      "summary": "200系ハイエースのカスタムモデルとして、懐かしいアメリカン車風のデザインと7人乗りを実現したキャンパー仕様が注目を集めている。",
+      "publishedAt": "2026-12-06 21:06",
+      "publishedTs": 1796558808,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-00010002-shokuhin-000-1-view.jpg?exp=10800",
+      "summary": "ネスレ日本がサンタ型「キットカット」を通じて手軽にクリスマス気分を楽しめることをアピールし、クリスマスマーケットに初出店した。",
       "points": [
-        "20年以上続くトヨタ200系ハイエースのカスタム車両",
-        "懐かしのアメ車テイストを取り入れたオシャレな外観",
-        "車中泊やアウトドアに適した7人乗りキャンパー仕様"
+        "サンタ型の「キットカット ホリデイサンタ」を展開",
+        "手軽にクリスマス気分を楽しめる点を訴求",
+        "クリスマスマーケットへの初出店で認知拡大を図る"
       ],
-      "impact": "多様化するアウトドアや車中泊のライフスタイルにおいて、個性的なカスタムカーの需要を高める要因になります。",
+      "impact": "冬のギフト市場やイベント需要におけるチョコレート製品の販売戦略に注目が集まります。",
       "tags": [
-        "ハイエース",
-        "キャンピングカー",
-        "カスタム"
+        "ネスレ日本",
+        "キットカット",
+        "クリスマス"
       ],
-      "url": "https://news.yahoo.co.jp/articles/91e3be00afdd39eaf1ebd30474cdad6f5ed32518?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/14691ef16c234b4a0587cb9eceb819499a74f3f6?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3952,24 +3952,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "domestic",
-      "title": "滝川クリステルさんの事故めぐり、小泉防衛相がSNSで謝罪",
+      "title": "岐阜の「しまむら」で強盗事件、現金奪い逃走",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-06 22:28",
-      "publishedTs": 1796563682,
-      "image": "https://tse2.mm.bing.net/th?q=%E6%BB%9D%E5%B7%9D%E3%81%95%E3%82%93%E4%BA%8B%E6%95%85%E3%81%A7%E5%B0%8F%E6%B3%89%E9%98%B2%E8%A1%9B%E7%9B%B8%20X%E3%81%A7%20%E3%81%8A%E3%82%8F%E3%81%B3&w=800&h=450&c=7&rs=1&p=0",
-      "summary": "妻である滝川クリステルさんが起こした駐車場での人身事故を受け、小泉進次郎防衛相が自身の公式Xアカウントを更新し、被害に遭われた方へ向けて心からの謝罪と見舞いの言葉を述べました。",
+      "publishedAt": "2026-12-06 22:43",
+      "publishedTs": 1796564605,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-90049695-tokaiv-000-1-thumb.jpg?exp=10800",
+      "summary": "岐阜県安八町の衣料品店「しまむら安八店」に刃物のような男が押し入り、女性店員を脅して現金約18万円を奪って逃走しました。客や店員にけがはありません。",
       "points": [
-        "妻の事故を受けて小泉防衛相がSNSでコメント",
-        "被害者への真摯な対応と謝罪の意を表明",
-        "公人としての迅速な情報発信と説明責任"
+        "岐阜県安八町の「しまむら安八店」で強盗事件が発生",
+        "男が刃物のようなもので女性店員を脅し現金約18万円を奪う",
+        "店員や客など計9人ほどにけが人はなかった"
       ],
-      "impact": "政治家の家族に起きたトラブルに対する発信として、メディアや世論の関心を集めています。",
+      "impact": "安全な小売店舗で発生した強盗事件であり、地域の防犯意識の高まりや早期の犯人検挙に向けた警察の捜査に注目が集まります。",
       "tags": [
-        "国内",
-        "政治",
-        "事故"
+        "しまむら",
+        "強盗事件",
+        "岐阜県"
       ],
-      "url": "https://news.yahoo.co.jp/articles/d09f298b5ef297b4f1df18699b45a5ec904b365c?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/eaacdf2143592e4c52f04ca7ea669a4ccab2bb1d?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3996,24 +3996,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "business",
-      "title": "バイクの構造解説：エンジンを包み込む「ダブルクレードル」",
+      "title": "懐かしのアメ車テイスト！7人乗りハイエースキャンパー",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-06 20:55",
-      "publishedTs": 1796558100,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-10485491-bikeno-000-1-view.jpg?exp=10800",
-      "summary": "バイクの専門用語である「ダブルクレードルフレーム」の構造や特徴について、分かりやすく解説する企画記事。",
+      "publishedAt": "2026-12-06 21:03",
+      "publishedTs": 1796558580,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-01693581-motorfan-000-1-view.jpg?exp=10800",
+      "summary": "200系ハイエースのカスタムモデルとして、懐かしいアメリカン車風のデザインと7人乗りを実現したキャンパー仕様が注目を集めている。",
       "points": [
-        "バイク用語を解説する専門企画の一環",
-        "エンジンを2本のパイプで包み込むフレーム形式",
-        "オートバイの安定性や剛性に寄与する構造"
+        "20年以上続くトヨタ200系ハイエースのカスタム車両",
+        "懐かしのアメ車テイストを取り入れたオシャレな外観",
+        "車中泊やアウトドアに適した7人乗りキャンパー仕様"
       ],
-      "impact": "バイク愛好家や購入検討者が車両のメカニズムを理解するための基礎知識として役立ちます。",
+      "impact": "多様化するアウトドアや車中泊のライフスタイルにおいて、個性的なカスタムカーの需要を高める要因になります。",
       "tags": [
-        "バイク",
-        "フレーム",
-        "専門用語"
+        "ハイエース",
+        "キャンピングカー",
+        "カスタム"
       ],
-      "url": "https://news.yahoo.co.jp/articles/01fccae8f39c4ec1d408fda5a52509950668436f?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/91e3be00afdd39eaf1ebd30474cdad6f5ed32518?source=rss",
       "isAiEnriched": true
     },
     {
@@ -4062,24 +4062,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "domestic",
-      "title": "会期末迫る国会、消費減税や定数削減巡り与野党が攻防",
+      "title": "滝川クリステルさんの事故めぐり、小泉防衛相がSNSで謝罪",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-06 22:26",
-      "publishedTs": 1796563597,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-00000045-ann-000-1-thumb.jpg?exp=10800",
-      "summary": "臨時国会が12月12日の会期末を迎える中、消費減税法案や衆院議員定数削減法案の成立を巡り、閣僚の政治とカネの問題なども絡み合って与野党の激しい駆け引きが続いています。",
+      "publishedAt": "2026-12-06 22:28",
+      "publishedTs": 1796563682,
+      "image": "https://tse2.mm.bing.net/th?q=%E6%BB%9D%E5%B7%9D%E3%81%95%E3%82%93%E4%BA%8B%E6%95%85%E3%81%A7%E5%B0%8F%E6%B3%89%E9%98%B2%E8%A1%9B%E7%9B%B8%20X%E3%81%A7%20%E3%81%8A%E3%82%8F%E3%81%B3&w=800&h=450&c=7&rs=1&p=0",
+      "summary": "妻である滝川クリステルさんが起こした駐車場での人身事故を受け、小泉進次郎防衛相が自身の公式Xアカウントを更新し、被害に遭われた方へ向けて心からの謝罪と見舞いの言葉を述べました。",
       "points": [
-        "12月12日の会期末に向け重要法案の審議が佳境",
-        "消費減税法案と衆院定数削減法案を巡る与野党の対立",
-        "閣僚のパーティー問題など新事実浮上も影響"
+        "妻の事故を受けて小泉防衛相がSNSでコメント",
+        "被害者への真摯な対応と謝罪の意を表明",
+        "公人としての迅速な情報発信と説明責任"
       ],
-      "impact": "今後の経済政策や政治情勢の行方を左右する重要な国会動向となります。",
+      "impact": "政治家の家族に起きたトラブルに対する発信として、メディアや世論の関心を集めています。",
       "tags": [
         "国内",
         "政治",
-        "経済政策"
+        "事故"
       ],
-      "url": "https://news.yahoo.co.jp/articles/6e1dcdb10ce451d7830135575b43ac24129b84fd?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/d09f298b5ef297b4f1df18699b45a5ec904b365c?source=rss",
       "isAiEnriched": true
     },
     {
@@ -4106,24 +4106,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "business",
-      "title": "日本カー・オブ・ザ・イヤー決定、選考委員が推したEV",
+      "title": "バイクの構造解説：エンジンを包み込む「ダブルクレードル」",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-06 20:54",
-      "publishedTs": 1796558050,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-01697370-motorfan-000-1-view.jpg?exp=10800",
-      "summary": "2026-2027日本カー・オブ・ザ・イヤーに日産エルグランドが選ばれた一方、選考委員が個別に注目した車種とその理由を語る。",
+      "publishedAt": "2026-12-06 20:55",
+      "publishedTs": 1796558100,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-10485491-bikeno-000-1-view.jpg?exp=10800",
+      "summary": "バイクの専門用語である「ダブルクレードルフレーム」の構造や特徴について、分かりやすく解説する企画記事。",
       "points": [
-        "イヤーカーは日産エルグランドに決定",
-        "選考委員の瀬在仁志氏はスズキの軽乗用EV「e SKY」を高評価",
-        "車の「重さ」や「コンセプトの達成度」を選考基準に重視"
+        "バイク用語を解説する専門企画の一環",
+        "エンジンを2本のパイプで包み込むフレーム形式",
+        "オートバイの安定性や剛性に寄与する構造"
       ],
-      "impact": "自動車業界における最新のトレンドや、電動化・環境性能に対する評価の多様性を示す話題となっています。",
+      "impact": "バイク愛好家や購入検討者が車両のメカニズムを理解するための基礎知識として役立ちます。",
       "tags": [
-        "カー・オブ・ザ・イヤー",
-        "日産",
-        "スズキ"
+        "バイク",
+        "フレーム",
+        "専門用語"
       ],
-      "url": "https://news.yahoo.co.jp/articles/64d84f4c5248b3199f0a82f6484a42521d37eab9?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/01fccae8f39c4ec1d408fda5a52509950668436f?source=rss",
       "isAiEnriched": true
     },
     {
@@ -4150,24 +4150,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "domestic",
-      "title": "茨城県議選で与野党幹部が熱弁、選挙サンデーで支持訴え",
+      "title": "会期末迫る国会、消費減税や定数削減巡り与野党が攻防",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-06 21:52",
-      "publishedTs": 1796561574,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-00000140-san-000-1-view.jpg?exp=10800",
-      "summary": "13日投開票を控える茨城県議選の期間中で唯一の日曜日となった6日、自民、国民、共産などの与野党幹部が県内各地に駆けつけ、休日を過ごす有権者に向けて激しい支持拡大の訴えを行いました。",
+      "publishedAt": "2026-12-06 22:26",
+      "publishedTs": 1796563597,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-00000045-ann-000-1-thumb.jpg?exp=10800",
+      "summary": "臨時国会が12月12日の会期末を迎える中、消費減税法案や衆院議員定数削減法案の成立を巡り、閣僚の政治とカネの問題なども絡み合って与野党の激しい駆け引きが続いています。",
       "points": [
-        "茨城県議選が13日の投開票に向けて終盤戦へ突入",
-        "選挙期間中唯一の日曜日に与野党幹部が続々と応援に",
-        "有権者に向けて各党の政策やアピール合戦が展開"
+        "12月12日の会期末に向け重要法案の審議が佳境",
+        "消費減税法案と衆院定数削減法案を巡る与野党の対立",
+        "閣僚のパーティー問題など新事実浮上も影響"
       ],
-      "impact": "今後の国政選挙への前哨戦としても注目される地方選挙の動向を示します。",
+      "impact": "今後の経済政策や政治情勢の行方を左右する重要な国会動向となります。",
       "tags": [
         "国内",
         "政治",
-        "選挙"
+        "経済政策"
       ],
-      "url": "https://news.yahoo.co.jp/articles/d86da37eee840fe4638f4b28ee0db1ac4e769300?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/6e1dcdb10ce451d7830135575b43ac24129b84fd?source=rss",
       "isAiEnriched": true
     },
     {
@@ -4194,24 +4194,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "business",
-      "title": "なぜ「走り屋」は公道に集まるのか？30年前の論文が指摘",
+      "title": "日本カー・オブ・ザ・イヤー決定、選考委員が推したEV",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-06 20:51",
-      "publishedTs": 1796557860,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-10127544-merkmal-000-1-view.jpg?exp=10800",
-      "summary": "阪奈道路での危険な集団走行による摘発を受け、サーキットの維持費などの金銭的負担を理由に公道を選ぶ走り屋の心理と構造的な問題に迫る。",
+      "publishedAt": "2026-12-06 20:54",
+      "publishedTs": 1796558050,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-01697370-motorfan-000-1-view.jpg?exp=10800",
+      "summary": "2026-2027日本カー・オブ・ザ・イヤーに日産エルグランドが選ばれた一方、選考委員が個別に注目した車種とその理由を語る。",
       "points": [
-        "大阪と奈良を結ぶ阪奈道路で男女38人が摘発される",
-        "「サーキット場は金がかかる」という供述が浮上",
-        "昭和や平成から続く公道暴走問題の深層を考察"
+        "イヤーカーは日産エルグランドに決定",
+        "選考委員の瀬在仁志氏はスズキの軽乗用EV「e SKY」を高評価",
+        "車の「重さ」や「コンセプトの達成度」を選考基準に重視"
       ],
-      "impact": "モータースポーツのインフラ環境や、若年層の交通安全意識をめぐる社会的な課題を浮き彫りにしています。",
+      "impact": "自動車業界における最新のトレンドや、電動化・環境性能に対する評価の多様性を示す話題となっています。",
       "tags": [
-        "走り屋",
-        "モータースポーツ",
-        "社会問題"
+        "カー・オブ・ザ・イヤー",
+        "日産",
+        "スズキ"
       ],
-      "url": "https://news.yahoo.co.jp/articles/0237ec65e8140ac8885a6a458256d4a6f0463397?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/64d84f4c5248b3199f0a82f6484a42521d37eab9?source=rss",
       "isAiEnriched": true
     },
     {
@@ -4238,24 +4238,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "domestic",
-      "title": "西日本中心に大雨、熊本や佐賀で土砂崩れや浸水が発生",
+      "title": "茨城県議選で与野党幹部が熱弁、選挙サンデーで支持訴え",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-06 21:02",
-      "publishedTs": 1796558577,
-      "image": "https://tse2.mm.bing.net/th?q=%E7%86%8A%E6%9C%AC%E3%81%A8%E4%BD%90%E8%B3%80%20%E5%9C%9F%E7%A0%82%E5%B4%A9%E3%82%8C%E3%82%84%E6%B5%B8%E6%B0%B4%20%E8%A5%BF%E6%97%A5%E6%9C%AC%E4%B8%AD%E5%BF%83%E3%81%AB%E5%A4%A7%E9%9B%A8%20%E4%BA%BA%E7%9A%84%E8%A2%AB%E5%AE%B3%E3%81%AA%E3%81%97&w=800&h=450&c=7&rs=1&p=0",
-      "summary": "西日本を襲った大雨の影響で熊本県や佐賀県で土砂崩れや浸水被害が発生したが、幸いにも人的被害は報告されていない。",
+      "publishedAt": "2026-12-06 21:52",
+      "publishedTs": 1796561574,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-00000140-san-000-1-view.jpg?exp=10800",
+      "summary": "13日投開票を控える茨城県議選の期間中で唯一の日曜日となった6日、自民、国民、共産などの与野党幹部が県内各地に駆けつけ、休日を過ごす有権者に向けて激しい支持拡大の訴えを行いました。",
       "points": [
-        "西日本を中心とした大雨の影響による災害",
-        "熊本県で土砂崩れ、佐賀県で河川の氾濫による浸水が発生",
-        "住民の救助活動が行われ、人的被害はなし"
+        "茨城県議選が13日の投開票に向けて終盤戦へ突入",
+        "選挙期間中唯一の日曜日に与野党幹部が続々と応援に",
+        "有権者に向けて各党の政策やアピール合戦が展開"
       ],
-      "impact": "局地的な大雨によるインフラへの影響や、今後の気象情報に対する警戒の重要性を再認識させられます。",
+      "impact": "今後の国政選挙への前哨戦としても注目される地方選挙の動向を示します。",
       "tags": [
-        "大雨",
-        "災害",
-        "気象情報"
+        "国内",
+        "政治",
+        "選挙"
       ],
-      "url": "https://news.yahoo.co.jp/articles/e940478543808714e454b73375fd5de747df8787?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/d86da37eee840fe4638f4b28ee0db1ac4e769300?source=rss",
       "isAiEnriched": true
     },
     {
@@ -4282,24 +4282,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "business",
-      "title": "ディーゼルの2026年下半期アウター、風合い再構築の4選",
+      "title": "なぜ「走り屋」は公道に集まるのか？30年前の論文が指摘",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-06 20:40",
-      "publishedTs": 1796557213,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-00010002-gqjapan-000-1-view.jpg?exp=10800",
-      "summary": "ディーゼルの2026年秋冬アウターは、ヴィンテージの風合いを加工とプリントで再現しつつ、柄や素材感で大胆に表現したアイテムが登場。フェイクファーブルゾンやデニム風ダウンなど注目モデル4着が紹介されています。",
+      "publishedAt": "2026-12-06 20:51",
+      "publishedTs": 1796557860,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-10127544-merkmal-000-1-view.jpg?exp=10800",
+      "summary": "阪奈道路での危険な集団走行による摘発を受け、サーキットの維持費などの金銭的負担を理由に公道を選ぶ走り屋の心理と構造的な問題に迫る。",
       "points": [
-        "ヴィンテージの風合いを加工やプリントでリアルに再現",
-        "フェイクファーブルゾンなど大胆なデザインが特徴",
-        "デニムの色落ちを写し取ったダウンジャケットも登場"
+        "大阪と奈良を結ぶ阪奈道路で男女38人が摘発される",
+        "「サーキット場は金がかかる」という供述が浮上",
+        "昭和や平成から続く公道暴走問題の深層を考察"
       ],
-      "impact": "秋冬のトレンドファッションやハイブランドの新作アウターに注目する消費者の購買意欲を刺激する情報です。",
+      "impact": "モータースポーツのインフラ環境や、若年層の交通安全意識をめぐる社会的な課題を浮き彫りにしています。",
       "tags": [
-        "ディーゼル",
-        "ファッション",
-        "アウター"
+        "走り屋",
+        "モータースポーツ",
+        "社会問題"
       ],
-      "url": "https://news.yahoo.co.jp/articles/ac7a5539d125330a01d060884ff4a6c3e60a27c6?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/0237ec65e8140ac8885a6a458256d4a6f0463397?source=rss",
       "isAiEnriched": true
     },
     {
@@ -4326,24 +4326,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "domestic",
-      "title": "米側、11月の会合で日本の防衛費規模に不満を伝達",
+      "title": "西日本中心に大雨、熊本や佐賀で土砂崩れや浸水が発生",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-06 21:00",
-      "publishedTs": 1796558403,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-00000100-kyodonews-000-5-view.jpg?pri=l&w=640&h=422&exp=10800",
-      "summary": "米国防総省の高官が11月の非公開会合で、日本が検討する27年度からの防衛費総額の規模について不十分であるとの認識を示した。",
+      "publishedAt": "2026-12-06 21:02",
+      "publishedTs": 1796558577,
+      "image": "https://tse2.mm.bing.net/th?q=%E7%86%8A%E6%9C%AC%E3%81%A8%E4%BD%90%E8%B3%80%20%E5%9C%9F%E7%A0%82%E5%B4%A9%E3%82%8C%E3%82%84%E6%B5%B8%E6%B0%B4%20%E8%A5%BF%E6%97%A5%E6%9C%AC%E4%B8%AD%E5%BF%83%E3%81%AB%E5%A4%A7%E9%9B%A8%20%E4%BA%BA%E7%9A%84%E8%A2%AB%E5%AE%B3%E3%81%AA%E3%81%97&w=800&h=450&c=7&rs=1&p=0",
+      "summary": "西日本を襲った大雨の影響で熊本県や佐賀県で土砂崩れや浸水被害が発生したが、幸いにも人的被害は報告されていない。",
       "points": [
-        "11月下旬に米国防総省高官と日本政府当局者が会合を実施",
-        "2027年度からの5年間の防衛費総額について協議",
-        "日本側が検討する規模に対して米国側が不満を伝達"
+        "西日本を中心とした大雨の影響による災害",
+        "熊本県で土砂崩れ、佐賀県で河川の氾濫による浸水が発生",
+        "住民の救助活動が行われ、人的被害はなし"
       ],
-      "impact": "今後の日米安全保障協力や日本の防衛予算編成の行方に大きな影響を与える可能性があります。",
+      "impact": "局地的な大雨によるインフラへの影響や、今後の気象情報に対する警戒の重要性を再認識させられます。",
       "tags": [
-        "防衛費",
-        "アメリカ",
-        "政治"
+        "大雨",
+        "災害",
+        "気象情報"
       ],
-      "url": "https://news.yahoo.co.jp/articles/d1739f7d806ba787390d2510b8cc6cb831a181c2?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/e940478543808714e454b73375fd5de747df8787?source=rss",
       "isAiEnriched": true
     },
     {
@@ -4370,24 +4370,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "business",
-      "title": "マセラティ新型「グランカブリオ」試乗、軽快な走りの魅力",
+      "title": "ディーゼルの2026年下半期アウター、風合い再構築の4選",
       "source": "Yahoo!ニュース",
       "publishedAt": "2026-12-06 20:40",
-      "publishedTs": 1796557200,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-10481240-vague-000-1-view.jpg?exp=10800",
-      "summary": "マセラティの新型オープンカー「グランカブリオ」の試乗レポート。全長5mを超える高級オープンカーでありながら、ライトウェイトスポーツカーのように軽快で身のこなしの良い走行性能を実現している点が評価されています。",
+      "publishedTs": 1796557213,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-00010002-gqjapan-000-1-view.jpg?exp=10800",
+      "summary": "ディーゼルの2026年秋冬アウターは、ヴィンテージの風合いを加工とプリントで再現しつつ、柄や素材感で大胆に表現したアイテムが登場。フェイクファーブルゾンやデニム風ダウンなど注目モデル4着が紹介されています。",
       "points": [
-        "全長5mの大型高級オープンカーでありながら軽快な走り",
-        "スポーツカー並みの優れたハンドリング性能を発揮",
-        "イタリア車特有の魅力と高い実用性を両立"
+        "ヴィンテージの風合いを加工やプリントでリアルに再現",
+        "フェイクファーブルゾンなど大胆なデザインが特徴",
+        "デニムの色落ちを写し取ったダウンジャケットも登場"
       ],
-      "impact": "高級輸入車やスポーツカーの市場において、ラグジュアリー性と走行性能を妥協なく追求したモデルとして車好きの注目を集めます。",
+      "impact": "秋冬のトレンドファッションやハイブランドの新作アウターに注目する消費者の購買意欲を刺激する情報です。",
       "tags": [
-        "マセラティ",
-        "グランカブリオ",
-        "試乗記"
+        "ディーゼル",
+        "ファッション",
+        "アウター"
       ],
-      "url": "https://news.yahoo.co.jp/articles/081d61de48daa7df39612fec2a0f754354fa95e1?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/ac7a5539d125330a01d060884ff4a6c3e60a27c6?source=rss",
       "isAiEnriched": true
     },
     {
@@ -4414,24 +4414,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "domestic",
-      "title": "政治資金報告書のオンライン提出、国会議員の8割が紙",
+      "title": "米側、11月の会合で日本の防衛費規模に不満を伝達",
       "source": "Yahoo!ニュース",
       "publishedAt": "2026-12-06 21:00",
-      "publishedTs": 1796558400,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-00000099-kyodonews-000-3-view.jpg?pri=l&w=640&h=462&exp=10800",
-      "summary": "総務省が公表したデータによると、国会議員の政治資金収支報告書について、オンライン提出の割合が低迷し8割が紙で提出していたことが分かった。",
+      "publishedTs": 1796558403,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-00000100-kyodonews-000-5-view.jpg?pri=l&w=640&h=422&exp=10800",
+      "summary": "米国防総省の高官が11月の非公開会合で、日本が検討する27年度からの防衛費総額の規模について不十分であるとの認識を示した。",
       "points": [
-        "衆参議員の2025年分政治資金収支報告書の提出状況が判明",
-        "全ての関連団体でオンライン提出したのはわずか133人",
-        "全体の約8割が依然として紙での提出を選択"
+        "11月下旬に米国防総省高官と日本政府当局者が会合を実施",
+        "2027年度からの5年間の防衛費総額について協議",
+        "日本側が検討する規模に対して米国側が不満を伝達"
       ],
-      "impact": "政治のデジタル化や透明性確保に向けた取り組みの遅れが指摘され、今後の行政改革の議論に影響を与えます。",
+      "impact": "今後の日米安全保障協力や日本の防衛予算編成の行方に大きな影響を与える可能性があります。",
       "tags": [
-        "政治資金",
-        "国会議員",
-        "デジタル化"
+        "防衛費",
+        "アメリカ",
+        "政治"
       ],
-      "url": "https://news.yahoo.co.jp/articles/b91fe2f3012d8460eaa61e3b3725d48ed15e1ebc?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/d1739f7d806ba787390d2510b8cc6cb831a181c2?source=rss",
       "isAiEnriched": true
     },
     {
@@ -4458,24 +4458,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "business",
-      "title": "三菱の新型「パジェロ」がまもなく発売へ 本格四駆に注目",
+      "title": "マセラティ新型「グランカブリオ」試乗、軽快な走りの魅力",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-06 20:30",
-      "publishedTs": 1796556600,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-01147681-kurumans-000-1-view.jpg?exp=10800",
-      "summary": "街乗り向けのSUVが数多く登場する中、全長4.9mのボディと7人乗りを備えた三菱の新型「パジェロ」がまもなく発売されます。険しい山道や雪道に対応する本格的な四駆性能に大きな注目が集まっています。",
+      "publishedAt": "2026-12-06 20:40",
+      "publishedTs": 1796557200,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-10481240-vague-000-1-view.jpg?exp=10800",
+      "summary": "マセラティの新型オープンカー「グランカブリオ」の試乗レポート。全長5mを超える高級オープンカーでありながら、ライトウェイトスポーツカーのように軽快で身のこなしの良い走行性能を実現している点が評価されています。",
       "points": [
-        "三菱の本格派SUV新型「パジェロ」がまもなく発売",
-        "全長4.9mの大型ボディと7人乗り仕様を採用",
-        "悪路走破性に優れた本格四駆として高い期待値"
+        "全長5mの大型高級オープンカーでありながら軽快な走り",
+        "スポーツカー並みの優れたハンドリング性能を発揮",
+        "イタリア車特有の魅力と高い実用性を両立"
       ],
-      "impact": "本格的なオフロード走行を楽しみたい愛好家や、大型SUV市場の動向に大きな影響を与える注目の新車です。",
+      "impact": "高級輸入車やスポーツカーの市場において、ラグジュアリー性と走行性能を妥協なく追求したモデルとして車好きの注目を集めます。",
       "tags": [
-        "三菱自動車",
-        "パジェロ",
-        "SUV"
+        "マセラティ",
+        "グランカブリオ",
+        "試乗記"
       ],
-      "url": "https://news.yahoo.co.jp/articles/9a33182cdd989314e1cc034603e1e7d29457fea4?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/081d61de48daa7df39612fec2a0f754354fa95e1?source=rss",
       "isAiEnriched": true
     },
     {
