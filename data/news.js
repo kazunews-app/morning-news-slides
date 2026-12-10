@@ -1,366 +1,366 @@
 window.NEWS_DATA = {
   "date": "2026年12月11日 (金)",
-  "updatedAt": "2026-12-11 02:36",
+  "updatedAt": "2026-12-11 03:56",
   "title": "TREND NEWS",
   "keywords": [
-    "ノーベル化学賞",
-    "ニューヨーク株式市場",
-    "マクドナルド",
-    "無印良品",
-    "井林国土交通大臣"
+    "タンタラの詩",
+    "パルワールド",
+    "バイオメタン",
+    "水曜日のダウンタウン",
+    "ノーベル賞授賞式"
   ],
   "weatherCities": [
     {
       "name": "札幌",
       "region": "北海道",
-      "temp": -11,
+      "temp": -6,
       "code": 3,
-      "wind": 1,
-      "maxTemp": -3,
-      "minTemp": -11,
-      "pop": 51,
+      "wind": 4,
+      "maxTemp": 0,
+      "minTemp": -6,
+      "pop": 20,
       "hourly": [
         {
-          "time": "02:00",
-          "code": 45,
-          "temp": -11,
-          "pop": 0
-        },
-        {
-          "time": "05:00",
-          "code": 3,
-          "temp": -10,
-          "pop": 1
-        },
-        {
-          "time": "08:00",
-          "code": 45,
-          "temp": -9,
-          "pop": 3
-        },
-        {
-          "time": "11:00",
-          "code": 3,
-          "temp": -5,
-          "pop": 38
-        },
-        {
-          "time": "14:00",
-          "code": 3,
-          "temp": -3,
-          "pop": 47
-        },
-        {
-          "time": "17:00",
-          "code": 3,
-          "temp": -4,
-          "pop": 18
-        },
-        {
-          "time": "20:00",
+          "time": "03:00",
           "code": 3,
           "temp": -6,
-          "pop": 13
+          "pop": 20
         },
         {
-          "time": "23:00",
-          "code": 71,
-          "temp": -5,
-          "pop": 18
+          "time": "06:00",
+          "code": 3,
+          "temp": -4,
+          "pop": 20
+        },
+        {
+          "time": "09:00",
+          "code": 3,
+          "temp": -2,
+          "pop": 20
+        },
+        {
+          "time": "12:00",
+          "code": 3,
+          "temp": -1,
+          "pop": 20
+        },
+        {
+          "time": "15:00",
+          "code": 3,
+          "temp": 0,
+          "pop": 20
+        },
+        {
+          "time": "18:00",
+          "code": 3,
+          "temp": -2,
+          "pop": 20
+        },
+        {
+          "time": "21:00",
+          "code": 3,
+          "temp": -4,
+          "pop": 20
+        },
+        {
+          "time": "00:00",
+          "code": 3,
+          "temp": -6,
+          "pop": 20
         }
       ],
       "daily": [
         {
           "date": "12/11",
           "dow": "今日",
-          "code": 71,
-          "maxTemp": -3,
-          "minTemp": -11,
-          "pop": 51
+          "code": 3,
+          "maxTemp": 0,
+          "minTemp": -6,
+          "pop": 20
         },
         {
           "date": "12/12",
           "dow": "明日",
-          "code": 73,
-          "maxTemp": -1,
-          "minTemp": -12,
-          "pop": 53
+          "code": 3,
+          "maxTemp": 0,
+          "minTemp": -4,
+          "pop": 60
         },
         {
           "date": "12/13",
           "dow": "日",
-          "code": 45,
-          "maxTemp": -1,
-          "minTemp": -12,
-          "pop": 10
+          "code": 3,
+          "maxTemp": 0,
+          "minTemp": -3,
+          "pop": 50
         },
         {
           "date": "12/14",
           "dow": "月",
-          "code": 85,
+          "code": 3,
           "maxTemp": -2,
-          "minTemp": -10,
-          "pop": 80
+          "minTemp": -4,
+          "pop": 50
         },
         {
           "date": "12/15",
           "dow": "火",
-          "code": 85,
-          "maxTemp": -5,
-          "minTemp": -13,
-          "pop": 80
+          "code": 3,
+          "maxTemp": -1,
+          "minTemp": -6,
+          "pop": 50
         },
         {
           "date": "12/16",
           "dow": "水",
-          "code": 45,
-          "maxTemp": -2,
-          "minTemp": -16,
-          "pop": 2
+          "code": 3,
+          "maxTemp": 3,
+          "minTemp": -5,
+          "pop": 50
         },
         {
           "date": "12/17",
           "dow": "木",
-          "code": 51,
-          "maxTemp": 2,
-          "minTemp": -15,
-          "pop": 68
+          "code": 3,
+          "maxTemp": 5,
+          "minTemp": -4,
+          "pop": 50
         }
       ]
     },
     {
       "name": "仙台",
       "region": "東北",
-      "temp": 2,
-      "code": 51,
-      "wind": 7,
-      "maxTemp": 8,
-      "minTemp": 2,
-      "pop": 100,
+      "temp": 4,
+      "code": 61,
+      "wind": 4,
+      "maxTemp": 10,
+      "minTemp": 3,
+      "pop": 80,
       "hourly": [
         {
-          "time": "02:00",
-          "code": 53,
-          "temp": 2,
-          "pop": 100
-        },
-        {
-          "time": "05:00",
-          "code": 51,
-          "temp": 3,
-          "pop": 100
-        },
-        {
-          "time": "08:00",
-          "code": 2,
+          "time": "03:00",
+          "code": 61,
           "temp": 4,
-          "pop": 88
+          "pop": 80
         },
         {
-          "time": "11:00",
-          "code": 3,
-          "temp": 6,
-          "pop": 24
+          "time": "06:00",
+          "code": 61,
+          "temp": 5,
+          "pop": 80
         },
         {
-          "time": "14:00",
-          "code": 1,
+          "time": "09:00",
+          "code": 61,
           "temp": 7,
-          "pop": 6
+          "pop": 80
         },
         {
-          "time": "17:00",
-          "code": 0,
+          "time": "12:00",
+          "code": 61,
+          "temp": 9,
+          "pop": 80
+        },
+        {
+          "time": "15:00",
+          "code": 61,
+          "temp": 9,
+          "pop": 80
+        },
+        {
+          "time": "18:00",
+          "code": 61,
+          "temp": 8,
+          "pop": 80
+        },
+        {
+          "time": "21:00",
+          "code": 61,
           "temp": 6,
-          "pop": 3
+          "pop": 80
         },
         {
-          "time": "20:00",
-          "code": 3,
-          "temp": 5,
-          "pop": 0
-        },
-        {
-          "time": "23:00",
-          "code": 2,
-          "temp": 5,
-          "pop": 0
+          "time": "00:00",
+          "code": 61,
+          "temp": 3,
+          "pop": 80
         }
       ],
       "daily": [
         {
           "date": "12/11",
           "dow": "今日",
-          "code": 61,
-          "maxTemp": 8,
-          "minTemp": 2,
-          "pop": 100
+          "code": 3,
+          "maxTemp": 10,
+          "minTemp": 3,
+          "pop": 80
         },
         {
           "date": "12/12",
           "dow": "明日",
-          "code": 53,
-          "maxTemp": 6,
-          "minTemp": 2,
-          "pop": 37
+          "code": 3,
+          "maxTemp": 10,
+          "minTemp": 3,
+          "pop": 30
         },
         {
           "date": "12/13",
           "dow": "日",
-          "code": 2,
-          "maxTemp": 8,
-          "minTemp": 1,
-          "pop": 0
+          "code": 3,
+          "maxTemp": 9,
+          "minTemp": 2,
+          "pop": 20
         },
         {
           "date": "12/14",
           "dow": "月",
-          "code": 51,
+          "code": 3,
           "maxTemp": 6,
           "minTemp": 1,
-          "pop": 77
+          "pop": 60
         },
         {
           "date": "12/15",
           "dow": "火",
-          "code": 2,
-          "maxTemp": 6,
-          "minTemp": -4,
-          "pop": 4
+          "code": 1,
+          "maxTemp": 5,
+          "minTemp": 0,
+          "pop": 20
         },
         {
           "date": "12/16",
           "dow": "水",
-          "code": 3,
-          "maxTemp": 7,
-          "minTemp": -5,
-          "pop": 6
+          "code": 1,
+          "maxTemp": 8,
+          "minTemp": -1,
+          "pop": 20
         },
         {
           "date": "12/17",
           "dow": "木",
-          "code": 53,
-          "maxTemp": 9,
-          "minTemp": 2,
-          "pop": 76
+          "code": 3,
+          "maxTemp": 10,
+          "minTemp": 1,
+          "pop": 50
         }
       ]
     },
     {
       "name": "新潟",
       "region": "北陸",
-      "temp": 7,
-      "code": 53,
-      "wind": 17,
-      "maxTemp": 13,
-      "minTemp": 7,
-      "pop": 98,
+      "temp": 6,
+      "code": 61,
+      "wind": 4,
+      "maxTemp": 12,
+      "minTemp": 5,
+      "pop": 90,
       "hourly": [
         {
-          "time": "02:00",
-          "code": 53,
+          "time": "03:00",
+          "code": 61,
+          "temp": 6,
+          "pop": 90
+        },
+        {
+          "time": "06:00",
+          "code": 61,
           "temp": 7,
           "pop": 90
         },
         {
-          "time": "05:00",
-          "code": 51,
-          "temp": 7,
-          "pop": 88
+          "time": "09:00",
+          "code": 61,
+          "temp": 9,
+          "pop": 90
         },
         {
-          "time": "08:00",
-          "code": 2,
+          "time": "12:00",
+          "code": 61,
+          "temp": 11,
+          "pop": 90
+        },
+        {
+          "time": "15:00",
+          "code": 61,
+          "temp": 11,
+          "pop": 90
+        },
+        {
+          "time": "18:00",
+          "code": 61,
+          "temp": 10,
+          "pop": 90
+        },
+        {
+          "time": "21:00",
+          "code": 61,
           "temp": 8,
-          "pop": 50
+          "pop": 90
         },
         {
-          "time": "11:00",
-          "code": 2,
-          "temp": 11,
-          "pop": 42
-        },
-        {
-          "time": "14:00",
-          "code": 2,
-          "temp": 13,
-          "pop": 87
-        },
-        {
-          "time": "17:00",
-          "code": 51,
-          "temp": 12,
-          "pop": 85
-        },
-        {
-          "time": "20:00",
-          "code": 1,
-          "temp": 11,
-          "pop": 29
-        },
-        {
-          "time": "23:00",
-          "code": 2,
-          "temp": 11,
-          "pop": 3
+          "time": "00:00",
+          "code": 61,
+          "temp": 5,
+          "pop": 90
         }
       ],
       "daily": [
         {
           "date": "12/11",
           "dow": "今日",
-          "code": 61,
-          "maxTemp": 13,
-          "minTemp": 7,
-          "pop": 98
+          "code": 3,
+          "maxTemp": 12,
+          "minTemp": 5,
+          "pop": 90
         },
         {
           "date": "12/12",
           "dow": "明日",
           "code": 61,
-          "maxTemp": 10,
-          "minTemp": 7,
-          "pop": 68
+          "maxTemp": 11,
+          "minTemp": 5,
+          "pop": 70
         },
         {
           "date": "12/13",
           "dow": "日",
-          "code": 2,
-          "maxTemp": 9,
-          "minTemp": 5,
-          "pop": 6
+          "code": 3,
+          "maxTemp": 10,
+          "minTemp": 4,
+          "pop": 30
         },
         {
           "date": "12/14",
           "dow": "月",
-          "code": 51,
-          "maxTemp": 9,
+          "code": 3,
+          "maxTemp": 8,
           "minTemp": 4,
-          "pop": 85
+          "pop": 70
         },
         {
           "date": "12/15",
           "dow": "火",
-          "code": 51,
-          "maxTemp": 6,
+          "code": 3,
+          "maxTemp": 7,
           "minTemp": 2,
-          "pop": 31
+          "pop": 50
         },
         {
           "date": "12/16",
           "dow": "水",
           "code": 3,
-          "maxTemp": 8,
-          "minTemp": 0,
-          "pop": 8
+          "maxTemp": 10,
+          "minTemp": 2,
+          "pop": 40
         },
         {
           "date": "12/17",
           "dow": "木",
-          "code": 53,
-          "maxTemp": 15,
-          "minTemp": 5,
-          "pop": 86
+          "code": 3,
+          "maxTemp": 11,
+          "minTemp": 3,
+          "pop": 50
         }
       ]
     },
@@ -368,767 +368,767 @@ window.NEWS_DATA = {
       "name": "金沢",
       "region": "北陸",
       "temp": 10,
-      "code": 51,
-      "wind": 5,
-      "maxTemp": 13,
-      "minTemp": 9,
-      "pop": 100,
+      "code": 61,
+      "wind": 4,
+      "maxTemp": 14,
+      "minTemp": 7,
+      "pop": 90,
       "hourly": [
         {
-          "time": "02:00",
-          "code": 51,
-          "temp": 10,
-          "pop": 72
+          "time": "03:00",
+          "code": 61,
+          "temp": 8,
+          "pop": 90
         },
         {
-          "time": "05:00",
-          "code": 51,
-          "temp": 10,
-          "pop": 86
+          "time": "06:00",
+          "code": 61,
+          "temp": 9,
+          "pop": 90
         },
         {
-          "time": "08:00",
-          "code": 51,
+          "time": "09:00",
+          "code": 61,
+          "temp": 11,
+          "pop": 90
+        },
+        {
+          "time": "12:00",
+          "code": 61,
+          "temp": 13,
+          "pop": 90
+        },
+        {
+          "time": "15:00",
+          "code": 61,
+          "temp": 13,
+          "pop": 90
+        },
+        {
+          "time": "18:00",
+          "code": 61,
+          "temp": 12,
+          "pop": 90
+        },
+        {
+          "time": "21:00",
+          "code": 61,
           "temp": 10,
           "pop": 90
         },
         {
-          "time": "11:00",
-          "code": 3,
-          "temp": 11,
-          "pop": 100
-        },
-        {
-          "time": "14:00",
-          "code": 2,
-          "temp": 13,
-          "pop": 72
-        },
-        {
-          "time": "17:00",
-          "code": 2,
-          "temp": 11,
-          "pop": 18
-        },
-        {
-          "time": "20:00",
-          "code": 2,
-          "temp": 10,
-          "pop": 0
-        },
-        {
-          "time": "23:00",
-          "code": 1,
-          "temp": 9,
-          "pop": 3
+          "time": "00:00",
+          "code": 61,
+          "temp": 7,
+          "pop": 90
         }
       ],
       "daily": [
         {
           "date": "12/11",
           "dow": "今日",
-          "code": 53,
-          "maxTemp": 13,
-          "minTemp": 9,
-          "pop": 100
+          "code": 3,
+          "maxTemp": 14,
+          "minTemp": 7,
+          "pop": 90
         },
         {
           "date": "12/12",
           "dow": "明日",
-          "code": 51,
+          "code": 3,
           "maxTemp": 13,
-          "minTemp": 6,
-          "pop": 78
+          "minTemp": 7,
+          "pop": 70
         },
         {
           "date": "12/13",
           "dow": "日",
           "code": 3,
-          "maxTemp": 12,
+          "maxTemp": 13,
           "minTemp": 6,
-          "pop": 14
+          "pop": 30
         },
         {
           "date": "12/14",
           "dow": "月",
-          "code": 61,
+          "code": 3,
           "maxTemp": 10,
-          "minTemp": 6,
-          "pop": 98
+          "minTemp": 5,
+          "pop": 70
         },
         {
           "date": "12/15",
           "dow": "火",
           "code": 3,
           "maxTemp": 8,
-          "minTemp": 4,
-          "pop": 86
+          "minTemp": 5,
+          "pop": 50
         },
         {
           "date": "12/16",
           "dow": "水",
           "code": 3,
           "maxTemp": 11,
-          "minTemp": 3,
-          "pop": 22
+          "minTemp": 4,
+          "pop": 40
         },
         {
           "date": "12/17",
           "dow": "木",
-          "code": 80,
-          "maxTemp": 16,
-          "minTemp": 4,
-          "pop": 90
+          "code": 3,
+          "maxTemp": 13,
+          "minTemp": 6,
+          "pop": 50
         }
       ]
     },
     {
       "name": "東京",
       "region": "関東",
-      "temp": 6,
-      "code": 51,
-      "wind": 9,
-      "maxTemp": 13,
-      "minTemp": 6,
-      "pop": 100,
+      "temp": 8,
+      "code": 61,
+      "wind": 4,
+      "maxTemp": 14,
+      "minTemp": 8,
+      "pop": 70,
       "hourly": [
         {
-          "time": "02:00",
-          "code": 2,
-          "temp": 6,
-          "pop": 52
+          "time": "03:00",
+          "code": 61,
+          "temp": 8,
+          "pop": 70
         },
         {
-          "time": "05:00",
-          "code": 2,
-          "temp": 6,
-          "pop": 11
-        },
-        {
-          "time": "08:00",
-          "code": 1,
-          "temp": 7,
-          "pop": 1
-        },
-        {
-          "time": "11:00",
-          "code": 1,
+          "time": "06:00",
+          "code": 61,
           "temp": 10,
-          "pop": 0
+          "pop": 70
         },
         {
-          "time": "14:00",
-          "code": 1,
-          "temp": 13,
-          "pop": 0
-        },
-        {
-          "time": "17:00",
-          "code": 2,
+          "time": "09:00",
+          "code": 61,
           "temp": 12,
-          "pop": 0
+          "pop": 70
         },
         {
-          "time": "20:00",
-          "code": 2,
-          "temp": 11,
-          "pop": 0
+          "time": "12:00",
+          "code": 61,
+          "temp": 13,
+          "pop": 70
         },
         {
-          "time": "23:00",
-          "code": 1,
+          "time": "15:00",
+          "code": 61,
+          "temp": 14,
+          "pop": 70
+        },
+        {
+          "time": "18:00",
+          "code": 61,
+          "temp": 12,
+          "pop": 70
+        },
+        {
+          "time": "21:00",
+          "code": 61,
           "temp": 10,
-          "pop": 4
+          "pop": 70
+        },
+        {
+          "time": "00:00",
+          "code": 61,
+          "temp": 8,
+          "pop": 70
         }
       ],
       "daily": [
         {
           "date": "12/11",
           "dow": "今日",
-          "code": 51,
-          "maxTemp": 13,
-          "minTemp": 6,
-          "pop": 100
+          "code": 3,
+          "maxTemp": 14,
+          "minTemp": 8,
+          "pop": 70
         },
         {
           "date": "12/12",
           "dow": "明日",
-          "code": 2,
+          "code": 3,
           "maxTemp": 14,
           "minTemp": 8,
-          "pop": 16
+          "pop": 30
         },
         {
           "date": "12/13",
           "dow": "日",
-          "code": 51,
-          "maxTemp": 11,
+          "code": 3,
+          "maxTemp": 12,
           "minTemp": 6,
-          "pop": 14
+          "pop": 30
         },
         {
           "date": "12/14",
           "dow": "月",
-          "code": 61,
-          "maxTemp": 10,
-          "minTemp": 7,
-          "pop": 88
+          "code": 3,
+          "maxTemp": 8,
+          "minTemp": 6,
+          "pop": 70
         },
         {
           "date": "12/15",
           "dow": "火",
-          "code": 3,
-          "maxTemp": 8,
-          "minTemp": 3,
-          "pop": 14
+          "code": 1,
+          "maxTemp": 10,
+          "minTemp": 5,
+          "pop": 20
         },
         {
           "date": "12/16",
           "dow": "水",
-          "code": 51,
-          "maxTemp": 10,
-          "minTemp": 2,
-          "pop": 14
+          "code": 3,
+          "maxTemp": 11,
+          "minTemp": 3,
+          "pop": 40
         },
         {
           "date": "12/17",
           "dow": "木",
-          "code": 53,
-          "maxTemp": 10,
-          "minTemp": 7,
-          "pop": 65
+          "code": 3,
+          "maxTemp": 11,
+          "minTemp": 4,
+          "pop": 50
         }
       ]
     },
     {
       "name": "名古屋",
       "region": "東海",
-      "temp": 9,
-      "code": 2,
-      "wind": 3,
-      "maxTemp": 17,
+      "temp": 11,
+      "code": 61,
+      "wind": 4,
+      "maxTemp": 18,
       "minTemp": 9,
-      "pop": 100,
+      "pop": 80,
       "hourly": [
         {
-          "time": "02:00",
-          "code": 2,
-          "temp": 9,
-          "pop": 91
-        },
-        {
-          "time": "05:00",
-          "code": 2,
-          "temp": 9,
-          "pop": 29
-        },
-        {
-          "time": "08:00",
-          "code": 1,
-          "temp": 9,
-          "pop": 1
-        },
-        {
-          "time": "11:00",
-          "code": 1,
-          "temp": 14,
-          "pop": 0
-        },
-        {
-          "time": "14:00",
-          "code": 1,
-          "temp": 17,
-          "pop": 1
-        },
-        {
-          "time": "17:00",
-          "code": 3,
-          "temp": 14,
-          "pop": 1
-        },
-        {
-          "time": "20:00",
-          "code": 2,
-          "temp": 12,
-          "pop": 0
-        },
-        {
-          "time": "23:00",
-          "code": 2,
+          "time": "03:00",
+          "code": 61,
           "temp": 10,
-          "pop": 0
+          "pop": 80
+        },
+        {
+          "time": "06:00",
+          "code": 61,
+          "temp": 12,
+          "pop": 80
+        },
+        {
+          "time": "09:00",
+          "code": 61,
+          "temp": 14,
+          "pop": 80
+        },
+        {
+          "time": "12:00",
+          "code": 61,
+          "temp": 16,
+          "pop": 80
+        },
+        {
+          "time": "15:00",
+          "code": 61,
+          "temp": 17,
+          "pop": 80
+        },
+        {
+          "time": "18:00",
+          "code": 61,
+          "temp": 15,
+          "pop": 80
+        },
+        {
+          "time": "21:00",
+          "code": 61,
+          "temp": 13,
+          "pop": 80
+        },
+        {
+          "time": "00:00",
+          "code": 61,
+          "temp": 9,
+          "pop": 80
         }
       ],
       "daily": [
         {
           "date": "12/11",
           "dow": "今日",
-          "code": 53,
-          "maxTemp": 17,
+          "code": 3,
+          "maxTemp": 18,
           "minTemp": 9,
-          "pop": 100
+          "pop": 80
         },
         {
           "date": "12/12",
           "dow": "明日",
-          "code": 3,
-          "maxTemp": 16,
-          "minTemp": 7,
-          "pop": 2
+          "code": 1,
+          "maxTemp": 17,
+          "minTemp": 9,
+          "pop": 10
         },
         {
           "date": "12/13",
           "dow": "日",
           "code": 3,
-          "maxTemp": 11,
-          "minTemp": 5,
-          "pop": 18
+          "maxTemp": 15,
+          "minTemp": 6,
+          "pop": 30
         },
         {
           "date": "12/14",
           "dow": "月",
-          "code": 55,
-          "maxTemp": 12,
+          "code": 3,
+          "maxTemp": 13,
           "minTemp": 9,
-          "pop": 94
+          "pop": 80
         },
         {
           "date": "12/15",
           "dow": "火",
-          "code": 3,
+          "code": 1,
           "maxTemp": 12,
-          "minTemp": 5,
-          "pop": 8
+          "minTemp": 7,
+          "pop": 20
         },
         {
           "date": "12/16",
           "dow": "水",
-          "code": 51,
-          "maxTemp": 12,
+          "code": 3,
+          "maxTemp": 13,
           "minTemp": 5,
-          "pop": 22
+          "pop": 30
         },
         {
           "date": "12/17",
           "dow": "木",
-          "code": 51,
-          "maxTemp": 15,
-          "minTemp": 10,
-          "pop": 92
+          "code": 3,
+          "maxTemp": 12,
+          "minTemp": 7,
+          "pop": 50
         }
       ]
     },
     {
       "name": "大阪",
       "region": "近畿",
-      "temp": 10,
-      "code": 1,
-      "wind": 3,
-      "maxTemp": 17,
+      "temp": 12,
+      "code": 61,
+      "wind": 4,
+      "maxTemp": 18,
       "minTemp": 10,
-      "pop": 94,
+      "pop": 80,
       "hourly": [
         {
-          "time": "02:00",
-          "code": 1,
+          "time": "03:00",
+          "code": 61,
           "temp": 11,
-          "pop": 69
+          "pop": 80
         },
         {
-          "time": "05:00",
-          "code": 1,
-          "temp": 12,
-          "pop": 16
-        },
-        {
-          "time": "08:00",
-          "code": 0,
+          "time": "06:00",
+          "code": 61,
           "temp": 13,
-          "pop": 0
+          "pop": 80
         },
         {
-          "time": "11:00",
-          "code": 1,
+          "time": "09:00",
+          "code": 61,
           "temp": 15,
-          "pop": 0
+          "pop": 80
         },
         {
-          "time": "14:00",
-          "code": 2,
+          "time": "12:00",
+          "code": 61,
           "temp": 17,
-          "pop": 9
+          "pop": 80
         },
         {
-          "time": "17:00",
-          "code": 2,
+          "time": "15:00",
+          "code": 61,
+          "temp": 17,
+          "pop": 80
+        },
+        {
+          "time": "18:00",
+          "code": 61,
           "temp": 15,
-          "pop": 4
+          "pop": 80
         },
         {
-          "time": "20:00",
-          "code": 2,
+          "time": "21:00",
+          "code": 61,
           "temp": 13,
-          "pop": 0
+          "pop": 80
         },
         {
-          "time": "23:00",
-          "code": 1,
-          "temp": 12,
-          "pop": 0
+          "time": "00:00",
+          "code": 61,
+          "temp": 10,
+          "pop": 80
         }
       ],
       "daily": [
         {
           "date": "12/11",
           "dow": "今日",
-          "code": 51,
-          "maxTemp": 17,
+          "code": 3,
+          "maxTemp": 18,
           "minTemp": 10,
-          "pop": 94
+          "pop": 80
         },
         {
           "date": "12/12",
           "dow": "明日",
-          "code": 2,
-          "maxTemp": 16,
-          "minTemp": 8,
-          "pop": 0
+          "code": 1,
+          "maxTemp": 15,
+          "minTemp": 10,
+          "pop": 20
         },
         {
           "date": "12/13",
           "dow": "日",
           "code": 3,
-          "maxTemp": 12,
-          "minTemp": 6,
-          "pop": 47
+          "maxTemp": 15,
+          "minTemp": 8,
+          "pop": 40
         },
         {
           "date": "12/14",
           "dow": "月",
-          "code": 55,
-          "maxTemp": 12,
-          "minTemp": 10,
-          "pop": 97
+          "code": 3,
+          "maxTemp": 13,
+          "minTemp": 8,
+          "pop": 80
         },
         {
           "date": "12/15",
           "dow": "火",
-          "code": 3,
-          "maxTemp": 11,
-          "minTemp": 6,
-          "pop": 6
+          "code": 1,
+          "maxTemp": 12,
+          "minTemp": 7,
+          "pop": 20
         },
         {
           "date": "12/16",
           "dow": "水",
-          "code": 51,
-          "maxTemp": 12,
+          "code": 3,
+          "maxTemp": 13,
           "minTemp": 5,
-          "pop": 27
+          "pop": 30
         },
         {
           "date": "12/17",
           "dow": "木",
-          "code": 51,
-          "maxTemp": 17,
-          "minTemp": 10,
-          "pop": 85
+          "code": 3,
+          "maxTemp": 14,
+          "minTemp": 8,
+          "pop": 50
         }
       ]
     },
     {
       "name": "広島",
       "region": "中国",
-      "temp": 12,
-      "code": 0,
-      "wind": 5,
-      "maxTemp": 16,
-      "minTemp": 9,
-      "pop": 25,
+      "temp": 11,
+      "code": 61,
+      "wind": 4,
+      "maxTemp": 17,
+      "minTemp": 8,
+      "pop": 50,
       "hourly": [
         {
-          "time": "02:00",
-          "code": 0,
-          "temp": 12,
-          "pop": 6
+          "time": "03:00",
+          "code": 61,
+          "temp": 9,
+          "pop": 50
         },
         {
-          "time": "05:00",
-          "code": 0,
+          "time": "06:00",
+          "code": 61,
           "temp": 11,
-          "pop": 0
+          "pop": 50
         },
         {
-          "time": "08:00",
-          "code": 2,
-          "temp": 11,
-          "pop": 0
+          "time": "09:00",
+          "code": 61,
+          "temp": 13,
+          "pop": 50
         },
         {
-          "time": "11:00",
-          "code": 2,
-          "temp": 14,
-          "pop": 0
-        },
-        {
-          "time": "14:00",
-          "code": 2,
+          "time": "12:00",
+          "code": 61,
           "temp": 16,
-          "pop": 0
+          "pop": 50
         },
         {
-          "time": "17:00",
-          "code": 2,
+          "time": "15:00",
+          "code": 61,
+          "temp": 16,
+          "pop": 50
+        },
+        {
+          "time": "18:00",
+          "code": 61,
           "temp": 14,
-          "pop": 0
+          "pop": 50
         },
         {
-          "time": "20:00",
-          "code": 2,
-          "temp": 11,
-          "pop": 0
+          "time": "21:00",
+          "code": 61,
+          "temp": 12,
+          "pop": 50
         },
         {
-          "time": "23:00",
-          "code": 2,
-          "temp": 10,
-          "pop": 0
+          "time": "00:00",
+          "code": 61,
+          "temp": 8,
+          "pop": 50
         }
       ],
       "daily": [
         {
           "date": "12/11",
           "dow": "今日",
-          "code": 2,
-          "maxTemp": 16,
-          "minTemp": 9,
-          "pop": 25
+          "code": 3,
+          "maxTemp": 17,
+          "minTemp": 8,
+          "pop": 50
         },
         {
           "date": "12/12",
           "dow": "明日",
-          "code": 2,
-          "maxTemp": 16,
-          "minTemp": 7,
-          "pop": 0
+          "code": 1,
+          "maxTemp": 17,
+          "minTemp": 8,
+          "pop": 10
         },
         {
           "date": "12/13",
           "dow": "日",
-          "code": 61,
-          "maxTemp": 13,
+          "code": 3,
+          "maxTemp": 14,
           "minTemp": 7,
-          "pop": 95
+          "pop": 60
         },
         {
           "date": "12/14",
           "dow": "月",
-          "code": 63,
+          "code": 3,
           "maxTemp": 14,
           "minTemp": 9,
-          "pop": 100
+          "pop": 80
         },
         {
           "date": "12/15",
           "dow": "火",
-          "code": 2,
-          "maxTemp": 11,
-          "minTemp": 4,
-          "pop": 2
+          "code": 1,
+          "maxTemp": 13,
+          "minTemp": 7,
+          "pop": 20
         },
         {
           "date": "12/16",
           "dow": "水",
-          "code": 51,
+          "code": 3,
           "maxTemp": 13,
-          "minTemp": 4,
-          "pop": 48
+          "minTemp": 5,
+          "pop": 40
         },
         {
           "date": "12/17",
           "dow": "木",
-          "code": 53,
-          "maxTemp": 15,
-          "minTemp": 6,
-          "pop": 93
+          "code": 3,
+          "maxTemp": 14,
+          "minTemp": 7,
+          "pop": 50
         }
       ]
     },
     {
       "name": "高知",
       "region": "四国",
-      "temp": 13,
-      "code": 0,
-      "wind": 7,
-      "maxTemp": 18,
-      "minTemp": 11,
-      "pop": 18,
+      "temp": 11,
+      "code": 80,
+      "wind": 4,
+      "maxTemp": 20,
+      "minTemp": 9,
+      "pop": 50,
       "hourly": [
         {
-          "time": "02:00",
-          "code": 0,
-          "temp": 14,
-          "pop": 6
+          "time": "03:00",
+          "code": 80,
+          "temp": 10,
+          "pop": 50
         },
         {
-          "time": "05:00",
-          "code": 0,
-          "temp": 12,
-          "pop": 0
-        },
-        {
-          "time": "08:00",
-          "code": 0,
-          "temp": 11,
-          "pop": 0
-        },
-        {
-          "time": "11:00",
-          "code": 2,
-          "temp": 17,
-          "pop": 0
-        },
-        {
-          "time": "14:00",
-          "code": 2,
-          "temp": 18,
-          "pop": 0
-        },
-        {
-          "time": "17:00",
-          "code": 2,
-          "temp": 15,
-          "pop": 0
-        },
-        {
-          "time": "20:00",
-          "code": 2,
+          "time": "06:00",
+          "code": 80,
           "temp": 13,
-          "pop": 0
+          "pop": 50
         },
         {
-          "time": "23:00",
-          "code": 2,
-          "temp": 12,
-          "pop": 0
+          "time": "09:00",
+          "code": 80,
+          "temp": 15,
+          "pop": 50
+        },
+        {
+          "time": "12:00",
+          "code": 80,
+          "temp": 18,
+          "pop": 50
+        },
+        {
+          "time": "15:00",
+          "code": 80,
+          "temp": 19,
+          "pop": 50
+        },
+        {
+          "time": "18:00",
+          "code": 80,
+          "temp": 16,
+          "pop": 50
+        },
+        {
+          "time": "21:00",
+          "code": 80,
+          "temp": 14,
+          "pop": 50
+        },
+        {
+          "time": "00:00",
+          "code": 80,
+          "temp": 9,
+          "pop": 50
         }
       ],
       "daily": [
         {
           "date": "12/11",
           "dow": "今日",
-          "code": 2,
-          "maxTemp": 18,
-          "minTemp": 11,
-          "pop": 18
+          "code": 3,
+          "maxTemp": 20,
+          "minTemp": 9,
+          "pop": 50
         },
         {
           "date": "12/12",
           "dow": "明日",
-          "code": 2,
-          "maxTemp": 17,
+          "code": 1,
+          "maxTemp": 19,
           "minTemp": 9,
-          "pop": 0
+          "pop": 10
         },
         {
           "date": "12/13",
           "dow": "日",
-          "code": 63,
-          "maxTemp": 16,
-          "minTemp": 10,
-          "pop": 87
+          "code": 3,
+          "maxTemp": 17,
+          "minTemp": 8,
+          "pop": 70
         },
         {
           "date": "12/14",
           "dow": "月",
-          "code": 80,
+          "code": 61,
           "maxTemp": 17,
-          "minTemp": 12,
-          "pop": 100
+          "minTemp": 10,
+          "pop": 80
         },
         {
           "date": "12/15",
           "dow": "火",
-          "code": 3,
-          "maxTemp": 13,
-          "minTemp": 6,
-          "pop": 12
+          "code": 1,
+          "maxTemp": 15,
+          "minTemp": 7,
+          "pop": 20
         },
         {
           "date": "12/16",
           "dow": "水",
           "code": 3,
           "maxTemp": 15,
-          "minTemp": 5,
-          "pop": 36
+          "minTemp": 6,
+          "pop": 30
         },
         {
           "date": "12/17",
           "dow": "木",
-          "code": 51,
-          "maxTemp": 20,
-          "minTemp": 10,
-          "pop": 76
+          "code": 3,
+          "maxTemp": 16,
+          "minTemp": 8,
+          "pop": 60
         }
       ]
     },
     {
       "name": "福岡",
       "region": "九州",
-      "temp": 14,
-      "code": 2,
-      "wind": 21,
-      "maxTemp": 15,
-      "minTemp": 13,
-      "pop": 69,
+      "temp": 12,
+      "code": 61,
+      "wind": 4,
+      "maxTemp": 17,
+      "minTemp": 10,
+      "pop": 50,
       "hourly": [
         {
-          "time": "02:00",
-          "code": 1,
+          "time": "03:00",
+          "code": 61,
+          "temp": 11,
+          "pop": 50
+        },
+        {
+          "time": "06:00",
+          "code": 61,
+          "temp": 12,
+          "pop": 50
+        },
+        {
+          "time": "09:00",
+          "code": 61,
           "temp": 14,
-          "pop": 33
+          "pop": 50
         },
         {
-          "time": "05:00",
-          "code": 2,
-          "temp": 14,
-          "pop": 5
+          "time": "12:00",
+          "code": 61,
+          "temp": 16,
+          "pop": 50
         },
         {
-          "time": "08:00",
-          "code": 2,
+          "time": "15:00",
+          "code": 61,
+          "temp": 16,
+          "pop": 50
+        },
+        {
+          "time": "18:00",
+          "code": 61,
+          "temp": 15,
+          "pop": 50
+        },
+        {
+          "time": "21:00",
+          "code": 61,
           "temp": 13,
-          "pop": 0
+          "pop": 50
         },
         {
-          "time": "11:00",
-          "code": 1,
-          "temp": 14,
-          "pop": 0
-        },
-        {
-          "time": "14:00",
-          "code": 1,
-          "temp": 14,
-          "pop": 0
-        },
-        {
-          "time": "17:00",
-          "code": 3,
-          "temp": 13,
-          "pop": 0
-        },
-        {
-          "time": "20:00",
-          "code": 2,
-          "temp": 13,
-          "pop": 0
-        },
-        {
-          "time": "23:00",
-          "code": 1,
-          "temp": 13,
-          "pop": 0
+          "time": "00:00",
+          "code": 61,
+          "temp": 10,
+          "pop": 50
         }
       ],
       "daily": [
@@ -1136,116 +1136,116 @@ window.NEWS_DATA = {
           "date": "12/11",
           "dow": "今日",
           "code": 3,
-          "maxTemp": 15,
-          "minTemp": 13,
-          "pop": 69
+          "maxTemp": 17,
+          "minTemp": 10,
+          "pop": 50
         },
         {
           "date": "12/12",
           "dow": "明日",
-          "code": 2,
-          "maxTemp": 14,
+          "code": 1,
+          "maxTemp": 17,
           "minTemp": 10,
-          "pop": 2
+          "pop": 10
         },
         {
           "date": "12/13",
           "dow": "日",
-          "code": 63,
+          "code": 3,
           "maxTemp": 15,
-          "minTemp": 10,
-          "pop": 97
+          "minTemp": 9,
+          "pop": 80
         },
         {
           "date": "12/14",
           "dow": "月",
           "code": 61,
-          "maxTemp": 14,
+          "maxTemp": 15,
           "minTemp": 10,
-          "pop": 99
+          "pop": 80
         },
         {
           "date": "12/15",
           "dow": "火",
           "code": 3,
           "maxTemp": 12,
-          "minTemp": 7,
-          "pop": 6
+          "minTemp": 8,
+          "pop": 30
         },
         {
           "date": "12/16",
           "dow": "水",
-          "code": 51,
+          "code": 3,
           "maxTemp": 14,
-          "minTemp": 6,
-          "pop": 57
+          "minTemp": 8,
+          "pop": 50
         },
         {
           "date": "12/17",
           "dow": "木",
-          "code": 53,
-          "maxTemp": 14,
-          "minTemp": 9,
-          "pop": 87
+          "code": 3,
+          "maxTemp": 16,
+          "minTemp": 10,
+          "pop": 60
         }
       ]
     },
     {
       "name": "那覇",
       "region": "沖縄",
-      "temp": 21,
-      "code": 3,
-      "wind": 18,
-      "maxTemp": 22,
-      "minTemp": 20,
+      "temp": 20,
+      "code": 80,
+      "wind": 4,
+      "maxTemp": 23,
+      "minTemp": 19,
       "pop": 50,
       "hourly": [
         {
-          "time": "02:00",
-          "code": 3,
+          "time": "03:00",
+          "code": 80,
+          "temp": 19,
+          "pop": 50
+        },
+        {
+          "time": "06:00",
+          "code": 80,
+          "temp": 20,
+          "pop": 50
+        },
+        {
+          "time": "09:00",
+          "code": 80,
           "temp": 21,
-          "pop": 0
+          "pop": 50
         },
         {
-          "time": "05:00",
-          "code": 2,
-          "temp": 20,
-          "pop": 0
-        },
-        {
-          "time": "08:00",
-          "code": 3,
-          "temp": 20,
-          "pop": 0
-        },
-        {
-          "time": "11:00",
-          "code": 3,
+          "time": "12:00",
+          "code": 80,
           "temp": 22,
-          "pop": 0
+          "pop": 50
         },
         {
-          "time": "14:00",
-          "code": 3,
+          "time": "15:00",
+          "code": 80,
+          "temp": 23,
+          "pop": 50
+        },
+        {
+          "time": "18:00",
+          "code": 80,
           "temp": 22,
-          "pop": 2
+          "pop": 50
         },
         {
-          "time": "17:00",
-          "code": 3,
+          "time": "21:00",
+          "code": 80,
           "temp": 21,
-          "pop": 13
+          "pop": 50
         },
         {
-          "time": "20:00",
-          "code": 1,
-          "temp": 20,
-          "pop": 29
-        },
-        {
-          "time": "23:00",
-          "code": 2,
-          "temp": 20,
+          "time": "00:00",
+          "code": 80,
+          "temp": 19,
           "pop": 50
         }
       ],
@@ -1254,57 +1254,57 @@ window.NEWS_DATA = {
           "date": "12/11",
           "dow": "今日",
           "code": 3,
-          "maxTemp": 22,
-          "minTemp": 20,
+          "maxTemp": 23,
+          "minTemp": 19,
           "pop": 50
         },
         {
           "date": "12/12",
           "dow": "明日",
-          "code": 81,
+          "code": 3,
           "maxTemp": 23,
-          "minTemp": 20,
-          "pop": 53
+          "minTemp": 19,
+          "pop": 50
         },
         {
           "date": "12/13",
           "dow": "日",
-          "code": 95,
+          "code": 3,
           "maxTemp": 25,
-          "minTemp": 21,
-          "pop": 90
+          "minTemp": 19,
+          "pop": 80
         },
         {
           "date": "12/14",
           "dow": "月",
-          "code": 51,
+          "code": 3,
           "maxTemp": 25,
-          "minTemp": 22,
-          "pop": 58
+          "minTemp": 20,
+          "pop": 80
         },
         {
           "date": "12/15",
           "dow": "火",
-          "code": 51,
-          "maxTemp": 23,
-          "minTemp": 20,
-          "pop": 16
+          "code": 3,
+          "maxTemp": 24,
+          "minTemp": 19,
+          "pop": 30
         },
         {
           "date": "12/16",
           "dow": "水",
-          "code": 51,
+          "code": 3,
           "maxTemp": 25,
-          "minTemp": 20,
-          "pop": 29
+          "minTemp": 19,
+          "pop": 30
         },
         {
           "date": "12/17",
           "dow": "木",
-          "code": 51,
+          "code": 3,
           "maxTemp": 25,
           "minTemp": 20,
-          "pop": 45
+          "pop": 30
         }
       ]
     }
@@ -1730,24 +1730,24 @@ window.NEWS_DATA = {
     },
     {
       "category": "subculture",
-      "title": "明治時代×インターネットを描く新作漫画が配信",
-      "source": "shonenjumpplus.com",
-      "publishedAt": "2026-12-11 00:29",
-      "publishedTs": 1796916545,
-      "image": "https://cdn-ak-img.shonenjumpplus.com/public/series-thumbnail/9253191254046896605-c9284fb80e546170835b40a9240660b3?1796361470",
-      "summary": "明治時代の1890年を舞台に、選ばれし巫女だけが操れるインターネット網に熱中する少女を描く話題作の最新話が配信されました。",
+      "title": "山本崇一朗の新作『マネマネにちにち』サンデーうぇぶりで配信",
+      "source": "sunday-webry.com",
+      "publishedAt": "2026-12-11 01:09",
+      "publishedTs": 1796918995,
+      "image": "https://cdn-img.www.sunday-webry.com/public/series-thumbnail/2550689798910510313-06718dbc9239b50caa5b76a47841c8db?1722405264",
+      "summary": "『からかい上手の高木さん』の山本崇一朗が描く、高校の硬式野球部を舞台にしたマネージャーたちの青春グラウンドサイドストーリー。",
       "points": [
-        "舞台は明治時代・1890年",
-        "万国巫女霊子網（インタァネット）がテーマ",
-        "好奇心旺盛な少女・カナコの日常を描く"
+        "高校の野球部マネージャー3人が主人公",
+        "山本崇一朗による新たな青春群像劇",
+        "サンデーうぇぶりにて連載・配信"
       ],
-      "impact": "歴史と現代のネット文化を掛け合わせたユニークな世界観が、幅広いマンガファンの間で注目を集めています。",
+      "impact": "人気作家の新作として、サブカルチャーやマンガファンの間で大きな注目を集めています。",
       "tags": [
-        "少年ジャンプ＋",
-        "漫画",
-        "サブカルチャー"
+        "マンガ",
+        "山本崇一朗",
+        "サンデーうぇぶり"
       ],
-      "url": "https://shonenjumpplus.com/episode/9253191258174208709",
+      "url": "https://www.sunday-webry.com/episode/12207421984637590371",
       "isAiEnriched": true
     },
     {
@@ -2148,46 +2148,46 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "RIKACOがローソンの無印良品アイテムを紹介",
+      "title": "ソン・ヘギョ×コン・ユ共演『タンタラの詩』Netflixで配信開始",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 02:30",
-      "publishedTs": 1796923800,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000323-oric-000-1-view.jpg?exp=10800",
-      "summary": "タレントのRIKACOが自身のYouTubeチャンネルを更新し、ローソンで購入できるお気に入りの無印良品アイテムを紹介しました。",
+      "publishedAt": "2026-12-11 03:40",
+      "publishedTs": 1796928000,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000319-oric-000-1-view.jpg?exp=10800",
+      "summary": "俳優のソン・ヘギョとコン・ユが初共演するNetflixシリーズの韓国ドラマ『タンタラの詩』が、本日より世界独占配信スタート。",
       "points": [
-        "RIKACOがYouTubeで愛用品を紹介",
-        "ローソンで購入できる無印良品をピックアップ",
-        "家族全員分を購入するほどのお気に入り"
+        "豪華俳優陣の初共演作として話題",
+        "芸能界での成功を目指す人々の物語",
+        "Netflixで本日より世界独占配信"
       ],
-      "impact": "身近なコンビニで買える無印良品の人気アイテムとして、主婦層やファンを中心に購買意欲を高める情報となっています。",
+      "impact": "韓流ドラマファンや世界中の視聴者の間で、新たなヒット作となるか期待が高まっています。",
       "tags": [
-        "RIKACO",
-        "無印良品",
-        "ローソン"
+        "Netflix",
+        "韓国ドラマ",
+        "配信"
       ],
-      "url": "https://news.yahoo.co.jp/articles/e65e4ce39df2bf1fed40a43da3f9f35be50599c0?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/f7360d6831166e9e36fe4604097fc1ee3ce9b879?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "subculture",
-      "title": "卓球をテーマにした青春漫画の新エピソードが公開",
+      "title": "明治時代×インターネットを描く新作漫画が配信",
       "source": "shonenjumpplus.com",
-      "publishedAt": "2026-12-11 00:00",
-      "publishedTs": 1796914826,
-      "image": "https://cdn-ak-img.shonenjumpplus.com/public/series-thumbnail/17107094912912919707-39f6dec062d4bff6187b2a46d9909738?1796361470",
-      "summary": "かつて圧倒的な才能の前に卓球を辞めた少女が、転校生との出会いをきっかけに再び卓球と向き合う青春スポーツ漫画が公開されました。",
+      "publishedAt": "2026-12-11 00:29",
+      "publishedTs": 1796916545,
+      "image": "https://cdn-ak-img.shonenjumpplus.com/public/series-thumbnail/9253191254046896605-c9284fb80e546170835b40a9240660b3?1796361470",
+      "summary": "明治時代の1890年を舞台に、選ばれし巫女だけが操れるインターネット網に熱中する少女を描く話題作の最新話が配信されました。",
       "points": [
-        "主人公の轟美雷は優れた卓球の実力者",
-        "過去の挫折から卓球から離れていた",
-        "転校生の登場で新たな展開へ"
+        "舞台は明治時代・1890年",
+        "万国巫女霊子網（インタァネット）がテーマ",
+        "好奇心旺盛な少女・カナコの日常を描く"
       ],
-      "impact": "王道のスポーツ青春ストーリーとして、部活動や卓球ファンの共感を呼ぶ展開が期待されています。",
+      "impact": "歴史と現代のネット文化を掛け合わせたユニークな世界観が、幅広いマンガファンの間で注目を集めています。",
       "tags": [
         "少年ジャンプ＋",
-        "卓球",
-        "漫画"
+        "漫画",
+        "サブカルチャー"
       ],
-      "url": "https://shonenjumpplus.com/episode/9253191258174208658",
+      "url": "https://shonenjumpplus.com/episode/9253191258174208709",
       "isAiEnriched": true
     },
     {
@@ -2236,46 +2236,46 @@ window.NEWS_DATA = {
     },
     {
       "category": "business",
-      "title": "新型マセラティ・レヴァンテが2028年に復活へ",
+      "title": "新型マセラティ・トリデンテ登場！次世代GTの圧倒的な魅力とは",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 02:17",
-      "publishedTs": 1796923051,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00010000-gqjapan-000-1-view.jpg?exp=10800",
-      "summary": "名門自動車ブランドの復活を懸けた切り札として、純血エンジンと最先端EVを融合させた新型マセラティ・レヴァンテの登場が報じられました。",
+      "publishedAt": "2026-12-11 03:01",
+      "publishedTs": 1796925694,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00010001-gqjapan-000-1-view.jpg?exp=10800",
+      "summary": "100年の歴史と誇りを持つマセラティから、新開発のV8エンジンを搭載した新型「マセラティ・トリデンテ」が発表された。",
       "points": [
-        "新型マセラティ・レヴァンテの登場が話題",
-        "純血エンジンとEVの新たな融合",
-        "名門ブランドの復活を懸けた重要モデル"
+        "100年のブランドの誇りが詰まった新型GT",
+        "新開発のV8エンジンを搭載",
+        "細部までこだわった圧倒的なデザイン"
       ],
-      "impact": "高級車市場や自動車ファンに向けて、次世代パワートレインを搭載した新型SUVの動向として大きな関心を集めています。",
+      "impact": "高級車市場や自動車ファンに向けて、次世代スポーツカーの新しい方向性を提示しています。",
       "tags": [
-        "マセラティ",
         "自動車",
-        "経済"
+        "マセラティ",
+        "新型車"
       ],
-      "url": "https://news.yahoo.co.jp/articles/98127922ffdf47626b68ac526b88a53532e92e9b?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/49a7272863d482d197f254f20781269c8997aa8a?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "entertainment",
-      "title": "内田恭子が海外の学校で指摘された食材を告白",
+      "title": "ジェニファー・ロペスラスベガス公演『THE JLO SHOW』U-NEXTで配信",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 02:10",
-      "publishedTs": 1796922600,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000337-oric-000-1-view.jpg?exp=10800",
-      "summary": "フリーアナウンサーの内田恭子がテレビ番組に出演し、帰国子女ならではのエピソードとして海外の学校で驚かれた食材を明かしました。",
+      "publishedAt": "2026-12-11 03:20",
+      "publishedTs": 1796926800,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000311-oric-000-1-view.jpg?exp=10800",
+      "summary": "米歌手ジェニファー・ロペスのラスベガス単独公演ファイナルが、U-NEXTにて最速・独占ライブ配信される。",
       "points": [
-        "内田恭子がバラエティ番組に出演",
-        "帰国子女ならではのユニークな体験談を披露",
-        "海外で驚かれた黒い食材について言及"
+        "豪華なフルオーケストラとダンサーが共演",
+        "世界的スターの軌跡が詰まったステージ",
+        "U-NEXTで独占ライブおよび見逃し配信"
       ],
-      "impact": "異文化交流や食習慣の違いに関するエピソードとして、視聴者の間で親しみやすい話題となっています。",
+      "impact": "音楽ファンやエンタメ市場において、臨場感あふれる世界的アーティストのライブを手軽に楽しめます。",
       "tags": [
-        "内田恭子",
-        "テレビ",
-        "芸能"
+        "U-NEXT",
+        "音楽",
+        "ライブ配信"
       ],
-      "url": "https://news.yahoo.co.jp/articles/5d80018c4930e24071a328ae484431f96a28cf7d?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/454e134bad448c359f71e67bcaa98d5518308cf8?source=rss",
       "isAiEnriched": true
     },
     {
@@ -2346,46 +2346,46 @@ window.NEWS_DATA = {
     },
     {
       "category": "business",
-      "title": "NY株式市場、ダウ平均株価が一時1100ドル超安",
+      "title": "為替相場：1ドル＝161円53銭～54銭、1ユーロ＝174円31銭",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 01:34",
-      "publishedTs": 1796920459,
-      "image": "https://tse2.mm.bing.net/th?q=NY%E6%A0%AA%20%E4%B8%80%E6%99%821100%E3%83%89%E3%83%AB%E8%B6%85%E5%AE%89&w=800&h=450&c=7&rs=1&p=0",
-      "summary": "10日のニューヨーク株式市場でダウ工業株30種平均が急落し、前日終値からの下げ幅が一時1100ドルを超える場面が見られました。",
+      "publishedAt": "2026-12-11 03:00",
+      "publishedTs": 1796925634,
+      "image": "https://tse2.mm.bing.net/th?q=%E7%82%BA%E6%9B%BF%E7%9B%B8%E5%A0%B4%2011%E6%97%A5&w=800&h=450&c=7&rs=1&p=0",
+      "summary": "11日3時時点の東京外国為替市場の為替相場は、1ドル＝161円53銭～54銭、1ユーロ＝174円31銭～33銭で推移している。",
       "points": [
-        "NYダウ平均が一時1100ドルを超える急落",
-        "市場全体に強い売り圧力が広がる",
-        "今後の経済動向や市場への影響を警戒"
+        "11日午前3時点の為替レート",
+        "対ドルでは前日からわずかに変動",
+        "ユーロは前日比でプラスを記録"
       ],
-      "impact": "米国の株価急落は東京市場をはじめ世界各国の金融市場や投資家の心理に少なからぬ影響を与える可能性があります。",
+      "impact": "日々の為替変動は、輸入コストや国内の経済活動、株式市場の動向に直接影響を与えます。",
       "tags": [
-        "NY株",
+        "為替",
         "経済",
-        "株式市場"
+        "円安"
       ],
-      "url": "https://news.yahoo.co.jp/articles/11df9ce9cc6a4a9dc7fd8465e7ad55bde65cd625?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/4ebbeb012a1ae65342abf65b8e137243e9fad5f1?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "entertainment",
-      "title": "マクドナルドのほんのハッピーセットに新作登場",
+      "title": "『パルワールド』Steamで週末限定の無料プレイを開始",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 02:10",
-      "publishedTs": 1796922600,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000306-oric-000-1-view.jpg?exp=10800",
-      "summary": "日本マクドナルドは、絵本『そらのかけら』とミニ図鑑『小学館の図鑑NEO 恐竜』の2冊を「ほんのハッピーセット」として発売します。",
+      "publishedAt": "2026-12-11 03:00",
+      "publishedTs": 1796925603,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000004-gamespav-000-1-view.jpg?exp=10800",
+      "summary": "ポケットペアは、オープンワールドサバイバルクラフトゲーム『パルワールド』のSteamフリーウィークエンドを開始した。",
       "points": [
-        "ほんのハッピーセット第7弾として展開",
-        "絵本『そらのかけら』と恐竜図鑑が登場",
-        "子どもたちの知育を促すラインナップ"
+        "週末限定でゲーム本編が無料プレイ可能",
+        "新アプデ「Side by Side」配信予定",
+        "塔のボスが仲間になる要素を追加"
       ],
-      "impact": "ファミリー層を中心に、毎回のコレクターズアイテムや教育的な読書機会として大きな人気を集める見込みです。",
+      "impact": "新規プレイヤーの獲得や、ゲームコミュニティ全体の活性化に大きく寄与することが見込まれます。",
       "tags": [
-        "マクドナルド",
-        "ハッピーセット",
-        "絵本"
+        "ゲーム",
+        "Steam",
+        "パルワールド"
       ],
-      "url": "https://news.yahoo.co.jp/articles/ac6ed77eef8ab19e62c81ee7ab6e72252d7abd7c?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/682b6e6802afb006c8177764b5f0922eaaee3a1b?source=rss",
       "isAiEnriched": true
     },
     {
@@ -2456,68 +2456,68 @@ window.NEWS_DATA = {
     },
     {
       "category": "business",
-      "title": "ホンダ次期社長に技術者の四竈真人氏が内定",
+      "title": "大阪ガス、国内初となる米国産バイオメタンを商船三井の外航船に供給",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 00:30",
-      "publishedTs": 1796916636,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-90206372-ann-000-1-view.jpg?exp=10800",
-      "summary": "ホンダは次期社長に技術者出身の四竈真人氏（49）の就任を内定しました。40代でのトップ就任は半世紀ぶりとなります。",
+      "publishedAt": "2026-12-11 02:55",
+      "publishedTs": 1796925307,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00189197-biz_plus-000-1-view.jpg?exp=10800",
+      "summary": "大阪ガスは米国産の液化バイオメタンを商船三井の鉄鋼原料運搬船へ供給。外航船への同方式での供給は国内初となる。",
       "points": [
-        "次期社長に技術者出身の四竈真人氏（49）が就任へ",
-        "SDV（ソフトウェア定義車両）シフトへの世代交代を加速",
-        "ホンダにとって約半世紀ぶりとなる40代の社長誕生"
+        "国内初となる外航船へのバイオメタン供給",
+        "Ship to Ship方式を採用",
+        "海運業界の脱炭素化に向けた大きな前進"
       ],
-      "impact": "自動車業界の大きな変革期において、EVやソフトウェア開発を主導する若いリーダーの手腕に業界の注目が集まります。",
+      "impact": "海運分野における温室効果ガス削減の現実的なアプローチとして、環境配慮型燃料の普及が加速します。",
       "tags": [
-        "ビジネス",
-        "自動車",
-        "人事"
+        "大阪ガス",
+        "商船三井",
+        "脱炭素"
       ],
-      "url": "https://news.yahoo.co.jp/articles/874f4590bed9edec04469653356e8c5564707809?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/9d21e2d1cf9723314f25d6a02c52c5caca9a4c7a?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "entertainment",
-      "title": "マクドナルドハッピーセットにおさるのジョージ",
+      "title": "ファミマ「コンビニエンスウェア」と『水曜日のダウンタウン』が初コラボ",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 02:10",
-      "publishedTs": 1796922600,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000305-oric-000-1-view.jpg?exp=10800",
-      "summary": "日本マクドナルドは、乗り物に乗ったジョージと一緒にお風呂遊びを楽しめる「おさるのジョージ」のおもちゃ付きハッピーセットを発売します。",
+      "publishedAt": "2026-12-11 03:00",
+      "publishedTs": 1796925600,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000302-oric-000-1-view.jpg?exp=10800",
+      "summary": "ファミリーマートの人気アパレルブランドとバラエティ番組『水曜日のダウンタウン』がコラボしたラインソックスなどが発売。",
       "points": [
-        "期間限定でハッピーセットにおさるのジョージが登場",
-        "お風呂遊びが楽しくなる全8種のおもちゃ",
-        "マイメロディ＆クロミも同時展開"
+        "ファミマの人気アパレルと番組の初コラボ",
+        "話題性抜群のラインソックスなどを展開",
+        "本日より全国の店舗にて発売開始"
       ],
-      "impact": "幼児や子どもを持つ家庭の間で、バスタイムを楽しくするおもちゃとして高い需要と話題性を提供します。",
+      "impact": "ユニークなコラボグッズとしてSNSを中心に話題を呼び、店舗での購買意欲を高めています。",
       "tags": [
-        "マクドナルド",
-        "ハッピーセット",
-        "おさるのジョージ"
+        "ファミリーマート",
+        "水曜日のダウンタウン",
+        "コラボ"
       ],
-      "url": "https://news.yahoo.co.jp/articles/3bd77df79edb4d7e1c99bff6e51eb6e4803a58a2?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/791c0fda6e1ce5da1029893e44c3bf3ab60bc61a?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "subculture",
-      "title": "星雲賞作家が語る『デス・ストランディング2』愛と繋がりの問い",
-      "source": "news.denfaminicogamer.jp",
-      "publishedAt": "2026-12-10 12:43",
-      "publishedTs": 1796874229,
-      "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/image7-4.jpg",
-      "summary": "星雲賞を受賞した海外SF作家が『デス・ストランディング2』のプレイ体験とともに、作品が提示する社会的・哲学的問いについて熱く考察します。",
+      "title": "ジャンプ＋で新鋭・弓庭史路の新連載『天傍台閣』開幕",
+      "source": "shonenjumpplus.com",
+      "publishedAt": "2026-12-11 00:11",
+      "publishedTs": 1796915513,
+      "image": "https://cdn-ak-img.shonenjumpplus.com/public/series-thumbnail/17106371892804232067-101af8496e268d2191b8042f523f9f7c?1796361470",
+      "summary": "少年ジャンプ＋にて、弓庭史路による圧倒的筆致で描く祕術大河マンガ『天傍台閣』の初連載がスタートしました。",
       "points": [
-        "APAS強化や簡易ノイズキャンセラーなど新要素を評価",
-        "自由度の高いミッション遂行やアクション性の進化に言及",
-        "作品の根幹にある「人は繋がるべきか」という問いを深掘り"
+        "読切作品で注目を集めた新鋭・弓庭史路の初連載作",
+        "圧倒的な画力と緻密な世界観で描く祕術大河ドラマ",
+        "少年ジャンプ＋にて毎週最新話が読める"
       ],
-      "impact": "ゲームファンやSF読者の関心を惹きつけ、新作タイトルへの期待感を高めています。",
+      "impact": "新たな才能の発掘により、Webマンガプラットフォーム全体の話題性と読者層の拡大に寄与します。",
       "tags": [
-        "ゲーム",
-        "SF",
-        "サブカルチャー"
+        "マンガ",
+        "ジャンプ+",
+        "新連載"
       ],
-      "url": "https://news.denfaminicogamer.jp/kikakuthetower/261210q",
+      "url": "https://shonenjumpplus.com/episode/9253191258174208643",
       "isAiEnriched": true
     },
     {
@@ -2566,68 +2566,68 @@ window.NEWS_DATA = {
     },
     {
       "category": "business",
-      "title": "米中貿易休戦「延長する」 トランプ氏が意向",
+      "title": "新型マセラティ・レヴァンテが2028年に復活へ",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 00:04",
-      "publishedTs": 1796915062,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000001-kyodonews-000-2-view.jpg?exp=10800",
-      "summary": "トランプ米大統領は10日、来年1月に迫った米中間の貿易休戦の期限を延長する考えを示しました。14日からのG20サミットを控えた発言となります。",
+      "publishedAt": "2026-12-11 02:17",
+      "publishedTs": 1796923051,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00010000-gqjapan-000-1-view.jpg?exp=10800",
+      "summary": "名門自動車ブランドの復活を懸けた切り札として、純血エンジンと最先端EVを融合させた新型マセラティ・レヴァンテの登場が報じられました。",
       "points": [
-        "来年1月に迎える米国と中国の貿易休戦の期限",
-        "トランプ大統領が明確に延長する方針を表明",
-        "フロリダ州でのG20サミットを前にした重要な外交方針"
+        "新型マセラティ・レヴァンテの登場が話題",
+        "純血エンジンとEVの新たな融合",
+        "名門ブランドの復活を懸けた重要モデル"
       ],
-      "impact": "両国間の急激な関税引き上げリスクが後退し、サプライチェーンや国際金融市場の安定要因となります。",
+      "impact": "高級車市場や自動車ファンに向けて、次世代パワートレインを搭載した新型SUVの動向として大きな関心を集めています。",
       "tags": [
-        "経済",
-        "国際",
-        "貿易"
+        "マセラティ",
+        "自動車",
+        "経済"
       ],
-      "url": "https://news.yahoo.co.jp/articles/2e5cc99f06026f99648b55a43a17add7d205eb2e?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/98127922ffdf47626b68ac526b88a53532e92e9b?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "entertainment",
-      "title": "マクドナルドハッピーセットにマイメロ＆クロミ",
+      "title": "RIKACOがローソンの無印良品アイテムを紹介",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 02:10",
-      "publishedTs": 1796922600,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000304-oric-000-1-view.jpg?exp=10800",
-      "summary": "日本マクドナルドの人気企画として、雪だるまのキャンディケースなど、冬らしいデザインを取り入れたマイメロディ＆クロミのおもちゃが登場します。",
+      "publishedAt": "2026-12-11 02:30",
+      "publishedTs": 1796923800,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000323-oric-000-1-view.jpg?exp=10800",
+      "summary": "タレントのRIKACOが自身のYouTubeチャンネルを更新し、ローソンで購入できるお気に入りの無印良品アイテムを紹介しました。",
       "points": [
-        "ハッピーセットにマイメロディ＆クロミが登場",
-        "雪だるまのキャンディケースなど全8種",
-        "おさるのジョージと同時期に期間限定販売"
+        "RIKACOがYouTubeで愛用品を紹介",
+        "ローソンで購入できる無印良品をピックアップ",
+        "家族全員分を購入するほどのお気に入り"
       ],
-      "impact": "サンリオの人気キャラクターグッズとして、子どもだけでなく幅広い世代のコレクターの購買意欲を刺激します。",
+      "impact": "身近なコンビニで買える無印良品の人気アイテムとして、主婦層やファンを中心に購買意欲を高める情報となっています。",
       "tags": [
-        "マクドナルド",
-        "ハッピーセット",
-        "サンリオ"
+        "RIKACO",
+        "無印良品",
+        "ローソン"
       ],
-      "url": "https://news.yahoo.co.jp/articles/150ce97551b5aa181efd55428a19416974ed8d29?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/e65e4ce39df2bf1fed40a43da3f9f35be50599c0?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "subculture",
-      "title": "ジャンプ＋で新鋭・弓庭史路の新連載『天傍台閣』開幕",
+      "title": "卓球をテーマにした青春漫画の新エピソードが公開",
       "source": "shonenjumpplus.com",
-      "publishedAt": "2026-12-11 00:11",
-      "publishedTs": 1796915513,
-      "image": "https://cdn-ak-img.shonenjumpplus.com/public/series-thumbnail/17106371892804232067-101af8496e268d2191b8042f523f9f7c?1796361470",
-      "summary": "少年ジャンプ＋にて、弓庭史路による圧倒的筆致で描く祕術大河マンガ『天傍台閣』の初連載がスタートしました。",
+      "publishedAt": "2026-12-11 00:00",
+      "publishedTs": 1796914826,
+      "image": "https://cdn-ak-img.shonenjumpplus.com/public/series-thumbnail/17107094912912919707-39f6dec062d4bff6187b2a46d9909738?1796361470",
+      "summary": "かつて圧倒的な才能の前に卓球を辞めた少女が、転校生との出会いをきっかけに再び卓球と向き合う青春スポーツ漫画が公開されました。",
       "points": [
-        "読切作品で注目を集めた新鋭・弓庭史路の初連載作",
-        "圧倒的な画力と緻密な世界観で描く祕術大河ドラマ",
-        "少年ジャンプ＋にて毎週最新話が読める"
+        "主人公の轟美雷は優れた卓球の実力者",
+        "過去の挫折から卓球から離れていた",
+        "転校生の登場で新たな展開へ"
       ],
-      "impact": "新たな才能の発掘により、Webマンガプラットフォーム全体の話題性と読者層の拡大に寄与します。",
+      "impact": "王道のスポーツ青春ストーリーとして、部活動や卓球ファンの共感を呼ぶ展開が期待されています。",
       "tags": [
-        "マンガ",
-        "ジャンプ+",
-        "新連載"
+        "少年ジャンプ＋",
+        "卓球",
+        "漫画"
       ],
-      "url": "https://shonenjumpplus.com/episode/9253191258174208643",
+      "url": "https://shonenjumpplus.com/episode/9253191258174208658",
       "isAiEnriched": true
     },
     {
@@ -2676,46 +2676,46 @@ window.NEWS_DATA = {
     },
     {
       "category": "business",
-      "title": "米11月消費者物価指数は3.7%上昇、市場予想通り",
+      "title": "NY株式市場、ダウ平均株価が一時1100ドル超安",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-10 23:59",
-      "publishedTs": 1796914751,
-      "image": "https://tse2.mm.bing.net/th?q=%E7%B1%B311%E6%9C%88%E7%89%A9%E4%BE%A13.7%EF%BC%85%E4%B8%8A%E6%98%87%20%E5%B8%82%E5%A0%B4%E4%BA%88%E6%83%B3%E4%B8%A6%E3%81%BF&w=800&h=450&c=7&rs=1&p=0",
-      "summary": "米労働省が発表した11月の消費者物価指数は前年同月比3.7%上昇となり、市場の事前予想通りの結果となりました。",
+      "publishedAt": "2026-12-11 01:34",
+      "publishedTs": 1796920459,
+      "image": "https://tse2.mm.bing.net/th?q=NY%E6%A0%AA%20%E4%B8%80%E6%99%821100%E3%83%89%E3%83%AB%E8%B6%85%E5%AE%89&w=800&h=450&c=7&rs=1&p=0",
+      "summary": "10日のニューヨーク株式市場でダウ工業株30種平均が急落し、前日終値からの下げ幅が一時1100ドルを超える場面が見られました。",
       "points": [
-        "11月のCPIは前年同月比3.7%上昇を記録",
-        "金融市場の事前の予想通りの結果となった",
-        "エネルギーと食品を除くコア指数は2.9%上昇"
+        "NYダウ平均が一時1100ドルを超える急落",
+        "市場全体に強い売り圧力が広がる",
+        "今後の経済動向や市場への影響を警戒"
       ],
-      "impact": "今後の米国の金融政策や金利動向を占う重要指標として市場に安心感を与えました。",
+      "impact": "米国の株価急落は東京市場をはじめ世界各国の金融市場や投資家の心理に少なからぬ影響を与える可能性があります。",
       "tags": [
+        "NY株",
         "経済",
-        "アメリカ",
-        "物価"
+        "株式市場"
       ],
-      "url": "https://news.yahoo.co.jp/articles/a074cdee19bb3a06121ea4c2c4cdf43701f48ada?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/11df9ce9cc6a4a9dc7fd8465e7ad55bde65cd625?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "entertainment",
-      "title": "元AKB48・横山由依の34年前の幼少期写真に反響",
+      "title": "内田恭子が海外の学校で指摘された食材を告白",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 01:03",
-      "publishedTs": 1796918594,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-10296514-abemav-000-1-view.jpg?exp=10800",
-      "summary": "俳優の横山由依が自身のSNS等で公開した貴重な34年前のベビー時代の写真に対し、ファンから「可愛すぎる」と多くの反響が寄せられています。",
+      "publishedAt": "2026-12-11 02:10",
+      "publishedTs": 1796922600,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000337-oric-000-1-view.jpg?exp=10800",
+      "summary": "フリーアナウンサーの内田恭子がテレビ番組に出演し、帰国子女ならではのエピソードとして海外の学校で驚かれた食材を明かしました。",
       "points": [
-        "元AKB48の横山由依が幼少期の写真を公開",
-        "ファンから絶賛のコメントが相次ぐ",
-        "結婚発表など近況も話題に"
+        "内田恭子がバラエティ番組に出演",
+        "帰国子女ならではのユニークな体験談を披露",
+        "海外で驚かれた黒い食材について言及"
       ],
-      "impact": "タレントのプライベートな一面や過去の姿がSNSを通じてファンコミュニティで好意的にシェアされています。",
+      "impact": "異文化交流や食習慣の違いに関するエピソードとして、視聴者の間で親しみやすい話題となっています。",
       "tags": [
-        "横山由依",
-        "AKB48",
+        "内田恭子",
+        "テレビ",
         "芸能"
       ],
-      "url": "https://news.yahoo.co.jp/articles/df020c7ebf90c8e111bd2dce7bf3524658831307?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/5d80018c4930e24071a328ae484431f96a28cf7d?source=rss",
       "isAiEnriched": true
     },
     {
@@ -2786,46 +2786,46 @@ window.NEWS_DATA = {
     },
     {
       "category": "business",
-      "title": "UBE、米国でPCD新設備を新設し北米供給を強化",
+      "title": "ホンダ次期社長に技術者の四竈真人氏が内定",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-10 23:55",
-      "publishedTs": 1796914506,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261210-00189195-biz_plus-000-1-view.jpg?exp=10800",
-      "summary": "UBEは米国子会社の工場内に、高機能ポリウレタン原料であるPCDの製造設備を新設し、現地生産体制を強化します。",
+      "publishedAt": "2026-12-11 00:30",
+      "publishedTs": 1796916636,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-90206372-ann-000-1-view.jpg?exp=10800",
+      "summary": "ホンダは次期社長に技術者出身の四竈真人氏（49）の就任を内定しました。40代でのトップ就任は半世紀ぶりとなります。",
       "points": [
-        "米国のニュージャージー州の工場に新設備を導入",
-        "PCDの年間生産能力は4000トンを予定",
-        "北米市場に向けた「Local for Local」を推進"
+        "次期社長に技術者出身の四竈真人氏（49）が就任へ",
+        "SDV（ソフトウェア定義車両）シフトへの世代交代を加速",
+        "ホンダにとって約半世紀ぶりとなる40代の社長誕生"
       ],
-      "impact": "素材メーカーの北米におけるサプライチェーン強化と現地需要への迅速な対応が期待されます。",
+      "impact": "自動車業界の大きな変革期において、EVやソフトウェア開発を主導する若いリーダーの手腕に業界の注目が集まります。",
       "tags": [
         "ビジネス",
-        "化学",
-        "製造業"
+        "自動車",
+        "人事"
       ],
-      "url": "https://news.yahoo.co.jp/articles/af260d6dd58993d92ca901de19feecc3863766d2?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/874f4590bed9edec04469653356e8c5564707809?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "entertainment",
-      "title": "Epic Gamesストアで海戦アクションRPGが無料に",
+      "title": "マクドナルドのほんのハッピーセットに新作登場",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 01:00",
-      "publishedTs": 1796918431,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000003-gamespav-000-2-view.jpg?exp=10800",
-      "summary": "PCゲームを取り扱うEpic Gamesストアのホリデーセールにおいて、通常5100円の海戦アクションRPGが期間限定で無料配布されています。",
+      "publishedAt": "2026-12-11 02:10",
+      "publishedTs": 1796922600,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000306-oric-000-1-view.jpg?exp=10800",
+      "summary": "日本マクドナルドは、絵本『そらのかけら』とミニ図鑑『小学館の図鑑NEO 恐竜』の2冊を「ほんのハッピーセット」として発売します。",
       "points": [
-        "『スカル アンド ボーンズ デラックスエディション』が無料化",
-        "Epic Gamesストアのホリデーセール施策",
-        "配布期間は12月17日まで"
+        "ほんのハッピーセット第7弾として展開",
+        "絵本『そらのかけら』と恐竜図鑑が登場",
+        "子どもたちの知育を促すラインナップ"
       ],
-      "impact": "PCゲーマーやゲームファンにとって、高価格な人気タイトルを無料で入手できるまたとない機会として注目を集めています。",
+      "impact": "ファミリー層を中心に、毎回のコレクターズアイテムや教育的な読書機会として大きな人気を集める見込みです。",
       "tags": [
-        "Epic Games",
-        "ゲーム",
-        "セール"
+        "マクドナルド",
+        "ハッピーセット",
+        "絵本"
       ],
-      "url": "https://news.yahoo.co.jp/articles/90632d93b7824c9614d7e4a0a0ce1444bcbc8db9?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/ac6ed77eef8ab19e62c81ee7ab6e72252d7abd7c?source=rss",
       "isAiEnriched": true
     },
     {
@@ -2896,68 +2896,68 @@ window.NEWS_DATA = {
     },
     {
       "category": "business",
-      "title": "NY株は続落して始まる、午前序盤は400ドル超の下落",
+      "title": "米中貿易休戦「延長する」 トランプ氏が意向",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-10 23:54",
-      "publishedTs": 1796914469,
-      "image": "https://tse2.mm.bing.net/th?q=NY%E6%A0%AA%20%E7%B6%9A%E8%90%BD%E3%81%97%E3%81%A6%E5%A7%8B%E3%81%BE%E3%82%8B&w=800&h=450&c=7&rs=1&p=0",
-      "summary": "10日のニューヨーク株式市場のダウ工業株30種平均は続落し、取引開始直後から400ドルを超える下落となりました。",
+      "publishedAt": "2026-12-11 00:04",
+      "publishedTs": 1796915062,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000001-kyodonews-000-2-view.jpg?exp=10800",
+      "summary": "トランプ米大統領は10日、来年1月に迫った米中間の貿易休戦の期限を延長する考えを示しました。14日からのG20サミットを控えた発言となります。",
       "points": [
-        "10日のNY株は続落して取引を開始",
-        "午前序盤のダウ平均は420ドル超安を記録",
-        "市場の神経質な値動きが続いている"
+        "来年1月に迎える米国と中国の貿易休戦の期限",
+        "トランプ大統領が明確に延長する方針を表明",
+        "フロリダ州でのG20サミットを前にした重要な外交方針"
       ],
-      "impact": "米国の経済動向や今後の金融市場の心理に冷や水を浴びせる展開となっています。",
+      "impact": "両国間の急激な関税引き上げリスクが後退し、サプライチェーンや国際金融市場の安定要因となります。",
       "tags": [
-        "株価",
         "経済",
-        "ニューヨーク市場"
+        "国際",
+        "貿易"
       ],
-      "url": "https://news.yahoo.co.jp/articles/565de29fa0700b026cfad6309573037d225eb8fa?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/2e5cc99f06026f99648b55a43a17add7d205eb2e?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "entertainment",
-      "title": "還暦迎えた鈴木保奈美のタイトドレス姿に反響",
+      "title": "マクドナルドハッピーセットにおさるのジョージ",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 00:54",
-      "publishedTs": 1796918055,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-10296512-abemav-000-1-view.jpg?exp=10800",
-      "summary": "60歳を迎えた俳優の鈴木保奈美が美ボディが際立つタイトなドレス姿を公開し、ファンから「変わらず美しい」と絶賛の声が寄せられています。",
+      "publishedAt": "2026-12-11 02:10",
+      "publishedTs": 1796922600,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000305-oric-000-1-view.jpg?exp=10800",
+      "summary": "日本マクドナルドは、乗り物に乗ったジョージと一緒にお風呂遊びを楽しめる「おさるのジョージ」のおもちゃ付きハッピーセットを発売します。",
       "points": [
-        "俳優の鈴木保奈美が人生初のタイトドレス姿を披露",
-        "SNS上で美ボディ際立つスタイリングに大きな反響",
-        "年齢を重ねても変わらない美しさに絶賛の声が集まる"
+        "期間限定でハッピーセットにおさるのジョージが登場",
+        "お風呂遊びが楽しくなる全8種のおもちゃ",
+        "マイメロディ＆クロミも同時展開"
       ],
-      "impact": "芸能ニュースとしてSNSやメディアで広く拡散され、エイジレスな美しさに対する世間の関心を高めています。",
+      "impact": "幼児や子どもを持つ家庭の間で、バスタイムを楽しくするおもちゃとして高い需要と話題性を提供します。",
       "tags": [
-        "芸能",
-        "エンタメ",
-        "SNS"
+        "マクドナルド",
+        "ハッピーセット",
+        "おさるのジョージ"
       ],
-      "url": "https://news.yahoo.co.jp/articles/49b46dd97180bd1ea65d9fbffe7e2f7df5231083?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/3bd77df79edb4d7e1c99bff6e51eb6e4803a58a2?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "subculture",
-      "title": "ジャンプ＋でふせでぃの新連載『岡ラブ』開幕",
-      "source": "shonenjumpplus.com",
-      "publishedAt": "2026-12-11 00:00",
-      "publishedTs": 1796914839,
-      "image": "https://cdn-ak-img.shonenjumpplus.com/public/series-thumbnail/9253191258174106902-0c3f03e3ee1f311eb06d7df53095b7d7?1796881422",
-      "summary": "少年ジャンプ＋にて、ふせでぃによる美術予備校を舞台にした青春ラブコメディ『岡ラブ～岡野蓮奈のラブリーライフ～』第1話が公開されました。",
+      "title": "星雲賞作家が語る『デス・ストランディング2』愛と繋がりの問い",
+      "source": "news.denfaminicogamer.jp",
+      "publishedAt": "2026-12-10 12:43",
+      "publishedTs": 1796874229,
+      "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/image7-4.jpg",
+      "summary": "星雲賞を受賞した海外SF作家が『デス・ストランディング2』のプレイ体験とともに、作品が提示する社会的・哲学的問いについて熱く考察します。",
       "points": [
-        "美大を目指す美術予備校生を描くポップな青春ラブコメ",
-        "机のバリケードに引きこもる癖強浪人生との出会い",
-        "超前向きヒロインのカラフルな日常を描く新連載"
+        "APAS強化や簡易ノイズキャンセラーなど新要素を評価",
+        "自由度の高いミッション遂行やアクション性の進化に言及",
+        "作品の根幹にある「人は繋がるべきか」という問いを深掘り"
       ],
-      "impact": "多様なジャンルの作品を展開する少年ジャンプ＋のラインナップに、新たなラブコメ作品が加わりました。",
+      "impact": "ゲームファンやSF読者の関心を惹きつけ、新作タイトルへの期待感を高めています。",
       "tags": [
-        "マンガ",
-        "ジャンプ+",
-        "ラブコメ"
+        "ゲーム",
+        "SF",
+        "サブカルチャー"
       ],
-      "url": "https://shonenjumpplus.com/episode/9253191258174208609",
+      "url": "https://news.denfaminicogamer.jp/kikakuthetower/261210q",
       "isAiEnriched": true
     },
     {
@@ -3006,46 +3006,46 @@ window.NEWS_DATA = {
     },
     {
       "category": "business",
-      "title": "トランプ米大統領、米中「貿易休戦」の延長方針を示す",
+      "title": "米11月消費者物価指数は3.7%上昇、市場予想通り",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-10 23:41",
-      "publishedTs": 1796913715,
-      "image": "https://tse2.mm.bing.net/th?q=%E7%B1%B3%E4%B8%AD%20%E8%B2%BF%E6%98%93%E4%BC%91%E6%88%A6%20%E3%82%92%E5%BB%B6%E9%95%B7%E3%81%99%E3%82%8B%E3%81%A8%E3%83%88%E3%83%A9%E3%83%B3%E3%83%97%E6%B0%8F&w=800&h=450&c=7&rs=1&p=0",
-      "summary": "トランプ米大統領は10日、来年1月に期限を迎える中国との間の「貿易休戦」を延長する意向を記者団に対して明らかにしました。",
+      "publishedAt": "2026-12-10 23:59",
+      "publishedTs": 1796914751,
+      "image": "https://tse2.mm.bing.net/th?q=%E7%B1%B311%E6%9C%88%E7%89%A9%E4%BE%A13.7%EF%BC%85%E4%B8%8A%E6%98%87%20%E5%B8%82%E5%A0%B4%E4%BA%88%E6%83%B3%E4%B8%A6%E3%81%BF&w=800&h=450&c=7&rs=1&p=0",
+      "summary": "米労働省が発表した11月の消費者物価指数は前年同月比3.7%上昇となり、市場の事前予想通りの結果となりました。",
       "points": [
-        "来年1月に期限を迎える米中貿易の休戦状態",
-        "トランプ大統領が延長の意向を表明",
-        "ホワイトハウスで記者団の取材に対応"
+        "11月のCPIは前年同月比3.7%上昇を記録",
+        "金融市場の事前の予想通りの結果となった",
+        "エネルギーと食品を除くコア指数は2.9%上昇"
       ],
-      "impact": "世界経済の不確実性が高まる中、米中関係の急激な悪化を回避する材料として市場に受け止められています。",
+      "impact": "今後の米国の金融政策や金利動向を占う重要指標として市場に安心感を与えました。",
       "tags": [
-        "政治",
+        "経済",
         "アメリカ",
-        "中国"
+        "物価"
       ],
-      "url": "https://news.yahoo.co.jp/articles/4e298fc2a747768a2e2664671e116e692f629fca?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/a074cdee19bb3a06121ea4c2c4cdf43701f48ada?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "entertainment",
-      "title": "松田美由紀、尾崎繁美との2ショット公開に反響",
+      "title": "マクドナルドハッピーセットにマイメロ＆クロミ",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 00:48",
-      "publishedTs": 1796917697,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-10296502-abemav-000-1-view.jpg?exp=10800",
-      "summary": "松田優作さんの妻・松田美由紀が、尾崎豊さんの妻・尾崎繁美さんとの貴重な2ショット写真を公開し、驚きと反響の声が広がっています。",
+      "publishedAt": "2026-12-11 02:10",
+      "publishedTs": 1796922600,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000304-oric-000-1-view.jpg?exp=10800",
+      "summary": "日本マクドナルドの人気企画として、雪だるまのキャンディケースなど、冬らしいデザインを取り入れたマイメロディ＆クロミのおもちゃが登場します。",
       "points": [
-        "松田美由紀が尾崎繁美さんとのツーショットを公開",
-        "昭和を彩ったレジェンドの妻同士の深い親交が明らかに",
-        "ファンやネットユーザーから驚きと感動の声が寄せられる"
+        "ハッピーセットにマイメロディ＆クロミが登場",
+        "雪だるまのキャンディケースなど全8種",
+        "おさるのジョージと同時期に期間限定販売"
       ],
-      "impact": "往年の名優やアーティストを愛するファンの間で懐古的な盛り上がりを生み、SNSのトレンドとなっています。",
+      "impact": "サンリオの人気キャラクターグッズとして、子どもだけでなく幅広い世代のコレクターの購買意欲を刺激します。",
       "tags": [
-        "芸能",
-        "エンタメ",
-        "SNS"
+        "マクドナルド",
+        "ハッピーセット",
+        "サンリオ"
       ],
-      "url": "https://news.yahoo.co.jp/articles/2bebd86f2d1c18956e2ab22629de4310141ef43b?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/150ce97551b5aa181efd55428a19416974ed8d29?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3116,46 +3116,46 @@ window.NEWS_DATA = {
     },
     {
       "category": "business",
-      "title": "NY円、161円台前半で推移し前日比やや円安ドル高",
+      "title": "UBE、米国でPCD新設備を新設し北米供給を強化",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-10 23:11",
-      "publishedTs": 1796911883,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261210-00000297-kyodonews-000-3-view.jpg?exp=10800",
-      "summary": "10日のニューヨーク外国為替市場の円相場は、前日比20銭の円安ドル高となる1ドル＝161円台前半をつけました。",
+      "publishedAt": "2026-12-10 23:55",
+      "publishedTs": 1796914506,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261210-00189195-biz_plus-000-1-view.jpg?exp=10800",
+      "summary": "UBEは米国子会社の工場内に、高機能ポリウレタン原料であるPCDの製造設備を新設し、現地生産体制を強化します。",
       "points": [
-        "午前の外国為替市場で円安ドル高が進行",
-        "1ドル＝161円20〜30銭付近で取引される",
-        "ユーロに対しても円安水準が継続"
+        "米国のニュージャージー州の工場に新設備を導入",
+        "PCDの年間生産能力は4000トンを予定",
+        "北米市場に向けた「Local for Local」を推進"
       ],
-      "impact": "輸入コストの上昇や為替介入への警戒感など、日本国内の経済や家計へ多大な影響を与え続けています。",
+      "impact": "素材メーカーの北米におけるサプライチェーン強化と現地需要への迅速な対応が期待されます。",
       "tags": [
-        "為替",
-        "円安",
-        "経済"
+        "ビジネス",
+        "化学",
+        "製造業"
       ],
-      "url": "https://news.yahoo.co.jp/articles/0d3981a167996d91fca0f3ab44b6c09dc8fb0d07?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/af260d6dd58993d92ca901de19feecc3863766d2?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "entertainment",
-      "title": "高嶋ちさ子、ダウン症の姉・未知子さんの最新ショット公開",
+      "title": "元AKB48・横山由依の34年前の幼少期写真に反響",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 00:42",
-      "publishedTs": 1796917336,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-10296501-abemav-000-1-view.jpg?exp=10800",
-      "summary": "バイオリニストの高嶋ちさ子がInstagramのストーリーズを更新し、ダウン症の姉・未知子さんの最新ショットを披露しました。",
+      "publishedAt": "2026-12-11 01:03",
+      "publishedTs": 1796918594,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-10296514-abemav-000-1-view.jpg?exp=10800",
+      "summary": "俳優の横山由依が自身のSNS等で公開した貴重な34年前のベビー時代の写真に対し、ファンから「可愛すぎる」と多くの反響が寄せられています。",
       "points": [
-        "高嶋ちさ子がSNSで姉の写真を投稿",
-        "未知子さんは現在64歳で、和やかな様子を見せた",
-        "ファンからは温かいコメントが寄せられている"
+        "元AKB48の横山由依が幼少期の写真を公開",
+        "ファンから絶賛のコメントが相次ぐ",
+        "結婚発表など近況も話題に"
       ],
-      "impact": "家族の日常を伝えるほっこりする話題としてSNS上で注目を集めています。",
+      "impact": "タレントのプライベートな一面や過去の姿がSNSを通じてファンコミュニティで好意的にシェアされています。",
       "tags": [
-        "高嶋ちさ子",
-        "芸能",
-        "Instagram"
+        "横山由依",
+        "AKB48",
+        "芸能"
       ],
-      "url": "https://news.yahoo.co.jp/articles/0ac69568ca6eb7ad1808de417e1653b9d47924ff?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/df020c7ebf90c8e111bd2dce7bf3524658831307?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3226,68 +3226,68 @@ window.NEWS_DATA = {
     },
     {
       "category": "business",
-      "title": "寝る前の「スマホ暗くする操作」をやめたライフハックの話題",
+      "title": "NY株は続落して始まる、午前序盤は400ドル超の下落",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-10 23:01",
-      "publishedTs": 1796911261,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261210-00000009-biz_lifeh-000-1-view.jpg?exp=10800",
-      "summary": "毎晩行っていたスマホ画面の輝度調整や通知ミュートのルーティンをやめたところ、かえって1日の終わりが心地よくなったという体験談が注目されています。",
+      "publishedAt": "2026-12-10 23:54",
+      "publishedTs": 1796914469,
+      "image": "https://tse2.mm.bing.net/th?q=NY%E6%A0%AA%20%E7%B6%9A%E8%90%BD%E3%81%97%E3%81%A6%E5%A7%8B%E3%81%BE%E3%82%8B&w=800&h=450&c=7&rs=1&p=0",
+      "summary": "10日のニューヨーク株式市場のダウ工業株30種平均は続落し、取引開始直後から400ドルを超える下落となりました。",
       "points": [
-        "就寝前のスマホ設定変更をあえてストップ",
-        "日々のルーティンを見直すライフハック",
-        "心身のリラックスにつながる新しい視点"
+        "10日のNY株は続落して取引を開始",
+        "午前序盤のダウ平均は420ドル超安を記録",
+        "市場の神経質な値動きが続いている"
       ],
-      "impact": "デジタルデトックスや睡眠の質向上に向けた、個人のライフスタイルを見直す小さなヒントを提供します。",
+      "impact": "米国の経済動向や今後の金融市場の心理に冷や水を浴びせる展開となっています。",
       "tags": [
-        "ライフスタイル",
-        "スマホ",
-        "健康"
+        "株価",
+        "経済",
+        "ニューヨーク市場"
       ],
-      "url": "https://news.yahoo.co.jp/articles/b1cb66dfe95d62e98f1ea850f03a1f7918a8cbb7?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/565de29fa0700b026cfad6309573037d225eb8fa?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "entertainment",
-      "title": "LDH紅白頂上決戦が開幕、THE RAMPAGE陣らが意気込み",
+      "title": "Epic Gamesストアで海戦アクションRPGが無料に",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 00:34",
-      "publishedTs": 1796916888,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000001-chuspo-000-1-view.jpg?exp=10800",
-      "summary": "LDH所属アーティストによる配信サービス6周年記念イベントが開催され、12組28人がガチンコ対決を繰り広げました。",
+      "publishedAt": "2026-12-11 01:00",
+      "publishedTs": 1796918431,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000003-gamespav-000-2-view.jpg?exp=10800",
+      "summary": "PCゲームを取り扱うEpic Gamesストアのホリデーセールにおいて、通常5100円の海戦アクションRPGが期間限定で無料配布されています。",
       "points": [
-        "CL配信6周年を記念した特別対決イベントを開催",
-        "THE RAMPAGEの陣が総合プロデュースを担当",
-        "佐藤大樹らが東京ドーム開催への野望を語った"
+        "『スカル アンド ボーンズ デラックスエディション』が無料化",
+        "Epic Gamesストアのホリデーセール施策",
+        "配布期間は12月17日まで"
       ],
-      "impact": "ファンの間で大きな盛り上がりを見せ、今後のグループの大型展開への期待が高まっています。",
+      "impact": "PCゲーマーやゲームファンにとって、高価格な人気タイトルを無料で入手できるまたとない機会として注目を集めています。",
       "tags": [
-        "LDH",
-        "音楽",
-        "イベント"
+        "Epic Games",
+        "ゲーム",
+        "セール"
       ],
-      "url": "https://news.yahoo.co.jp/articles/bfa5f82bb4333d88d44c3dce14aecfed900cbbdf?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/90632d93b7824c9614d7e4a0a0ce1444bcbc8db9?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "subculture",
-      "title": "花沢健吾の「最先端マンガ」募集にネットでオススメが集まる",
-      "source": "togetter.com",
-      "publishedAt": "2026-12-10 13:00",
-      "publishedTs": 1796875237,
-      "image": "https://s.tgstc.com/ogp3/d199aca183755e5635c83c94ec0e6424-1200x630.jpeg",
-      "summary": "漫画家の花沢健吾氏がSNSで最先端のマンガを募集したところ、多くのフォロワーから様々な作品の推薦リプライが寄せられた。",
+      "title": "ジャンプ＋でふせでぃの新連載『岡ラブ』開幕",
+      "source": "shonenjumpplus.com",
+      "publishedAt": "2026-12-11 00:00",
+      "publishedTs": 1796914839,
+      "image": "https://cdn-ak-img.shonenjumpplus.com/public/series-thumbnail/9253191258174106902-0c3f03e3ee1f311eb06d7df53095b7d7?1796881422",
+      "summary": "少年ジャンプ＋にて、ふせでぃによる美術予備校を舞台にした青春ラブコメディ『岡ラブ～岡野蓮奈のラブリーライフ～』第1話が公開されました。",
       "points": [
-        "花沢健吾氏がSNSでマンガ喫茶向けの最先端作品を質問",
-        "戸惑いつつも多くの読者やファンがおすすめ作品を投稿",
-        "トレンドや今読むべき作品について議論が活発化"
+        "美大を目指す美術予備校生を描くポップな青春ラブコメ",
+        "机のバリケードに引きこもる癖強浪人生との出会い",
+        "超前向きヒロインのカラフルな日常を描く新連載"
       ],
-      "impact": "漫画ファンやクリエイターの間で、現在注目されているトレンド作品への関心がさらに高まる話題となりました。",
+      "impact": "多様なジャンルの作品を展開する少年ジャンプ＋のラインナップに、新たなラブコメ作品が加わりました。",
       "tags": [
         "マンガ",
-        "SNS",
-        "サブカルチャー"
+        "ジャンプ+",
+        "ラブコメ"
       ],
-      "url": "https://togetter.com/li/2780558",
+      "url": "https://shonenjumpplus.com/episode/9253191258174208609",
       "isAiEnriched": true
     },
     {
@@ -3336,46 +3336,46 @@ window.NEWS_DATA = {
     },
     {
       "category": "business",
-      "title": "特殊詐欺の被害額が2800億円超に、ニセ警察詐欺が増加",
+      "title": "トランプ米大統領、米中「貿易休戦」の延長方針を示す",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-10 23:01",
-      "publishedTs": 1796911260,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261210-00015194-toushin-000-1-view.jpg?exp=10800",
-      "summary": "警察庁が公表した10月末までの特殊詐欺被害額は2864億円を超えました。ニセ警察をかたる手口などで被害が拡大しています。",
+      "publishedAt": "2026-12-10 23:41",
+      "publishedTs": 1796913715,
+      "image": "https://tse2.mm.bing.net/th?q=%E7%B1%B3%E4%B8%AD%20%E8%B2%BF%E6%98%93%E4%BC%91%E6%88%A6%20%E3%82%92%E5%BB%B6%E9%95%B7%E3%81%99%E3%82%8B%E3%81%A8%E3%83%88%E3%83%A9%E3%83%B3%E3%83%97%E6%B0%8F&w=800&h=450&c=7&rs=1&p=0",
+      "summary": "トランプ米大統領は10日、来年1月に期限を迎える中国との間の「貿易休戦」を延長する意向を記者団に対して明らかにしました。",
       "points": [
-        "1月から10月末までの被害額は2864.2億円",
-        "前年同期と比べ381.9億円増加している",
-        "ニセ警察詐欺は件数減でも被害額が27.5%増"
+        "来年1月に期限を迎える米中貿易の休戦状態",
+        "トランプ大統領が延長の意向を表明",
+        "ホワイトハウスで記者団の取材に対応"
       ],
-      "impact": "巧妙化する手口による被害が深刻化しており、さらなる防犯対策や注意喚起が急務となっています。",
+      "impact": "世界経済の不確実性が高まる中、米中関係の急激な悪化を回避する材料として市場に受け止められています。",
       "tags": [
-        "特殊詐欺",
-        "警察庁",
-        "ニセ警察"
+        "政治",
+        "アメリカ",
+        "中国"
       ],
-      "url": "https://news.yahoo.co.jp/articles/ce904f5e780f521591f98a8ee9c3326f555dab7c?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/4e298fc2a747768a2e2664671e116e692f629fca?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "entertainment",
-      "title": "杉本琢弥、東京公演開催「最高到達点のライブ」と手応え",
+      "title": "還暦迎えた鈴木保奈美のタイトドレス姿に反響",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 00:30",
-      "publishedTs": 1796916604,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-12111000-sph-000-1-view.jpg?exp=10800",
-      "summary": "シンガー・ソングライターの杉本琢弥が東京でツアー公演を開催し、自身が演出を手がけた渾身のステージを披露しました。",
+      "publishedAt": "2026-12-11 00:54",
+      "publishedTs": 1796918055,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-10296512-abemav-000-1-view.jpg?exp=10800",
+      "summary": "60歳を迎えた俳優の鈴木保奈美が美ボディが際立つタイトなドレス姿を公開し、ファンから「変わらず美しい」と絶賛の声が寄せられています。",
       "points": [
-        "品川ステラボールで全国ツアーの東京公演を実施",
-        "歌やダンスに加え演技を取り入れた独自の演出",
-        "来年1月には熊本県民向けの無料追加公演も決定"
+        "俳優の鈴木保奈美が人生初のタイトドレス姿を披露",
+        "SNS上で美ボディ際立つスタイリングに大きな反響",
+        "年齢を重ねても変わらない美しさに絶賛の声が集まる"
       ],
-      "impact": "アーティストとしての表現力の高さが評価され、今後のさらなるファン層の拡大が期待されます。",
+      "impact": "芸能ニュースとしてSNSやメディアで広く拡散され、エイジレスな美しさに対する世間の関心を高めています。",
       "tags": [
-        "音楽",
-        "ライブ",
-        "芸能"
+        "芸能",
+        "エンタメ",
+        "SNS"
       ],
-      "url": "https://news.yahoo.co.jp/articles/16dd5440e70432a01ae2bf43ad193fafad39c157?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/49b46dd97180bd1ea65d9fbffe7e2f7df5231083?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3402,24 +3402,25 @@ window.NEWS_DATA = {
     },
     {
       "category": "domestic",
-      "title": "長射程ミサイル、北海道に配備　陸自、全国2例目の滑空弾(共同通信)",
+      "title": "陸上自衛隊、北海道の上富良野駐屯地に長射程ミサイルを配備",
       "source": "Yahoo!ニュース",
       "publishedAt": "2026-12-11 00:09",
       "publishedTs": 1796915387,
       "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000003-kyodonews-000-2-view.jpg?exp=10800",
-      "summary": "防衛省は11日、陸上自衛隊の長射程ミサイル「25式高速滑空弾」を、全国2例目となる北海道の上富良野駐屯地に配備した。3日に発射装置などを駐屯地に搬入していた。政府が「反撃能力」の名称で導入した他国の…",
+      "summary": "防衛省は陸上自衛隊の長射程ミサイル「25式高速滑空弾」を、北海道の上富良野駐屯地に全国2例目として配備した。",
       "points": [
-        "陸上自衛隊の長射程ミサイル「25式高速滑空弾」を",
-        "全国2例目となる北海道の上富良野駐屯地に配備した",
-        "分野・出典: 国内・総合（Yahoo!ニュース / 2026-12-11 00:09）"
+        "「25式高速滑空弾」を上富良野駐屯地に配備",
+        "全国で2例目の長射程ミサイル配備事例",
+        "政府の掲げる防衛力強化の一環"
       ],
-      "impact": "「長射程ミサイル、北海道に配備　陸自、全国2例目の滑空弾(」を巡る国内・総合分野の注目動向として今後の展開が注目されます。",
+      "impact": "国の防衛政策や安全保障上の地域体制の強化に直結し、内外の注目を集める重要な動きです。",
       "tags": [
-        "国内・総合",
-        "Yahoo!ニュース"
+        "防衛省",
+        "自衛隊",
+        "安全保障"
       ],
       "url": "https://news.yahoo.co.jp/articles/a0eb6f6fc24f8b9fbc26348f988a71c09cc2acbf?source=rss",
-      "isAiEnriched": false
+      "isAiEnriched": true
     },
     {
       "category": "tech",
@@ -3445,46 +3446,46 @@ window.NEWS_DATA = {
     },
     {
       "category": "business",
-      "title": "米11月消費者物価指数は3.7%上昇",
+      "title": "NY円、161円台前半で推移し前日比やや円安ドル高",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-10 22:46",
-      "publishedTs": 1796910412,
-      "image": "https://tse2.mm.bing.net/th?q=%E7%B1%B311%E6%9C%88%E6%B6%88%E8%B2%BB%E8%80%85%E7%89%A9%E4%BE%A13.7%EF%BC%85%E4%B8%8A%E6%98%87&w=800&h=450&c=7&rs=1&p=0",
-      "summary": "米労働省が発表した11月の消費者物価指数は、前年同月比で3.7%の上昇となりました。インフレ動向への注目が集まっています。",
+      "publishedAt": "2026-12-10 23:11",
+      "publishedTs": 1796911883,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261210-00000297-kyodonews-000-3-view.jpg?exp=10800",
+      "summary": "10日のニューヨーク外国為替市場の円相場は、前日比20銭の円安ドル高となる1ドル＝161円台前半をつけました。",
       "points": [
-        "米11月の消費者物価指数が発表された",
-        "前年同月比で3.7%の上昇を記録",
-        "今後の米国の金融政策に影響を与える可能性"
+        "午前の外国為替市場で円安ドル高が進行",
+        "1ドル＝161円20〜30銭付近で取引される",
+        "ユーロに対しても円安水準が継続"
       ],
-      "impact": "インフレの鎮静化や次回の米連邦準備制度理事会（FRB）の金利政策を占う重要指標として市場に影響を与えます。",
+      "impact": "輸入コストの上昇や為替介入への警戒感など、日本国内の経済や家計へ多大な影響を与え続けています。",
       "tags": [
-        "米国経済",
-        "消費者物価指数",
-        "インフレ"
+        "為替",
+        "円安",
+        "経済"
       ],
-      "url": "https://news.yahoo.co.jp/articles/b4a27bb1c4c7eb4ab0472afa4b71a58f3dd13b21?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/0d3981a167996d91fca0f3ab44b6c09dc8fb0d07?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "entertainment",
-      "title": "似鳥沙也加の衝撃グラビアにファン絶賛、「刺激が強すぎ」",
+      "title": "松田美由紀、尾崎繁美との2ショット公開に反響",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 00:30",
-      "publishedTs": 1796916604,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00010003-nishispo-000-1-view.jpg?exp=10800",
-      "summary": "グラビアアイドルの似鳥沙也加が公開した大胆な最新ショットが、ネット上で「刺激が強すぎる」と大きな話題を集めています。",
+      "publishedAt": "2026-12-11 00:48",
+      "publishedTs": 1796917697,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-10296502-abemav-000-1-view.jpg?exp=10800",
+      "summary": "松田優作さんの妻・松田美由紀が、尾崎豊さんの妻・尾崎繁美さんとの貴重な2ショット写真を公開し、驚きと反響の声が広がっています。",
       "points": [
-        "似鳥沙也加の最新グラビアショットが公開される",
-        "スニーカーを引き立てる独特の構図が話題に",
-        "ファンから多くの驚きと絶賛の声が寄せられた"
+        "松田美由紀が尾崎繁美さんとのツーショットを公開",
+        "昭和を彩ったレジェンドの妻同士の深い親交が明らかに",
+        "ファンやネットユーザーから驚きと感動の声が寄せられる"
       ],
-      "impact": "SNSを中心に拡散され、彼女の圧倒的なビジュアルと人気の高さを改めて証明する形となりました。",
+      "impact": "往年の名優やアーティストを愛するファンの間で懐古的な盛り上がりを生み、SNSのトレンドとなっています。",
       "tags": [
-        "似鳥沙也加",
-        "グラビア",
-        "芸能"
+        "芸能",
+        "エンタメ",
+        "SNS"
       ],
-      "url": "https://news.yahoo.co.jp/articles/63bf34b1ac24e96d8a9302cb9d2f6c33c582cd36?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/2bebd86f2d1c18956e2ab22629de4310141ef43b?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3511,24 +3512,25 @@ window.NEWS_DATA = {
     },
     {
       "category": "domestic",
-      "title": "ノーベル賞授賞式始まる(共同通信)",
+      "title": "ストックホルムでノーベル賞の授賞式が盛大に開幕",
       "source": "Yahoo!ニュース",
       "publishedAt": "2026-12-11 00:04",
       "publishedTs": 1796915052,
       "image": "https://tse2.mm.bing.net/th?q=%E3%83%8E%E3%83%BC%E3%83%99%E3%83%AB%E8%B3%9E%E6%8E%88%E8%B3%9E%E5%BC%8F%E5%A7%8B%E3%81%BE%E3%82%8B&w=800&h=450&c=7&rs=1&p=0",
-      "summary": "【ストックホルム共同】ノーベル賞の授賞式が10日夕（日本時間11日未明）、ストックホルムのコンサートホールで始まった。",
+      "summary": "ストックホルムのコンサートホールにて、今年度のノーベル賞の授賞式が現地時間10日夕に開始された。",
       "points": [
-        "【ストックホルム共同】ノーベル賞の授賞式が10日夕（日本時間11日未明）",
-        "ストックホルムのコンサートホールで始まった",
-        "分野・出典: 国内・総合（Yahoo!ニュース / 2026-12-11 00:04）"
+        "ストックホルムのコンサートホールで開催",
+        "世界的な科学や文化の功績を称える式典",
+        "日本時間11日未明にスタート"
       ],
-      "impact": "「ノーベル賞授賞式始まる(共同通信)」を巡る国内・総合分野の注目動向として今後の展開が注目されます。",
+      "impact": "世界中の科学・文化の発展に対する功績が称えられる、国際的な年間最大級のトピックです。",
       "tags": [
-        "国内・総合",
-        "Yahoo!ニュース"
+        "ノーベル賞",
+        "国際",
+        "授賞式"
       ],
       "url": "https://news.yahoo.co.jp/articles/0b69309e25accd167d65b5c6c38b673a8443cda3?source=rss",
-      "isAiEnriched": false
+      "isAiEnriched": true
     },
     {
       "category": "tech",
@@ -3554,155 +3556,46 @@ window.NEWS_DATA = {
     },
     {
       "category": "business",
-      "title": "NY円相場、1ドル＝161円台前半で推移",
+      "title": "寝る前の「スマホ暗くする操作」をやめたライフハックの話題",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-10 22:45",
-      "publishedTs": 1796910343,
-      "image": "https://tse2.mm.bing.net/th?q=NY%E5%86%86%20161%E5%86%8620%EF%BD%9E30%E9%8A%AD&w=800&h=450&c=7&rs=1&p=0",
-      "summary": "10日のニューヨーク外国為替市場の円相場は、前日比20銭の円安ドル高となる1ドル＝161円20〜30銭をつけました。",
+      "publishedAt": "2026-12-10 23:01",
+      "publishedTs": 1796911261,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261210-00000009-biz_lifeh-000-1-view.jpg?exp=10800",
+      "summary": "毎晩行っていたスマホ画面の輝度調整や通知ミュートのルーティンをやめたところ、かえって1日の終わりが心地よくなったという体験談が注目されています。",
       "points": [
-        "ニューヨーク外国為替市場での円相場",
-        "前日比20銭の円安ドル高を記録",
-        "1ドル＝161円20〜30銭付近で推移"
+        "就寝前のスマホ設定変更をあえてストップ",
+        "日々のルーティンを見直すライフハック",
+        "心身のリラックスにつながる新しい視点"
       ],
-      "impact": "円安傾向が継続する中、輸入コストの上昇や日本国内の物価への影響に引き続き警戒感が高まっています。",
+      "impact": "デジタルデトックスや睡眠の質向上に向けた、個人のライフスタイルを見直す小さなヒントを提供します。",
       "tags": [
-        "為替",
-        "円安ドル高",
-        "NY市場"
+        "ライフスタイル",
+        "スマホ",
+        "健康"
       ],
-      "url": "https://news.yahoo.co.jp/articles/e27ef2cec5cba09f219c2e1fd0de0ddc7d05112d?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/b1cb66dfe95d62e98f1ea850f03a1f7918a8cbb7?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "entertainment",
-      "title": "ロボット破壊デスマッチゲーム『Robot Crucible』に注目",
+      "title": "高嶋ちさ子、ダウン症の姉・未知子さんの最新ショット公開",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 00:30",
-      "publishedTs": 1796916603,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000002-gamespav-000-1-view.jpg?exp=10800",
-      "summary": "インディー開発者が手がける、相手の機体をド派手に破壊し合うロボット競技ゲームが海外ユーザーの間で人気を集めています。",
+      "publishedAt": "2026-12-11 00:42",
+      "publishedTs": 1796917336,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-10296501-abemav-000-1-view.jpg?exp=10800",
+      "summary": "バイオリニストの高嶋ちさ子がInstagramのストーリーズを更新し、ダウン症の姉・未知子さんの最新ショットを披露しました。",
       "points": [
-        "個人開発によるお手軽ロボット競技ゲーム",
-        "機体を豪快に破壊し合う爽快なアクションが魅力",
-        "海外のゲームファンの間で話題沸騰中"
+        "高嶋ちさ子がSNSで姉の写真を投稿",
+        "未知子さんは現在64歳で、和やかな様子を見せた",
+        "ファンからは温かいコメントが寄せられている"
       ],
-      "impact": "インディーゲーム市場における新たなヒット作の候補として、国内ゲーマーの間でも注目が高まっています。",
+      "impact": "家族の日常を伝えるほっこりする話題としてSNS上で注目を集めています。",
       "tags": [
-        "ゲーム",
-        "インディーゲーム",
-        "PCゲーム"
-      ],
-      "url": "https://news.yahoo.co.jp/articles/af53120deb434dd46ce94531c5b0da8d6f66af9e?source=rss",
-      "isAiEnriched": true
-    },
-    {
-      "category": "subculture",
-      "title": "Netflixで最も見られた日本のコンテンツ発表",
-      "source": "gigazine.net",
-      "publishedAt": "2026-12-10 18:19",
-      "publishedTs": 1796894359,
-      "image": "https://i.gzn.jp/img/2026/12/10/netflix-2026-japanese-contents/00.png",
-      "summary": "ビデオリサーチが発表した2026年Netflix視聴ランキングで、国内は『呪術廻戦』、米国は『ワンピース』が1位を獲得しました。",
-      "points": [
-        "日本と韓国では『呪術廻戦』が1位",
-        "アメリカやブラジルでは『ワンピース』が首位",
-        "イギリスでは『僕のヒーローアカデミア』が人気"
-      ],
-      "impact": "日本のアニメやコンテンツが世界各国で根強い人気を誇り、グローバル市場で影響力を拡大していることを示しています。",
-      "tags": [
-        "Netflix",
-        "アニメ",
-        "エンタメ"
-      ],
-      "url": "https://gigazine.net/news/20261210-netflix-2026-japanese-contents/",
-      "isAiEnriched": true
-    },
-    {
-      "category": "domestic",
-      "title": "“今季最低”北海道で-22.6度　関東も一転…日中も10度届かず　各地で“真冬並み”(テレビ朝日系（ANN）)",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-10 23:51",
-      "publishedTs": 1796914276,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261210-90206371-ann-000-1-view.jpg?exp=10800",
-      "summary": "10日は全国的に冷たい雨が降り、関東など各地で“真冬並み”の寒さとなりました。一気に冬らしさが増した一方で、シーズン本番を迎えるスキー場は、深刻な雪不足でオープンできない事態となっています。",
-      "points": [
-        "10日は全国的に冷たい雨が降り",
-        "関東など各地で“真冬並み”の寒さとなりました",
-        "分野・出典: 国内・総合（Yahoo!ニュース / 2026-12-10 23:51）"
-      ],
-      "impact": "「“今季最低”北海道で-22.6度　関東も一転…日中も10」を巡る国内・総合分野の注目動向として今後の展開が注目されます。",
-      "tags": [
-        "国内・総合",
-        "Yahoo!ニュース"
-      ],
-      "url": "https://news.yahoo.co.jp/articles/9a14e7fc5b4b2170d69e1211efe7504c06d468b6?source=rss",
-      "isAiEnriched": false
-    },
-    {
-      "category": "tech",
-      "title": "「Qwen-SVG」発表、1つのコードでマルチモーダル生成",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-10 20:23",
-      "publishedTs": 1796901780,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261210-00000007-imppcw-000-1-view.jpg?exp=10800",
-      "summary": "AlibabaのAI開発チームQwenが、画像・動画・文字・音声を1つのSVGコードに統一して生成する新しいAIモデルを発表しました。",
-      "points": [
-        "画像・動画・文字・音声を統合",
-        "1つのSVGコードでまとめて生成",
-        "AlibabaのQwenチームが開発"
-      ],
-      "impact": "AIによるマルチモーダル生成の効率化や、開発手法に革新をもたらす可能性を秘めています。",
-      "tags": [
-        "AI",
-        "テクノロジー",
-        "プログラミング"
-      ],
-      "url": "https://news.yahoo.co.jp/articles/d7ff63ff1091f7b5ea33657144f4462b81803e67?source=rss",
-      "isAiEnriched": true
-    },
-    {
-      "category": "business",
-      "title": "JAL、機内持ち込みモバイルバッテリー制限を強化",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-10 22:41",
-      "publishedTs": 1796910078,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261210-00015001-awire-000-1-view.jpg?exp=10800",
-      "summary": "日本航空は、機内に持ち込めるモバイルバッテリーの容量上限を現在の160Wh以下から100Wh以下に引き下げる方針を発表しました。",
-      "points": [
-        "JALが機内持ち込みルールの変更を発表",
-        "モバイルバッテリーの上限を100Wh以下に引き下げ",
-        "2027年1月1日搭乗分から国内線・国際線で適用"
-      ],
-      "impact": "飛行機を利用する旅行者やビジネスパーソンは、所持しているバッテリーの容量確認と事前の買い替えが必要になります。",
-      "tags": [
-        "JAL",
-        "モバイルバッテリー",
-        "飛行機"
-      ],
-      "url": "https://news.yahoo.co.jp/articles/872b41a55104f359c23552d850995706a00a1175?source=rss",
-      "isAiEnriched": true
-    },
-    {
-      "category": "entertainment",
-      "title": "LiLiCo、北海道で購入したオシャレな自宅での姿を公開",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 00:27",
-      "publishedTs": 1796916436,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-10296488-abemav-000-1-view.jpg?exp=10800",
-      "summary": "映画コメンテーターのLiLiCoがInstagramを更新し、北海道に購入したこだわりの自宅でくつろぐ様子を披露しました。",
-      "points": [
-        "LiLiCoが北海道の自宅でのリラックス写真を投稿",
-        "センス溢れるオシャレな内装や空間が話題に",
-        "ファンから憧れや絶賛のコメントが殺到"
-      ],
-      "impact": "豊かなライフスタイルを発信する著名人の話題として、多くの人々の関心を集めています。",
-      "tags": [
-        "LiLiCo",
+        "高嶋ちさ子",
         "芸能",
-        "ライフスタイル"
+        "Instagram"
       ],
-      "url": "https://news.yahoo.co.jp/articles/e70b3853aa7191ac70f68dd0542c1e38d38d204b?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/0ac69568ca6eb7ad1808de417e1653b9d47924ff?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3729,89 +3622,91 @@ window.NEWS_DATA = {
     },
     {
       "category": "domestic",
-      "title": "非核三原則に“例外”明記へ…政府“持ち込み容認”で調整　懸念の声も(テレビ朝日系（ANN）)",
+      "title": "全国で真冬並みの寒さ、北海道で-22.6度を記録",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-10 23:45",
-      "publishedTs": 1796913931,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261210-90206369-ann-000-1-view.jpg?exp=10800",
-      "summary": "戦後の日本が堅持してきた非核三原則。政府が年内に改定する安保3文書で、この『持ち込ませず』の例外を明記し、持ち込みを可能にする方向で調整していることがわかりました。夕方の総理官邸。自民党の安保調査会…",
+      "publishedAt": "2026-12-10 23:51",
+      "publishedTs": 1796914276,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261210-90206371-ann-000-1-view.jpg?exp=10800",
+      "summary": "全国的に冷たい雨が降り、関東など各地で真冬並みの寒さとなりました。一方、シーズン本番を迎えるスキー場では深刻な雪不足によるオープン見送りが相次いでいます。",
       "points": [
-        "戦後の日本が堅持してきた非核三原則",
-        "政府が年内に改定する安保3文書で",
-        "分野・出典: 国内・総合（Yahoo!ニュース / 2026-12-10 23:45）"
+        "北海道で今季最低となる-22.6度を記録",
+        "関東などでも日中に10度未満の厳しい寒さ",
+        "スキー場では深刻な雪不足でオープンに影響"
       ],
-      "impact": "「非核三原則に“例外”明記へ…政府“持ち込み容認”で調整　」を巡る国内・総合分野の注目動向として今後の展開が注目されます。",
+      "impact": "急激な寒暖差による体調管理や、スキー場など冬の観光・レジャー産業への影響に注意が必要です。",
       "tags": [
-        "国内・総合",
-        "Yahoo!ニュース"
+        "天候",
+        "寒波",
+        "雪不足"
       ],
-      "url": "https://news.yahoo.co.jp/articles/518a583fd894451319d422adb80cebbc2be32595?source=rss",
-      "isAiEnriched": false
+      "url": "https://news.yahoo.co.jp/articles/9a14e7fc5b4b2170d69e1211efe7504c06d468b6?source=rss",
+      "isAiEnriched": true
     },
     {
       "category": "tech",
-      "title": "ChatGPTのWeb版でチャットの読み込みエラーが発生",
+      "title": "「Qwen-SVG」発表、1つのコードでマルチモーダル生成",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-10 20:00",
-      "publishedTs": 1796900401,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261210-00000019-giz-000-1-view.jpg?exp=10800",
-      "summary": "OpenAIの公式ステータスページによると、12月10日夕方よりChatGPTのWeb版でチャットが読み込めない障害が発生していることが明らかになりました。",
+      "publishedAt": "2026-12-10 20:23",
+      "publishedTs": 1796901780,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261210-00000007-imppcw-000-1-view.jpg?exp=10800",
+      "summary": "AlibabaのAI開発チームQwenが、画像・動画・文字・音声を1つのSVGコードに統一して生成する新しいAIモデルを発表しました。",
       "points": [
-        "12月10日18時33分頃から障害が発生",
-        "ChatGPTのWeb版でエラーが報告される",
-        "OpenAIが公式ステータスページで公表"
+        "画像・動画・文字・音声を統合",
+        "1つのSVGコードでまとめて生成",
+        "AlibabaのQwenチームが開発"
       ],
-      "impact": "Web版ChatGPTを業務や個人で利用しているユーザー作業に影響が出る可能性があります。",
+      "impact": "AIによるマルチモーダル生成の効率化や、開発手法に革新をもたらす可能性を秘めています。",
       "tags": [
         "AI",
-        "ChatGPT",
-        "障害情報"
+        "テクノロジー",
+        "プログラミング"
       ],
-      "url": "https://news.yahoo.co.jp/articles/0614dbb9d5c06ef40d4bdd29ff0ef63c1b540b7c?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/d7ff63ff1091f7b5ea33657144f4462b81803e67?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "business",
-      "title": "トライアンフ、Moto2イメージの限定車を発表",
+      "title": "特殊詐欺の被害額が2800億円超に、ニセ警察詐欺が増加",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-10 22:31",
-      "publishedTs": 1796909465,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261210-00000020-bestcar-000-1-view.jpg?exp=10800",
-      "summary": "トライアンフはMoto2とのつながりを記念し、ブレンボやオーリンズで武装した世界限定1000台の特別仕様車を発表しました。",
+      "publishedAt": "2026-12-10 23:01",
+      "publishedTs": 1796911260,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261210-00015194-toushin-000-1-view.jpg?exp=10800",
+      "summary": "警察庁が公表した10月末までの特殊詐欺被害額は2864億円を超えました。ニセ警察をかたる手口などで被害が拡大しています。",
       "points": [
-        "特別仕様車「STREET TRIPLE 798 MOTO2 EDITION」",
-        "世界限定1000台のプレミアムなモデル",
-        "新開発798ccトリプルエンジンを搭載"
+        "1月から10月末までの被害額は2864.2億円",
+        "前年同期と比べ381.9億円増加している",
+        "ニセ警察詐欺は件数減でも被害額が27.5%増"
       ],
-      "impact": "バイクファンやレーシングイメージを愛するライダーたちの間で、高い注目を集めるコレクターズアイテムとなります。",
+      "impact": "巧妙化する手口による被害が深刻化しており、さらなる防犯対策や注意喚起が急務となっています。",
       "tags": [
-        "トライアンフ",
-        "Moto2",
-        "バイク"
+        "特殊詐欺",
+        "警察庁",
+        "ニセ警察"
       ],
-      "url": "https://news.yahoo.co.jp/articles/178c704d35b052216f69a0c862d16bf54b4da62a?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/ce904f5e780f521591f98a8ee9c3326f555dab7c?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "entertainment",
-      "title": "“イケメン”長男の顔出しが話題 菊池雄星投手の妻・瑠美さん、手間ひまかけた手料理を披露「お野菜たくさん」(ABEMA TIMES)",
+      "title": "LDH紅白頂上決戦が開幕、THE RAMPAGE陣らが意気込み",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 00:21",
-      "publishedTs": 1796916075,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-10296475-abemav-000-1-view.jpg?exp=10800",
-      "summary": "メジャーリーグ『ロサンゼルス・エンゼルス』の菊池雄星投手（35）の妻で、元フリーアナウンサーの菊池瑠美さん（40）が、手間暇をかけた手料理を披露した。【映像】菊池瑠美さん 手料理や「イケメン」と話題…",
+      "publishedAt": "2026-12-11 00:34",
+      "publishedTs": 1796916888,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000001-chuspo-000-1-view.jpg?exp=10800",
+      "summary": "LDH所属アーティストによる配信サービス6周年記念イベントが開催され、12組28人がガチンコ対決を繰り広げました。",
       "points": [
-        "メジャーリーグ『ロサンゼルス・エンゼルス』の菊池雄星投手（35）の妻で",
-        "元フリーアナウンサーの菊池瑠美さん（40）が",
-        "分野・出典: 芸能・エンタメ（Yahoo!ニュース / 2026-12-11 00:21）"
+        "CL配信6周年を記念した特別対決イベントを開催",
+        "THE RAMPAGEの陣が総合プロデュースを担当",
+        "佐藤大樹らが東京ドーム開催への野望を語った"
       ],
-      "impact": "「“イケメン”長男の顔出しが話題 菊池雄星投手の妻・瑠美さ」を巡る芸能・エンタメ分野の注目動向として今後の展開が注目されます。",
+      "impact": "ファンの間で大きな盛り上がりを見せ、今後のグループの大型展開への期待が高まっています。",
       "tags": [
-        "芸能・エンタメ",
-        "Yahoo!ニュース"
+        "LDH",
+        "音楽",
+        "イベント"
       ],
-      "url": "https://news.yahoo.co.jp/articles/fd592fbaf65b5fec8c9dddfe2f630e71996dd16b?source=rss",
-      "isAiEnriched": false
+      "url": "https://news.yahoo.co.jp/articles/bfa5f82bb4333d88d44c3dce14aecfed900cbbdf?source=rss",
+      "isAiEnriched": true
     },
     {
       "category": "subculture",
@@ -3837,24 +3732,135 @@ window.NEWS_DATA = {
     },
     {
       "category": "domestic",
-      "title": "山中で昼夜問わず4日間…“私的訓練”後 自力で歩けず　20代自衛官死亡(テレビ朝日系（ANN）)",
+      "title": "政府、非核三原則の「持ち込み」容認で調整へ",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-10 23:45",
+      "publishedTs": 1796913931,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261210-90206369-ann-000-1-view.jpg?exp=10800",
+      "summary": "政府は年内に改定する安保3文書において、非核三原則の「持ち込ませず」の例外を明記し、核兵器の持ち込みを可能にする方向で調整に入りました。今後の議論に懸念の声も上がっています。",
+      "points": [
+        "戦後堅持してきた非核三原則の改定を検討",
+        "「持ち込ませず」の例外規定を明記する調整",
+        "安全保障政策の大きな転換点として懸念も浮上"
+      ],
+      "impact": "日本の安全保障政策や外交方針に重大な影響を与える可能性があり、今後の動向から目が離せません。",
+      "tags": [
+        "政治",
+        "安全保障",
+        "非核三原則"
+      ],
+      "url": "https://news.yahoo.co.jp/articles/518a583fd894451319d422adb80cebbc2be32595?source=rss",
+      "isAiEnriched": true
+    },
+    {
+      "category": "tech",
+      "title": "ChatGPTのWeb版でチャットの読み込みエラーが発生",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-10 20:00",
+      "publishedTs": 1796900401,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261210-00000019-giz-000-1-view.jpg?exp=10800",
+      "summary": "OpenAIの公式ステータスページによると、12月10日夕方よりChatGPTのWeb版でチャットが読み込めない障害が発生していることが明らかになりました。",
+      "points": [
+        "12月10日18時33分頃から障害が発生",
+        "ChatGPTのWeb版でエラーが報告される",
+        "OpenAIが公式ステータスページで公表"
+      ],
+      "impact": "Web版ChatGPTを業務や個人で利用しているユーザー作業に影響が出る可能性があります。",
+      "tags": [
+        "AI",
+        "ChatGPT",
+        "障害情報"
+      ],
+      "url": "https://news.yahoo.co.jp/articles/0614dbb9d5c06ef40d4bdd29ff0ef63c1b540b7c?source=rss",
+      "isAiEnriched": true
+    },
+    {
+      "category": "business",
+      "title": "米11月消費者物価指数は3.7%上昇",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-10 22:46",
+      "publishedTs": 1796910412,
+      "image": "https://tse2.mm.bing.net/th?q=%E7%B1%B311%E6%9C%88%E6%B6%88%E8%B2%BB%E8%80%85%E7%89%A9%E4%BE%A13.7%EF%BC%85%E4%B8%8A%E6%98%87&w=800&h=450&c=7&rs=1&p=0",
+      "summary": "米労働省が発表した11月の消費者物価指数は、前年同月比で3.7%の上昇となりました。インフレ動向への注目が集まっています。",
+      "points": [
+        "米11月の消費者物価指数が発表された",
+        "前年同月比で3.7%の上昇を記録",
+        "今後の米国の金融政策に影響を与える可能性"
+      ],
+      "impact": "インフレの鎮静化や次回の米連邦準備制度理事会（FRB）の金利政策を占う重要指標として市場に影響を与えます。",
+      "tags": [
+        "米国経済",
+        "消費者物価指数",
+        "インフレ"
+      ],
+      "url": "https://news.yahoo.co.jp/articles/b4a27bb1c4c7eb4ab0472afa4b71a58f3dd13b21?source=rss",
+      "isAiEnriched": true
+    },
+    {
+      "category": "entertainment",
+      "title": "杉本琢弥、東京公演開催「最高到達点のライブ」と手応え",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-11 00:30",
+      "publishedTs": 1796916604,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-12111000-sph-000-1-view.jpg?exp=10800",
+      "summary": "シンガー・ソングライターの杉本琢弥が東京でツアー公演を開催し、自身が演出を手がけた渾身のステージを披露しました。",
+      "points": [
+        "品川ステラボールで全国ツアーの東京公演を実施",
+        "歌やダンスに加え演技を取り入れた独自の演出",
+        "来年1月には熊本県民向けの無料追加公演も決定"
+      ],
+      "impact": "アーティストとしての表現力の高さが評価され、今後のさらなるファン層の拡大が期待されます。",
+      "tags": [
+        "音楽",
+        "ライブ",
+        "芸能"
+      ],
+      "url": "https://news.yahoo.co.jp/articles/16dd5440e70432a01ae2bf43ad193fafad39c157?source=rss",
+      "isAiEnriched": true
+    },
+    {
+      "category": "subculture",
+      "title": "Netflixで最も見られた日本のコンテンツ発表",
+      "source": "gigazine.net",
+      "publishedAt": "2026-12-10 18:19",
+      "publishedTs": 1796894359,
+      "image": "https://i.gzn.jp/img/2026/12/10/netflix-2026-japanese-contents/00.png",
+      "summary": "ビデオリサーチが発表した2026年Netflix視聴ランキングで、国内は『呪術廻戦』、米国は『ワンピース』が1位を獲得しました。",
+      "points": [
+        "日本と韓国では『呪術廻戦』が1位",
+        "アメリカやブラジルでは『ワンピース』が首位",
+        "イギリスでは『僕のヒーローアカデミア』が人気"
+      ],
+      "impact": "日本のアニメやコンテンツが世界各国で根強い人気を誇り、グローバル市場で影響力を拡大していることを示しています。",
+      "tags": [
+        "Netflix",
+        "アニメ",
+        "エンタメ"
+      ],
+      "url": "https://gigazine.net/news/20261210-netflix-2026-japanese-contents/",
+      "isAiEnriched": true
+    },
+    {
+      "category": "domestic",
+      "title": "長野の山中で4日間の私的訓練、20代自衛官が死亡",
       "source": "Yahoo!ニュース",
       "publishedAt": "2026-12-10 23:39",
       "publishedTs": 1796913555,
       "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261210-90206366-ann-000-1-view.jpg?exp=10800",
-      "summary": "長野県松本市で、私的な訓練に参加し、20代の幹部自衛官が死亡した事件。私的な訓練が始まったのは9月19日でした。所村武蔵アナウンサー「捜査関係者によりますと、私的訓練は4日間、昼夜問わず続いたとみら…",
+      "summary": "長野県松本市で、私的な訓練に4日間昼夜問わず参加していた20代の幹部自衛官が死亡しました。自力で歩けなくなる過酷な状況下で行われていたことが判明し、捜査が進められています。",
       "points": [
-        "20代の幹部自衛官が死亡した事件",
-        "私的な訓練が始まったのは9月19日でした",
-        "分野・出典: 国内・総合（Yahoo!ニュース / 2026-12-10 23:39）"
+        "長野県松本市の山中で発生した自衛官の死亡事故",
+        "私的な訓練が4日間昼夜問わず実施されていた",
+        "訓練後に自力で歩けなくなる異常事態が発生"
       ],
-      "impact": "「山中で昼夜問わず4日間…“私的訓練”後 自力で歩けず　2」を巡る国内・総合分野の注目動向として今後の展開が注目されます。",
+      "impact": "自衛隊員の訓練実態や安全管理体制に対する社会的な関心と検証が求められる事案です。",
       "tags": [
-        "国内・総合",
-        "Yahoo!ニュース"
+        "事件・事故",
+        "自衛隊",
+        "長野県"
       ],
       "url": "https://news.yahoo.co.jp/articles/8e348706d1c448b16cb8b1e68c79843b77090f79?source=rss",
-      "isAiEnriched": false
+      "isAiEnriched": true
     },
     {
       "category": "tech",
@@ -3880,89 +3886,91 @@ window.NEWS_DATA = {
     },
     {
       "category": "business",
-      "title": "資料とメモがつながる情報整理のコツ",
+      "title": "NY円相場、1ドル＝161円台前半で推移",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-10 22:21",
-      "publishedTs": 1796908861,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261210-00000008-biz_lifeh-000-1-view.jpg?exp=10800",
-      "summary": "仕事やプライベートの書類管理において、情報を関連付けて検索性を高めるための具体的な整理のヒントを解説します。",
+      "publishedAt": "2026-12-10 22:45",
+      "publishedTs": 1796910343,
+      "image": "https://tse2.mm.bing.net/th?q=NY%E5%86%86%20161%E5%86%8620%EF%BD%9E30%E9%8A%AD&w=800&h=450&c=7&rs=1&p=0",
+      "summary": "10日のニューヨーク外国為替市場の円相場は、前日比20銭の円安ドル高となる1ドル＝161円20〜30銭をつけました。",
       "points": [
-        "情報をあとから確認しやすいよう関連付ける",
-        "必要な情報をすぐ見つけられる検索性を高める",
-        "次にやるべき行動まで見える化する"
+        "ニューヨーク外国為替市場での円相場",
+        "前日比20銭の円安ドル高を記録",
+        "1ドル＝161円20〜30銭付近で推移"
       ],
-      "impact": "日々の書類やメモの整理効率が向上し、仕事の生産性やタスク管理の精度が高まります。",
+      "impact": "円安傾向が継続する中、輸入コストの上昇や日本国内の物価への影響に引き続き警戒感が高まっています。",
       "tags": [
-        "情報整理",
-        "ライフハック",
-        "仕事効率化"
+        "為替",
+        "円安ドル高",
+        "NY市場"
       ],
-      "url": "https://news.yahoo.co.jp/articles/abc4b9e6b6c05e6d31f9bc7ebc6da67c6bcd2d94?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/e27ef2cec5cba09f219c2e1fd0de0ddc7d05112d?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "entertainment",
-      "title": "ポップなハローキティ＆マイメロディ＆ポチャッコ！「サンリオ」と韓国発ブランド「wiggle wiggle」が可愛くコラボ(インサイド)",
+      "title": "似鳥沙也加の衝撃グラビアにファン絶賛、「刺激が強すぎ」",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 00:20",
-      "publishedTs": 1796916003,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000001-isd-000-1-view.jpg?exp=10800",
-      "summary": "ナルミヤ・インターナショナルは、子ども服ブランド「petit main（プティマイン）」より、サンリオキャラクターズと韓国発のライフスタイルブランド「wiggle wiggle（ウィグルウィグル）」",
+      "publishedAt": "2026-12-11 00:30",
+      "publishedTs": 1796916604,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00010003-nishispo-000-1-view.jpg?exp=10800",
+      "summary": "グラビアアイドルの似鳥沙也加が公開した大胆な最新ショットが、ネット上で「刺激が強すぎる」と大きな話題を集めています。",
       "points": [
-        "ナルミヤ・インターナショナルは",
-        "子ども服ブランド「petit main（プティマイン）」より",
-        "分野・出典: 芸能・エンタメ（Yahoo!ニュース / 2026-12-11 00:20）"
+        "似鳥沙也加の最新グラビアショットが公開される",
+        "スニーカーを引き立てる独特の構図が話題に",
+        "ファンから多くの驚きと絶賛の声が寄せられた"
       ],
-      "impact": "「ポップなハローキティ＆マイメロディ＆ポチャッコ！「サンリ」を巡る芸能・エンタメ分野の注目動向として今後の展開が注目されます。",
+      "impact": "SNSを中心に拡散され、彼女の圧倒的なビジュアルと人気の高さを改めて証明する形となりました。",
       "tags": [
-        "芸能・エンタメ",
-        "Yahoo!ニュース"
+        "似鳥沙也加",
+        "グラビア",
+        "芸能"
       ],
-      "url": "https://news.yahoo.co.jp/articles/555d799b8b9035eaa4ddcc7d664feb200260f697?source=rss",
-      "isAiEnriched": false
+      "url": "https://news.yahoo.co.jp/articles/63bf34b1ac24e96d8a9302cb9d2f6c33c582cd36?source=rss",
+      "isAiEnriched": true
     },
     {
       "category": "subculture",
-      "title": "Cygames、『ウマ娘』などAWS移行で12月下旬に再開",
-      "source": "automaton-media.com",
-      "publishedAt": "2026-12-10 16:05",
-      "publishedTs": 1796886310,
-      "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261210-483920-header.jpg",
-      "summary": "Cygamesは『ウマ娘』『グラブル』『プリコネ』の運用環境をAWSへ移行し、12月下旬頃に順次再開すると発表しました。",
+      "title": "ファン描いた100枚限定ポケモンカード、過去最高の約6億円で落札",
+      "source": "AUTOMATON",
+      "publishedAt": "2026-12-10 18:30",
+      "publishedTs": 1796895018,
+      "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261210-483918-header.jpg",
+      "summary": "ニンテンドー3DSで描かれた限定100枚の貴重なピカチュウのポケモンカードが、オークションにて約6億4800万円で落札されました。",
       "points": [
-        "主要タイトルの運用サーバーをAWSへ移行",
-        "グラブルは12月21日頃にサービス再開予定",
-        "ウマ娘は12月23日頃の再開を予定"
+        "ファンアートコンテスト由来の限定100枚のポケカが出品",
+        "オークションにて約6億4800万円という破格の値段で落札",
+        "トレーディングカード市場における価値の高さを証明"
       ],
-      "impact": "大規模タイトルのインフラ基盤刷新により、今後の安定したゲーム体験の提供につながります。",
+      "impact": "希少価値の高いコレクターズアイテムの取引価格がさらに高騰しており、投資対象としての注目度が再認識されます。",
       "tags": [
-        "Cygames",
-        "ウマ娘",
-        "AWS"
+        "ポケモンカード",
+        "オークション",
+        "サブカル"
       ],
-      "url": "https://automaton-media.com/articles/newsjp/20261210-483920/",
+      "url": "https://automaton-media.com/articles/newsjp/20261210-483918/",
       "isAiEnriched": true
     },
     {
       "category": "domestic",
-      "title": "硫黄島で火山活動活発化　高さ500メートルの噴煙も…(テレビ朝日系（ANN）)",
+      "title": "硫黄島で火山活動が活発化、500メートルの噴煙も",
       "source": "Yahoo!ニュース",
       "publishedAt": "2026-12-10 23:36",
       "publishedTs": 1796913411,
       "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261210-00000100-ann-000-4-thumb.jpg?exp=10800",
-      "summary": "東京・小笠原諸島にある硫黄島の付近では10月から火山活動が始まり、気象庁は一時、噴煙の高さが500メートルを超えたと発表しました。 硫黄島で先月21日に撮影された画像には、黒い煙が高く上がっている様…",
+      "summary": "小笠原諸島の硫黄島付近で10月から火山活動が活発化しています。気象庁によると、一時的に高さ500メートルを超える噴煙が観測されるなど、活発な状態が続いています。",
       "points": [
-        "東京・小笠原諸島にある硫黄島の付近では10月から火山活動が始まり",
-        "噴煙の高さが500メートルを超えたと発表しました",
-        "分野・出典: 国内・総合（Yahoo!ニュース / 2026-12-10 23:36）"
+        "10月以降、小笠原諸島・硫黄島付近で火山活動が活発化",
+        "一時的に高さ500メートルを超える噴煙を観測",
+        "気象庁などが状況を継続して監視・発表"
       ],
-      "impact": "「硫黄島で火山活動活発化　高さ500メートルの噴煙も…(テ」を巡る国内・総合分野の注目動向として今後の展開が注目されます。",
+      "impact": "周辺海域を航行する船舶や航空機への影響、今後のさらなる火山活動の推移に警戒が必要です。",
       "tags": [
-        "国内・総合",
-        "Yahoo!ニュース"
+        "火山",
+        "硫黄島",
+        "自然災害"
       ],
       "url": "https://news.yahoo.co.jp/articles/db53f81f947a68b82bbc84ede10663b3e167b56b?source=rss",
-      "isAiEnriched": false
+      "isAiEnriched": true
     },
     {
       "category": "tech",
@@ -3988,66 +3996,69 @@ window.NEWS_DATA = {
     },
     {
       "category": "business",
-      "title": "40・50代の貯蓄事情、1000万円以上は半数超",
+      "title": "JAL、機内持ち込みモバイルバッテリー制限を強化",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-10 22:20",
-      "publishedTs": 1796908800,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261210-00015190-toushin-000-1-view.jpg?exp=10800",
-      "summary": "総務省の家計調査によると、二人以上世帯の55.3%が貯蓄1000万円以上を保有し、50代の平均は1756万円となりました。",
+      "publishedAt": "2026-12-10 22:41",
+      "publishedTs": 1796910078,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261210-00015001-awire-000-1-view.jpg?exp=10800",
+      "summary": "日本航空は、機内に持ち込めるモバイルバッテリーの容量上限を現在の160Wh以下から100Wh以下に引き下げる方針を発表しました。",
       "points": [
-        "貯蓄1000万円以上の世帯は全体の55.3%",
-        "50代の平均貯蓄額は1756万円、中央値は1037万円",
-        "世代別の貯蓄保有割合に大きな違いがある"
+        "JALが機内持ち込みルールの変更を発表",
+        "モバイルバッテリーの上限を100Wh以下に引き下げ",
+        "2027年1月1日搭乗分から国内線・国際線で適用"
       ],
-      "impact": "自身の資産状況と世代平均を比較し、今後のライフプランや老後資金に向けた貯蓄計画を見直す契機になります。",
+      "impact": "飛行機を利用する旅行者やビジネスパーソンは、所持しているバッテリーの容量確認と事前の買い替えが必要になります。",
       "tags": [
-        "貯蓄",
-        "家計調査",
-        "マネー"
+        "JAL",
+        "モバイルバッテリー",
+        "飛行機"
       ],
-      "url": "https://news.yahoo.co.jp/articles/158932b5d2ccb278152d3024080f8e69ad61d24d?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/872b41a55104f359c23552d850995706a00a1175?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "entertainment",
-      "title": "「生で会えたら失神します」〝階段で超ミニ〟披露の戸北美月に「なかなか見れないお御足」「座っているだけなのに神々しい」(西スポWEB OTTO!)",
+      "title": "ロボット破壊デスマッチゲーム『Robot Crucible』に注目",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 00:20",
-      "publishedTs": 1796916002,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00010002-nishispo-000-1-view.jpg?exp=10800",
-      "summary": "お天気キャスター・戸北美月の近影が話題になっている。【写真あり】「生で会えたら失神します」「なかなか見れないお御足」",
+      "publishedAt": "2026-12-11 00:30",
+      "publishedTs": 1796916603,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000002-gamespav-000-1-view.jpg?exp=10800",
+      "summary": "インディー開発者が手がける、相手の機体をド派手に破壊し合うロボット競技ゲームが海外ユーザーの間で人気を集めています。",
       "points": [
-        "お天気キャスター・戸北美月の近影が話題になっている",
-        "【写真あり】「生で会えたら失神します」「なかなか見れないお御足」",
-        "分野・出典: 芸能・エンタメ（Yahoo!ニュース / 2026-12-11 00:20）"
+        "個人開発によるお手軽ロボット競技ゲーム",
+        "機体を豪快に破壊し合う爽快なアクションが魅力",
+        "海外のゲームファンの間で話題沸騰中"
       ],
-      "impact": "「「生で会えたら失神します」〝階段で超ミニ〟披露の戸北美月」を巡る芸能・エンタメ分野の注目動向として今後の展開が注目されます。",
+      "impact": "インディーゲーム市場における新たなヒット作の候補として、国内ゲーマーの間でも注目が高まっています。",
       "tags": [
-        "芸能・エンタメ",
-        "Yahoo!ニュース"
+        "ゲーム",
+        "インディーゲーム",
+        "PCゲーム"
       ],
-      "url": "https://news.yahoo.co.jp/articles/6e370fb2f85adf489d34ad5b40caa4dadf3ee1cd?source=rss",
-      "isAiEnriched": false
+      "url": "https://news.yahoo.co.jp/articles/af53120deb434dd46ce94531c5b0da8d6f66af9e?source=rss",
+      "isAiEnriched": true
     },
     {
       "category": "subculture",
-      "title": "グランブルーファンタジー 公式サイト | Cygames",
-      "source": "granbluefantasy.com",
-      "publishedAt": "2026-12-10 15:15",
-      "publishedTs": 1796883357,
-      "image": "https://granbluefantasy.com/og/img/path/ogp.png",
-      "summary": "空の彼方、約束の地へ− 想像を超えるクオリティではじまる本格RPG『グランブルーファンタジー』の公式サイトです。",
+      "title": "にじさんじと立体シール「ボンボンドロップシール」がコラボ",
+      "source": "PANORA",
+      "publishedAt": "2026-12-10 18:03",
+      "publishedTs": 1796893419,
+      "image": "https://asset.panora.tokyo/wp-content/uploads/2026/12/10180329/74967-320-d3cc4ebca04a51d45efeb5544db6ab29-1920x1081-1.webp",
+      "summary": "人気VTuberグループ「にじさんじ」と立体シール「ボンボンドロップシール」のコラボ商品の販売が、12月17日18時より開始されることが発表されました。",
       "points": [
-        "約束の地へ− 想像を超えるクオリティではじまる本格RPG『グランブルーファンタジー』の公式サイトです",
-        "分野・出典: サブカルチャー（granbluefantasy.com / 2026-12-10 15:15）"
+        "「にじさんじ」と人気シールのコラボレーション企画",
+        "立体感のある「ボンボンドロップシール」として登場",
+        "12月17日18時からの販売開始が決定"
       ],
-      "impact": "サブカルチャー分野で多くの読者に共有されている注目記事です。",
+      "impact": "ファンの間でコレクターズアイテムとしての需要が高まり、グッズ市場での高い売上が予想されます。",
       "tags": [
-        "サブカルチャー",
-        "granbluefantasy.com"
+        "にじさんじ",
+        "VTuber",
+        "グッズ"
       ],
-      "url": "https://granbluefantasy.com/ja/news/9805/",
-      "isAiEnriched": false
+      "url": "https://panora.tokyo/archives/166326",
+      "isAiEnriched": true
     },
     {
       "category": "domestic",
@@ -4095,67 +4106,68 @@ window.NEWS_DATA = {
     },
     {
       "category": "business",
-      "title": "全銀協で不正アクセス、借り入れ情報流出か",
+      "title": "トライアンフ、Moto2イメージの限定車を発表",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-10 22:17",
-      "publishedTs": 1796908630,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261210-00000289-kyodonews-000-8-view.jpg?pri=l&w=640&h=480&exp=10800",
-      "summary": "全国銀行協会が運営する組織のシステムが不正アクセスを受け、延べ約12万4千人分の個人情報が流出した恐れがあります。",
+      "publishedAt": "2026-12-10 22:31",
+      "publishedTs": 1796909465,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261210-00000020-bestcar-000-1-view.jpg?exp=10800",
+      "summary": "トライアンフはMoto2とのつながりを記念し、ブレンボやオーリンズで武装した世界限定1000台の特別仕様車を発表しました。",
       "points": [
-        "内部組織のシステムが不正アクセスを受ける",
-        "延べ約12万4千人分の個人情報流出の恐れ",
-        "免許証情報や約8千人分の借り入れ情報が含まれる"
+        "特別仕様車「STREET TRIPLE 798 MOTO2 EDITION」",
+        "世界限定1000台のプレミアムなモデル",
+        "新開発798ccトリプルエンジンを搭載"
       ],
-      "impact": "金融関連機関におけるサイバーセキュリティ対策の強化と、顧客情報の安全管理の徹底が急務となります。",
+      "impact": "バイクファンやレーシングイメージを愛するライダーたちの間で、高い注目を集めるコレクターズアイテムとなります。",
       "tags": [
-        "情報流出",
-        "全銀協",
-        "セキュリティ"
+        "トライアンフ",
+        "Moto2",
+        "バイク"
       ],
-      "url": "https://news.yahoo.co.jp/articles/6c80f2d4ae7254a91665fac1c20a46efc14c4204?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/178c704d35b052216f69a0c862d16bf54b4da62a?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "entertainment",
-      "title": "日本文化＆『Morrowind』から影響のオープンワールドRPG『Ardenfall』2027年1月25日に早期アクセス開始(Game Spark)",
+      "title": "LiLiCo、北海道で購入したオシャレな自宅での姿を公開",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 00:15",
-      "publishedTs": 1796915703,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000001-gamespav-000-1-view.jpg?exp=10800",
-      "summary": "Spellcast Studiosは、PC向けオープンワールドRPG『Ardenfall』の早期アクセスをSteamとGOG.comにて開始予定です。【画像】デモ版も配信中！NPCは全員殺せるオープ…",
+      "publishedAt": "2026-12-11 00:27",
+      "publishedTs": 1796916436,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-10296488-abemav-000-1-view.jpg?exp=10800",
+      "summary": "映画コメンテーターのLiLiCoがInstagramを更新し、北海道に購入したこだわりの自宅でくつろぐ様子を披露しました。",
       "points": [
-        "Spellcast Studiosは",
-        "PC向けオープンワールドRPG『Ardenfall』の早期アクセスをSteamとGOG.comにて開始予定です",
-        "分野・出典: 芸能・エンタメ（Yahoo!ニュース / 2026-12-11 00:15）"
+        "LiLiCoが北海道の自宅でのリラックス写真を投稿",
+        "センス溢れるオシャレな内装や空間が話題に",
+        "ファンから憧れや絶賛のコメントが殺到"
       ],
-      "impact": "「日本文化＆『Morrowind』から影響のオープンワール」を巡る芸能・エンタメ分野の注目動向として今後の展開が注目されます。",
+      "impact": "豊かなライフスタイルを発信する著名人の話題として、多くの人々の関心を集めています。",
       "tags": [
-        "芸能・エンタメ",
-        "Yahoo!ニュース"
+        "LiLiCo",
+        "芸能",
+        "ライフスタイル"
       ],
-      "url": "https://news.yahoo.co.jp/articles/19fce34e2c1bf230d677d853127f61968c531dbf?source=rss",
-      "isAiEnriched": false
+      "url": "https://news.yahoo.co.jp/articles/e70b3853aa7191ac70f68dd0542c1e38d38d204b?source=rss",
+      "isAiEnriched": true
     },
     {
       "category": "subculture",
-      "title": "ファン描いた100枚限定ポケモンカード、過去最高の約6億円で落札",
-      "source": "AUTOMATON",
-      "publishedAt": "2026-12-10 18:30",
-      "publishedTs": 1796895018,
-      "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261210-483918-header.jpg",
-      "summary": "ニンテンドー3DSで描かれた限定100枚の貴重なピカチュウのポケモンカードが、オークションにて約6億4800万円で落札されました。",
+      "title": "Cygames、『ウマ娘』などAWS移行で12月下旬に再開",
+      "source": "automaton-media.com",
+      "publishedAt": "2026-12-10 16:05",
+      "publishedTs": 1796886310,
+      "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261210-483920-header.jpg",
+      "summary": "Cygamesは『ウマ娘』『グラブル』『プリコネ』の運用環境をAWSへ移行し、12月下旬頃に順次再開すると発表しました。",
       "points": [
-        "ファンアートコンテスト由来の限定100枚のポケカが出品",
-        "オークションにて約6億4800万円という破格の値段で落札",
-        "トレーディングカード市場における価値の高さを証明"
+        "主要タイトルの運用サーバーをAWSへ移行",
+        "グラブルは12月21日頃にサービス再開予定",
+        "ウマ娘は12月23日頃の再開を予定"
       ],
-      "impact": "希少価値の高いコレクターズアイテムの取引価格がさらに高騰しており、投資対象としての注目度が再認識されます。",
+      "impact": "大規模タイトルのインフラ基盤刷新により、今後の安定したゲーム体験の提供につながります。",
       "tags": [
-        "ポケモンカード",
-        "オークション",
-        "サブカル"
+        "Cygames",
+        "ウマ娘",
+        "AWS"
       ],
-      "url": "https://automaton-media.com/articles/newsjp/20261210-483918/",
+      "url": "https://automaton-media.com/articles/newsjp/20261210-483920/",
       "isAiEnriched": true
     },
     {
@@ -4204,67 +4216,68 @@ window.NEWS_DATA = {
     },
     {
       "category": "business",
-      "title": "全銀協、情報流出問題で11日に記者会見へ",
+      "title": "資料とメモがつながる情報整理のコツ",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-10 22:13",
-      "publishedTs": 1796908419,
-      "image": "https://tse2.mm.bing.net/th?q=%E5%85%A8%E9%8A%80%E5%8D%94%20%E6%83%85%E5%A0%B1%E6%B5%81%E5%87%BA%E3%81%A711%E6%97%A5%E3%81%AB%E8%A8%98%E8%80%85%E4%BC%9A%E8%A6%8B&w=800&h=450&c=7&rs=1&p=0",
-      "summary": "全国銀行協会は不正アクセスによる借り入れ情報などの流出可能性をめぐり、11日午後に記者会見を開いて説明すると発表しました。",
+      "publishedAt": "2026-12-10 22:21",
+      "publishedTs": 1796908861,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261210-00000008-biz_lifeh-000-1-view.jpg?exp=10800",
+      "summary": "仕事やプライベートの書類管理において、情報を関連付けて検索性を高めるための具体的な整理のヒントを解説します。",
       "points": [
-        "不正アクセスによる情報流出の可能性が浮上",
-        "全銀協が11日午後に記者会見を実施予定",
-        "被害の全容や原因について詳細な説明へ"
+        "情報をあとから確認しやすいよう関連付ける",
+        "必要な情報をすぐ見つけられる検索性を高める",
+        "次にやるべき行動まで見える化する"
       ],
-      "impact": "金融機関の信頼性に関わる重大なインシデントとして、今後の会見での説明内容や再発防止策が注目されます。",
+      "impact": "日々の書類やメモの整理効率が向上し、仕事の生産性やタスク管理の精度が高まります。",
       "tags": [
-        "記者会見",
-        "全銀協",
-        "サイバー攻撃"
+        "情報整理",
+        "ライフハック",
+        "仕事効率化"
       ],
-      "url": "https://news.yahoo.co.jp/articles/efa78b64cd3dcb19cddfde681bef065294446382?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/abc4b9e6b6c05e6d31f9bc7ebc6da67c6bcd2d94?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "entertainment",
-      "title": "「ワンピース」背中に“正義”の二文字！本格仕様の「海軍のコート」ほか、「ボンボンドロップシール」など公式ショップ限定商品が一挙発売(インサイド)",
+      "title": "菊池雄星投手の妻・瑠美さん、手料理を披露",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 00:10",
-      "publishedTs": 1796915403,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000002-isd-000-1-view.jpg?exp=10800",
-      "summary": "バンダイは、「ONE PIECE BASE SHOP（ワンピースベースショップ）」限定品を12月11日より発売します。【画像】海軍のコートやチョッパーの帽子、「ボンボンドロップシール」などラインナッ…",
+      "publishedAt": "2026-12-11 00:21",
+      "publishedTs": 1796916075,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-10296475-abemav-000-1-view.jpg?exp=10800",
+      "summary": "MLB・エンゼルスの菊池雄星投手の妻で元フリーアナウンサーの瑠美さんが、野菜をふんだんに使った手間暇かけた手料理をSNSで披露し、イケメン長男の話題とともに注目を集めています。",
       "points": [
-        "「ONE PIECE BASE SHOP（ワンピースベースショップ）」限定品を12月11日より発売します",
-        "【画像】海軍のコートやチョッパーの帽子",
-        "分野・出典: 芸能・エンタメ（Yahoo!ニュース / 2026-12-11 00:10）"
+        "菊池雄星投手の妻・瑠美さんが手料理を公開",
+        "野菜を多く使った栄養バランス抜群のメニュー",
+        "家族の日常や長男の話題がネット上で話題に"
       ],
-      "impact": "「「ワンピース」背中に“正義”の二文字！本格仕様の「海軍の」を巡る芸能・エンタメ分野の注目動向として今後の展開が注目されます。",
+      "impact": "著名人のライフスタイルや家庭の食卓に関する話題として、SNSやエンタメニュースで関心を集めています。",
       "tags": [
-        "芸能・エンタメ",
-        "Yahoo!ニュース"
+        "芸能",
+        "MLB",
+        "グルメ"
       ],
-      "url": "https://news.yahoo.co.jp/articles/16d385a00bca8b50a3190e77749de4a5b65898fa?source=rss",
-      "isAiEnriched": false
+      "url": "https://news.yahoo.co.jp/articles/fd592fbaf65b5fec8c9dddfe2f630e71996dd16b?source=rss",
+      "isAiEnriched": true
     },
     {
       "category": "subculture",
-      "title": "にじさんじと立体シール「ボンボンドロップシール」がコラボ",
-      "source": "PANORA",
-      "publishedAt": "2026-12-10 18:03",
-      "publishedTs": 1796893419,
-      "image": "https://asset.panora.tokyo/wp-content/uploads/2026/12/10180329/74967-320-d3cc4ebca04a51d45efeb5544db6ab29-1920x1081-1.webp",
-      "summary": "人気VTuberグループ「にじさんじ」と立体シール「ボンボンドロップシール」のコラボ商品の販売が、12月17日18時より開始されることが発表されました。",
+      "title": "本格RPG「グランブルーファンタジー」公式サイト",
+      "source": "granbluefantasy.com",
+      "publishedAt": "2026-12-10 15:15",
+      "publishedTs": 1796883357,
+      "image": "https://granbluefantasy.com/og/img/path/ogp.png",
+      "summary": "空の彼方、約束の地を目指す想像を超えるクオリティの本格スマートフォン・PC向けRPG「グランブルーファンタジー」の公式情報や最新ニュースを掲載するメインサイトです。",
       "points": [
-        "「にじさんじ」と人気シールのコラボレーション企画",
-        "立体感のある「ボンボンドロップシール」として登場",
-        "12月17日18時からの販売開始が決定"
+        "本格派スマートフォン・PC向けRPGの公式サイト",
+        "壮大な世界観やゲームの最新情報を提供",
+        "数多くのプレイヤーに楽しまれる人気コンテンツ"
       ],
-      "impact": "ファンの間でコレクターズアイテムとしての需要が高まり、グッズ市場での高い売上が予想されます。",
+      "impact": "ゲームファンやプレイヤーに向けて、イベント情報やアップデートなどの最新情報が常に発信されています。",
       "tags": [
-        "にじさんじ",
-        "VTuber",
-        "グッズ"
+        "ゲーム",
+        "グラブル",
+        "Cygames"
       ],
-      "url": "https://panora.tokyo/archives/166326",
+      "url": "https://granbluefantasy.com/ja/news/9805/",
       "isAiEnriched": true
     },
     {
@@ -4313,67 +4326,68 @@ window.NEWS_DATA = {
     },
     {
       "category": "business",
-      "title": "トヨタの巨大ピックアップ「タンドラ」全国発売",
+      "title": "40・50代の貯蓄事情、1000万円以上は半数超",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-10 22:10",
-      "publishedTs": 1796908200,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261210-01153567-kurumans-000-1-view.jpg?exp=10800",
-      "summary": "トヨタは全長約6mのフルサイズピックアップ「タンドラ」の一部改良モデルを、今冬から日本全国の販売店で展開すると発表しました。",
+      "publishedAt": "2026-12-10 22:20",
+      "publishedTs": 1796908800,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261210-00015190-toushin-000-1-view.jpg?exp=10800",
+      "summary": "総務省の家計調査によると、二人以上世帯の55.3%が貯蓄1000万円以上を保有し、50代の平均は1756万円となりました。",
       "points": [
-        "全長約6m・全幅2m超の巨大ピックアップトラック",
-        "今冬から日本全国のトヨタ販売店で発売予定",
-        "日本の道路事情における課題や販売動向に関心"
+        "貯蓄1000万円以上の世帯は全体の55.3%",
+        "50代の平均貯蓄額は1756万円、中央値は1037万円",
+        "世代別の貯蓄保有割合に大きな違いがある"
       ],
-      "impact": "アメ車サイズの大型車両が日本の市場でどのように受け入れられるか、自動車業界や愛好家の注目を集めています。",
+      "impact": "自身の資産状況と世代平均を比較し、今後のライフプランや老後資金に向けた貯蓄計画を見直す契機になります。",
       "tags": [
-        "トヨタ",
-        "タンドラ",
-        "自動車"
+        "貯蓄",
+        "家計調査",
+        "マネー"
       ],
-      "url": "https://news.yahoo.co.jp/articles/02f6c8efecd4550e6f0665587587c131882a4609?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/158932b5d2ccb278152d3024080f8e69ad61d24d?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "entertainment",
-      "title": "「これCGじゃないよね？」〝胸元チラリ〟現役看護師グラドル・桃里れあのコスプレショットが話題に「再現度凄いですね」「どちらが本業よ？」の声(西スポWEB OTTO!)",
+      "title": "サンリオと韓国発「wiggle wiggle」がコラボ",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 00:10",
-      "publishedTs": 1796915402,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00010001-nishispo-000-1-view.jpg?exp=10800",
-      "summary": "グラビアアイドル・桃里れあの投稿が注目を集めている。【写真あり】現役看護師グラドル〝胸元チラリ〟コスプレショット…",
+      "publishedAt": "2026-12-11 00:20",
+      "publishedTs": 1796916003,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000001-isd-000-1-view.jpg?exp=10800",
+      "summary": "子ども服ブランド「petit main」から、サンリオキャラクターズと韓国発のライフスタイルブランド「wiggle wiggle」がポップにコラボレーションしたアイテムが登場します。",
       "points": [
-        "グラビアアイドル・桃里れあの投稿が注目を集めている",
-        "【写真あり】現役看護師グラドル〝胸元チラリ〟コスプレショット",
-        "分野・出典: 芸能・エンタメ（Yahoo!ニュース / 2026-12-11 00:10）"
+        "サンリオの人気キャラクターとwiggle wiggleがコラボ",
+        "「petit main」よりポップで可愛い子ども服を展開",
+        "韓国発の人気ブランドとの注目度高いデザイン"
       ],
-      "impact": "「「これCGじゃないよね？」〝胸元チラリ〟現役看護師グラド」を巡る芸能・エンタメ分野の注目動向として今後の展開が注目されます。",
+      "impact": "アパレル市場やキャラクターグッズ市場において、トレンドを意識した親子のファッション需要を喚起します。",
       "tags": [
-        "芸能・エンタメ",
-        "Yahoo!ニュース"
+        "サンリオ",
+        "ファッション",
+        "コラボ"
       ],
-      "url": "https://news.yahoo.co.jp/articles/486a678c9f8d3539ab6dafdf534d1a5a5df7138e?source=rss",
-      "isAiEnriched": false
+      "url": "https://news.yahoo.co.jp/articles/555d799b8b9035eaa4ddcc7d664feb200260f697?source=rss",
+      "isAiEnriched": true
     },
     {
       "category": "subculture",
-      "title": "『Idol Showdown』開発チームの裏側",
-      "source": "coveredge.cover-corp.com",
-      "publishedAt": "2026-12-10 14:14",
-      "publishedTs": 1796879663,
-      "image": "https://coveredge.cover-corp.com/wp-content/uploads/2026/12/blue01.jpg",
-      "summary": "世界中のファンが集まって作り上げられた格闘ゲーム『Idol Showdown』の開発チームへのインタビューと、ライブ振り返り特集をお届けします。",
+      "title": "高評価ADV『シュレディンガーズ・コール』開発裏話",
+      "source": "AUTOMATON",
+      "publishedAt": "2026-12-10 18:01",
+      "publishedTs": 1796893272,
+      "image": "https://automaton-media.com/wp-content/uploads/2026/12/sc-20261210-483870-header.jpg",
+      "summary": "高評価ADVゲーム『シュレディンガーズ・コール』の開発チームにインタビュー。2026年を振り返り、読者人気の高い楽曲の制作裏話が明かされました。",
       "points": [
-        "世界中のファンが結集して開発された格闘ゲームを取り上げています",
-        "開発チームへの貴重なインタビューを実施しました",
-        "アイドルのライブ振り返り特集も同時に掲載されています"
+        "話題のADVゲームの開発陣へのインタビュー",
+        "ゲーム音楽の制作まわりに焦点を当てた振り返り",
+        "人気楽曲のトラック数がわずか8である驚きの裏話を公開"
       ],
-      "impact": "ファンコミュニティ発のコンテンツがグローバルに展開する成功事例となります。",
+      "impact": "インディーゲーム開発者や音楽クリエイター、ゲームファンの間で創作意欲や興味を刺激します。",
       "tags": [
-        "ゲーム",
-        "インディー",
-        "VTuber"
+        "インディーゲーム",
+        "シュレディンガーズコール",
+        "ゲーム音楽"
       ],
-      "url": "https://coveredge.cover-corp.com/list/8209",
+      "url": "https://automaton-media.com/articles/interviewsjp/sc-20261210-483870/",
       "isAiEnriched": true
     },
     {
@@ -4422,67 +4436,68 @@ window.NEWS_DATA = {
     },
     {
       "category": "business",
-      "title": "78歳母のスマホ料金、月1万2000円を見直す3つのポイント",
+      "title": "全銀協で不正アクセス、借り入れ情報流出か",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-10 22:06",
-      "publishedTs": 1796907960,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261210-00015186-toushin-000-1-view.jpg?exp=10800",
-      "summary": "総務省の家計調査によると通信費の負担が続く中、ショップで勧められるがまま契約した高齢の親のスマホ料金を見直すためのチェックポイントを解説します。",
+      "publishedAt": "2026-12-10 22:17",
+      "publishedTs": 1796908630,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261210-00000289-kyodonews-000-8-view.jpg?pri=l&w=640&h=480&exp=10800",
+      "summary": "全国銀行協会が運営する組織のシステムが不正アクセスを受け、延べ約12万4千人分の個人情報が流出した恐れがあります。",
       "points": [
-        "総務省の家計調査で通信費の平均支出が明らかに",
-        "高齢者がショップで高額プランに加入するケースが増加",
-        "家族が確認すべき3つの契約・利用状況のポイント"
+        "内部組織のシステムが不正アクセスを受ける",
+        "延べ約12万4千人分の個人情報流出の恐れ",
+        "免許証情報や約8千人分の借り入れ情報が含まれる"
       ],
-      "impact": "家計の固定費削減に向けて、実家の通信費やプランを見直す良いきっかけになります。",
+      "impact": "金融関連機関におけるサイバーセキュリティ対策の強化と、顧客情報の安全管理の徹底が急務となります。",
       "tags": [
-        "スマホ料金",
-        "家計見直",
-        "シニア"
+        "情報流出",
+        "全銀協",
+        "セキュリティ"
       ],
-      "url": "https://news.yahoo.co.jp/articles/bf8cb98234d347299a5c84dada0ec946da5cf629?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/6c80f2d4ae7254a91665fac1c20a46efc14c4204?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "entertainment",
-      "title": "ビーチでの姿が話題・吉岡里帆（33）、最新オフショットに反響「吸い込まれそぉ〜」「チャーミング」(ABEMA TIMES)",
+      "title": "お天気キャスター・戸北美月のミニスカ近影が話題",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 00:06",
-      "publishedTs": 1796915177,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-10296462-abemav-000-1-view.jpg?exp=10800",
-      "summary": "俳優の吉岡里帆（33）が8日、Instagramを更新。撮影現場でのオフショットを公開し、反響を呼んでいる。【映像】吉岡里帆のビーチでの姿や最新オフショット（複数カット） これまでに、キツネ耳をつけ…",
+      "publishedAt": "2026-12-11 00:20",
+      "publishedTs": 1796916002,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00010002-nishispo-000-1-view.jpg?exp=10800",
+      "summary": "お天気キャスターとして活躍する戸北美月の階段での超ミニスカート姿の近影がネット上で大きな話題に。「神々しい」「なかなか見れないお御足」とファンから絶賛の声が寄せられています。",
       "points": [
-        "俳優の吉岡里帆（33）が8日",
-        "Instagramを更新",
-        "分野・出典: 芸能・エンタメ（Yahoo!ニュース / 2026-12-11 00:06）"
+        "お天気キャスター・戸北美月のオフショットが話題",
+        "階段での超ミニスカート姿をSNSで披露",
+        "ファンから美脚やスタイルを絶賛する声が続出"
       ],
-      "impact": "「ビーチでの姿が話題・吉岡里帆（33）、最新オフショットに」を巡る芸能・エンタメ分野の注目動向として今後の展開が注目されます。",
+      "impact": "メディア出演者のSNS投稿やファッションがエンタメトピックとして広く拡散される事例となっています。",
       "tags": [
-        "芸能・エンタメ",
-        "Yahoo!ニュース"
+        "芸能",
+        "お天気キャスター",
+        "SNS"
       ],
-      "url": "https://news.yahoo.co.jp/articles/bff44d0f2916c5f9659747e7928d3fa02cb7e9a7?source=rss",
-      "isAiEnriched": false
+      "url": "https://news.yahoo.co.jp/articles/6e370fb2f85adf489d34ad5b40caa4dadf3ee1cd?source=rss",
+      "isAiEnriched": true
     },
     {
       "category": "subculture",
-      "title": "高評価ADV『シュレディンガーズ・コール』開発裏話",
-      "source": "AUTOMATON",
-      "publishedAt": "2026-12-10 18:01",
-      "publishedTs": 1796893272,
-      "image": "https://automaton-media.com/wp-content/uploads/2026/12/sc-20261210-483870-header.jpg",
-      "summary": "高評価ADVゲーム『シュレディンガーズ・コール』の開発チームにインタビュー。2026年を振り返り、読者人気の高い楽曲の制作裏話が明かされました。",
+      "title": "『ラブライブ！』Guilty Kiss VRミュージカル公演レポ",
+      "source": "PANORA",
+      "publishedAt": "2026-12-10 18:00",
+      "publishedTs": 1796893200,
+      "image": "https://asset.panora.tokyo/wp-content/uploads/2026/12/09205943/VRChat_2026-12-02_03-59-30.083_3840x2160_result.jpg",
+      "summary": "「Guilty Kiss」によるVRChat上での3Dミュージカル公演をレポート。バーチャル空間ならではの新しい観劇体験を紐解きます。",
       "points": [
-        "話題のADVゲームの開発陣へのインタビュー",
-        "ゲーム音楽の制作まわりに焦点を当てた振り返り",
-        "人気楽曲のトラック数がわずか8である驚きの裏話を公開"
+        "Guilty KissによるVR空間での3Dミュージカル公演",
+        "VRChatを活用した新しい没入型ライブ体験",
+        "VRならではの演出とファンの一体感を創出"
       ],
-      "impact": "インディーゲーム開発者や音楽クリエイター、ゲームファンの間で創作意欲や興味を刺激します。",
+      "impact": "メタバースやVR技術を活用した新しいエンタメビジネス・ライブ体験の可能性を示しています。",
       "tags": [
-        "インディーゲーム",
-        "シュレディンガーズコール",
-        "ゲーム音楽"
+        "ラブライブ",
+        "VR",
+        "サブカルチャー"
       ],
-      "url": "https://automaton-media.com/articles/interviewsjp/sc-20261210-483870/",
+      "url": "https://panora.tokyo/archives/166017",
       "isAiEnriched": true
     },
     {
@@ -4531,68 +4546,68 @@ window.NEWS_DATA = {
     },
     {
       "category": "business",
-      "title": "NISA・iDeCoの年末期限に注意、12月28日まで手続き確認を",
+      "title": "全銀協、情報流出問題で11日に記者会見へ",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-10 22:02",
-      "publishedTs": 1796907720,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261210-00015183-toushin-000-1-view.jpg?exp=10800",
-      "summary": "2026年年末は、NISAの年内枠、旧NISAの非課税期間終了、iDeCoの掛金変更など、各種の税制優遇制度に関する重要な期限が重なっています。",
+      "publishedAt": "2026-12-10 22:13",
+      "publishedTs": 1796908419,
+      "image": "https://tse2.mm.bing.net/th?q=%E5%85%A8%E9%8A%80%E5%8D%94%20%E6%83%85%E5%A0%B1%E6%B5%81%E5%87%BA%E3%81%A711%E6%97%A5%E3%81%AB%E8%A8%98%E8%80%85%E4%BC%9A%E8%A6%8B&w=800&h=450&c=7&rs=1&p=0",
+      "summary": "全国銀行協会は不正アクセスによる借り入れ情報などの流出可能性をめぐり、11日午後に記者会見を開いて説明すると発表しました。",
       "points": [
-        "株・ETFのNISA年内枠利用は12月28日まで",
-        "旧NISAの2022年購入分の非課税期間終了に注意",
-        "iDeCoの掛金変更手続きの期限も重なる年末"
+        "不正アクセスによる情報流出の可能性が浮上",
+        "全銀協が11日午後に記者会見を実施予定",
+        "被害の全容や原因について詳細な説明へ"
       ],
-      "impact": "資産運用を行っている人は、年末の各種期限を逃さないよう早めの確認と手続きが必要です。",
+      "impact": "金融機関の信頼性に関わる重大なインシデントとして、今後の会見での説明内容や再発防止策が注目されます。",
       "tags": [
-        "NISA",
-        "iDeCo",
-        "資産運用"
+        "記者会見",
+        "全銀協",
+        "サイバー攻撃"
       ],
-      "url": "https://news.yahoo.co.jp/articles/f1c589f24a100bb3ff7ce214a419b6f0d1c6a6f8?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/efa78b64cd3dcb19cddfde681bef065294446382?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "entertainment",
-      "title": "今年イチバン聴いた歌にTXTやILLITら豪華集結！第1弾出演者発表",
+      "title": "オープンワールドRPG『Ardenfall』2027年発売へ",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 00:03",
-      "publishedTs": 1796914998,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000098-kstylens-000-1-view.png?fmt=jpeg&q=85&exp=10800",
-      "summary": "12月28日放送の「発表！今年イチバン聴いた歌～年間ミュージックアワード 2026～」の第一弾出演アーティストが解禁され、ILLITや&TEAMなど人気歌手の出演が決定した。",
+      "publishedAt": "2026-12-11 00:15",
+      "publishedTs": 1796915703,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000001-gamespav-000-1-view.jpg?exp=10800",
+      "summary": "日本文化や名作RPG『Morrowind』から影響を受けたPC向けオープンワールドRPG『Ardenfall』が、2027年1月25日にSteam等で早期アクセスを開始します。",
       "points": [
-        "12月28日に年間ミュージックアワード2026が放送決定",
-        "ILLIT、&TEAM、CORTISなど豪華アーティストが出演",
-        "今後追加される出演者やパフォーマンス演出にも期待"
+        "新作オープンワールドRPG『Ardenfall』の早期アクセス決定",
+        "日本文化や名作RPGからの強いインスピレーション",
+        "SteamやGOG.comでの配信およびデモ版の公開"
       ],
-      "impact": "年末の音楽特番として、K-POPファンやJ-POPファンの間でSNSを中心に大きな話題となりそうです。",
+      "impact": "インディーゲームファンやオープンワールドRPG愛好家の間で、今後の開発進捗や期待値が高まっています。",
       "tags": [
-        "音楽特番",
-        "ILLIT",
-        "TXT"
+        "ゲーム",
+        "RPG",
+        "Steam"
       ],
-      "url": "https://news.yahoo.co.jp/articles/3aae23dfef6323728e12fd2eeabc4371014c6dfb?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/19fce34e2c1bf230d677d853127f61968c531dbf?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "subculture",
-      "title": "『ラブライブ！』Guilty Kiss VRミュージカル公演レポ",
-      "source": "PANORA",
-      "publishedAt": "2026-12-10 18:00",
-      "publishedTs": 1796893200,
-      "image": "https://asset.panora.tokyo/wp-content/uploads/2026/12/09205943/VRChat_2026-12-02_03-59-30.083_3840x2160_result.jpg",
-      "summary": "「Guilty Kiss」によるVRChat上での3Dミュージカル公演をレポート。バーチャル空間ならではの新しい観劇体験を紐解きます。",
+      "title": "『Idol Showdown』開発チームの裏側",
+      "source": "coveredge.cover-corp.com",
+      "publishedAt": "2026-12-10 14:14",
+      "publishedTs": 1796879663,
+      "image": "https://coveredge.cover-corp.com/wp-content/uploads/2026/12/blue01.jpg",
+      "summary": "世界中のファンが集まって作り上げられた格闘ゲーム『Idol Showdown』の開発チームへのインタビューと、ライブ振り返り特集をお届けします。",
       "points": [
-        "Guilty KissによるVR空間での3Dミュージカル公演",
-        "VRChatを活用した新しい没入型ライブ体験",
-        "VRならではの演出とファンの一体感を創出"
+        "世界中のファンが結集して開発された格闘ゲームを取り上げています",
+        "開発チームへの貴重なインタビューを実施しました",
+        "アイドルのライブ振り返り特集も同時に掲載されています"
       ],
-      "impact": "メタバースやVR技術を活用した新しいエンタメビジネス・ライブ体験の可能性を示しています。",
+      "impact": "ファンコミュニティ発のコンテンツがグローバルに展開する成功事例となります。",
       "tags": [
-        "ラブライブ",
-        "VR",
-        "サブカルチャー"
+        "ゲーム",
+        "インディー",
+        "VTuber"
       ],
-      "url": "https://panora.tokyo/archives/166017",
+      "url": "https://coveredge.cover-corp.com/list/8209",
       "isAiEnriched": true
     }
   ]
