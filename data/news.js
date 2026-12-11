@@ -1,98 +1,90 @@
 window.NEWS_DATA = {
-  "date": "2026年12月11日 (金)",
-  "updatedAt": "2026-12-11 22:58",
+  "date": "2026年12月12日 (土)",
+  "updatedAt": "2026-12-12 00:36",
   "title": "TREND NEWS",
   "keywords": [
-    "防衛費",
-    "Google AI",
-    "新宿アルタ",
-    "情報漏洩",
-    "地震情報"
+    "国会会期延長",
+    "永遠のアセリア",
+    "日産米国投資",
+    "CBDC国際規格",
+    "ANAP改善報告書"
   ],
   "weatherCities": [
     {
       "name": "札幌",
       "region": "北海道",
-      "temp": -1,
+      "temp": 0,
       "code": 71,
-      "wind": 10,
+      "wind": 15,
       "maxTemp": 0,
       "minTemp": -12,
-      "pop": 100,
+      "pop": 55,
       "hourly": [
         {
-          "time": "22:00",
-          "code": 73,
-          "temp": -1,
-          "pop": 83
-        },
-        {
-          "time": "01:00",
+          "time": "00:00",
           "code": 71,
-          "temp": -1,
-          "pop": 34
+          "temp": 0,
+          "pop": 55
         },
         {
-          "time": "04:00",
+          "time": "03:00",
+          "code": 2,
+          "temp": -2,
+          "pop": 20
+        },
+        {
+          "time": "06:00",
+          "code": 71,
+          "temp": -2,
+          "pop": 16
+        },
+        {
+          "time": "09:00",
           "code": 2,
           "temp": -2,
           "pop": 12
         },
         {
-          "time": "07:00",
-          "code": 2,
-          "temp": -2,
-          "pop": 16
-        },
-        {
-          "time": "10:00",
+          "time": "12:00",
           "code": 3,
           "temp": -1,
-          "pop": 13
+          "pop": 14
         },
         {
-          "time": "13:00",
-          "code": 3,
-          "temp": -2,
-          "pop": 7
-        },
-        {
-          "time": "16:00",
+          "time": "15:00",
           "code": 2,
-          "temp": -3,
-          "pop": 1
+          "temp": -2,
+          "pop": 6
         },
         {
-          "time": "19:00",
-          "code": 3,
-          "temp": -7,
-          "pop": 2
+          "time": "18:00",
+          "code": 2,
+          "temp": -6,
+          "pop": 6
+        },
+        {
+          "time": "21:00",
+          "code": 2,
+          "temp": -8,
+          "pop": 0
         }
       ],
       "daily": [
         {
-          "date": "12/11",
-          "dow": "今日",
-          "code": 73,
-          "maxTemp": 0,
-          "minTemp": -12,
-          "pop": 100
-        },
-        {
           "date": "12/12",
-          "dow": "明日",
+          "dow": "今日",
           "code": 71,
           "maxTemp": 0,
           "minTemp": -12,
-          "pop": 47
+          "pop": 55
         },
         {
           "date": "12/13",
-          "dow": "日",
+          "dow": "明日",
           "code": 3,
           "maxTemp": 0,
           "minTemp": -12,
-          "pop": 30
+          "pop": 27
         },
         {
           "date": "12/14",
@@ -100,7 +92,7 @@ window.NEWS_DATA = {
           "code": 85,
           "maxTemp": -2,
           "minTemp": -11,
-          "pop": 89
+          "pop": 94
         },
         {
           "date": "12/15",
@@ -108,7 +100,7 @@ window.NEWS_DATA = {
           "code": 71,
           "maxTemp": -4,
           "minTemp": -13,
-          "pop": 90
+          "pop": 94
         },
         {
           "date": "12/16",
@@ -116,7 +108,7 @@ window.NEWS_DATA = {
           "code": 45,
           "maxTemp": 0,
           "minTemp": -15,
-          "pop": 2
+          "pop": 0
         },
         {
           "date": "12/17",
@@ -125,6 +117,14 @@ window.NEWS_DATA = {
           "maxTemp": 1,
           "minTemp": -15,
           "pop": 54
+        },
+        {
+          "date": "12/18",
+          "dow": "金",
+          "code": 85,
+          "maxTemp": 2,
+          "minTemp": -4,
+          "pop": 69
         }
       ]
     },
@@ -133,84 +133,76 @@ window.NEWS_DATA = {
       "region": "東北",
       "temp": 4,
       "code": 1,
-      "wind": 3,
+      "wind": 4,
       "maxTemp": 8,
-      "minTemp": 1,
-      "pop": 100,
+      "minTemp": 2,
+      "pop": 92,
       "hourly": [
         {
-          "time": "22:00",
+          "time": "00:00",
           "code": 2,
-          "temp": 5,
-          "pop": 0
+          "temp": 4,
+          "pop": 2
         },
         {
-          "time": "01:00",
+          "time": "03:00",
           "code": 1,
           "temp": 4,
           "pop": 0
         },
         {
-          "time": "04:00",
-          "code": 2,
-          "temp": 4,
-          "pop": 0
-        },
-        {
-          "time": "07:00",
+          "time": "06:00",
           "code": 1,
           "temp": 3,
           "pop": 0
         },
         {
-          "time": "10:00",
+          "time": "09:00",
           "code": 2,
-          "temp": 6,
-          "pop": 6
+          "temp": 5,
+          "pop": 2
         },
         {
-          "time": "13:00",
+          "time": "12:00",
+          "code": 51,
+          "temp": 7,
+          "pop": 61
+        },
+        {
+          "time": "15:00",
           "code": 51,
           "temp": 8,
-          "pop": 32
+          "pop": 92
         },
         {
-          "time": "16:00",
-          "code": 1,
-          "temp": 7,
-          "pop": 46
+          "time": "18:00",
+          "code": 0,
+          "temp": 5,
+          "pop": 20
         },
         {
-          "time": "19:00",
+          "time": "21:00",
           "code": 0,
           "temp": 4,
-          "pop": 13
+          "pop": 0
         }
       ],
       "daily": [
         {
-          "date": "12/11",
-          "dow": "今日",
-          "code": 61,
-          "maxTemp": 8,
-          "minTemp": 1,
-          "pop": 100
-        },
-        {
           "date": "12/12",
-          "dow": "明日",
+          "dow": "今日",
           "code": 51,
           "maxTemp": 8,
           "minTemp": 2,
-          "pop": 51
+          "pop": 92
         },
         {
           "date": "12/13",
-          "dow": "日",
+          "dow": "明日",
           "code": 2,
           "maxTemp": 10,
           "minTemp": 1,
-          "pop": 11
+          "pop": 7
         },
         {
           "date": "12/14",
@@ -218,7 +210,7 @@ window.NEWS_DATA = {
           "code": 61,
           "maxTemp": 4,
           "minTemp": 1,
-          "pop": 78
+          "pop": 89
         },
         {
           "date": "12/15",
@@ -226,7 +218,7 @@ window.NEWS_DATA = {
           "code": 3,
           "maxTemp": 5,
           "minTemp": -3,
-          "pop": 2
+          "pop": 0
         },
         {
           "date": "12/16",
@@ -234,7 +226,7 @@ window.NEWS_DATA = {
           "code": 2,
           "maxTemp": 7,
           "minTemp": -4,
-          "pop": 13
+          "pop": 6
         },
         {
           "date": "12/17",
@@ -242,7 +234,15 @@ window.NEWS_DATA = {
           "code": 51,
           "maxTemp": 13,
           "minTemp": -2,
-          "pop": 69
+          "pop": 80
+        },
+        {
+          "date": "12/18",
+          "dow": "金",
+          "code": 51,
+          "maxTemp": 13,
+          "minTemp": 3,
+          "pop": 46
         }
       ]
     },
@@ -250,85 +250,77 @@ window.NEWS_DATA = {
       "name": "新潟",
       "region": "北陸",
       "temp": 9,
-      "code": 2,
-      "wind": 8,
-      "maxTemp": 11,
+      "code": 3,
+      "wind": 1,
+      "maxTemp": 10,
       "minTemp": 6,
-      "pop": 100,
+      "pop": 99,
       "hourly": [
         {
-          "time": "22:00",
+          "time": "00:00",
+          "code": 51,
+          "temp": 9,
+          "pop": 31
+        },
+        {
+          "time": "03:00",
+          "code": 51,
+          "temp": 9,
+          "pop": 25
+        },
+        {
+          "time": "06:00",
+          "code": 53,
+          "temp": 8,
+          "pop": 47
+        },
+        {
+          "time": "09:00",
+          "code": 61,
+          "temp": 9,
+          "pop": 67
+        },
+        {
+          "time": "12:00",
+          "code": 53,
+          "temp": 9,
+          "pop": 94
+        },
+        {
+          "time": "15:00",
+          "code": 61,
+          "temp": 8,
+          "pop": 98
+        },
+        {
+          "time": "18:00",
+          "code": 3,
+          "temp": 8,
+          "pop": 80
+        },
+        {
+          "time": "21:00",
           "code": 2,
-          "temp": 10,
-          "pop": 61
-        },
-        {
-          "time": "01:00",
-          "code": 3,
-          "temp": 9,
-          "pop": 22
-        },
-        {
-          "time": "04:00",
-          "code": 51,
-          "temp": 9,
-          "pop": 35
-        },
-        {
-          "time": "07:00",
-          "code": 53,
-          "temp": 9,
-          "pop": 48
-        },
-        {
-          "time": "10:00",
-          "code": 53,
-          "temp": 9,
-          "pop": 33
-        },
-        {
-          "time": "13:00",
-          "code": 63,
-          "temp": 8,
-          "pop": 70
-        },
-        {
-          "time": "16:00",
-          "code": 51,
-          "temp": 8,
-          "pop": 91
-        },
-        {
-          "time": "19:00",
-          "code": 3,
           "temp": 7,
-          "pop": 54
+          "pop": 31
         }
       ],
       "daily": [
         {
-          "date": "12/11",
-          "dow": "今日",
-          "code": 61,
-          "maxTemp": 11,
-          "minTemp": 6,
-          "pop": 100
-        },
-        {
           "date": "12/12",
-          "dow": "明日",
+          "dow": "今日",
           "code": 63,
           "maxTemp": 10,
           "minTemp": 6,
-          "pop": 92
+          "pop": 99
         },
         {
           "date": "12/13",
-          "dow": "日",
+          "dow": "明日",
           "code": 2,
           "maxTemp": 10,
           "minTemp": 6,
-          "pop": 6
+          "pop": 12
         },
         {
           "date": "12/14",
@@ -336,7 +328,7 @@ window.NEWS_DATA = {
           "code": 55,
           "maxTemp": 8,
           "minTemp": 5,
-          "pop": 86
+          "pop": 90
         },
         {
           "date": "12/15",
@@ -344,7 +336,7 @@ window.NEWS_DATA = {
           "code": 51,
           "maxTemp": 6,
           "minTemp": 3,
-          "pop": 29
+          "pop": 31
         },
         {
           "date": "12/16",
@@ -352,7 +344,7 @@ window.NEWS_DATA = {
           "code": 3,
           "maxTemp": 8,
           "minTemp": 2,
-          "pop": 12
+          "pop": 10
         },
         {
           "date": "12/17",
@@ -361,92 +353,92 @@ window.NEWS_DATA = {
           "maxTemp": 15,
           "minTemp": 3,
           "pop": 90
+        },
+        {
+          "date": "12/18",
+          "dow": "金",
+          "code": 51,
+          "maxTemp": 15,
+          "minTemp": 7,
+          "pop": 89
         }
       ]
     },
     {
       "name": "金沢",
       "region": "北陸",
-      "temp": 10,
+      "temp": 9,
       "code": 2,
-      "wind": 6,
+      "wind": 4,
       "maxTemp": 10,
-      "minTemp": 9,
+      "minTemp": 6,
       "pop": 100,
       "hourly": [
         {
-          "time": "22:00",
+          "time": "00:00",
           "code": 2,
-          "temp": 10,
-          "pop": 9
-        },
-        {
-          "time": "01:00",
-          "code": 3,
           "temp": 9,
-          "pop": 13
+          "pop": 6
         },
         {
-          "time": "04:00",
+          "time": "03:00",
           "code": 1,
-          "temp": 8,
+          "temp": 9,
           "pop": 31
         },
         {
-          "time": "07:00",
+          "time": "06:00",
           "code": 2,
           "temp": 8,
-          "pop": 60
+          "pop": 67
         },
         {
-          "time": "10:00",
+          "time": "09:00",
+          "code": 2,
+          "temp": 10,
+          "pop": 80
+        },
+        {
+          "time": "12:00",
           "code": 51,
           "temp": 10,
-          "pop": 77
+          "pop": 92
         },
         {
-          "time": "13:00",
-          "code": 51,
+          "time": "15:00",
+          "code": 2,
           "temp": 10,
-          "pop": 98
+          "pop": 100
         },
         {
-          "time": "16:00",
-          "code": 51,
-          "temp": 9,
-          "pop": 91
-        },
-        {
-          "time": "19:00",
+          "time": "18:00",
           "code": 2,
           "temp": 8,
-          "pop": 53
+          "pop": 88
+        },
+        {
+          "time": "21:00",
+          "code": 1,
+          "temp": 8,
+          "pop": 12
         }
       ],
       "daily": [
         {
-          "date": "12/11",
-          "dow": "今日",
-          "code": 61,
-          "maxTemp": 10,
-          "minTemp": 9,
-          "pop": 100
-        },
-        {
           "date": "12/12",
-          "dow": "明日",
+          "dow": "今日",
           "code": 51,
           "maxTemp": 10,
           "minTemp": 6,
-          "pop": 98
+          "pop": 100
         },
         {
           "date": "12/13",
-          "dow": "日",
+          "dow": "明日",
           "code": 3,
           "maxTemp": 10,
           "minTemp": 6,
-          "pop": 23
+          "pop": 59
         },
         {
           "date": "12/14",
@@ -454,7 +446,7 @@ window.NEWS_DATA = {
           "code": 61,
           "maxTemp": 10,
           "minTemp": 6,
-          "pop": 91
+          "pop": 100
         },
         {
           "date": "12/15",
@@ -462,7 +454,7 @@ window.NEWS_DATA = {
           "code": 3,
           "maxTemp": 8,
           "minTemp": 3,
-          "pop": 76
+          "pop": 73
         },
         {
           "date": "12/16",
@@ -470,7 +462,7 @@ window.NEWS_DATA = {
           "code": 3,
           "maxTemp": 10,
           "minTemp": 2,
-          "pop": 28
+          "pop": 25
         },
         {
           "date": "12/17",
@@ -478,6 +470,14 @@ window.NEWS_DATA = {
           "code": 80,
           "maxTemp": 17,
           "minTemp": 5,
+          "pop": 98
+        },
+        {
+          "date": "12/18",
+          "dow": "金",
+          "code": 53,
+          "maxTemp": 13,
+          "minTemp": 6,
           "pop": 98
         }
       ]
@@ -488,83 +488,75 @@ window.NEWS_DATA = {
       "temp": 10,
       "code": 2,
       "wind": 2,
-      "maxTemp": 13,
-      "minTemp": 6,
-      "pop": 100,
+      "maxTemp": 14,
+      "minTemp": 8,
+      "pop": 6,
       "hourly": [
         {
-          "time": "22:00",
-          "code": 3,
+          "time": "00:00",
+          "code": 1,
           "temp": 10,
           "pop": 0
         },
         {
-          "time": "01:00",
+          "time": "03:00",
+          "code": 2,
+          "temp": 10,
+          "pop": 0
+        },
+        {
+          "time": "06:00",
           "code": 2,
           "temp": 9,
-          "pop": 0
+          "pop": 4
         },
         {
-          "time": "04:00",
+          "time": "09:00",
           "code": 2,
           "temp": 10,
+          "pop": 4
+        },
+        {
+          "time": "12:00",
+          "code": 1,
+          "temp": 13,
+          "pop": 2
+        },
+        {
+          "time": "15:00",
+          "code": 0,
+          "temp": 14,
           "pop": 0
         },
         {
-          "time": "07:00",
-          "code": 2,
+          "time": "18:00",
+          "code": 51,
+          "temp": 12,
+          "pop": 6
+        },
+        {
+          "time": "21:00",
+          "code": 1,
           "temp": 9,
-          "pop": 5
-        },
-        {
-          "time": "10:00",
-          "code": 2,
-          "temp": 11,
-          "pop": 12
-        },
-        {
-          "time": "13:00",
-          "code": 1,
-          "temp": 14,
-          "pop": 10
-        },
-        {
-          "time": "16:00",
-          "code": 1,
-          "temp": 14,
-          "pop": 10
-        },
-        {
-          "time": "19:00",
-          "code": 53,
-          "temp": 10,
-          "pop": 7
+          "pop": 4
         }
       ],
       "daily": [
         {
-          "date": "12/11",
-          "dow": "今日",
-          "code": 51,
-          "maxTemp": 13,
-          "minTemp": 6,
-          "pop": 100
-        },
-        {
           "date": "12/12",
-          "dow": "明日",
+          "dow": "今日",
           "code": 53,
           "maxTemp": 14,
           "minTemp": 8,
-          "pop": 12
+          "pop": 6
         },
         {
           "date": "12/13",
-          "dow": "日",
+          "dow": "明日",
           "code": 3,
           "maxTemp": 10,
           "minTemp": 6,
-          "pop": 66
+          "pop": 71
         },
         {
           "date": "12/14",
@@ -572,7 +564,7 @@ window.NEWS_DATA = {
           "code": 63,
           "maxTemp": 9,
           "minTemp": 5,
-          "pop": 80
+          "pop": 96
         },
         {
           "date": "12/15",
@@ -588,7 +580,7 @@ window.NEWS_DATA = {
           "code": 51,
           "maxTemp": 7,
           "minTemp": 2,
-          "pop": 39
+          "pop": 20
         },
         {
           "date": "12/17",
@@ -596,7 +588,15 @@ window.NEWS_DATA = {
           "code": 51,
           "maxTemp": 9,
           "minTemp": 4,
-          "pop": 79
+          "pop": 74
+        },
+        {
+          "date": "12/18",
+          "dow": "金",
+          "code": 45,
+          "maxTemp": 16,
+          "minTemp": 6,
+          "pop": 9
         }
       ]
     },
@@ -605,84 +605,76 @@ window.NEWS_DATA = {
       "region": "東海",
       "temp": 11,
       "code": 3,
-      "wind": 4,
+      "wind": 2,
       "maxTemp": 16,
-      "minTemp": 10,
-      "pop": 100,
+      "minTemp": 8,
+      "pop": 4,
       "hourly": [
         {
-          "time": "22:00",
-          "code": 3,
-          "temp": 12,
-          "pop": 0
-        },
-        {
-          "time": "01:00",
+          "time": "00:00",
           "code": 3,
           "temp": 11,
           "pop": 0
         },
         {
-          "time": "04:00",
+          "time": "03:00",
           "code": 2,
           "temp": 10,
           "pop": 0
         },
         {
-          "time": "07:00",
+          "time": "06:00",
           "code": 0,
           "temp": 8,
           "pop": 0
         },
         {
-          "time": "10:00",
+          "time": "09:00",
           "code": 0,
-          "temp": 12,
+          "temp": 10,
           "pop": 0
         },
         {
-          "time": "13:00",
-          "code": 0,
-          "temp": 16,
-          "pop": 1
-        },
-        {
-          "time": "16:00",
+          "time": "12:00",
           "code": 0,
           "temp": 15,
-          "pop": 2
+          "pop": 4
         },
         {
-          "time": "19:00",
+          "time": "15:00",
           "code": 0,
-          "temp": 12,
+          "temp": 16,
+          "pop": 0
+        },
+        {
+          "time": "18:00",
+          "code": 0,
+          "temp": 13,
+          "pop": 0
+        },
+        {
+          "time": "21:00",
+          "code": 0,
+          "temp": 10,
           "pop": 0
         }
       ],
       "daily": [
         {
-          "date": "12/11",
-          "dow": "今日",
-          "code": 53,
-          "maxTemp": 16,
-          "minTemp": 10,
-          "pop": 100
-        },
-        {
           "date": "12/12",
-          "dow": "明日",
+          "dow": "今日",
           "code": 3,
           "maxTemp": 16,
           "minTemp": 8,
-          "pop": 2
+          "pop": 4
         },
         {
           "date": "12/13",
-          "dow": "日",
+          "dow": "明日",
           "code": 3,
           "maxTemp": 12,
           "minTemp": 5,
-          "pop": 36
+          "pop": 47
         },
         {
           "date": "12/14",
@@ -690,7 +682,7 @@ window.NEWS_DATA = {
           "code": 63,
           "maxTemp": 14,
           "minTemp": 8,
-          "pop": 86
+          "pop": 95
         },
         {
           "date": "12/15",
@@ -698,7 +690,7 @@ window.NEWS_DATA = {
           "code": 2,
           "maxTemp": 11,
           "minTemp": 4,
-          "pop": 6
+          "pop": 4
         },
         {
           "date": "12/16",
@@ -706,7 +698,7 @@ window.NEWS_DATA = {
           "code": 3,
           "maxTemp": 12,
           "minTemp": 4,
-          "pop": 38
+          "pop": 39
         },
         {
           "date": "12/17",
@@ -714,81 +706,81 @@ window.NEWS_DATA = {
           "code": 53,
           "maxTemp": 14,
           "minTemp": 5,
-          "pop": 85
+          "pop": 90
+        },
+        {
+          "date": "12/18",
+          "dow": "金",
+          "code": 2,
+          "maxTemp": 14,
+          "minTemp": 6,
+          "pop": 28
         }
       ]
     },
     {
       "name": "大阪",
       "region": "近畿",
-      "temp": 12,
+      "temp": 11,
       "code": 3,
       "wind": 4,
-      "maxTemp": 16,
-      "minTemp": 10,
-      "pop": 96,
+      "maxTemp": 15,
+      "minTemp": 8,
+      "pop": 0,
       "hourly": [
         {
-          "time": "22:00",
-          "code": 3,
-          "temp": 12,
-          "pop": 0
-        },
-        {
-          "time": "01:00",
+          "time": "00:00",
           "code": 3,
           "temp": 11,
           "pop": 0
         },
         {
-          "time": "04:00",
+          "time": "03:00",
           "code": 1,
-          "temp": 9,
+          "temp": 10,
           "pop": 0
         },
         {
-          "time": "07:00",
+          "time": "06:00",
           "code": 0,
           "temp": 9,
           "pop": 0
         },
         {
-          "time": "10:00",
+          "time": "09:00",
           "code": 0,
+          "temp": 9,
+          "pop": 0
+        },
+        {
+          "time": "12:00",
+          "code": 0,
+          "temp": 14,
+          "pop": 0
+        },
+        {
+          "time": "15:00",
+          "code": 1,
+          "temp": 15,
+          "pop": 0
+        },
+        {
+          "time": "18:00",
+          "code": 0,
+          "temp": 13,
+          "pop": 0
+        },
+        {
+          "time": "21:00",
+          "code": 1,
           "temp": 11,
-          "pop": 0
-        },
-        {
-          "time": "13:00",
-          "code": 0,
-          "temp": 15,
-          "pop": 0
-        },
-        {
-          "time": "16:00",
-          "code": 1,
-          "temp": 15,
-          "pop": 0
-        },
-        {
-          "time": "19:00",
-          "code": 0,
-          "temp": 12,
           "pop": 0
         }
       ],
       "daily": [
         {
-          "date": "12/11",
-          "dow": "今日",
-          "code": 53,
-          "maxTemp": 16,
-          "minTemp": 10,
-          "pop": 96
-        },
-        {
           "date": "12/12",
-          "dow": "明日",
+          "dow": "今日",
           "code": 3,
           "maxTemp": 15,
           "minTemp": 8,
@@ -796,11 +788,11 @@ window.NEWS_DATA = {
         },
         {
           "date": "12/13",
-          "dow": "日",
+          "dow": "明日",
           "code": 3,
           "maxTemp": 12,
           "minTemp": 6,
-          "pop": 62
+          "pop": 71
         },
         {
           "date": "12/14",
@@ -808,7 +800,7 @@ window.NEWS_DATA = {
           "code": 63,
           "maxTemp": 14,
           "minTemp": 10,
-          "pop": 88
+          "pop": 96
         },
         {
           "date": "12/15",
@@ -816,7 +808,7 @@ window.NEWS_DATA = {
           "code": 3,
           "maxTemp": 11,
           "minTemp": 5,
-          "pop": 8
+          "pop": 4
         },
         {
           "date": "12/16",
@@ -824,7 +816,7 @@ window.NEWS_DATA = {
           "code": 3,
           "maxTemp": 13,
           "minTemp": 5,
-          "pop": 27
+          "pop": 44
         },
         {
           "date": "12/17",
@@ -833,6 +825,14 @@ window.NEWS_DATA = {
           "maxTemp": 17,
           "minTemp": 8,
           "pop": 80
+        },
+        {
+          "date": "12/18",
+          "dow": "金",
+          "code": 3,
+          "maxTemp": 14,
+          "minTemp": 6,
+          "pop": 3
         }
       ]
     },
@@ -841,72 +841,64 @@ window.NEWS_DATA = {
       "region": "中国",
       "temp": 10,
       "code": 1,
-      "wind": 5,
+      "wind": 4,
       "maxTemp": 15,
-      "minTemp": 10,
-      "pop": 8,
+      "minTemp": 7,
+      "pop": 0,
       "hourly": [
         {
-          "time": "22:00",
+          "time": "00:00",
           "code": 1,
           "temp": 10,
           "pop": 0
         },
         {
-          "time": "01:00",
+          "time": "03:00",
           "code": 1,
-          "temp": 10,
+          "temp": 9,
           "pop": 0
         },
         {
-          "time": "04:00",
-          "code": 1,
-          "temp": 8,
-          "pop": 0
-        },
-        {
-          "time": "07:00",
+          "time": "06:00",
           "code": 0,
           "temp": 7,
           "pop": 0
         },
         {
-          "time": "10:00",
+          "time": "09:00",
           "code": 0,
-          "temp": 11,
+          "temp": 9,
           "pop": 0
         },
         {
-          "time": "13:00",
-          "code": 0,
-          "temp": 15,
-          "pop": 0
-        },
-        {
-          "time": "16:00",
+          "time": "12:00",
           "code": 0,
           "temp": 14,
           "pop": 0
         },
         {
-          "time": "19:00",
+          "time": "15:00",
           "code": 0,
-          "temp": 10,
+          "temp": 15,
+          "pop": 0
+        },
+        {
+          "time": "18:00",
+          "code": 0,
+          "temp": 11,
+          "pop": 0
+        },
+        {
+          "time": "21:00",
+          "code": 0,
+          "temp": 9,
           "pop": 0
         }
       ],
       "daily": [
         {
-          "date": "12/11",
-          "dow": "今日",
-          "code": 3,
-          "maxTemp": 15,
-          "minTemp": 10,
-          "pop": 8
-        },
-        {
           "date": "12/12",
-          "dow": "明日",
+          "dow": "今日",
           "code": 1,
           "maxTemp": 15,
           "minTemp": 7,
@@ -914,11 +906,11 @@ window.NEWS_DATA = {
         },
         {
           "date": "12/13",
-          "dow": "日",
+          "dow": "明日",
           "code": 61,
           "maxTemp": 12,
           "minTemp": 8,
-          "pop": 98
+          "pop": 97
         },
         {
           "date": "12/14",
@@ -934,7 +926,7 @@ window.NEWS_DATA = {
           "code": 2,
           "maxTemp": 11,
           "minTemp": 5,
-          "pop": 4
+          "pop": 2
         },
         {
           "date": "12/16",
@@ -942,7 +934,7 @@ window.NEWS_DATA = {
           "code": 80,
           "maxTemp": 11,
           "minTemp": 5,
-          "pop": 68
+          "pop": 87
         },
         {
           "date": "12/17",
@@ -950,7 +942,15 @@ window.NEWS_DATA = {
           "code": 80,
           "maxTemp": 15,
           "minTemp": 8,
-          "pop": 80
+          "pop": 91
+        },
+        {
+          "date": "12/18",
+          "dow": "金",
+          "code": 3,
+          "maxTemp": 14,
+          "minTemp": 3,
+          "pop": 2
         }
       ]
     },
@@ -960,71 +960,63 @@ window.NEWS_DATA = {
       "temp": 12,
       "code": 3,
       "wind": 5,
-      "maxTemp": 19,
-      "minTemp": 11,
-      "pop": 4,
+      "maxTemp": 18,
+      "minTemp": 10,
+      "pop": 0,
       "hourly": [
         {
-          "time": "22:00",
+          "time": "00:00",
           "code": 3,
           "temp": 12,
           "pop": 0
         },
         {
-          "time": "01:00",
-          "code": 3,
+          "time": "03:00",
+          "code": 0,
+          "temp": 11,
+          "pop": 0
+        },
+        {
+          "time": "06:00",
+          "code": 0,
+          "temp": 10,
+          "pop": 0
+        },
+        {
+          "time": "09:00",
+          "code": 0,
           "temp": 12,
           "pop": 0
         },
         {
-          "time": "04:00",
-          "code": 1,
-          "temp": 10,
-          "pop": 0
-        },
-        {
-          "time": "07:00",
-          "code": 0,
-          "temp": 10,
-          "pop": 0
-        },
-        {
-          "time": "10:00",
-          "code": 0,
-          "temp": 14,
-          "pop": 0
-        },
-        {
-          "time": "13:00",
-          "code": 0,
-          "temp": 17,
-          "pop": 0
-        },
-        {
-          "time": "16:00",
+          "time": "12:00",
           "code": 0,
           "temp": 16,
           "pop": 0
         },
         {
-          "time": "19:00",
+          "time": "15:00",
+          "code": 0,
+          "temp": 18,
+          "pop": 0
+        },
+        {
+          "time": "18:00",
           "code": 0,
           "temp": 12,
+          "pop": 0
+        },
+        {
+          "time": "21:00",
+          "code": 0,
+          "temp": 10,
           "pop": 0
         }
       ],
       "daily": [
         {
-          "date": "12/11",
-          "dow": "今日",
-          "code": 3,
-          "maxTemp": 19,
-          "minTemp": 11,
-          "pop": 4
-        },
-        {
           "date": "12/12",
-          "dow": "明日",
+          "dow": "今日",
           "code": 3,
           "maxTemp": 18,
           "minTemp": 10,
@@ -1032,11 +1024,11 @@ window.NEWS_DATA = {
         },
         {
           "date": "12/13",
-          "dow": "日",
+          "dow": "明日",
           "code": 63,
           "maxTemp": 16,
           "minTemp": 9,
-          "pop": 96
+          "pop": 95
         },
         {
           "date": "12/14",
@@ -1044,7 +1036,7 @@ window.NEWS_DATA = {
           "code": 63,
           "maxTemp": 16,
           "minTemp": 12,
-          "pop": 99
+          "pop": 100
         },
         {
           "date": "12/15",
@@ -1052,7 +1044,7 @@ window.NEWS_DATA = {
           "code": 3,
           "maxTemp": 14,
           "minTemp": 7,
-          "pop": 12
+          "pop": 2
         },
         {
           "date": "12/16",
@@ -1060,7 +1052,7 @@ window.NEWS_DATA = {
           "code": 3,
           "maxTemp": 14,
           "minTemp": 6,
-          "pop": 52
+          "pop": 60
         },
         {
           "date": "12/17",
@@ -1068,7 +1060,15 @@ window.NEWS_DATA = {
           "code": 53,
           "maxTemp": 20,
           "minTemp": 8,
-          "pop": 65
+          "pop": 74
+        },
+        {
+          "date": "12/18",
+          "dow": "金",
+          "code": 3,
+          "maxTemp": 16,
+          "minTemp": 5,
+          "pop": 4
         }
       ]
     },
@@ -1077,72 +1077,64 @@ window.NEWS_DATA = {
       "region": "九州",
       "temp": 13,
       "code": 1,
-      "wind": 13,
-      "maxTemp": 14,
-      "minTemp": 13,
-      "pop": 98,
+      "wind": 9,
+      "maxTemp": 13,
+      "minTemp": 10,
+      "pop": 0,
       "hourly": [
         {
-          "time": "22:00",
+          "time": "00:00",
           "code": 1,
           "temp": 13,
           "pop": 0
         },
         {
-          "time": "01:00",
+          "time": "03:00",
           "code": 1,
           "temp": 13,
           "pop": 0
         },
         {
-          "time": "04:00",
-          "code": 1,
-          "temp": 13,
-          "pop": 0
-        },
-        {
-          "time": "07:00",
+          "time": "06:00",
           "code": 2,
           "temp": 13,
           "pop": 0
         },
         {
-          "time": "10:00",
+          "time": "09:00",
+          "code": 2,
+          "temp": 13,
+          "pop": 0
+        },
+        {
+          "time": "12:00",
           "code": 1,
           "temp": 13,
           "pop": 0
         },
         {
-          "time": "13:00",
+          "time": "15:00",
           "code": 0,
           "temp": 13,
           "pop": 0
         },
         {
-          "time": "16:00",
-          "code": 0,
-          "temp": 13,
-          "pop": 0
-        },
-        {
-          "time": "19:00",
+          "time": "18:00",
           "code": 0,
           "temp": 12,
+          "pop": 0
+        },
+        {
+          "time": "21:00",
+          "code": 0,
+          "temp": 11,
           "pop": 0
         }
       ],
       "daily": [
         {
-          "date": "12/11",
-          "dow": "今日",
-          "code": 3,
-          "maxTemp": 14,
-          "minTemp": 13,
-          "pop": 98
-        },
-        {
           "date": "12/12",
-          "dow": "明日",
+          "dow": "今日",
           "code": 2,
           "maxTemp": 13,
           "minTemp": 10,
@@ -1150,11 +1142,11 @@ window.NEWS_DATA = {
         },
         {
           "date": "12/13",
-          "dow": "日",
+          "dow": "明日",
           "code": 63,
           "maxTemp": 14,
           "minTemp": 9,
-          "pop": 97
+          "pop": 98
         },
         {
           "date": "12/14",
@@ -1162,7 +1154,7 @@ window.NEWS_DATA = {
           "code": 63,
           "maxTemp": 15,
           "minTemp": 10,
-          "pop": 96
+          "pop": 98
         },
         {
           "date": "12/15",
@@ -1170,7 +1162,7 @@ window.NEWS_DATA = {
           "code": 3,
           "maxTemp": 12,
           "minTemp": 8,
-          "pop": 4
+          "pop": 5
         },
         {
           "date": "12/16",
@@ -1178,7 +1170,7 @@ window.NEWS_DATA = {
           "code": 53,
           "maxTemp": 11,
           "minTemp": 8,
-          "pop": 72
+          "pop": 84
         },
         {
           "date": "12/17",
@@ -1187,6 +1179,14 @@ window.NEWS_DATA = {
           "maxTemp": 14,
           "minTemp": 9,
           "pop": 78
+        },
+        {
+          "date": "12/18",
+          "dow": "金",
+          "code": 3,
+          "maxTemp": 12,
+          "minTemp": 6,
+          "pop": 2
         }
       ]
     },
@@ -1195,84 +1195,76 @@ window.NEWS_DATA = {
       "region": "沖縄",
       "temp": 21,
       "code": 2,
-      "wind": 14,
-      "maxTemp": 22,
-      "minTemp": 21,
-      "pop": 39,
+      "wind": 13,
+      "maxTemp": 23,
+      "minTemp": 20,
+      "pop": 47,
       "hourly": [
         {
-          "time": "22:00",
+          "time": "00:00",
           "code": 3,
           "temp": 21,
-          "pop": 26
+          "pop": 20
         },
         {
-          "time": "01:00",
-          "code": 1,
+          "time": "03:00",
+          "code": 3,
           "temp": 21,
           "pop": 10
         },
         {
-          "time": "04:00",
-          "code": 3,
-          "temp": 21,
-          "pop": 14
-        },
-        {
-          "time": "07:00",
+          "time": "06:00",
           "code": 51,
           "temp": 21,
-          "pop": 21
+          "pop": 16
         },
         {
-          "time": "10:00",
+          "time": "09:00",
           "code": 3,
           "temp": 21,
-          "pop": 19
+          "pop": 16
         },
         {
-          "time": "13:00",
+          "time": "12:00",
           "code": 3,
           "temp": 23,
-          "pop": 3
+          "pop": 2
         },
         {
-          "time": "16:00",
+          "time": "15:00",
           "code": 3,
           "temp": 22,
-          "pop": 10
+          "pop": 0
         },
         {
-          "time": "19:00",
+          "time": "18:00",
           "code": 3,
+          "temp": 21,
+          "pop": 12
+        },
+        {
+          "time": "21:00",
+          "code": 51,
           "temp": 22,
-          "pop": 25
+          "pop": 27
         }
       ],
       "daily": [
         {
-          "date": "12/11",
-          "dow": "今日",
-          "code": 51,
-          "maxTemp": 22,
-          "minTemp": 21,
-          "pop": 39
-        },
-        {
           "date": "12/12",
-          "dow": "明日",
+          "dow": "今日",
           "code": 81,
           "maxTemp": 23,
           "minTemp": 20,
-          "pop": 53
+          "pop": 47
         },
         {
           "date": "12/13",
-          "dow": "日",
+          "dow": "明日",
           "code": 80,
           "maxTemp": 26,
           "minTemp": 21,
-          "pop": 92
+          "pop": 93
         },
         {
           "date": "12/14",
@@ -1280,7 +1272,7 @@ window.NEWS_DATA = {
           "code": 80,
           "maxTemp": 25,
           "minTemp": 22,
-          "pop": 58
+          "pop": 49
         },
         {
           "date": "12/15",
@@ -1288,7 +1280,7 @@ window.NEWS_DATA = {
           "code": 3,
           "maxTemp": 24,
           "minTemp": 20,
-          "pop": 22
+          "pop": 16
         },
         {
           "date": "12/16",
@@ -1296,13 +1288,21 @@ window.NEWS_DATA = {
           "code": 51,
           "maxTemp": 24,
           "minTemp": 20,
-          "pop": 31
+          "pop": 14
         },
         {
           "date": "12/17",
           "dow": "木",
           "code": 51,
           "maxTemp": 24,
+          "minTemp": 20,
+          "pop": 43
+        },
+        {
+          "date": "12/18",
+          "dow": "金",
+          "code": 51,
+          "maxTemp": 23,
           "minTemp": 20,
           "pop": 35
         }
@@ -1312,24 +1312,24 @@ window.NEWS_DATA = {
   "items": [
     {
       "category": "domestic",
-      "title": "北海道と青森で震度4の地震発生 津波の心配なし",
+      "title": "国会会期が23日まで11日間延長、衆院本会議で議決",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 22:07",
-      "publishedTs": 1796994438,
-      "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/11/66176ed90542cd653788c12469fff71d1eace313ab844bbc7a20311f47e29d70.jpg",
-      "summary": "11日夜、浦河沖を震源とするM5.0の地震が発生し、北海道と青森県で最大震度4を観測しました。この地震による津波の影響はありません。",
+      "publishedAt": "2026-12-11 23:07",
+      "publishedTs": 1796998054,
+      "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/11/61d4b33c978546468dbaec9540049b3525c0848cba6400c959d0c02b05695c33.jpg",
+      "summary": "衆院本会議は12日までだった今国会の会期を23日まで11日間延長することを、自民党や維新、国民民主などの賛成多数で議決しました。",
       "points": [
-        "震源地は浦河沖でM5.0",
-        "北海道と青森で最大震度4",
-        "津波の発生・被害の心配なし"
+        "会期が11日間延長され23日までとなる",
+        "自民党、日本維新の会、国民民主党などが賛成",
+        "衆議院の本会議で議決された"
       ],
-      "impact": "対象地域では念のため今後の余震や身の回りの安全確認に注意が必要です。",
+      "impact": "今後の法案審議や政治の動きに直接的な影響を与えるため、歳末の政治日程として注目されます。",
       "tags": [
-        "地震",
-        "災害",
-        "北海道"
+        "国会",
+        "政治",
+        "ニュース"
       ],
-      "url": "https://news.yahoo.co.jp/pickup/6605899?source=rss",
+      "url": "https://news.yahoo.co.jp/pickup/6605905?source=rss",
       "isAiEnriched": true
     },
     {
@@ -1378,46 +1378,46 @@ window.NEWS_DATA = {
     },
     {
       "category": "entertainment",
-      "title": "賀来賢人が抱く危機感 俳優自ら企画を手掛ける時代へ",
+      "title": "たんぽぽ白鳥久美子、子の発達について語る",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 22:24",
-      "publishedTs": 1796995446,
-      "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/11/c6a478db3a9b969001f08b253f18575c1d0ad6d439d2140619191589ccc319cd.jpg",
-      "summary": "俳優の賀来賢人氏が自ら原案・プロデュースを手掛けた作品が世界的ヒットを記録。受け身の姿勢から脱却し、作品作りに主導的に関わる姿勢が注目されています。",
+      "publishedAt": "2026-12-11 20:39",
+      "publishedTs": 1796989162,
+      "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/11/d9a8f3316fa57df9a03ab72ce18804d4207cf50da9bdc8e0fea01a9e20ce22d1.jpg",
+      "summary": "お笑いコンビ「たんぽぽ」の白鳥久美子さんが、3歳長男の発達がゆっくりであることを公表。1歳半からの療育を通じて成長を見守る母親としての率直な思いを明かしました。",
       "points": [
-        "役を演じるだけでなく企画から参画",
-        "プロデュース作品が世界的なヒット",
-        "クリエイターとしての危機感と挑戦"
+        "たんぽぽの白鳥久美子さんがYouTubeで長男の発達について公表",
+        "1歳半から療育に通い、温かく成長を見守る日々を発信",
+        "SNSでの心ない声にも直面しながら率直な思いを吐露"
       ],
-      "impact": "エンタメ業界において、演者が作品制作の主導権を握る新しい働き方の波が広がります。",
+      "impact": "子育て世代における発達障害や療育への理解、SNSでの発信のあり方について大きな共感と議論を呼んでいます。",
       "tags": [
+        "子育て",
         "芸能",
-        "エンタメ",
-        "ドラマ"
+        "社会"
       ],
-      "url": "https://news.yahoo.co.jp/pickup/6605896?source=rss",
+      "url": "https://news.yahoo.co.jp/pickup/6605887?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "subculture",
-      "title": "協力3人マルチ恐竜シューター『Turok: Origins』発表",
+      "title": "傑作美少女SRPG『永遠のアセリア』がSteamでリブート",
       "source": "AUTOMATON",
-      "publishedAt": "2026-12-11 21:02",
-      "publishedTs": 1796990563,
-      "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261211-484578-header.jpeg",
-      "summary": "Saber Interactiveが新作アクションアドベンチャー『Turok: Origins』のトレイラーを公開。1人購入すれば残り2人は無料で遊べる協力プレイが特徴です。",
+      "publishedAt": "2026-12-11 23:54",
+      "publishedTs": 1797000856,
+      "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261211-484587-header.jpg",
+      "summary": "23年前の名作美少女SRPGのリブート作『永遠のアセリア：Re』のSteamストアページが公開。解散した当時の開発スタッフが再集結して蘇らせます。",
       "points": [
-        "Saber Interactiveによる最新トレイラー公開",
-        "1人買えばあと2人は無料で参加可能",
-        "DNA吸収やアクション要素が盛り込まれた恐竜シューター"
+        "23年前の名作SRPGがリブート",
+        "当時の開発スタッフが集結",
+        "Steamストアページが公開された"
       ],
-      "impact": "フレンドと手軽にマルチプレイを楽しめるゲームとして注目を集めています。",
+      "impact": "往年のPCゲームファンやシミュレーションRPGファンの間で大きな話題となっています。",
       "tags": [
         "ゲーム",
-        "アクション",
-        "マルチプレイ"
+        "Steam",
+        "サブカルチャー"
       ],
-      "url": "https://automaton-media.com/articles/newsjp/20261211-484578/",
+      "url": "https://automaton-media.com/articles/newsjp/20261211-484587/",
       "isAiEnriched": true
     },
     {
@@ -1466,46 +1466,46 @@ window.NEWS_DATA = {
     },
     {
       "category": "business",
-      "title": "イタリア産生ハム、輸入再開へ来週にも合意見通し",
+      "title": "楽天証券の情報流出問題、集団訴訟へ発展",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 20:35",
-      "publishedTs": 1796988931,
-      "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/11/bbfc0447cd5e78bf2ec8957970445721260bd56d3c5c2dbafc8374bdc6c1b4f8.jpg",
-      "summary": "アフリカ豚熱の発生に伴い輸入が停止されていたイタリア産の生ハムについて、日本とイタリアの両政府が来週にも輸入再開に向けた条件面で合意する見通しであることが分かりました。",
+      "publishedAt": "2026-12-11 19:59",
+      "publishedTs": 1796986790,
+      "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/11/414b835333dacea9085c6b05fb35c226b9c03b0b478b1ece3a9498d2f44c2b69.jpg",
+      "summary": "不正アクセスによる楽天証券の顧客情報流出問題をめぐり、被害者側を募る弁護士が会社側に対し損害賠償を求めて東京地裁へ提訴する意向を固めたことが明らかになりました。",
       "points": [
-        "アフリカ豚熱の影響で停止していたイタリア産生ハムの輸入",
-        "日・イタリア間で輸入再開条件の合意が間近に迫る",
-        "飲食店や食品市場への供給再開に期待"
+        "不正アクセスによる顧客情報流出が発端",
+        "弁護士が会社側に損害賠償を求める方針",
+        "東京地裁への集団訴訟に向けた動きが本格化"
       ],
-      "impact": "イタリア食材を扱う飲食店や小売店、消費者の食卓に大きなプラスの影響を与えます。",
+      "impact": "金融機関におけるセキュリティ対策の責任や、情報漏洩時の損害賠償のあり方に注目が集まります。",
       "tags": [
-        "食の安全",
-        "イタリア",
-        "輸入"
+        "セキュリティ",
+        "裁判",
+        "金融"
       ],
-      "url": "https://news.yahoo.co.jp/pickup/6605886?source=rss",
+      "url": "https://news.yahoo.co.jp/pickup/6605883?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "entertainment",
-      "title": "たんぽぽ白鳥久美子、子の発達について語る",
+      "title": "加藤シゲアキ、体調不良で活動休止",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 20:39",
-      "publishedTs": 1796989162,
-      "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/11/d9a8f3316fa57df9a03ab72ce18804d4207cf50da9bdc8e0fea01a9e20ce22d1.jpg",
-      "summary": "お笑いコンビ「たんぽぽ」の白鳥久美子さんが、3歳長男の発達がゆっくりであることを公表。1歳半からの療育を通じて成長を見守る母親としての率直な思いを明かしました。",
+      "publishedAt": "2026-12-11 19:18",
+      "publishedTs": 1796984337,
+      "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/11/2cab4169ba3a307e24b2b4b2ab2b5ec5be268d739eb1d88d37266ff83f3026e2.jpg",
+      "summary": "NEWSの加藤シゲアキさんが体調不良のため、一定期間の活動休止を発表しました。公式サイトで報告されています。",
       "points": [
-        "たんぽぽの白鳥久美子さんがYouTubeで長男の発達について公表",
-        "1歳半から療育に通い、温かく成長を見守る日々を発信",
-        "SNSでの心ない声にも直面しながら率直な思いを吐露"
+        "NEWSの加藤シゲアキさんが活動休止",
+        "体調不良による一時的な休養と発表",
+        "所属事務所公式サイトで11日に公表"
       ],
-      "impact": "子育て世代における発達障害や療育への理解、SNSでの発信のあり方について大きな共感と議論を呼んでいます。",
+      "impact": "ファンや音楽・芸能界のスケジュールへ影響を与える可能性があり、今後の回復と復帰時期に注目が集まります。",
       "tags": [
-        "子育て",
-        "芸能",
-        "社会"
+        "加藤シゲアキ",
+        "NEWS",
+        "活動休止"
       ],
-      "url": "https://news.yahoo.co.jp/pickup/6605887?source=rss",
+      "url": "https://news.yahoo.co.jp/pickup/6605881?source=rss",
       "isAiEnriched": true
     },
     {
@@ -1576,46 +1576,46 @@ window.NEWS_DATA = {
     },
     {
       "category": "business",
-      "title": "ジャングリア沖縄、少なくとも1者が買収提案",
+      "title": "イタリア産生ハム、輸入再開へ来週にも合意見通し",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 09:38",
-      "publishedTs": 1796949510,
-      "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/11/8e067a62c00c9dc64771f3f36c521d0037f5858f3ebbc3401860f2828494bf87.jpg",
-      "summary": "資金繰りが悪化している沖縄県のテーマパーク「ジャングリア沖縄」に対し、少なくとも1者から買収を提案されたことが判明しました。運営会社が募集していたスポンサー向けに、議決権の過半数を取得する提案がなされています。",
+      "publishedAt": "2026-12-11 20:35",
+      "publishedTs": 1796988931,
+      "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/11/bbfc0447cd5e78bf2ec8957970445721260bd56d3c5c2dbafc8374bdc6c1b4f8.jpg",
+      "summary": "アフリカ豚熱の発生に伴い輸入が停止されていたイタリア産の生ハムについて、日本とイタリアの両政府が来週にも輸入再開に向けた条件面で合意する見通しであることが分かりました。",
       "points": [
-        "資金繰り悪化のジャングリア沖縄に買収提案",
-        "運営会社のスポンサー募集に伴うもの",
-        "議決権の過半数を取得する提案を受ける"
+        "アフリカ豚熱の影響で停止していたイタリア産生ハムの輸入",
+        "日・イタリア間で輸入再開条件の合意が間近に迫る",
+        "飲食店や食品市場への供給再開に期待"
       ],
-      "impact": "沖縄の観光インフラや今後の地域経済における雇用・集客力への影響が注目されます。",
+      "impact": "イタリア食材を扱う飲食店や小売店、消費者の食卓に大きなプラスの影響を与えます。",
       "tags": [
-        "ジャングリア沖縄",
-        "M&A",
-        "テーマパーク"
+        "食の安全",
+        "イタリア",
+        "輸入"
       ],
-      "url": "https://news.yahoo.co.jp/pickup/6605804?source=rss",
+      "url": "https://news.yahoo.co.jp/pickup/6605886?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "entertainment",
-      "title": "加藤シゲアキ、体調不良で活動休止",
+      "title": "ゆうちゃみ吉本新喜劇に登場、舞台裏の秘話明かす",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 19:18",
-      "publishedTs": 1796984337,
-      "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/11/2cab4169ba3a307e24b2b4b2ab2b5ec5be268d739eb1d88d37266ff83f3026e2.jpg",
-      "summary": "NEWSの加藤シゲアキさんが体調不良のため、一定期間の活動休止を発表しました。公式サイトで報告されています。",
+      "publishedAt": "2026-12-11 18:27",
+      "publishedTs": 1796981279,
+      "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/11/1553fe4798b6fae4c41f55169bf59880a25d0065f6e85901f3b2b03ecb129291.jpg",
+      "summary": "タレントのゆうちゃみが大阪・なんばグランド花月の吉本新喜劇にサプライズゲストとして登場し、出演にまつわるエピソードを明かしました。",
       "points": [
-        "NEWSの加藤シゲアキさんが活動休止",
-        "体調不良による一時的な休養と発表",
-        "所属事務所公式サイトで11日に公表"
+        "大阪NGKの吉本新喜劇にサプライズ出演",
+        "タレントのゆうちゃみがステージを盛り上げる",
+        "舞台裏の意外な秘話を観客に向けて披露"
       ],
-      "impact": "ファンや音楽・芸能界のスケジュールへ影響を与える可能性があり、今後の回復と復帰時期に注目が集まります。",
+      "impact": "関西圏のエンタメシーンやSNSで話題となり、バラエティ番組の視聴者層を中心に注目を集めています。",
       "tags": [
-        "加藤シゲアキ",
-        "NEWS",
-        "活動休止"
+        "芸能",
+        "吉本新喜劇",
+        "ゆうちゃみ"
       ],
-      "url": "https://news.yahoo.co.jp/pickup/6605881?source=rss",
+      "url": "https://news.yahoo.co.jp/pickup/6605877?source=rss",
       "isAiEnriched": true
     },
     {
@@ -1664,156 +1664,46 @@ window.NEWS_DATA = {
     },
     {
       "category": "tech",
-      "title": "Googleが音声文字起こしAI新モデル発表 誤り率2.2％",
+      "title": "大型ファン2基搭載のミドルタワーPCケース発売",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 22:55",
-      "publishedTs": 1796997306,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00189229-biz_plus-000-1-view.jpg?exp=10800",
-      "summary": "グーグルが高精度な文字起こしAI「Gemini Transcribe Live 1」などを発表。専門用語の登録にも対応しビジネス利用を強力に支援します。",
+      "publishedAt": "2026-12-12 00:15",
+      "publishedTs": 1797002100,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261212-00000003-impahw-000-1-view.jpg?exp=10800",
+      "summary": "エアフローを重視しオープングリルデザインを採用した、Fractal Design製ミドルタワーケース「Torrent 2」シリーズ全6モデルが発売されました。",
       "points": [
-        "文字起こし誤り率2.2％を達成",
-        "専門用語を最大1000語まで登録可能",
-        "音声エージェントや電話等に対応"
+        "大口径200mmファンを2基搭載",
+        "オープングリルデザインでエアフロー重視",
+        "計6モデルがラインアップ"
       ],
-      "impact": "議事録作成やカスタマーサポートなど、音声データのテキスト化業務効率化が大幅に進みます。",
+      "impact": "高性能な自作PCを組むユーザーの冷却性能向上とデザイン選択の幅を広げます。",
       "tags": [
-        "AI",
-        "Google",
-        "業務効率化"
+        "PCパーツ",
+        "テクノロジー",
+        "自作PC"
       ],
-      "url": "https://news.yahoo.co.jp/articles/ab15f133edae656fd9638205feefe225403021d9?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/334964d9ae6157c82c6eabdf82332d7725138319?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "business",
-      "title": "回転寿司業界はスシロー・はま寿司の「2強時代」へ",
+      "title": "ジャングリア沖縄、少なくとも1者が買収提案",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 14:32",
-      "publishedTs": 1796967158,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/iwiz-yn/rpr/miwadaisuke/02784932/title-1796890351651.jpeg?exp=10800",
-      "summary": "くら寿司の決算で売上高は増えたものの営業利益が減少し、回転寿司業界は「3強」から「2強」へと移る転換点を迎えています。",
+      "publishedAt": "2026-12-11 09:38",
+      "publishedTs": 1796949510,
+      "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/11/8e067a62c00c9dc64771f3f36c521d0037f5858f3ebbc3401860f2828494bf87.jpg",
+      "summary": "資金繰りが悪化している沖縄県のテーマパーク「ジャングリア沖縄」に対し、少なくとも1者から買収を提案されたことが判明しました。運営会社が募集していたスポンサー向けに、議決権の過半数を取得する提案がなされています。",
       "points": [
-        "くら寿司の2026年10月期決算で営業利益が減少",
-        "業界地図がスシローとはま寿司の「2強」へ移行",
-        "コスト増や競争激化が背景にあるとみられる"
+        "資金繰り悪化のジャングリア沖縄に買収提案",
+        "運営会社のスポンサー募集に伴うもの",
+        "議決権の過半数を取得する提案を受ける"
       ],
-      "impact": "外食産業における価格競争やマーケティング戦略の変化、業界再編の動きに注目が集まります。",
+      "impact": "沖縄の観光インフラや今後の地域経済における雇用・集客力への影響が注目されます。",
       "tags": [
-        "回転寿司",
-        "スシロー",
-        "はま寿司"
+        "ジャングリア沖縄",
+        "M&A",
+        "テーマパーク"
       ],
-      "url": "https://news.yahoo.co.jp/pickup/6605841?source=rss",
-      "isAiEnriched": true
-    },
-    {
-      "category": "entertainment",
-      "title": "ゆうちゃみ吉本新喜劇に登場、舞台裏の秘話明かす",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 18:27",
-      "publishedTs": 1796981279,
-      "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/11/1553fe4798b6fae4c41f55169bf59880a25d0065f6e85901f3b2b03ecb129291.jpg",
-      "summary": "タレントのゆうちゃみが大阪・なんばグランド花月の吉本新喜劇にサプライズゲストとして登場し、出演にまつわるエピソードを明かしました。",
-      "points": [
-        "大阪NGKの吉本新喜劇にサプライズ出演",
-        "タレントのゆうちゃみがステージを盛り上げる",
-        "舞台裏の意外な秘話を観客に向けて披露"
-      ],
-      "impact": "関西圏のエンタメシーンやSNSで話題となり、バラエティ番組の視聴者層を中心に注目を集めています。",
-      "tags": [
-        "芸能",
-        "吉本新喜劇",
-        "ゆうちゃみ"
-      ],
-      "url": "https://news.yahoo.co.jp/pickup/6605877?source=rss",
-      "isAiEnriched": true
-    },
-    {
-      "category": "subculture",
-      "title": "漫画『東京KINOKO』第33話更新 最弱JKの友達作り展開",
-      "source": "tonarinoyj.jp",
-      "publishedAt": "2026-12-11 14:00",
-      "publishedTs": 1796965203,
-      "image": "https://cdn-img.tonarinoyj.jp/public/series-thumbnail/2550912966036143710-1241c96a3623a1ab64dbfcc2f4c6f91a?1777598165",
-      "summary": "『となりのヤングジャンプ』にて『東京KINOKO』最新話が公開。世界ランキング1位ながらコミュ力皆無の主人公・キノ子の挑戦が描かれます。",
-      "points": [
-        "となりのヤングジャンプで33話公開",
-        "世界1位の力を持つが超人見知りのJK",
-        "友達作りを目指すコミカルな展開"
-      ],
-      "impact": "人気Web漫画の最新話公開により、Subcultureファン層でのSNS話題化が予想されます。",
-      "tags": [
-        "漫画",
-        "サブカル",
-        "新着"
-      ],
-      "url": "https://tonarinoyj.jp/episode/12207421984633758660",
-      "isAiEnriched": true
-    },
-    {
-      "category": "domestic",
-      "title": "私的訓練での隊員死亡 小泉防衛相が強い怒り",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 15:31",
-      "publishedTs": 1796970718,
-      "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/11/9443d93818cf161feab86386beb0833d0decbad162b956d6e4f573f02237da7d.jpg",
-      "summary": "小泉防衛大臣は11日、長野県松本市で陸上自衛隊員が参加した私的な訓練で隊員1人が死亡した事件について、「胸が引き裂かれる思いであり、強い怒りと憤りを覚える」と述べました。",
-      "points": [
-        "長野県松本市での私的訓練で隊員が死亡",
-        "小泉防衛大臣が記者団の前で心境を吐露",
-        "「強い怒り、憤りを覚える」と厳しく言及"
-      ],
-      "impact": "自衛隊内の規律や安全管理のあり方について、さらなる調査と再発防止策が求められます。",
-      "tags": [
-        "防衛省",
-        "自衛隊",
-        "ニュース"
-      ],
-      "url": "https://news.yahoo.co.jp/pickup/6605845?source=rss",
-      "isAiEnriched": true
-    },
-    {
-      "category": "tech",
-      "title": "Googleが「Gemini agent」を世界展開 AI同僚機能も",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 22:30",
-      "publishedTs": 1796995807,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00189228-biz_plus-000-1-view.jpg?exp=10800",
-      "summary": "Googleは Workspace連携の企業向けAIエージェントを世界展開。独自AI「minis」の追加に加え、Claudeも選べる柔軟性が特徴です。",
-      "points": [
-        "Gemini agentをグローバル順次展開",
-        "Workspace連携で業務支援",
-        "Claudeなどの外部モデルも選択可能"
-      ],
-      "impact": "企業内のAI活用が標準化し、マルチモデル対応によるビジネス業務の最適化が進みます。",
-      "tags": [
-        "Google",
-        "AI",
-        "ビジネス"
-      ],
-      "url": "https://news.yahoo.co.jp/articles/85d6933ee8fd918ff52f8a5525bcbde8db7f47a5?source=rss",
-      "isAiEnriched": true
-    },
-    {
-      "category": "business",
-      "title": "新宿アルタ跡地に複合ビル建設へ 名物大型ビジョンは維持",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 22:22",
-      "publishedTs": 1796995365,
-      "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/11/7836fd18c6840d53ef9ffc727d4d100672a9abe2fe639bece05b5c3731a4a01d.jpg",
-      "summary": "ダイビルは新宿アルタ跡地の再開発計画を発表。商業施設やオフィスが入る複合ビルを建設し、シンボルだった大型ビジョンも中層階に再設置されます。",
-      "points": [
-        "ダイビルによる再開発計画が公表",
-        "商業施設とオフィスからなる複合ビル",
-        "名物の大型ビジョンは中層階に設置"
-      ],
-      "impact": "新宿駅東口の景観や人流に変化が生まれ、周辺地域の経済活性化が期待されます。",
-      "tags": [
-        "不動産",
-        "再開発",
-        "新宿"
-      ],
-      "url": "https://news.yahoo.co.jp/pickup/6605895?source=rss",
+      "url": "https://news.yahoo.co.jp/pickup/6605804?source=rss",
       "isAiEnriched": true
     },
     {
@@ -1840,24 +1730,134 @@ window.NEWS_DATA = {
     },
     {
       "category": "subculture",
-      "title": "『Slay the Spire 2』ベータアプデでフールが大強化",
-      "source": "AUTOMATON",
-      "publishedAt": "2026-12-11 20:30",
-      "publishedTs": 1796988602,
-      "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261211-484559-Heresize.jpg",
-      "summary": "Mega Critは『Slay the Spire 2』ベータブランチ向けにアップデートを配信。弱体化から一転して「安定したカデンツ」が大幅リワークされた。",
+      "title": "少年ジャンプ＋で新連載『極東魔導戦区』がスタート",
+      "source": "shonenjumpplus.com",
+      "publishedAt": "2026-12-12 00:21",
+      "publishedTs": 1797002498,
+      "image": "https://cdn-ak-img.shonenjumpplus.com/public/series-thumbnail/9253191258174106921-d846fcf66b8a9554ed15ee31cb5f89dd?1796965491",
+      "summary": "魔法が兵器として厳しく制限される時代を舞台に、万年昇進圏外の巡査を描く宮田大介氏の新たなる最強物語『極東魔導戦区』の第1話が公開されました。",
       "points": [
-        "ベータブランチ向けアップデートv0.115.0の配信",
-        "「安定したカデンツ」が“旋律取り消し”効果にリワーク",
-        "コンボの戦術が広がる大強化を実施"
+        "魔法が厳しく制限される世界観",
+        "パトロール中の巡査が事件に巻き込まれる",
+        "『最強の詩』の宮田大介による新連載"
       ],
-      "impact": "プレイヤーの戦術の幅が大きく広がり、ゲームバランスの変化に熱心なファンが注目している。",
+      "impact": "新たなダークファンタジーやバトル漫画のヒット作としてマンガファンの注目を集めています。",
+      "tags": [
+        "漫画",
+        "少年ジャンプ＋",
+        "サブカルチャー"
+      ],
+      "url": "https://shonenjumpplus.com/episode/9253191258174208725",
+      "isAiEnriched": true
+    },
+    {
+      "category": "domestic",
+      "title": "私的訓練での隊員死亡 小泉防衛相が強い怒り",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-11 15:31",
+      "publishedTs": 1796970718,
+      "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/11/9443d93818cf161feab86386beb0833d0decbad162b956d6e4f573f02237da7d.jpg",
+      "summary": "小泉防衛大臣は11日、長野県松本市で陸上自衛隊員が参加した私的な訓練で隊員1人が死亡した事件について、「胸が引き裂かれる思いであり、強い怒りと憤りを覚える」と述べました。",
+      "points": [
+        "長野県松本市での私的訓練で隊員が死亡",
+        "小泉防衛大臣が記者団の前で心境を吐露",
+        "「強い怒り、憤りを覚える」と厳しく言及"
+      ],
+      "impact": "自衛隊内の規律や安全管理のあり方について、さらなる調査と再発防止策が求められます。",
+      "tags": [
+        "防衛省",
+        "自衛隊",
+        "ニュース"
+      ],
+      "url": "https://news.yahoo.co.jp/pickup/6605845?source=rss",
+      "isAiEnriched": true
+    },
+    {
+      "category": "tech",
+      "title": "MSI、120Hz駆動の24.5型ビジネスモニター発売",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-12 00:10",
+      "publishedTs": 1797001800,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261212-00000002-impahw-000-1-view.jpg?exp=10800",
+      "summary": "120Hz駆動のIPSパネルを採用したMSIの24.5インチビジネスモニター「PRO MP251P12」が発売。市場価格は約1万9,800円です。",
+      "points": [
+        "120Hz駆動のIPS液晶パネルを搭載",
+        "画面サイズは使いやすい24.5インチ",
+        "手頃な価格帯でビジネス用途に最適"
+      ],
+      "impact": "日常のデスクワークやリモートワークにおける画面の滑らかさと作業効率を向上させます。",
+      "tags": [
+        "モニター",
+        "ガジェット",
+        "MSI"
+      ],
+      "url": "https://news.yahoo.co.jp/articles/bd1fd91e95d67c1a77e5b71fbc5a45f8047d0203?source=rss",
+      "isAiEnriched": true
+    },
+    {
+      "category": "business",
+      "title": "回転寿司業界はスシロー・はま寿司の「2強時代」へ",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-11 14:32",
+      "publishedTs": 1796967158,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/iwiz-yn/rpr/miwadaisuke/02784932/title-1796890351651.jpeg?exp=10800",
+      "summary": "くら寿司の決算で売上高は増えたものの営業利益が減少し、回転寿司業界は「3強」から「2強」へと移る転換点を迎えています。",
+      "points": [
+        "くら寿司の2026年10月期決算で営業利益が減少",
+        "業界地図がスシローとはま寿司の「2強」へ移行",
+        "コスト増や競争激化が背景にあるとみられる"
+      ],
+      "impact": "外食産業における価格競争やマーケティング戦略の変化、業界再編の動きに注目が集まります。",
+      "tags": [
+        "回転寿司",
+        "スシロー",
+        "はま寿司"
+      ],
+      "url": "https://news.yahoo.co.jp/pickup/6605841?source=rss",
+      "isAiEnriched": true
+    },
+    {
+      "category": "entertainment",
+      "title": "紅白ウラトーク、司会はオードリーと荒木さくらアナ",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-11 11:48",
+      "publishedTs": 1796957296,
+      "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/11/be44666a8c36128dc153a95cf85337caf04eb5ffc4bd57745f391981934bf6c9.jpg",
+      "summary": "NHKは11日、大みそかに放送される『第77回NHK紅白歌合戦』の副音声企画「紅白ウラトークチャンネル」の司会を、お笑いコンビ・オードリーと荒木さくらアナウンサーが担当すると発表した。",
+      "points": [
+        "第77回NHK紅白歌合戦のウラトーク企画",
+        "お笑いコンビ・オードリーが司会を担当",
+        "荒木さくらアナウンサーも参加"
+      ],
+      "impact": "人気コンビの起用により、本編と合わせた副音声の盛り上がりやSNSでの話題化が期待される。",
+      "tags": [
+        "紅白歌合戦",
+        "オードリー",
+        "NHK"
+      ],
+      "url": "https://news.yahoo.co.jp/pickup/6605823?source=rss",
+      "isAiEnriched": true
+    },
+    {
+      "category": "subculture",
+      "title": "協力3人マルチ恐竜シューター『Turok: Origins』発表",
+      "source": "AUTOMATON",
+      "publishedAt": "2026-12-11 21:02",
+      "publishedTs": 1796990563,
+      "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261211-484578-header.jpeg",
+      "summary": "Saber Interactiveが新作アクションアドベンチャー『Turok: Origins』のトレイラーを公開。1人購入すれば残り2人は無料で遊べる協力プレイが特徴です。",
+      "points": [
+        "Saber Interactiveによる最新トレイラー公開",
+        "1人買えばあと2人は無料で参加可能",
+        "DNA吸収やアクション要素が盛り込まれた恐竜シューター"
+      ],
+      "impact": "フレンドと手軽にマルチプレイを楽しめるゲームとして注目を集めています。",
       "tags": [
         "ゲーム",
-        "SlaytheSpire2",
-        "アップデート"
+        "アクション",
+        "マルチプレイ"
       ],
-      "url": "https://automaton-media.com/articles/newsjp/20261211-484559/",
+      "url": "https://automaton-media.com/articles/newsjp/20261211-484578/",
       "isAiEnriched": true
     },
     {
@@ -1884,68 +1884,68 @@ window.NEWS_DATA = {
     },
     {
       "category": "tech",
-      "title": "アリババが最長45秒の動画生成AI「HappyWan」を公開",
+      "title": "イラストレーターLAMコラボのGALLERIAゲーミングPC",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 22:25",
-      "publishedTs": 1796995507,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00189230-biz_plus-000-1-view.jpg?exp=10800",
-      "summary": "アリババが1回の処理で最長45秒の連続動画を出力できる新AI「HappyWan」を発表。画像や音声など最大70点の参照データを扱えます。",
+      "publishedAt": "2026-12-12 00:05",
+      "publishedTs": 1797001500,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261212-00000001-impahw-000-1-view.jpg?exp=10800",
+      "summary": "ドスパラの人気ゲーミングPC「GALLERIA」が、イラストレーターLAM氏とコラボ。期間限定で直筆サイン入りモデルも販売されます。",
       "points": [
-        "1回で最長45秒の連続動画を生成",
-        "画像・音声など最大70点を参照可能",
-        "中国Alibabaが新たに開発・公開"
+        "人気イラストレーターLAMとのコラボモデル",
+        "全国のドスパラ店舗などで販売",
+        "期間限定で直筆サイン入り特典も用意"
       ],
-      "impact": "短尺動画コンテンツや広告制作の自動化・低コスト化がより一層加速する見込みです。",
+      "impact": "ゲーマーやイラストレーターのファン層に向けて、デザイン性の高いPC選択肢を提供します。",
       "tags": [
-        "AI",
-        "動画生成",
-        "アリババ"
+        "ゲーミングPC",
+        "ドスパラ",
+        "コラボ"
       ],
-      "url": "https://news.yahoo.co.jp/articles/c01e2bcbe13da37d2687918864bdc65694b82aca?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/91b67e4ae7d31b69a9030f75d8d70b90ad3b6922?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "business",
-      "title": "「転生」コンセプトのグラスや菓子がヒット商品に",
+      "title": "マンション地下のデータセンター稼働後に住民トラブル",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 19:43",
-      "publishedTs": 1796985820,
-      "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/11/6019687b52250b136d4711187d4f96756d6dbf66017256bbabcdc61c27adaa43.jpg",
-      "summary": "SNSで動画再生数が数百万回を超える割れないグラスや終わらないお菓子など、既存の技術や未活用の価値を生まれ変わらせた商品が人気を集めています。",
+      "publishedAt": "2026-12-11 21:49",
+      "publishedTs": 1796993342,
+      "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/11/d17b7b662e8c77da2fdc5a38cb45a4443b9e54b50dc9d368b2bbbaaec51dc098.jpg",
+      "summary": "大阪市の分譲マンション地下に建設されたデータセンターの稼働後、排熱による環境変化を巡り住民と企業の間で問題が発生しています。",
       "points": [
-        "SNS動画で大人気となった「割れないグラス」",
-        "1時間以上食べられる「終わらないお菓子」",
-        "既存技術に新たな価値を付加する「転生」トレンド"
+        "マンション地下スペースにDCを設置",
+        "稼働以降に排熱などの異変が発生",
+        "管理組合と設置企業の間でトラブルに"
       ],
-      "impact": "モノがあふれる現代において、アイデアや見せ方を変えるだけでヒットを生み出せる新たなマーケティング手法のヒントになります。",
+      "impact": "都市部のインフラ設置と住民の生活環境を守るルールのあり方に一石を投じています。",
       "tags": [
-        "ビジネス",
-        "トレンド",
-        "ヒット商品"
+        "社会",
+        "トラブル",
+        "データセンター"
       ],
-      "url": "https://news.yahoo.co.jp/pickup/6605872?source=rss",
+      "url": "https://news.yahoo.co.jp/pickup/6605893?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "entertainment",
-      "title": "紅白ウラトーク、司会はオードリーと荒木さくらアナ",
+      "title": "TBS田村真子アナ、好きな女性アナ3連覇",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 11:48",
-      "publishedTs": 1796957296,
-      "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/11/be44666a8c36128dc153a95cf85337caf04eb5ffc4bd57745f391981934bf6c9.jpg",
-      "summary": "NHKは11日、大みそかに放送される『第77回NHK紅白歌合戦』の副音声企画「紅白ウラトークチャンネル」の司会を、お笑いコンビ・オードリーと荒木さくらアナウンサーが担当すると発表した。",
+      "publishedAt": "2026-12-11 08:44",
+      "publishedTs": 1796946248,
+      "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/11/695e165e8a94473221ae07583caee44e79e6f492f2ba9eb715a15136a9f802c7.jpg",
+      "summary": "オリコンニュース発表の恒例企画『好きなアナウンサーランキング』の女性編において、TBSの田村真子アナウンサーが3年連続で首位を獲得し、圧倒的な人気を証明しました。",
       "points": [
-        "第77回NHK紅白歌合戦のウラトーク企画",
-        "お笑いコンビ・オードリーが司会を担当",
-        "荒木さくらアナウンサーも参加"
+        "オリコンの「好きな女性アナウンサーランキング」を発表",
+        "TBSの田村真子アナが堂々の3連覇を達成",
+        "親しみやすさと安定したアナウンス力が高評価"
       ],
-      "impact": "人気コンビの起用により、本編と合わせた副音声の盛り上がりやSNSでの話題化が期待される。",
+      "impact": "朝の顔として幅広い世代から信頼と支持を集めていることが改めて示されました。",
       "tags": [
-        "紅白歌合戦",
-        "オードリー",
-        "NHK"
+        "田村真子",
+        "アナウンサー",
+        "ランキング"
       ],
-      "url": "https://news.yahoo.co.jp/pickup/6605823?source=rss",
+      "url": "https://news.yahoo.co.jp/pickup/6605796?source=rss",
       "isAiEnriched": true
     },
     {
@@ -1994,68 +1994,68 @@ window.NEWS_DATA = {
     },
     {
       "category": "tech",
-      "title": "Appleが全ガラス製iPhoneの開発継続 20周年モデルに期待",
+      "title": "LOOB AUDIO、新ブランドの有線イヤホン2機種発売",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 22:00",
-      "publishedTs": 1796994002,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000017-giz-000-1-view.jpg?exp=10800",
-      "summary": "Appleが全面・側面・背面すべてがガラスで覆われた革新的なiPhoneの開発を継続中。iPhone 20周年を記念するモデルとしての登場に期待が高まります。",
+      "publishedAt": "2026-12-12 00:00",
+      "publishedTs": 1797001200,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261212-00132061-phileweb-000-1-view.jpg?exp=10800",
+      "summary": "フォーリーフの新オリジナルオーディオブランド「LOOB AUDIO」より、PUとバイオセラミック振動板を採用した有線イヤホン「Cascade」などが発売。",
       "points": [
-        "全周ガラスで覆われた野心的新デザイン",
-        "iPhone 20周年記念モデルとして期待",
-        "従来機と一線を画す構造の特許開発"
+        "新オーディオブランドの第1弾製品",
+        "PU+バイオセラミック振動板を搭載",
+        "「Cascade」と「Grace」の2モデル"
       ],
-      "impact": "将来のスマートフォンデザインのトレンドを一変させる可能性を秘めています。",
+      "impact": "高音質な有線イヤホンを求めるオーディオファンの新たな選択肢となります。",
       "tags": [
-        "Apple",
-        "iPhone",
-        "ガジェット"
+        "イヤホン",
+        "オーディオ",
+        "新製品"
       ],
-      "url": "https://news.yahoo.co.jp/articles/83b946a79c4d74ca0cc0b4b3431093c4c7537900?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/83522d086ddfe728ae2565fc541016768838036c?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "business",
-      "title": "NY円相場、161円13銭付近 円高ドル安水準で推移",
+      "title": "「転生」コンセプトのグラスや菓子がヒット商品に",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 22:48",
-      "publishedTs": 1796996913,
-      "image": "https://tse2.mm.bing.net/th?q=NY%E5%86%86%20161%E5%86%8613%EF%BD%9E23%E9%8A%AD&w=800&h=450&c=7&rs=1&p=0",
-      "summary": "11日のニューヨーク外国為替市場の円相場は、前日比49銭の円高ドル安となる1ドル＝161円13～23銭を記録しました。",
+      "publishedAt": "2026-12-11 19:43",
+      "publishedTs": 1796985820,
+      "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/11/6019687b52250b136d4711187d4f96756d6dbf66017256bbabcdc61c27adaa43.jpg",
+      "summary": "SNSで動画再生数が数百万回を超える割れないグラスや終わらないお菓子など、既存の技術や未活用の価値を生まれ変わらせた商品が人気を集めています。",
       "points": [
-        "1ドル＝161円13～23銭で推移",
-        "前日比49銭の円高ドル安",
-        "NY外為市場の午前8時40分時点"
+        "SNS動画で大人気となった「割れないグラス」",
+        "1時間以上食べられる「終わらないお菓子」",
+        "既存技術に新たな価値を付加する「転生」トレンド"
       ],
-      "impact": "為替市場の微小な変動は、輸出入企業の業績予測や物価動向に引き続き影響を与えます。",
+      "impact": "モノがあふれる現代において、アイデアや見せ方を変えるだけでヒットを生み出せる新たなマーケティング手法のヒントになります。",
       "tags": [
-        "為替",
-        "円相場",
-        "経済"
+        "ビジネス",
+        "トレンド",
+        "ヒット商品"
       ],
-      "url": "https://news.yahoo.co.jp/articles/0ec507bdd172c7733605de58c76bff16ff7d480d?source=rss",
+      "url": "https://news.yahoo.co.jp/pickup/6605872?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "entertainment",
-      "title": "TBS田村真子アナ、好きな女性アナ3連覇",
+      "title": "田中圭、来年1月ドラマで3年ぶり連ドラ主演",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 08:44",
-      "publishedTs": 1796946248,
-      "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/11/695e165e8a94473221ae07583caee44e79e6f492f2ba9eb715a15136a9f802c7.jpg",
-      "summary": "オリコンニュース発表の恒例企画『好きなアナウンサーランキング』の女性編において、TBSの田村真子アナウンサーが3年連続で首位を獲得し、圧倒的な人気を証明しました。",
+      "publishedAt": "2026-12-11 08:12",
+      "publishedTs": 1796944329,
+      "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/11/780d8291a959c1768e90350f0f152b2f227605a3fc228a178ad5512331a0b91a.jpg",
+      "summary": "俳優の田中圭が、来年1月スタートのテレビ東京系ドラマ『ゆげたつらん』で豊田裕大とともにW主演を務めることが発表されました。湯巡りを愛するアラフォー役を演じます。",
       "points": [
-        "オリコンの「好きな女性アナウンサーランキング」を発表",
-        "TBSの田村真子アナが堂々の3連覇を達成",
-        "親しみやすさと安定したアナウンス力が高評価"
+        "田中圭が3年ぶりとなる連ドラ主演に決定",
+        "テレ東のドラマ24『ゆげたつらん』でW主演",
+        "湯巡りを愛するアラフォー役をコミカルに熱演"
       ],
-      "impact": "朝の顔として幅広い世代から信頼と支持を集めていることが改めて示されました。",
+      "impact": "ドラマファンや温泉好きの間で新しい癒やし系コンテンツとして注目を集めています。",
       "tags": [
-        "田村真子",
-        "アナウンサー",
-        "ランキング"
+        "田中圭",
+        "ドラマ",
+        "テレビ東京"
       ],
-      "url": "https://news.yahoo.co.jp/pickup/6605796?source=rss",
+      "url": "https://news.yahoo.co.jp/pickup/6605792?source=rss",
       "isAiEnriched": true
     },
     {
@@ -2104,90 +2104,90 @@ window.NEWS_DATA = {
     },
     {
       "category": "tech",
-      "title": "Peak DesignのiPhone 18 Pro用堅牢ケース「GNAR」発売",
+      "title": "「ODN Webメール」サービス終了、バックアップ要喚起",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 21:56",
-      "publishedTs": 1796993763,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000059-zdn_m-000-1-view.jpg?exp=10800",
-      "summary": "銀一はPeak Design製のiPhone 18 Pro/Pro Max対応ケース「GNAR Case」を12月18日より発売。独自マウントシステムを搭載しています。",
+      "publishedAt": "2026-12-11 23:05",
+      "publishedTs": 1796997900,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000010-impiw-000-1-view.jpg?exp=10800",
+      "summary": "ソフトバンクは、利用環境の変化やシステム保守上の理由から、インターネットサービス「ODN」の「ODN Webメール」の提供を終了すると発表しました。",
       "points": [
-        "iPhone 18 Pro/Pro Max専用ケース",
-        "独自のマウントシステムを採用",
-        "12月18日より発売開始"
+        "「ODN Webメール」の提供が停止へ",
+        "利用環境の変化とシステム保守が理由",
+        "利用者へ早めのデータ確認とバックアップを喚起"
       ],
-      "impact": "本格的なカメラ撮影やアクティビティを行うユーザーのアクセサリー選択肢が広がります。",
+      "impact": "該当サービスの利用者はデータ移行やバックアップ対応が急務となります。",
       "tags": [
-        "iPhone",
-        "アクセサリー",
-        "カメラ"
+        "ネットサービス",
+        "ソフトバンク",
+        "セキュリティ"
       ],
-      "url": "https://news.yahoo.co.jp/articles/577f3ae91c06e0778a5ce2a5dc67767249011678?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/771c98c5168f331317bcb0d85972be79aff6d1d6?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "business",
-      "title": "楽天証券が顧客情報漏洩で会見 1人あたり2000円相当補償",
+      "title": "NY原油先物が下落、一時1バレル＝75ドル台を記録",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 22:44",
-      "publishedTs": 1796996658,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000114-ann-000-1-view.jpg?exp=10800",
-      "summary": "不正アクセスにより約271万件の顧客資産情報が漏洩した問題で、楽天証券が記者会見を開催。対象顧客へ1人あたり2000円相当の補償を行うと発表しました。",
+      "publishedAt": "2026-12-12 00:18",
+      "publishedTs": 1797002280,
+      "image": "https://tse2.mm.bing.net/th?q=NY%E5%8E%9F%E6%B2%B9%E4%B8%8B%E8%90%BD%20%E4%B8%80%E6%99%8275%E3%83%89%E3%83%AB%E5%8F%B0&w=800&h=450&c=7&rs=1&p=0",
+      "summary": "11日午前のニューヨーク原油先物相場は下落し、米国産標準油種（WTI）の2027年1月渡しが一時1バレル＝75ドル台を付けました。",
       "points": [
-        "約271万件の情報漏洩に対し記者会見",
-        "1人あたり2000円相当の補償を実施",
-        "氏名・住所・資産情報などが流出"
+        "ニューヨーク原油先物相場が下落",
+        "WTIの2027年1月渡しが一時75ドル台に",
+        "市場の動向に投資家の注目が集まる"
       ],
-      "impact": "ネット証券のセキュリティ強化意識が高まるとともに、顧客の信頼回復が課題となります。",
+      "impact": "エネルギー価格や物価動向、為替市場への波及効果が注目されます。",
       "tags": [
-        "セキュリティ",
-        "楽天証券",
-        "事件"
+        "経済",
+        "原油",
+        "金融市場"
       ],
-      "url": "https://news.yahoo.co.jp/articles/5af5c8c8f717e2461b653852e48a75ba9258633a?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/ceaa51608f888c51dc5dcc24fa7cb586d8a7ee9b?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "entertainment",
-      "title": "田中圭、来年1月ドラマで3年ぶり連ドラ主演",
+      "title": "芳根京子のカレンダー撮影オフショットに絶賛の声",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 08:12",
-      "publishedTs": 1796944329,
-      "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/11/780d8291a959c1768e90350f0f152b2f227605a3fc228a178ad5512331a0b91a.jpg",
-      "summary": "俳優の田中圭が、来年1月スタートのテレビ東京系ドラマ『ゆげたつらん』で豊田裕大とともにW主演を務めることが発表されました。湯巡りを愛するアラフォー役を演じます。",
+      "publishedAt": "2026-12-12 00:30",
+      "publishedTs": 1797003042,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261212-10296901-abemav-000-1-view.jpg?exp=10800",
+      "summary": "俳優の芳根京子がInstagramで公開したカレンダー撮影時のオフショットに対し、ファンから「魅力的」「とってもステキ」と絶賛の声が寄せられています。",
       "points": [
-        "田中圭が3年ぶりとなる連ドラ主演に決定",
-        "テレ東のドラマ24『ゆげたつらん』でW主演",
-        "湯巡りを愛するアラフォー役をコミカルに熱演"
+        "芳根京子がSNSでオフショットを公開",
+        "カレンダー撮影現場での様子を披露",
+        "ファンから多くの称賛コメントが集まる"
       ],
-      "impact": "ドラマファンや温泉好きの間で新しい癒やし系コンテンツとして注目を集めています。",
+      "impact": "SNS上で大きな話題となり、タレントのプロモーションやファンエンゲージメントを高めています。",
       "tags": [
-        "田中圭",
-        "ドラマ",
-        "テレビ東京"
+        "芸能",
+        "芳根京子",
+        "SNS"
       ],
-      "url": "https://news.yahoo.co.jp/pickup/6605792?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/b1fe51bc5bcb367ef03850eec5968ed970d60793?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "subculture",
-      "title": "『逆転裁判』完全新作が開発決定！巧舟による新章始動",
-      "source": "famitsu.com",
-      "publishedAt": "2026-12-11 13:47",
-      "publishedTs": 1796964444,
-      "image": "https://cimg.kgl-systems.io/camion/files/96870/thumbnail_HSir.jpg?x=1280",
-      "summary": "The Game Awards 2026にて『逆転裁判』の完全新作が開発中であることが発表された。巧舟氏が手がける“ネクストチャプター”として新章が始動する。",
+      "title": "SNSで話題の『秘密法人デスメイカー』ヤンチャンで連載",
+      "source": "youngchampion.jp",
+      "publishedAt": "2026-12-12 00:16",
+      "publishedTs": 1797002198,
+      "image": "https://cdn-public.comici.jp/episode/1796354395/e02da14b9f9ce91d.webp",
+      "summary": "人間のヒーローにぶっ殺されることに憧れる怪人デュアルホーンを描く、鰻田まあち氏による濁り切った世界観のダークな話題作がヤンチャンWebで連載化。",
       "points": [
-        "The Game Awards 2026で発表された完全新作",
-        "巧舟氏が手掛ける“ネクストチャプター”として始動",
-        "バーでグラスを傾ける主人公の姿などが示唆される"
+        "SNSでバズった話題作がついに連載化",
+        "ヒーローを自分で創るため怪人を生み出す物語",
+        "鬼才・鰻田まあちが贈るダークな世界観"
       ],
-      "impact": "大人気法廷バトルアドベンチャーの待望の新作として、国内外のファンから大きな期待が寄せられている。",
+      "impact": "独特な設定のWeb漫画として、マンガファンの間で中毒的な人気を集めています。",
       "tags": [
-        "逆転裁判",
-        "ゲーム",
-        "新作発表"
+        "漫画",
+        "ヤングチャンピオン",
+        "サブカルチャー"
       ],
-      "url": "https://www.famitsu.com/article/202612/96870",
+      "url": "https://youngchampion.jp/episodes/34c37618f03b6",
       "isAiEnriched": true
     },
     {
@@ -2214,178 +2214,178 @@ window.NEWS_DATA = {
     },
     {
       "category": "tech",
-      "title": "ゴールドウインのECに不正アクセス、顧客情報流出か",
+      "title": "東証、ビットコイン保有のANAPに改善報告書を要求",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 21:55",
-      "publishedTs": 1796993706,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00189227-biz_plus-000-1-view.jpg?exp=10800",
-      "summary": "ゴールドウインは、公式ECサイトへの不正アクセスにより顧客情報が外部に流出した可能性を発表しました。",
+      "publishedAt": "2026-12-11 23:00",
+      "publishedTs": 1796997619,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00416118-coindesk-000-1-view.jpg?exp=10800",
+      "summary": "東京証券取引所は12月10日、ビットコインを保有するANAPホールディングスに対し、内部管理体制の不備をめぐり改善策報告書の提出を求めました。",
       "points": [
-        "Goldwin Online Storeが対象",
-        "ハッシュ化パスワードも流出の恐れ",
-        "退会者のデータも含まれる可能性"
+        "東証がANAPHDに改善報告書を要求",
+        "子会社のエステ事業などの取引で約35億円の不備",
+        "内部管理体制の立て直しが急務"
       ],
-      "impact": "利用者は速やかにパスワードの変更や不審なメールへの警戒が必要です。",
+      "impact": "暗号資産を保有する上場企業のガバナンスや内部統制のあり方に厳格な目が向けられます。",
       "tags": [
-        "セキュリティ",
-        "情報漏洩",
-        "EC"
+        "東証",
+        "ビジネス",
+        "仮想通貨"
       ],
-      "url": "https://news.yahoo.co.jp/articles/531564c942642eca73e5f5a92e50ae5b28183970?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/2a68bc20537886ab5cdedff063b1615c7416f934?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "business",
-      "title": "エンジン摩擦を低減するオイル添加剤ゼウスコア登場",
+      "title": "日産、米国工場へ14億ドル投資し次世代車生産へ",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 22:31",
-      "publishedTs": 1796995862,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000019-bestcar-000-1-view.jpg?exp=10800",
-      "summary": "燃料代が気になるドライバー向けに、エンジン内部の摩擦を減らして燃費向上を目指す添加剤が発売されました。",
+      "publishedAt": "2026-12-12 00:02",
+      "publishedTs": 1797001320,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000008-impcaw-000-1-view.jpg?exp=10800",
+      "summary": "日産自動車は次世代SUVやハイブリッド車の生産体制強化のため、米国の3つの生産拠点に対して総額14億ドルを投資すると発表しました。",
       "points": [
-        "エンジンオイルに注入して使用",
-        "ガソリン車からハイブリッドまで対応",
-        "燃費改善によるコスト削減を狙う"
+        "米国テネシー州とミシシッピ州の工場に投資",
+        "投資総額は14億ドルにのぼる",
+        "次世代SUVやハイブリッド車を生産予定"
       ],
-      "impact": "燃料高騰に悩むドライバーの新たな選択肢として注目されます。",
+      "impact": "北米市場における日産の電動化戦略や生産体制の近代化に大きく寄与します。",
       "tags": [
-        "クルマ",
-        "省燃費",
-        "カー用品"
+        "日産",
+        "自動車",
+        "経済"
       ],
-      "url": "https://news.yahoo.co.jp/articles/f2bb02cd2addefa76aa35c0f23709e0cc2b53695?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/d9317c309b90dfad29e3200c7a38a7b6b7644aab?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "entertainment",
-      "title": "実写版ONE PIECEシーズン2がエミー賞最多ノミネート",
+      "title": "しまむら・バースデイでスヌーピーグッズが発売",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 22:57",
-      "publishedTs": 1796997468,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000555-oric-000-1-view.jpg?exp=10800",
-      "summary": "Netflixで配信中の実写版『ONE PIECE』シーズン2が、チルドレン＆ファミリー・エミー賞で最多ノミネートを獲得しました。",
+      "publishedAt": "2026-12-12 00:30",
+      "publishedTs": 1797003003,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261212-00000005-isd-000-1-view.jpg?exp=10800",
+      "summary": "しまむらグループのバースデイが、ベビー向けアパレルや実用的なマタニティグッズなど「スヌーピー」の新作コラボ商品を12月12日に発売します。",
       "points": [
-        "作品別で最多の17部門にノミネート",
-        "歴代最多タイの快挙を達成",
-        "世界的なヒットとクオリティの高さを証明"
+        "しまむらのバースデイでスヌーピーグッズ展開",
+        "ベビーアパレルやマタニティグッズが充実",
+        "12月12日より発売開始"
       ],
-      "impact": "エンタメ業界やファンからのさらなる続編への期待が高まっています。",
+      "impact": "子育て世代の消費者やキャラクターファンにとって手頃で魅力的な買い物機会となります。",
       "tags": [
-        "エンタメ",
-        "Netflix",
-        "ONE PIECE"
+        "しまむら",
+        "スヌーピー",
+        "ショッピング"
       ],
-      "url": "https://news.yahoo.co.jp/articles/7dce71dbd71709e0c977179b036583d367fbcd0d?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/8278708c909c03be8f41a9d4296ea089368ca4b1?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "subculture",
-      "title": "『モンハンワイルズ』アセンダンスで各武器種が大きく進化",
+      "title": "『Slay the Spire 2』ベータアプデでフールが大強化",
       "source": "AUTOMATON",
-      "publishedAt": "2026-12-11 20:19",
-      "publishedTs": 1796987989,
-      "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261211-484551-header.jpg",
-      "summary": "『モンスターハンターワイルズ：アセンダンス』のオープンベータにて、集中弱点攻撃や各武器の調整が話題に。操虫棍の滞空や弓のロックオンが強化された。",
+      "publishedAt": "2026-12-11 20:30",
+      "publishedTs": 1796988602,
+      "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261211-484559-Heresize.jpg",
+      "summary": "Mega Critは『Slay the Spire 2』ベータブランチ向けにアップデートを配信。弱体化から一転して「安定したカデンツ」が大幅リワークされた。",
       "points": [
-        "オープンベータテストで集中弱点攻撃の使用感が話題に",
-        "操虫棍は“回避ループ”により滞空が可能に進化",
-        "弓は初弾ロックオンのスピードが超高速化"
+        "ベータブランチ向けアップデートv0.115.0の配信",
+        "「安定したカデンツ」が“旋律取り消し”効果にリワーク",
+        "コンボの戦術が広がる大強化を実施"
       ],
-      "impact": "製品版に向けたゲームバランスや立ち回りの研究が活発化し、プレイヤーの期待を高めている。",
+      "impact": "プレイヤーの戦術の幅が大きく広がり、ゲームバランスの変化に熱心なファンが注目している。",
       "tags": [
-        "モンハンワイルズ",
         "ゲーム",
-        "カプコン"
+        "SlaytheSpire2",
+        "アップデート"
       ],
-      "url": "https://automaton-media.com/articles/newsjp/20261211-484551/",
+      "url": "https://automaton-media.com/articles/newsjp/20261211-484559/",
       "isAiEnriched": true
     },
     {
       "category": "domestic",
-      "title": "愛媛県沖で行方不明の小型機、海上で破片を発見",
+      "title": "新宿アルタ跡地に複合ビル建設へ 名物大型ビジョンは維持",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 21:04",
-      "publishedTs": 1796990656,
-      "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/11/6b738a2fefa6fc7069ab2c19fbde4edbe5b1bdfe31fc41080482a349b9190634.jpg",
-      "summary": "愛媛県沖で訓練中に行方不明となっていた小型機について、海上保安庁は現場海域で見つかった破片が当該機のものであると確認したと発表した。",
+      "publishedAt": "2026-12-11 22:22",
+      "publishedTs": 1796995365,
+      "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/11/7836fd18c6840d53ef9ffc727d4d100672a9abe2fe639bece05b5c3731a4a01d.jpg",
+      "summary": "ダイビルは新宿アルタ跡地の再開発計画を発表。商業施設やオフィスが入る複合ビルを建設し、シンボルだった大型ビジョンも中層階に再設置されます。",
       "points": [
-        "愛媛県沖で訓練中に行方不明となった小型機に関する続報",
-        "海上保安庁が海上で発見された破片を確認",
-        "事故原因の究明に向けた捜索活動が継続中"
+        "ダイビルによる再開発計画が公表",
+        "商業施設とオフィスからなる複合ビル",
+        "名物の大型ビジョンは中層階に設置"
       ],
-      "impact": "安否確認や事故原因の特定に向けた調査がさらに本格化することが見込まれる。",
+      "impact": "新宿駅東口の景観や人流に変化が生まれ、周辺地域の経済活性化が期待されます。",
       "tags": [
-        "国内",
-        "事故",
-        "海上保安庁"
+        "不動産",
+        "再開発",
+        "新宿"
       ],
-      "url": "https://news.yahoo.co.jp/pickup/6605888?source=rss",
+      "url": "https://news.yahoo.co.jp/pickup/6605895?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "tech",
-      "title": "IBMが描く量子コンピューター商用化の勝ち筋と未来",
+      "title": "中国主導のCBDCウォレット安全基準が初のISO国際規格に",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 21:35",
-      "publishedTs": 1796992506,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00189215-biz_plus-000-1-view.jpg?exp=10800",
-      "summary": "IBMのクリシュナCEOが、今後10年以内に量子事業で年間300億ドルの売上高を目指す具体的な戦略を明かしました。",
+      "publishedAt": "2026-12-11 22:59",
+      "publishedTs": 1796997572,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00416113-coindesk-000-1-view.jpg?exp=10800",
+      "summary": "中国人民銀行は、中国が策定を主導した中央銀行デジタル通貨向けウォレットの安全基準が、法定デジタル通貨に関する世界初のISO国際規格になったと発表しました。",
       "points": [
-        "10年以内に300億ドル規模を目指す",
-        "顧客の購入意欲や導入検討数が鍵",
-        "量子技術の商用化が加速する見通し"
+        "中国主導のCBDCウォレット安全基準が決定",
+        "法定デジタル通貨として世界初のISO国際規格に",
+        "日本銀行も策定プロセスに関与"
       ],
-      "impact": "IT業界や次世代テクノロジー市場における企業の投資判断に影響を与えます。",
+      "impact": "今後のグローバルなデジタル通貨のセキュリティ基準や国際金融の枠組みに影響を与えます。",
       "tags": [
-        "テクノロジー",
-        "量子コンピューター",
-        "IBM"
+        "CBDC",
+        "金融",
+        "テクノロジー"
       ],
-      "url": "https://news.yahoo.co.jp/articles/a74d9fb6ce5935a41b84480f6fafc63e1e5a5e47?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/2990e3e938118935828d5f5cf48bae1ede7e4dd2?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "business",
-      "title": "お薬手帳を持参しないと薬局の窓口負担が増える仕組み",
+      "title": "NY株、小動きで始まる",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 22:29",
-      "publishedTs": 1796995740,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00015181-toushin-000-1-view.jpg?exp=10800",
-      "summary": "調剤報酬の改定に伴い、お薬手帳を提示しない場合の薬局での窓口負担額が変更され、支払額が増える場合があります。",
+      "publishedAt": "2026-12-12 00:01",
+      "publishedTs": 1797001273,
+      "image": "https://tse2.mm.bing.net/th?q=NY%E6%A0%AA%20%E5%B0%8F%E5%8B%95%E3%81%8D%E3%81%A7%E5%A7%8B%E3%81%BE%E3%82%8B&w=800&h=450&c=7&rs=1&p=0",
+      "summary": "11日のニューヨーク株式市場のダウ工業株30種平均は小動きで始まり、午前9時45分現在は前日比17.90ドル安の4万9130.69ドルを付けている。",
       "points": [
-        "3か月以内に同じ薬局を利用する場合が対象",
-        "3割負担では530円から570円に増加",
-        "お薬手帳の持参で適正な服薬管理を促す"
+        "ダウ平均は小動きで取引を開始",
+        "午前9時45分時点ではわずかに値を下げる",
+        "市場の動向は引き続き様子見ムード"
       ],
-      "impact": "医療費の自己負担を抑えるため、通院時はお薬手帳の持参がより重要になります。",
+      "impact": "米国市場の動向が日本市場の寄り付きや投資家心理に影響を与える可能性がある。",
       "tags": [
-        "医療",
-        "節約",
-        "ライフスタイル"
+        "NY株",
+        "株式市場",
+        "経済"
       ],
-      "url": "https://news.yahoo.co.jp/articles/bf88059460db9a4322d77643bbf1b4309c7f3a24?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/fec657cedec1ba83b415a9d8bbe7b9487b8875dd?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "entertainment",
-      "title": "橋本マナミが表情筋ケアですっぴん激変ビフォー公開",
+      "title": "桜庭和志の30年前の姿に反響",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 22:57",
-      "publishedTs": 1796997444,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000365-spnannex-000-2-view.jpg?exp=10800",
-      "summary": "女優の橋本マナミが自身のインスタグラムを更新し、専門施術による表情筋ケアですっきり引き締まった姿を披露しました。",
+      "publishedAt": "2026-12-12 00:30",
+      "publishedTs": 1797003003,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261212-00010003-nishispo-000-1-view.jpg?exp=10800",
+      "summary": "総合格闘家の桜庭和志が自身のSNSなどで披露した、今から30年前の若かりし頃の風貌がネット上で「お父さんそっくり」などと大きな話題を集めている。",
       "points": [
-        "インスタグラムのストーリーズで公開",
-        "施術により顔のラインが引き締まる",
-        "すっぴんのビフォーアフターが話題に"
+        "レジェンド格闘家・桜庭和志の30年前の姿が公開",
+        "父親そっくりとの声が多数寄せられる",
+        "ファンからは温かいコメントやユーモアのある反応が続出"
       ],
-      "impact": "美容に関心を持つ層の間で、表情筋ケアや専門サロンへの注目が集まっています。",
+      "impact": "SNSでの話題性がファンコミュニティの活性化やメディアでの再注目につながっている。",
       "tags": [
-        "芸能",
-        "美容",
-        "SNS"
+        "桜庭和志",
+        "格闘技",
+        "エンタメ"
       ],
-      "url": "https://news.yahoo.co.jp/articles/3c954b772770b1a6343a0502f6886fba24e930fe?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/240abdb419f462ae45d97bcb1a30c81744d2ec7f?source=rss",
       "isAiEnriched": true
     },
     {
@@ -2412,90 +2412,90 @@ window.NEWS_DATA = {
     },
     {
       "category": "domestic",
-      "title": "楽天証券の情報流出問題、集団訴訟へ発展",
+      "title": "パンチくんの死を世界各国が速報",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 19:59",
-      "publishedTs": 1796986790,
-      "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/11/414b835333dacea9085c6b05fb35c226b9c03b0b478b1ece3a9498d2f44c2b69.jpg",
-      "summary": "不正アクセスによる楽天証券の顧客情報流出問題をめぐり、被害者側を募る弁護士が会社側に対し損害賠償を求めて東京地裁へ提訴する意向を固めたことが明らかになりました。",
+      "publishedAt": "2026-12-11 22:48",
+      "publishedTs": 1796996905,
+      "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/11/9afe9f622e7afe4b807d906e1ef90d8b2d29406f24824d71948bfbbcc8446569.jpg",
+      "summary": "ニホンザルのパンチくんの訃報が伝えられ、そのニュースは日本国内にとどまらず、世界各国のメディアによって速報として次々と報じられている。",
       "points": [
-        "不正アクセスによる顧客情報流出が発端",
-        "弁護士が会社側に損害賠償を求める方針",
-        "東京地裁への集団訴訟に向けた動きが本格化"
+        "ニホンザルのパンチくんが死去",
+        "国内外で大きな注目を集める",
+        "世界各国のメディアが速報で伝達"
       ],
-      "impact": "金融機関におけるセキュリティ対策の責任や、情報漏洩時の損害賠償のあり方に注目が集まります。",
+      "impact": "動物に関する話題が国境を越えて広く共有され、多くの人々に影響を与えている。",
       "tags": [
-        "セキュリティ",
-        "裁判",
-        "金融"
+        "パンチくん",
+        "動物",
+        "速報"
       ],
-      "url": "https://news.yahoo.co.jp/pickup/6605883?source=rss",
+      "url": "https://news.yahoo.co.jp/pickup/6605903?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "tech",
-      "title": "Roborockロボット掃除機の高い性能と気になる駆動音",
+      "title": "Googleが音声文字起こしAI新モデル発表 誤り率2.2％",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 21:30",
-      "publishedTs": 1796992201,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000016-giz-000-1-view.jpg?exp=10800",
-      "summary": "大掃除シーズンに便利なロボット掃除機ですが、優れた清掃能力を持つRoborock製品の運転音について解説します。",
+      "publishedAt": "2026-12-11 22:55",
+      "publishedTs": 1796997306,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00189229-biz_plus-000-1-view.jpg?exp=10800",
+      "summary": "グーグルが高精度な文字起こしAI「Gemini Transcribe Live 1」などを発表。専門用語の登録にも対応しビジネス利用を強力に支援します。",
       "points": [
-        "高い掃除能力で年末の大掃除をサポート",
-        "他モデルと比較して音がやや大きい傾向",
-        "ライフスタイルに合わせた選び方が重要"
+        "文字起こし誤り率2.2％を達成",
+        "専門用語を最大1000語まで登録可能",
+        "音声エージェントや電話等に対応"
       ],
-      "impact": "家電購入時の静音性と清掃力のトレードオフを考える参考になります。",
+      "impact": "議事録作成やカスタマーサポートなど、音声データのテキスト化業務効率化が大幅に進みます。",
       "tags": [
-        "家電",
-        "ロボット掃除機",
-        "レビュー"
+        "AI",
+        "Google",
+        "業務効率化"
       ],
-      "url": "https://news.yahoo.co.jp/articles/1e79a052582d9a83a54bb94adb00ec8c6242fa29?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/ab15f133edae656fd9638205feefe225403021d9?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "business",
-      "title": "コンバースから80-90年代着想のエイジド新作登場",
+      "title": "全銀協、12万人超の情報漏えいを謝罪",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 22:10",
-      "publishedTs": 1796994600,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-10482120-vague-000-1-view.jpg?exp=10800",
-      "summary": "コンバースの人気シリーズ「オールスターエイジド」から、ヴィンテージの風合いと快適な履き心地を両立した新作が登場しました。",
+      "publishedAt": "2026-12-11 23:54",
+      "publishedTs": 1797000856,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-90206455-ann-000-1-view.jpg?exp=10800",
+      "summary": "全国銀行協会が緊急会見を開き、インターネットを利用したシステムで12万人を超える情報が漏えいしたことを謝罪した。楽天証券などによるおわび対応も行われている。",
       "points": [
-        "80〜90年代の空気感を再現",
-        "クラシックな佇まいと現代の快適性",
-        "コーディネートしやすい3モデルを展開"
+        "全銀協が12万人超の情報漏えいについて謝罪",
+        "インターネットを利用した情報センターで発生",
+        "サイバー攻撃対策の不備や対応に追われる"
       ],
-      "impact": "スニーカーファンの間で、レトロデザインのトレンドがさらに盛り上がりそうです。",
+      "impact": "金融機関におけるセキュリティ対策の強化と信頼回復が急務となっている。",
       "tags": [
-        "ファッション",
-        "スニーカー",
-        "コンバース"
+        "全銀協",
+        "情報漏えい",
+        "セキュリティ"
       ],
-      "url": "https://news.yahoo.co.jp/articles/286078cb9012f87fb9d21f0b568b322c1858bad2?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/f86aae46ba1992bfbf5952aefb46ac34a4e04273?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "entertainment",
-      "title": "爆笑問題・太田光が流行語ノミネート漏れに不満爆発",
+      "title": "博多大吉のM-1審査員続投に安堵",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 22:55",
-      "publishedTs": 1796997324,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00412959-tospoweb-000-1-view.jpg?exp=10800",
-      "summary": "お笑いコンビ「爆笑問題」の太田光がライブに出演し、今年の流行語に自身のフレーズが入らなかったことへユーモア交じりに不満を語りました。",
+      "publishedAt": "2026-12-12 00:29",
+      "publishedTs": 1797002952,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261212-00000374-oric-000-1-view.jpg?exp=10800",
+      "summary": "『M-1グランプリ2026』の決勝審査員の顔ぶれが発表された。以前に審査員を「断った」と発言していた博多大吉の続投が決まり、ファンや関係者から安堵の声が広がっている。",
       "points": [
-        "タイタンライブの舞台上で発言",
-        "政治家との授賞式共演を狙っていたと告白",
-        "会場の笑いを誘うコミカルなやり取り"
+        "M-1グランプリ2026の決勝審査員が決定",
+        "博多大吉の続投にファンから安堵の声",
+        "過去の発言とのギャップも話題に"
       ],
-      "impact": "年末恒例の流行語大賞を巡るエンタメ的な話題として注目を集めました。",
+      "impact": "年末の風物詩であるお笑いの一大イベントへの関心がさらに高まっている。",
       "tags": [
-        "芸能",
-        "お笑い",
-        "流行語"
+        "M-1グランプリ",
+        "博多大吉",
+        "お笑い"
       ],
-      "url": "https://news.yahoo.co.jp/articles/5627aa097c2eebe9c0b43078d3ecd5afb03abfd1?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/1d607a09ecd9993decc8e2c10934a1eb470f3033?source=rss",
       "isAiEnriched": true
     },
     {
@@ -2522,222 +2522,112 @@ window.NEWS_DATA = {
     },
     {
       "category": "domestic",
-      "title": "マンション地下のデータセンター稼働後に住民トラブル",
+      "title": "マリニンがGPファイナル4連覇",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 21:49",
-      "publishedTs": 1796993342,
-      "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/11/d17b7b662e8c77da2fdc5a38cb45a4443b9e54b50dc9d368b2bbbaaec51dc098.jpg",
-      "summary": "大阪市の分譲マンション地下に建設されたデータセンターの稼働後、排熱による環境変化を巡り住民と企業の間で問題が発生しています。",
+      "publishedAt": "2026-12-11 23:30",
+      "publishedTs": 1796999422,
+      "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/11/8510b7c8dcc0661b484096886351bd0166d29099529024401f63182239a4422f.jpg",
+      "summary": "フィギュアスケートのGPファイナル男子フリーが行われ、世界王者のイリア・マリニンが圧巻の演技を披露。合計298.23点をマークし、大会4連覇を達成した。",
       "points": [
-        "マンション地下スペースにDCを設置",
-        "稼働以降に排熱などの異変が発生",
-        "管理組合と設置企業の間でトラブルに"
+        "イリア・マリニンがGPファイナルで優勝",
+        "異次元のジャンプでフリー195.33点を獲得",
+        "圧倒的な強さを見せつけ大会4連覇を達成"
       ],
-      "impact": "都市部のインフラ設置と住民の生活環境を守るルールのあり方に一石を投じています。",
+      "impact": "世界のフィギュアスケート界における男子シングルの勢力図と技術革新を象徴する結果となった。",
       "tags": [
-        "社会",
-        "トラブル",
-        "データセンター"
+        "フィギュアスケート",
+        "マリニン",
+        "スポーツ"
       ],
-      "url": "https://news.yahoo.co.jp/pickup/6605893?source=rss",
+      "url": "https://news.yahoo.co.jp/pickup/6605906?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "tech",
-      "title": "ポタフェス開催：注目ポータブルオーディオが集結",
+      "title": "Googleが「Gemini agent」を世界展開 AI同僚機能も",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 21:26",
-      "publishedTs": 1796991982,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00132066-phileweb-000-1-view.jpg?exp=10800",
-      "summary": "秋葉原でポータブルオーディオの祭典「ポタフェス 2026 冬」が開催され、最新のDACやイヤホン、CDプレーヤーが出展されます。",
+      "publishedAt": "2026-12-11 22:30",
+      "publishedTs": 1796995807,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00189228-biz_plus-000-1-view.jpg?exp=10800",
+      "summary": "Googleは Workspace連携の企業向けAIエージェントを世界展開。独自AI「minis」の追加に加え、Claudeも選べる柔軟性が特徴です。",
       "points": [
-        "ベルサール秋葉原で2日間開催",
-        "QuestyleのスケルトンDACなどを展示",
-        "開発中モデルの聴き比べや試聴が可能"
+        "Gemini agentをグローバル順次展開",
+        "Workspace連携で業務支援",
+        "Claudeなどの外部モデルも選択可能"
       ],
-      "impact": "オーディオファンやガジェット好きにとって最新トレンドを体験できる絶好の機会です。",
+      "impact": "企業内のAI活用が標準化し、マルチモデル対応によるビジネス業務の最適化が進みます。",
       "tags": [
-        "ガジェット",
-        "オーディオ",
-        "イベント"
+        "Google",
+        "AI",
+        "ビジネス"
       ],
-      "url": "https://news.yahoo.co.jp/articles/a4fe3dbef61797a80e5064814457d60e1d456c00?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/85d6933ee8fd918ff52f8a5525bcbde8db7f47a5?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "business",
-      "title": "動物病院代が上昇、高齢両親のペット飼育で悩む娘の葛藤",
+      "title": "ANA、国内線777-300退役へ",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 22:09",
-      "publishedTs": 1796994540,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00015179-toushin-000-1-view.jpg?exp=10800",
-      "summary": "動物病院の診療費が値上がりする中、保護犬を迎えたい高齢の両親と、現実的な負担を懸念する娘の悩みを描いています。",
+      "publishedAt": "2026-12-11 23:48",
+      "publishedTs": 1797000536,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00015001-awire-000-1-view.jpg?exp=10800",
+      "summary": "全日本空輸は、国内線用の500席級大型機ボーイング777-300型機を2027年1月13日に全機退役させると発表した。最終便は那覇発羽田行きの予定となる。",
       "points": [
-        "動物病院の平均費用が前年より増加傾向",
-        "高齢者によるペット飼育のハードル",
-        "引き取りやサポート体制のあり方が課題"
+        "ANAが大型機ボーイング777-300の退役を発表",
+        "退役時期は2027年1月13日を予定",
+        "最終便は那覇発羽田行きの路線で運航"
       ],
-      "impact": "ペットを飼う家庭の経済負担や、高齢者とペットの共生問題について考えさせられます。",
+      "impact": "航空会社の機材変更が進む中、長年親しまれた大型機の引退は航空ファンに大きな影響を与える。",
       "tags": [
-        "ペット",
-        "社会問題",
-        "ライフスタイル"
+        "ANA",
+        "航空",
+        "ビジネス"
       ],
-      "url": "https://news.yahoo.co.jp/articles/7490b82ba157e01a6000db6d3076a01a4dd6c153?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/e0f2189b4d8b90e032c8436aa146a78a88e69478?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "entertainment",
-      "title": "元日向坂46・渡邉美穂がドラマ最終回前に制服オフショ",
+      "title": "元子役・村山輝星の成長した姿に反響",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 22:53",
-      "publishedTs": 1796997184,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-12111179-sph-000-1-view.jpg?exp=10800",
-      "summary": "元日向坂46の渡邉美穂がインスタグラムを更新し、出演ドラマの最終回告知とともに制服姿のオフショットを公開しました。",
+      "publishedAt": "2026-12-12 00:27",
+      "publishedTs": 1797002836,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261212-10296900-abemav-000-1-view.jpg?exp=10800",
+      "summary": "幼少期からバラエティ番組などで活躍してきた俳優の村山輝星（16）の最新の姿が公開され、「大人っぽくなった」などネット上で大きな反響を呼んでいる。",
       "points": [
-        "ドラマ『嘘をついたわたしたち』が最終回",
-        "高校時代の制服姿の写真を投稿",
-        "ファンから多くの絶賛コメントが寄せられる"
+        "元子役の村山輝星の最新ショットが公開",
+        "16歳を迎え、ぐっと大人びた姿に変化",
+        "ファンからは「かわいい」「成長が早い」と称賛の声"
       ],
-      "impact": "ドラマの最終回視聴率や今後の女優としての活躍にファンの期待が集まっています。",
+      "impact": "若手タレントの成長ぶりがSNSを中心に幅広い世代の注目を集めている。",
       "tags": [
+        "村山輝星",
         "芸能",
-        "ドラマ",
-        "元アイドル"
+        "子役"
       ],
-      "url": "https://news.yahoo.co.jp/articles/fc37ccde377f4846b5e8b0d205a971d4b555fc59?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/7088e692349e4a0e6f27438ecaea67ab17f63974?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "subculture",
-      "title": "いじめ受ける少年の復讐描くダークファンタジー最新話",
-      "source": "tonarinoyj.jp",
-      "publishedAt": "2026-12-11 13:56",
-      "publishedTs": 1796965015,
-      "image": "https://cdn-img.tonarinoyj.jp/public/series-thumbnail/2551460909939395349-e56f43166a7181eb8a7d6e7d68e527a0?1780239665",
-      "summary": "いじめや虐待に苦しむ小学生の少年と、少年の憎悪に呼応して殺戮を行う謎の生物を描いた衝撃作の最新話が公開されました。",
+      "title": "『SATANICA』第18.5話配信",
+      "source": "shonenjumpplus.com",
+      "publishedAt": "2026-12-12 00:00",
+      "publishedTs": 1797001218,
+      "image": "https://cdn-ak-img.shonenjumpplus.com/public/series-thumbnail/17107419589695933516-682d582b522418daaadceb4df0c1ca3d?1796698551",
+      "summary": "少年ジャンプ＋にて連載中のローテーションほのぼのオカ研コメディ『SATANICA』の第18.5話が公開。オカルト研究会の日常やコミカルなやり取りが描かれる。",
       "points": [
-        "過酷な環境に置かれた主人公の少年",
-        "謎の生物キューちゃんが登場",
-        "ダークでスリリングな展開が話題"
+        "少年ジャンプ＋で『SATANICA』最新話を配信",
+        "オカ研の存続をかけたコミカルな展開",
+        "単行本1巻の発売も控え注目の作品"
       ],
-      "impact": "マンガファンの間で強烈なインパクトを残す作品としてSNSを中心に議論を呼んでいます。",
+      "impact": "Webマンガプラットフォームにおける読者のエンタメ消費や単行本売上に寄与する。",
       "tags": [
+        "少年ジャンプ+",
         "マンガ",
-        "となりのヤングジャンプ",
-        "エンタメ"
+        "サブカルチャー"
       ],
-      "url": "https://tonarinoyj.jp/episode/12207421984570878721",
-      "isAiEnriched": true
-    },
-    {
-      "category": "domestic",
-      "title": "市川市動植物園のニホンザル「パンチくん」が死ぬ",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 21:21",
-      "publishedTs": 1796991664,
-      "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/11/8faacf59bc66d677a7a5aad9d99425d002cddea884825f55affbcba473b68f2c.jpg",
-      "summary": "千葉県市川市の動植物園で人気を集めていたニホンザルのパンチくんが、動物病院で息を引き取りました。",
-      "points": [
-        "市川市動植物園で飼育されていたニホンザル",
-        "9日から食欲不振の症状が見られていた",
-        "園内の動物病院で昼過ぎに死亡を確認"
-      ],
-      "impact": "多くの来園者に愛された動物の訃報に、悲しみの声が広がっています。",
-      "tags": [
-        "ニュース",
-        "動物園",
-        "訃報"
-      ],
-      "url": "https://news.yahoo.co.jp/pickup/6605889?source=rss",
-      "isAiEnriched": true
-    },
-    {
-      "category": "tech",
-      "title": "フィリップス、2027年投入予定の新製品を披露",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 21:21",
-      "publishedTs": 1796991702,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00132065-phileweb-000-1-view.jpg?exp=10800",
-      "summary": "フィリップスの国内展開を手掛ける鑫三海が都内でメディア向け新製品内覧会を開催し、本国エンジニアが2027年投入予定のサウンドバーやレコードプレーヤーなどを紹介しました。",
-      "points": [
-        "レトロなデザインと最新技術を融合",
-        "3.1.2chサウンドバーを展示",
-        "100周年記念レコードプレーヤーも披露"
-      ],
-      "impact": "オーディオ市場におけるレトロモダンな新製品の動向として注目されます。",
-      "tags": [
-        "フィリップス",
-        "オーディオ",
-        "新製品"
-      ],
-      "url": "https://news.yahoo.co.jp/articles/69235295de4173757a49c81f35981308f8c6f6e1?source=rss",
-      "isAiEnriched": true
-    },
-    {
-      "category": "business",
-      "title": "自衛隊の「私的訓練」と「正式訓練」の境界線",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 22:06",
-      "publishedTs": 1796994378,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00405754-diamond-000-1-view.jpg?exp=10800",
-      "summary": "陸自隊員が休日の私的訓練参加後に死亡した報道を受け、防衛省OBが自衛隊における訓練の定義や現場の違和感について緊急解説を行います。",
-      "points": [
-        "陸自隊員が休日の私的訓練後に死亡",
-        "主催者は陸自OBであると報じられる",
-        "自衛隊関係者の間で「私的訓練」という言葉に違和感"
-      ],
-      "impact": "組織外での訓練参加における安全管理やルールの見直し議論に影響を与えます。",
-      "tags": [
-        "自衛隊",
-        "訓練",
-        "安全管理"
-      ],
-      "url": "https://news.yahoo.co.jp/articles/576ab461debfd04b89b9d5e5b2a40c334e8529be?source=rss",
-      "isAiEnriched": true
-    },
-    {
-      "category": "entertainment",
-      "title": "ドラマ『LOST10』ラスト10秒の新展開",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 22:53",
-      "publishedTs": 1796997183,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000554-oric-000-1-view.jpg?exp=10800",
-      "summary": "横浜流星主演のTBS金曜ドラマ『LOST10』第9話が放送され、ラスト10秒で飛び出した衝撃の新展開にネット上では大きな話題となり、次回最終回への期待が高まっています。",
-      "points": [
-        "横浜流星主演のTBS金曜ドラマ",
-        "第9話のラスト10秒で新展開が描かれる",
-        "ネット上で騒然となり次週の最終回へ"
-      ],
-      "impact": "エンタメ業界やSNSでのドラマ最終回に向けた盛り上がりに寄与します。",
-      "tags": [
-        "LOST10",
-        "横浜流星",
-        "ドラマ"
-      ],
-      "url": "https://news.yahoo.co.jp/articles/483d156b473b863a7289385e8b0dee9e49c405b1?source=rss",
-      "isAiEnriched": true
-    },
-    {
-      "category": "subculture",
-      "title": "人気ゲーム開発者の発言を巡りMSが声明を発表",
-      "source": "AUTOMATON",
-      "publishedAt": "2026-12-11 20:02",
-      "publishedTs": 1796986945,
-      "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261211-484544-header.jpg",
-      "summary": "人気協力ゲームの開発者が受賞スピーチでマイクロソフトとXboxのボイコットを訴え、パレスチナ問題を巡る抗議として波紋を広げています。これを受け、マイクロソフトはすぐさま声明を発表しました。",
-      "points": [
-        "ゲーム開発者が受賞スピーチでXboxのボイコットを要求",
-        "パレスチナ問題を背景にした政治的抗議が波紋",
-        "批判や議論の高まりを受けてマイクロソフトが声明を発表"
-      ],
-      "impact": "エンターテインメント業界における政治的発言の扱いや企業の対応について議論を呼んでいます。",
-      "tags": [
-        "ゲーム",
-        "マイクロソフト",
-        "社会問題"
-      ],
-      "url": "https://automaton-media.com/articles/newsjp/20261211-484544/",
+      "url": "https://shonenjumpplus.com/episode/9253191258174208820",
       "isAiEnriched": true
     },
     {
@@ -2764,68 +2654,178 @@ window.NEWS_DATA = {
     },
     {
       "category": "tech",
-      "title": "「高機能」だと思う炊飯器メーカーランキング",
+      "title": "アリババが最長45秒の動画生成AI「HappyWan」を公開",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 21:15",
-      "publishedTs": 1796991301,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00147965-nallabout-000-1-view.jpg?exp=10800",
-      "summary": "圧力IHや炊き分けなど技術競争が続く高機能炊飯器について、多くの人が高く評価しているメーカーのランキング結果を専門家の解説とともに紹介します。",
+      "publishedAt": "2026-12-11 22:25",
+      "publishedTs": 1796995507,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00189230-biz_plus-000-1-view.jpg?exp=10800",
+      "summary": "アリババが1回の処理で最長45秒の連続動画を出力できる新AI「HappyWan」を発表。画像や音声など最大70点の参照データを扱えます。",
       "points": [
-        "進化を続ける高機能家電の代表格",
-        "タイガー魔法瓶が2位にランクイン",
-        "専門家による機能面の解説も掲載"
+        "1回で最長45秒の連続動画を生成",
+        "画像・音声など最大70点を参照可能",
+        "中国Alibabaが新たに開発・公開"
       ],
-      "impact": "家電選びや市場における各メーカーのブランド戦略への注目が高まります。",
+      "impact": "短尺動画コンテンツや広告制作の自動化・低コスト化がより一層加速する見込みです。",
       "tags": [
-        "炊飯器",
-        "家電",
-        "ランキング"
+        "AI",
+        "動画生成",
+        "アリババ"
       ],
-      "url": "https://news.yahoo.co.jp/articles/bc11507bbc1f1cec689d6d2f5f27badc1e6149bf?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/c01e2bcbe13da37d2687918864bdc65694b82aca?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "business",
-      "title": "ウォーレン・バフェット「新聞テスト」の教え",
+      "title": "JX金属、ルワンダ鉱山に共同投資",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 21:51",
-      "publishedTs": 1796993461,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000007-biz_lifeh-000-1-view.jpg?exp=10800",
-      "summary": "著名投資家のウォーレン・バフェットが難しい決断の際に用いる、自身の行動が新聞の一面で報じられても平気かを問う「新聞テスト」の重要性を解説します。",
+      "publishedAt": "2026-12-11 23:47",
+      "publishedTs": 1797000475,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000199-san-000-1-view.jpg?exp=10800",
+      "summary": "JX金属は米投資会社C5キャピタルと共同で、ルワンダの鉱山会社に計3000万ドルを出資することで合意。半導体などに欠かせない重要鉱物の確保を目指す。",
       "points": [
-        "難しい決断を下すための思考法",
-        "「新聞テスト」という独自の基準",
-        "お金よりも大切な倫理観を重視"
+        "JX金属が米投資会社とルワンダの鉱山会社へ出資",
+        "総額3000万ドル（約46億円）を拠出",
+        "半導体製造に不可欠な重要鉱物の安定調達を狙う"
       ],
-      "impact": "ビジネスパーソンの意思決定や倫理観の指針として活用できます。",
+      "impact": "サプライチェーンの強靭化とハイテク産業向け資源の確保に向けた重要な投資となる。",
       "tags": [
-        "ウォーレン・バフェット",
-        "ビジネス",
-        "思考法"
+        "JX金属",
+        "半導体",
+        "経済"
       ],
-      "url": "https://news.yahoo.co.jp/articles/1dd31c922bad5ae11b0fc33e77e36c4bccdcc071?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/ef8096825b29765e74a2e70090cd87c3499ea1fb?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "entertainment",
-      "title": "本田望結の大人な透け透け衣装に反響",
+      "title": "『薬屋のひとりごと』馬閃と里樹妃",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 22:50",
-      "publishedTs": 1796997003,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00010037-nishispo-000-1-view.jpg?exp=10800",
-      "summary": "女優の本田望結が披露した大人っぽい透け感のある衣装の近影がネット上で大きな注目を集め、ファンから多くの驚きや絶賛の声が寄せられています。",
+      "publishedAt": "2026-12-12 00:27",
+      "publishedTs": 1797002836,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261212-10296891-abemad-000-1-view.jpg?exp=10800",
+      "summary": "アニメ『薬屋のひとりごと』第59話の放送では、馬閃が里樹妃のピンチを救い、顔を赤らめる場面が登場。猫猫が恋の予感を察知する展開が視聴者の間で話題となった。",
       "points": [
-        "女優・本田望結の近影が話題に",
-        "大人な雰囲気の透け透け衣装を着用",
-        "SNS上でファンから様々な声が上がる"
+        "アニメ『薬屋のひとりごと』第59話が放送",
+        "馬閃と里樹妃の赤面シーンが話題に",
+        "主人公・猫猫が恋の予感を察知するコミカルな展開"
       ],
-      "impact": "SNSや芸能ニュースにおけるトレンドや話題性を提供します。",
+      "impact": "人気アニメのストーリー進行に伴い、関連SNSやコミュニティでの考察や感想が活発化している。",
       "tags": [
-        "本田望結",
-        "芸能",
-        "SNS"
+        "薬屋のひとりごと",
+        "アニメ",
+        "エンタメ"
       ],
-      "url": "https://news.yahoo.co.jp/articles/966492b41a8ff8d1bb8f0a423e56c06127e99687?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/8d32e7a7d18596da30c9ef5e2c80846f5f5d7dab?source=rss",
+      "isAiEnriched": true
+    },
+    {
+      "category": "subculture",
+      "title": "『モンハンワイルズ』アセンダンスで各武器種が大きく進化",
+      "source": "AUTOMATON",
+      "publishedAt": "2026-12-11 20:19",
+      "publishedTs": 1796987989,
+      "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261211-484551-header.jpg",
+      "summary": "『モンスターハンターワイルズ：アセンダンス』のオープンベータにて、集中弱点攻撃や各武器の調整が話題に。操虫棍の滞空や弓のロックオンが強化された。",
+      "points": [
+        "オープンベータテストで集中弱点攻撃の使用感が話題に",
+        "操虫棍は“回避ループ”により滞空が可能に進化",
+        "弓は初弾ロックオンのスピードが超高速化"
+      ],
+      "impact": "製品版に向けたゲームバランスや立ち回りの研究が活発化し、プレイヤーの期待を高めている。",
+      "tags": [
+        "モンハンワイルズ",
+        "ゲーム",
+        "カプコン"
+      ],
+      "url": "https://automaton-media.com/articles/newsjp/20261211-484551/",
+      "isAiEnriched": true
+    },
+    {
+      "category": "domestic",
+      "title": "賀来賢人が抱く危機感 俳優自ら企画を手掛ける時代へ",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-11 22:24",
+      "publishedTs": 1796995446,
+      "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/11/c6a478db3a9b969001f08b253f18575c1d0ad6d439d2140619191589ccc319cd.jpg",
+      "summary": "俳優の賀来賢人氏が自ら原案・プロデュースを手掛けた作品が世界的ヒットを記録。受け身の姿勢から脱却し、作品作りに主導的に関わる姿勢が注目されています。",
+      "points": [
+        "役を演じるだけでなく企画から参画",
+        "プロデュース作品が世界的なヒット",
+        "クリエイターとしての危機感と挑戦"
+      ],
+      "impact": "エンタメ業界において、演者が作品制作の主導権を握る新しい働き方の波が広がります。",
+      "tags": [
+        "芸能",
+        "エンタメ",
+        "ドラマ"
+      ],
+      "url": "https://news.yahoo.co.jp/pickup/6605896?source=rss",
+      "isAiEnriched": true
+    },
+    {
+      "category": "tech",
+      "title": "Appleが全ガラス製iPhoneの開発継続 20周年モデルに期待",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-11 22:00",
+      "publishedTs": 1796994002,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000017-giz-000-1-view.jpg?exp=10800",
+      "summary": "Appleが全面・側面・背面すべてがガラスで覆われた革新的なiPhoneの開発を継続中。iPhone 20周年を記念するモデルとしての登場に期待が高まります。",
+      "points": [
+        "全周ガラスで覆われた野心的新デザイン",
+        "iPhone 20周年記念モデルとして期待",
+        "従来機と一線を画す構造の特許開発"
+      ],
+      "impact": "将来のスマートフォンデザインのトレンドを一変させる可能性を秘めています。",
+      "tags": [
+        "Apple",
+        "iPhone",
+        "ガジェット"
+      ],
+      "url": "https://news.yahoo.co.jp/articles/83b946a79c4d74ca0cc0b4b3431093c4c7537900?source=rss",
+      "isAiEnriched": true
+    },
+    {
+      "category": "business",
+      "title": "ネット通販の世帯支出が過去最高に",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-11 23:03",
+      "publishedTs": 1796997780,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00015185-toushin-000-1-view.jpg?exp=10800",
+      "summary": "総務省の調査によると、二人以上世帯のネットショッピングの月平均支出が2万6928円となり過去最高を記録。利用世帯の割合も全体の5.6割を超えた。",
+      "points": [
+        "二人以上世帯のネット通販支出が過去最高を更新",
+        "月平均の支出額は2万6928円に到達",
+        "ネット通販の利用世帯割合は56.9％に拡大"
+      ],
+      "impact": "消費者の購買行動がオンラインへさらにシフトしており、小売業界の戦略に大きな影響を与える。",
+      "tags": [
+        "総務省",
+        "ネット通販",
+        "家計"
+      ],
+      "url": "https://news.yahoo.co.jp/articles/2eebc3b594d4a65b921885d1d886d4b4c8bfbafe?source=rss",
+      "isAiEnriched": true
+    },
+    {
+      "category": "entertainment",
+      "title": "えびちゅう仲村らアイドルが語る絆",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-12 00:26",
+      "publishedTs": 1797002791,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261212-00015000-bezzy-000-1-view.jpg?exp=10800",
+      "summary": "映画『つりこまち』に出演する私立恵比寿中学の仲村悠菜と、僕が見たかった青ゾラの吉本此那が対談。アイドル活動への感謝やメンバー同士の絆について語っている。",
+      "points": [
+        "映画『つりこまち』出演のアイドルが対談",
+        "仲村悠菜と吉本此那がアイドル活動の魅力を語る",
+        "グループの仲間としての絆や感謝の思いを明かす"
+      ],
+      "impact": "映画のプロモーションを通じて、両アイドルのファン層の拡大や相乗効果が期待される。",
+      "tags": [
+        "私立恵比寿中学",
+        "僕が見たかった青ゾラ",
+        "アイドル"
+      ],
+      "url": "https://news.yahoo.co.jp/articles/32a53ea44c3cbcb619bde63c1eb6a53abfd67216?source=rss",
       "isAiEnriched": true
     },
     {
@@ -2852,310 +2852,420 @@ window.NEWS_DATA = {
     },
     {
       "category": "domestic",
-      "title": "衆院本会議、臨時国会の23日までの延長を議決",
+      "title": "小学校の給食みそ汁に金属片混入",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 22:56",
-      "publishedTs": 1796997404,
-      "image": "https://tse2.mm.bing.net/th?q=%E8%A1%86%E9%99%A2%E6%9C%AC%E4%BC%9A%E8%AD%B0%2023%E6%97%A5%E3%81%BE%E3%81%A7%E3%81%AE%E5%9B%BD%E4%BC%9A%E5%BB%B6%E9%95%B7%E8%AD%B0%E6%B1%BA&w=800&h=450&c=7&rs=1&p=0",
-      "summary": "衆院は本会議で臨時国会の会期を23日まで11日間延長することを賛成多数で議決し、国会法の規定に基づき衆院の優先が適用されました。",
+      "publishedAt": "2026-12-12 00:12",
+      "publishedTs": 1797001922,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261212-00000001-san-000-1-view.jpg?exp=10800",
+      "summary": "京都府向日市の小学校で、給食のみそ汁に複数の金属片が混入していたことが判明。気付かずに飲み込んだ可能性のある児童もいるが、現在のところ健康被害はない。",
       "points": [
-        "臨時国会の会期を23日まで延長",
-        "衆院本会議で賛成多数により議決",
-        "参院の不決議に伴い衆院の優越が適用"
+        "京都・向日市の小学校で給食に金属片が混入",
+        "児童が誤って飲み込んだ可能性も浮上",
+        "現時点で健康被害の報告は確認されず"
       ],
-      "impact": "今後の法案審議や政治日程に直接的な影響を及ぼします。",
+      "impact": "学校給食の安全性確保や異物混入の原因究明、再発防止策の徹底が強く求められる。",
       "tags": [
-        "国会",
-        "政治",
-        "ニュース"
+        "給食",
+        "異物混入",
+        "社会"
       ],
-      "url": "https://news.yahoo.co.jp/articles/eac39ad151c7cf3f21fe8fcd48b69bf5fd76b1dd?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/93f8312b730d474975c3a74a0bb14bf11a8046b5?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "tech",
-      "title": "ガーミンから究極のスマートウォッチ「MARQ Gen3」",
+      "title": "Peak DesignのiPhone 18 Pro用堅牢ケース「GNAR」発売",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 21:00",
-      "publishedTs": 1796990401,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000015-giz-000-1-view.jpg?exp=10800",
-      "summary": "ガーミンがスマートウォッチの新製品「Garmin MARQ Gen3」を発表。デザイン性と機能性を極限まで高めたラグジュアリーな仕上がりとなっている。",
+      "publishedAt": "2026-12-11 21:56",
+      "publishedTs": 1796993763,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000059-zdn_m-000-1-view.jpg?exp=10800",
+      "summary": "銀一はPeak Design製のiPhone 18 Pro/Pro Max対応ケース「GNAR Case」を12月18日より発売。独自マウントシステムを搭載しています。",
       "points": [
-        "ガーミンの新製品スマートウォッチ「Garmin MARQ Gen3」発表",
-        "デザインと機能性の双方において隙のない仕上がり",
-        "“究極”を求めるユーザーに向けたプレミアムモデル"
+        "iPhone 18 Pro/Pro Max専用ケース",
+        "独自のマウントシステムを採用",
+        "12月18日より発売開始"
       ],
-      "impact": "高価格帯スマートウォッチ市場において、洗練されたデザインと実用性を兼ね備えた選択肢としてアピールする。",
+      "impact": "本格的なカメラ撮影やアクティビティを行うユーザーのアクセサリー選択肢が広がります。",
       "tags": [
-        "ガジェット",
-        "スマートウォッチ",
-        "ガーミン"
+        "iPhone",
+        "アクセサリー",
+        "カメラ"
       ],
-      "url": "https://news.yahoo.co.jp/articles/64e8ec369708c57ed1ae753ec3ce0f1afdb0bb63?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/577f3ae91c06e0778a5ce2a5dc67767249011678?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "business",
-      "title": "新型アウディ「RS5」サーキット試乗の全貌",
+      "title": "NY円、161円台前半で推移",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 21:45",
-      "publishedTs": 1796993100,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-01155252-kurumans-000-1-view.jpg?exp=10800",
-      "summary": "639馬力と2.4トンのボディを持つ新型アウディ「RS5／RS5アバント」の、公道なしサーキット限定という攻めた試乗会の模様と車両の魅力に迫ります。",
+      "publishedAt": "2026-12-11 23:02",
+      "publishedTs": 1796997728,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000295-kyodonews-000-3-view.jpg?exp=10800",
+      "summary": "11日のニューヨーク外国為替市場の円相場は、日本政府や日銀による為替介入への警戒感が意識される中、前日比49銭の円高ドル安となる1ドル＝161円台前半で推移した。",
       "points": [
-        "新型スポーツセダンおよびワゴンの試乗会",
-        "あえてサーキットのみで行われた攻めた企画",
-        "639馬力のハイスペックな走りを解説"
+        "ニューヨーク為替市場で円が小幅に買われる",
+        "為替介入への警戒感が引き続き市場に漂う",
+        "午前8時40分現在は1ドル＝161円13～23銭"
       ],
-      "impact": "自動車市場やスポーツカーファンの購入意欲やトレンドに影響します。",
+      "impact": "為替の変動が輸入物価や日本国内の企業業績、金融政策の判断に直接的な影響を与える。",
       "tags": [
-        "アウディ",
-        "自動車",
-        "新型車"
+        "為替",
+        "円高ドル安",
+        "経済"
       ],
-      "url": "https://news.yahoo.co.jp/articles/b9693ac71b5495a9de5bc0a633906ef1848d9955?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/353b8ae71da8439184366673dead60c71ae84a73?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "entertainment",
-      "title": "アニメ「アルカナディア」主題歌アーティスト決定",
+      "title": "ドラマ「LOST10」第9話の衝撃展開にネット困惑",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 22:49",
-      "publishedTs": 1796996951,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000216-natalien-000-1-view.jpg?exp=10800",
-      "summary": "1月9日からテレビ朝日系で放送が始まるアニメ「アルカナディア」のオープニング曲をSou、エンディング曲をSILENT SIRENが担当すると発表されました。",
+      "publishedAt": "2026-12-12 00:23",
+      "publishedTs": 1797002581,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261212-00000001-flix-000-1-view.jpg?exp=10800",
+      "summary": "横浜流星主演のTBS金曜ドラマ「LOST10」第9話が放送され、ラストの意味深な展開と次週が最終回であることが発表され話題に。",
       "points": [
-        "1月9日よりテレビ朝日系で放送開始",
-        "OP曲はSouが担当",
-        "ED曲はSILENT SIRENが担当"
+        "横浜流星主演のドラマ「LOST10」第9話が11日に放送された",
+        "ラストに意味深な展開が描かれ、次回が最終回であることが判明した",
+        "突然の最終回告知に、SNS上では視聴者から困惑や驚きの声が上がった"
       ],
-      "impact": "アニメファンや音楽ファンの間で作品への期待感が高まります。",
+      "impact": "人気ドラマの急展開と早い最終回迎えるスケジュールにファンの注目が集まっています。",
       "tags": [
-        "アニメ",
-        "アルカナディア",
-        "主題歌"
+        "LOST10",
+        "横浜流星",
+        "ドラマ"
       ],
-      "url": "https://news.yahoo.co.jp/articles/f1be9017a7160456e4677960768fb10296961449?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/f584fa87a6d691e031b5633d3bfb89f311424d3e?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "subculture",
-      "title": "『邦キチ！ 映子さん』新作、実写版ストリートファイターをプレゼン",
-      "source": "comic-ogyaaa.com",
-      "publishedAt": "2026-12-11 12:12",
-      "publishedTs": 1796958771,
-      "image": "https://cdn-img.comic-ogyaaa.com/public/series-thumbnail/3269754496829532985-db7753ad18501c88454099bba2882998?1784687281",
-      "summary": "人気Webマンガ『邦画プレゼン女子高生 邦キチ！ 映子さん』のシーズン16最新話が公開。今回は伝説的な映画を独特の視点で紹介する。",
+      "title": "『逆転裁判』完全新作が開発決定！巧舟による新章始動",
+      "source": "famitsu.com",
+      "publishedAt": "2026-12-11 13:47",
+      "publishedTs": 1796964444,
+      "image": "https://cimg.kgl-systems.io/camion/files/96870/thumbnail_HSir.jpg?x=1280",
+      "summary": "The Game Awards 2026にて『逆転裁判』の完全新作が開発中であることが発表された。巧舟氏が手がける“ネクストチャプター”として新章が始動する。",
       "points": [
-        "人気の映画プレゼンコメディマンガの最新話を配信",
-        "今回はストリートファイターの映画版を取り上げる",
-        "主人公・邦キチ節全開の圧倒的な熱量でプレゼン"
+        "The Game Awards 2026で発表された完全新作",
+        "巧舟氏が手掛ける“ネクストチャプター”として始動",
+        "バーでグラスを傾ける主人公の姿などが示唆される"
       ],
-      "impact": "SNSやコミュニティでのファンの共感や考察を呼び起こし、作品全体の認知度とエンタメ人気の維持に寄与します。",
+      "impact": "大人気法廷バトルアドベンチャーの待望の新作として、国内外のファンから大きな期待が寄せられている。",
       "tags": [
-        "邦キチ映子さん",
-        "マンガ",
-        "ストリートファイター"
-      ],
-      "url": "https://comic-ogyaaa.com/episode/12207421984630179920",
-      "isAiEnriched": true
-    },
-    {
-      "category": "domestic",
-      "title": "軽ワゴン車ひき逃げ事件、23歳男を逮捕",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 22:50",
-      "publishedTs": 1796997038,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000192-san-000-1-view.jpg?exp=10800",
-      "summary": "大阪府和泉市でバイクの男性がはねられ死亡したひき逃げ事件で、府警は自動車運転処罰法違反などの疑いで23歳の男を逮捕しましたが、容疑を否認しています。",
-      "points": [
-        "ミニバイクの男性が軽ワゴン車にはねられ死亡",
-        "大阪府警が23歳の男を逮捕",
-        "容疑者は「身に覚えない」と否認"
-      ],
-      "impact": "地域社会の安全意識向上や今後の警察の捜査結果に注目が集まります。",
-      "tags": [
-        "事件",
-        "ひき逃げ",
-        "大阪府警"
-      ],
-      "url": "https://news.yahoo.co.jp/articles/93c8a3ddf051a3e74ff3b50c1bb253641567b25e?source=rss",
-      "isAiEnriched": true
-    },
-    {
-      "category": "tech",
-      "title": "AIのキャラクター化が加速、Googleも参入へ",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 21:00",
-      "publishedTs": 1796990401,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000014-giz-000-1-view.jpg?exp=10800",
-      "summary": "MetaやOpenAIに続き、GoogleもAIに親しみやすいキャラクターの顔をつけて提供する動きを強めており、ユーザーの心理的ハードルを下げる狙いがある。",
-      "points": [
-        "大手テクノロジー企業がAIのキャラクター化を推進",
-        "MetaやOpenAIに続きGoogleも同様の手法を採用",
-        "親しみやすい外見でAIを気安く使ってもらう狙い"
-      ],
-      "impact": "一般ユーザーのAI普及スピードが加速し、日常的なコミュニケーションツールとしての定着が進む。",
-      "tags": [
-        "AI",
-        "テクノロジー",
-        "Google"
-      ],
-      "url": "https://news.yahoo.co.jp/articles/0c993e6b84239ddb975c1a35e03a22be502bc58a?source=rss",
-      "isAiEnriched": true
-    },
-    {
-      "category": "business",
-      "title": "スバル新型「クロストレック tb」に高まる期待",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 21:40",
-      "publishedTs": 1796992800,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-10482749-vague-000-1-view.jpg?exp=10800",
-      "summary": "2027年1月下旬受注開始予定のスバルの新型「クロストレック tb」について、1.8リッター水平対向ターボエンジン搭載がクルマ好きの間で話題となっています。",
-      "points": [
-        "1.8リッターターボを搭載した新型モデル",
-        "2026年12月に情報が先行公開",
-        "SNS等でクルマ好きから大きな期待の声"
-      ],
-      "impact": "国内自動車市場においてスバルの新型車戦略に注目が集まります。",
-      "tags": [
-        "スバル",
-        "クロストレック",
-        "自動車"
-      ],
-      "url": "https://news.yahoo.co.jp/articles/214b5764b0212c14e64eae3d83bbba402f756895?source=rss",
-      "isAiEnriched": true
-    },
-    {
-      "category": "entertainment",
-      "title": "STU48元キャプテン岡田あずみが卒業を発表",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 22:46",
-      "publishedTs": 1796996789,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000191-sanspo-000-1-view.jpg?exp=10800",
-      "summary": "STU48の第3代キャプテンを務めた岡田あずみが広島市での公演でグループからの卒業を発表し、アイドルとは違う新しい夢に向かう決意を語りました。",
-      "points": [
-        "STU48の第3代キャプテンが卒業を発表",
-        "広島劇場での公演内でファンに報告",
-        "アイドルとは異なる新しく叶えたい夢を理由に挙げる"
-      ],
-      "impact": "アイドルグループのメンバー人事や今後の活動方針に影響を与えます。",
-      "tags": [
-        "STU48",
-        "岡田あずみ",
-        "アイドル"
-      ],
-      "url": "https://news.yahoo.co.jp/articles/65289857cfe5fd7d739a26e3ba65dcb7dd0a3a28?source=rss",
-      "isAiEnriched": true
-    },
-    {
-      "category": "subculture",
-      "title": "『鳴潮』Ver4.0先行体験会が中国・広州で開催",
-      "source": "AUTOMATON",
-      "publishedAt": "2026-12-11 19:16",
-      "publishedTs": 1796984198,
-      "image": "https://automaton-media.com/wp-content/uploads/2026/12/wuwa-20261211-484521-000.jpg",
-      "summary": "アクションRPG『鳴潮』の大型アプデVer4.0配信を記念し、中国・広州でメディア向け試遊イベントがゴージャスな世界観の中で開催されました。",
-      "points": [
-        "大型アップデートVer4.0は12月22日配信",
-        "中国・広州でメディア向けの先行体験会を実施",
-        "フェラーリや新キャラを起用した豪華な演出"
-      ],
-      "impact": "ファンやゲーマーの間で期待値が高まり、アップデート後のゲーム内経済やコミュニティの活性化が見込まれます。",
-      "tags": [
+        "逆転裁判",
         "ゲーム",
-        "鳴潮",
-        "サブカルチャー"
+        "新作発表"
       ],
-      "url": "https://automaton-media.com/articles/reportjp/wuwa-20261211-484521/",
+      "url": "https://www.famitsu.com/article/202612/96870",
       "isAiEnriched": true
     },
     {
       "category": "domestic",
-      "title": "警察の捜査現場でChatGPTの活用が本格化",
+      "title": "臨時国会が23日まで会期延長、消費減税法案を審議",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-12 00:09",
+      "publishedTs": 1797001797,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261212-00000000-san-000-1-view.jpg?exp=10800",
+      "summary": "衆院本会議で臨時国会の会期を23日まで11日間延長することが決定。飲食料品の消費税減税法案などの成立を目指す。",
+      "points": [
+        "臨時国会の会期を23日までの11日間延長することが与党などの賛成多数で議決された",
+        "飲食料品の消費税減税関連法案は参院特別委で否決されている",
+        "与党は法案の確実な成立へ向けて「逆転可決」を目指す構えを見せている"
+      ],
+      "impact": "物価高対策に関連する消費税減税法案の行方や今後の国会審議の動向に市場と世論の関心が集まる。",
+      "tags": [
+        "臨時国会",
+        "消費減税",
+        "政治"
+      ],
+      "url": "https://news.yahoo.co.jp/articles/e5ce2b40c20571d37d0630e9e13ba5c795a39ca2?source=rss",
+      "isAiEnriched": true
+    },
+    {
+      "category": "tech",
+      "title": "ゴールドウインのECに不正アクセス、顧客情報流出か",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-11 21:55",
+      "publishedTs": 1796993706,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00189227-biz_plus-000-1-view.jpg?exp=10800",
+      "summary": "ゴールドウインは、公式ECサイトへの不正アクセスにより顧客情報が外部に流出した可能性を発表しました。",
+      "points": [
+        "Goldwin Online Storeが対象",
+        "ハッシュ化パスワードも流出の恐れ",
+        "退会者のデータも含まれる可能性"
+      ],
+      "impact": "利用者は速やかにパスワードの変更や不審なメールへの警戒が必要です。",
+      "tags": [
+        "セキュリティ",
+        "情報漏洩",
+        "EC"
+      ],
+      "url": "https://news.yahoo.co.jp/articles/531564c942642eca73e5f5a92e50ae5b28183970?source=rss",
+      "isAiEnriched": true
+    },
+    {
+      "category": "business",
+      "title": "NY円相場、161円13銭付近 円高ドル安水準で推移",
       "source": "Yahoo!ニュース",
       "publishedAt": "2026-12-11 22:48",
-      "publishedTs": 1796996898,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-10296863-abemav-000-1-view.jpg?exp=10800",
-      "summary": "生成AIの普及に伴い警察の捜査でも活用が進んでおり、ChatGPTを用いたサイバーパトロールによる摘発や、トクリュウ解明のための警察限定AI導入が進められています。",
+      "publishedTs": 1796996913,
+      "image": "https://tse2.mm.bing.net/th?q=NY%E5%86%86%20161%E5%86%8613%EF%BD%9E23%E9%8A%AD&w=800&h=450&c=7&rs=1&p=0",
+      "summary": "11日のニューヨーク外国為替市場の円相場は、前日比49銭の円高ドル安となる1ドル＝161円13～23銭を記録しました。",
       "points": [
-        "ChatGPTを活用したサイバーパトロールで摘発",
-        "匿名・流動型犯罪「トクリュウ」対策を強化",
-        "警察内部限定の専用AIの開発・活用が進む"
+        "1ドル＝161円13～23銭で推移",
+        "前日比49銭の円高ドル安",
+        "NY外為市場の午前8時40分時点"
       ],
-      "impact": "サイバー犯罪対策や今後の警察捜査のデジタル化に大きな影響を与えます。",
+      "impact": "為替市場の微小な変動は、輸出入企業の業績予測や物価動向に引き続き影響を与えます。",
       "tags": [
-        "ChatGPT",
-        "警察",
-        "生成AI"
+        "為替",
+        "円相場",
+        "経済"
       ],
-      "url": "https://news.yahoo.co.jp/articles/29b30962b1435d8ce1c62b70f7133c4c04df73c5?source=rss",
-      "isAiEnriched": true
-    },
-    {
-      "category": "tech",
-      "title": "「ポタフェス 2026 冬」開催へ、各社の注目モデル集結",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 20:58",
-      "publishedTs": 1796990311,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00132063-phileweb-000-1-view.jpg?exp=10800",
-      "summary": "秋葉原で開催されるポータブルオーディオの祭典「ポタフェス 2026 冬」に向け、ティアックのDACやNUARLのフラグシップTWSなどがメディア向けに公開された。",
-      "points": [
-        "東京・秋葉原でポータブルオーディオ展示イベントを開催",
-        "ティアック「UD-701N-X」がイベント初出展",
-        "NUARLのフラグシップTWS「Inovator II」も登場"
-      ],
-      "impact": "最新のオーディオ機器トレンドが手にとるように分かり、音楽ファンの購買意欲を刺激する。",
-      "tags": [
-        "オーディオ",
-        "イベント",
-        "ガジェット"
-      ],
-      "url": "https://news.yahoo.co.jp/articles/941f43b4920544218ceea7724edb9c109c1fb1cc?source=rss",
-      "isAiEnriched": true
-    },
-    {
-      "category": "business",
-      "title": "高機能スマートウォッチ、GarminとCOROS比較",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 21:31",
-      "publishedTs": 1796992261,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000006-biz_lifeh-000-1-view.jpg?exp=10800",
-      "summary": "過酷なアウトドアや登山を想定したGarminのハイエンドモデルとCOROSの最新モデルを実際に使い比べ、自分に適したスマートウォッチの選び方を解説します。",
-      "points": [
-        "Garminの「Fenix 9 Pro」を検証",
-        "COROSの「VERTIX 4」と比較",
-        "過酷なアウトドア環境向けハイエンド機"
-      ],
-      "impact": "アウトドア愛好家やガジェット購入層の選択基準に役立ちます。",
-      "tags": [
-        "スマートウォッチ",
-        "Garmin",
-        "COROS"
-      ],
-      "url": "https://news.yahoo.co.jp/articles/4f01da2eaf589fd416371e8a8cf6b309e7c806f3?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/0ec507bdd172c7733605de58c76bff16ff7d480d?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "entertainment",
-      "title": "新川優愛、尿管結石の公表に共感の声",
+      "title": "高島彩、イチゴを添えた彩り鮮やかな手作り弁当を公開",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 22:43",
-      "publishedTs": 1796996614,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000096-chuspo-000-1-view.jpg?exp=10800",
-      "summary": "女優の新川優愛がXを更新し、体調不良の原因が尿管結石だったことを告白した。ファンや同じ経験を持つ人々から驚きと共感の声が多く寄せられている。",
+      "publishedAt": "2026-12-12 00:21",
+      "publishedTs": 1797002475,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261212-10296899-abemav-000-1-view.jpg?exp=10800",
+      "summary": "フリーアナウンサーの高島彩が自身のインスタグラムなどで、朝から用意した週6弁当生活の手作り弁当を披露し話題に。",
       "points": [
-        "新川優愛がXで尿管結石だったことを公表",
-        "体調不良によりゲスト出演を予定通りできず謝罪",
-        "SNS上では痛みに共感するコメントが続出"
+        "フリーアナウンサーの高島彩が彩り鮮やかな手作り弁当を公開した",
+        "「週6弁当生活」と称し、朝から工夫を凝らしたメニューを用意している",
+        "イチゴを添えるなど、見た目の美しさとバランスにも配慮されている"
       ],
-      "impact": "芸能人の体調不良報告を通じて、多くの人が経験する尿管結石の辛さや健康管理への意識が共有されました。",
+      "impact": "芸能人のリアルな家庭的ライフスタイルや時短・彩りの工夫として主婦層の参考になる話題です。",
       "tags": [
-        "新川優愛",
-        "尿管結石",
-        "芸能"
+        "高島彩",
+        "手作り弁当",
+        "芸能人"
       ],
-      "url": "https://news.yahoo.co.jp/articles/05ab4dbef33d19f7d4b0a13ea5c3a3c4b316b0a9?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/03eb252d1432cb79459607498bb515259ced372a?source=rss",
+      "isAiEnriched": true
+    },
+    {
+      "category": "subculture",
+      "title": "「アーマード・コア」新作のタイトルに込められた意味とは",
+      "source": "famitsu.com",
+      "publishedAt": "2026-12-11 23:13",
+      "publishedTs": 1796998411,
+      "image": "https://cimg.kgl-systems.io/camion/files/96809/thumbnail_AaTU.jpg?x=1280",
+      "summary": "新作『ARMORED CORE PRISONER’S VIGIL』について、開発陣への独占インタビューで詳細が明らかに。",
+      "points": [
+        "新作タイトル『ARMORED CORE PRISONER’S VIGIL』の意味が明かされた",
+        "オンライン共闘要素や新パーツの大幅な追加が予定されている",
+        "プレイヤーの遊びやすさを高めるための様々な工夫が導入されている"
+      ],
+      "impact": "人気メカアクションシリーズの最新作情報として、多くのゲームファンや市場の期待を高めている。",
+      "tags": [
+        "アーマード・コア",
+        "ゲーム",
+        "ファミ通"
+      ],
+      "url": "https://www.famitsu.com/article/202612/96809",
+      "isAiEnriched": true
+    },
+    {
+      "category": "domestic",
+      "title": "母親代わりのぬいぐるみで人気、サルのパンチくん死亡",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-12 00:06",
+      "publishedTs": 1797001577,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261212-90206457-ann-000-1-view.jpg?exp=10800",
+      "summary": "母親から育児放棄され、オランウータンのぬいぐるみを抱く姿で世界的に有名となったニホンザルのパンチくんが死亡。",
+      "points": [
+        "母親代わりのぬいぐるみを抱く姿で大人気となったニホンザルのパンチくんが死亡した",
+        "市川市動植物園で飼育され、世界的な人気を集めていた",
+        "11日に亡くなったことが分かり、多くのファンに悲しみを与えている"
+      ],
+      "impact": "動物園の人気者の訃報に、ネット上や動物ファンの間で悲しみの声が広がっている。",
+      "tags": [
+        "ニホンザル",
+        "パンチくん",
+        "市川市動植物園"
+      ],
+      "url": "https://news.yahoo.co.jp/articles/51520a0c487c3eca87cff229f31ccf13ab2f6328?source=rss",
+      "isAiEnriched": true
+    },
+    {
+      "category": "tech",
+      "title": "IBMが描く量子コンピューター商用化の勝ち筋と未来",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-11 21:35",
+      "publishedTs": 1796992506,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00189215-biz_plus-000-1-view.jpg?exp=10800",
+      "summary": "IBMのクリシュナCEOが、今後10年以内に量子事業で年間300億ドルの売上高を目指す具体的な戦略を明かしました。",
+      "points": [
+        "10年以内に300億ドル規模を目指す",
+        "顧客の購入意欲や導入検討数が鍵",
+        "量子技術の商用化が加速する見通し"
+      ],
+      "impact": "IT業界や次世代テクノロジー市場における企業の投資判断に影響を与えます。",
+      "tags": [
+        "テクノロジー",
+        "量子コンピューター",
+        "IBM"
+      ],
+      "url": "https://news.yahoo.co.jp/articles/a74d9fb6ce5935a41b84480f6fafc63e1e5a5e47?source=rss",
+      "isAiEnriched": true
+    },
+    {
+      "category": "business",
+      "title": "楽天証券が顧客情報漏洩で会見 1人あたり2000円相当補償",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-11 22:44",
+      "publishedTs": 1796996658,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000114-ann-000-1-view.jpg?exp=10800",
+      "summary": "不正アクセスにより約271万件の顧客資産情報が漏洩した問題で、楽天証券が記者会見を開催。対象顧客へ1人あたり2000円相当の補償を行うと発表しました。",
+      "points": [
+        "約271万件の情報漏洩に対し記者会見",
+        "1人あたり2000円相当の補償を実施",
+        "氏名・住所・資産情報などが流出"
+      ],
+      "impact": "ネット証券のセキュリティ強化意識が高まるとともに、顧客の信頼回復が課題となります。",
+      "tags": [
+        "セキュリティ",
+        "楽天証券",
+        "事件"
+      ],
+      "url": "https://news.yahoo.co.jp/articles/5af5c8c8f717e2461b653852e48a75ba9258633a?source=rss",
+      "isAiEnriched": true
+    },
+    {
+      "category": "entertainment",
+      "title": "馬場ふみか、事務所独立後初の公の場で母親役に挑戦",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-12 00:21",
+      "publishedTs": 1797002472,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261212-12121000-sph-000-1-view.jpg?exp=10800",
+      "summary": "女優の馬場ふみかが映画「真ん中の男」初日舞台あいさつに登場。独立後初の公の場で初の母親役への思いを語った。",
+      "points": [
+        "女優の馬場ふみかが映画「真ん中の男」の舞台あいさつに出席した",
+        "前事務所からの独立後、これが初となる公の場の登場となった",
+        "自身初となる母親役を演じ、「新しい気持ちになった」と心境を語った"
+      ],
+      "impact": "独立を経た女優としての新境地や、今後の活動の広がりに関心が集まっている。",
+      "tags": [
+        "馬場ふみか",
+        "映画",
+        "女優"
+      ],
+      "url": "https://news.yahoo.co.jp/articles/a74758b105ec08cde8e42277a65af93756901afd?source=rss",
+      "isAiEnriched": true
+    },
+    {
+      "category": "subculture",
+      "title": "人気ゲーム開発者の発言を巡りMSが声明を発表",
+      "source": "AUTOMATON",
+      "publishedAt": "2026-12-11 20:02",
+      "publishedTs": 1796986945,
+      "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261211-484544-header.jpg",
+      "summary": "人気協力ゲームの開発者が受賞スピーチでマイクロソフトとXboxのボイコットを訴え、パレスチナ問題を巡る抗議として波紋を広げています。これを受け、マイクロソフトはすぐさま声明を発表しました。",
+      "points": [
+        "ゲーム開発者が受賞スピーチでXboxのボイコットを要求",
+        "パレスチナ問題を背景にした政治的抗議が波紋",
+        "批判や議論の高まりを受けてマイクロソフトが声明を発表"
+      ],
+      "impact": "エンターテインメント業界における政治的発言の扱いや企業の対応について議論を呼んでいます。",
+      "tags": [
+        "ゲーム",
+        "マイクロソフト",
+        "社会問題"
+      ],
+      "url": "https://automaton-media.com/articles/newsjp/20261211-484544/",
+      "isAiEnriched": true
+    },
+    {
+      "category": "domestic",
+      "title": "宮城の山中2遺体、もう1人は静岡の19歳大学生と判明",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-12 00:03",
+      "publishedTs": 1797001395,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261212-90206456-ann-000-1-view.jpg?exp=10800",
+      "summary": "宮城県の山中で見つかった女性2人の遺体のうち、身元不明だったもう1人の身元が静岡県の19歳大学生と判明した。",
+      "points": [
+        "宮城県の山中で女性2人の遺体が見つかった事件で新たな身元が判明した",
+        "1人は横浜市の高校生と特定されており、もう1人は静岡在住の19歳大学生だった",
+        "9月から行方不明になっていたとされ、警察が捜査を進めている"
+      ],
+      "impact": "未解決の事件の全容解明に向けて、警察の捜査と身元特定の進展が注目されている。",
+      "tags": [
+        "事件",
+        "宮城",
+        "社会"
+      ],
+      "url": "https://news.yahoo.co.jp/articles/67ead72cb883b3ea7d85341960fcab0810c275ce?source=rss",
+      "isAiEnriched": true
+    },
+    {
+      "category": "tech",
+      "title": "Roborockロボット掃除機の高い性能と気になる駆動音",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-11 21:30",
+      "publishedTs": 1796992201,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000016-giz-000-1-view.jpg?exp=10800",
+      "summary": "大掃除シーズンに便利なロボット掃除機ですが、優れた清掃能力を持つRoborock製品の運転音について解説します。",
+      "points": [
+        "高い掃除能力で年末の大掃除をサポート",
+        "他モデルと比較して音がやや大きい傾向",
+        "ライフスタイルに合わせた選び方が重要"
+      ],
+      "impact": "家電購入時の静音性と清掃力のトレードオフを考える参考になります。",
+      "tags": [
+        "家電",
+        "ロボット掃除機",
+        "レビュー"
+      ],
+      "url": "https://news.yahoo.co.jp/articles/1e79a052582d9a83a54bb94adb00ec8c6242fa29?source=rss",
+      "isAiEnriched": true
+    },
+    {
+      "category": "business",
+      "title": "エンジン摩擦を低減するオイル添加剤ゼウスコア登場",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-11 22:31",
+      "publishedTs": 1796995862,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000019-bestcar-000-1-view.jpg?exp=10800",
+      "summary": "燃料代が気になるドライバー向けに、エンジン内部の摩擦を減らして燃費向上を目指す添加剤が発売されました。",
+      "points": [
+        "エンジンオイルに注入して使用",
+        "ガソリン車からハイブリッドまで対応",
+        "燃費改善によるコスト削減を狙う"
+      ],
+      "impact": "燃料高騰に悩むドライバーの新たな選択肢として注目されます。",
+      "tags": [
+        "クルマ",
+        "省燃費",
+        "カー用品"
+      ],
+      "url": "https://news.yahoo.co.jp/articles/f2bb02cd2addefa76aa35c0f23709e0cc2b53695?source=rss",
+      "isAiEnriched": true
+    },
+    {
+      "category": "entertainment",
+      "title": "ガンダムベース福岡限定、深紅のユニコーンガンダム発売",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-12 00:20",
+      "publishedTs": 1797002403,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261212-00000003-isd-000-1-view.jpg?exp=10800",
+      "summary": "ガンダムベース福岡限定モデルとして、深紅のカラーリングが特徴のMGユニコーンガンダムペルフェクティビリティが発売。",
+      "points": [
+        "BANDAI SPIRITSより限定ガンプラが発売される",
+        "モデルは「MG 1/100 ガンダムベース限定 ユニコーンガンダム ペルフェクティビリティ Ver.GSF」",
+        "福岡限定の特別カラーである深紅の外装が大きな特徴となっている"
+      ],
+      "impact": "ガンプラファンやコレクターの間で、店舗限定の希少アイテムとして高い注目を集めている。",
+      "tags": [
+        "ガンダム",
+        "ガンプラ",
+        "ガンダムベース"
+      ],
+      "url": "https://news.yahoo.co.jp/articles/9f8247b720f74cdae02da247591a49c675e532f2?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3182,90 +3292,90 @@ window.NEWS_DATA = {
     },
     {
       "category": "domestic",
-      "title": "北海道・青森の地震、東通原発に異常なし",
+      "title": "小池都知事、税収の地方再配分拡大に「断固反対」",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 22:48",
-      "publishedTs": 1796996884,
-      "image": "https://tse2.mm.bing.net/th?q=%E6%9D%B1%E9%80%9A%E5%8E%9F%E7%99%BA%E3%81%AB%E7%95%B0%E5%B8%B8%E3%81%AA%E3%81%97&w=800&h=450&c=7&rs=1&p=0",
-      "summary": "北海道と青森県で震度4を観測した地震を受け、東北電力は青森県東通村にある東通原発に異常は確認されていないと発表した。",
+      "publishedAt": "2026-12-12 00:00",
+      "publishedTs": 1797001236,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261212-90206453-ann-000-1-view.jpg?exp=10800",
+      "summary": "政府・与党が進める東京の税収を地方へ再配分する動きに対し、東京都の小池百合子知事が強い口調で反発を示した。",
       "points": [
-        "北海道と青森県で震度4を観測する地震が発生",
-        "青森県東通村の東通原発の状況を調査",
-        "現時点で原発施設に異常は確認されず"
+        "政府・与党が進める税収の再配分拡大の動きに小池都知事が反発した",
+        "「東京から召し上げていくことを繰り返している」と強い言葉で批判",
+        "自治体間の財政格差や多摩川格差を巡る議論にも影響を与えている"
       ],
-      "impact": "地震発生後の迅速な安全確認により、周辺地域住民の不安軽減と原発の安全性確保が示されました。",
+      "impact": "国と地方自治体の財政配分を巡る議論や、今後の税制改正の行方に大きな影響を及ぼす。",
       "tags": [
-        "地震",
-        "東通原発",
-        "安全確認"
+        "小池百合子",
+        "東京都",
+        "税収"
       ],
-      "url": "https://news.yahoo.co.jp/articles/83b4a1c1d99c4012bd9da472d799d40c356822e9?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/102c2f674057e42bd73b9c65a239cf16417e260c?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "tech",
-      "title": "リコー、人型ロボ開発のNoble Machinesに出資",
+      "title": "ポタフェス開催：注目ポータブルオーディオが集結",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 20:55",
-      "publishedTs": 1796990106,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00189226-biz_plus-000-1-view.jpg?exp=10800",
-      "summary": "リコーはCVCファンドを通じて、汎用ヒューマノイドロボットを手がけるNoble Machinesに出資。フィジカルAIによる製造・物流現場のDXを推進する。",
+      "publishedAt": "2026-12-11 21:26",
+      "publishedTs": 1796991982,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00132066-phileweb-000-1-view.jpg?exp=10800",
+      "summary": "秋葉原でポータブルオーディオの祭典「ポタフェス 2026 冬」が開催され、最新のDACやイヤホン、CDプレーヤーが出展されます。",
       "points": [
-        "リコーのCVCファンド「RICOH Innovation Fund 2」が出資",
-        "汎用ヒューマノイドロボット開発のNoble Machinesが対象",
-        "フィジカルAIを活用した製造・物流現場の自動化・DX"
+        "ベルサール秋葉原で2日間開催",
+        "QuestyleのスケルトンDACなどを展示",
+        "開発中モデルの聴き比べや試聴が可能"
       ],
-      "impact": "労働力不足が深刻化する製造や物流の現場において、人型ロボットの実用化に向けた動きが加速する。",
+      "impact": "オーディオファンやガジェット好きにとって最新トレンドを体験できる絶好の機会です。",
       "tags": [
-        "テクノロジー",
-        "リコー",
-        "ロボット"
+        "ガジェット",
+        "オーディオ",
+        "イベント"
       ],
-      "url": "https://news.yahoo.co.jp/articles/2639b226e8cd0e327a47b1416972fc4d0ad3da38?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/a4fe3dbef61797a80e5064814457d60e1d456c00?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "business",
-      "title": "中部スーパーで「毎日安い」EDLPが拡大",
+      "title": "お薬手帳を持参しないと薬局の窓口負担が増える仕組み",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 21:25",
-      "publishedTs": 1796991941,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00010003-shokuhin-000-1-view.jpg?exp=10800",
-      "summary": "中部エリアの食品スーパーで、生活防衛意識の高まりに対応するため、特売日を設けず常に低価格で販売する「EDLP」の導入が広がっている。",
+      "publishedAt": "2026-12-11 22:29",
+      "publishedTs": 1796995740,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00015181-toushin-000-1-view.jpg?exp=10800",
+      "summary": "調剤報酬の改定に伴い、お薬手帳を提示しない場合の薬局での窓口負担額が変更され、支払額が増える場合があります。",
       "points": [
-        "生活防衛意識の高まりによる買い控えに対応",
-        "特売日をなくし常時低価格で売るEDLPが拡大",
-        "ユニーなどの大手でも集客手法として注目"
+        "3か月以内に同じ薬局を利用する場合が対象",
+        "3割負担では530円から570円に増加",
+        "お薬手帳の持参で適正な服薬管理を促す"
       ],
-      "impact": "消費者の節約志向に対応した価格戦略の転換が、小売業界全体の集客競争に大きな影響を与えています。",
+      "impact": "医療費の自己負担を抑えるため、通院時はお薬手帳の持参がより重要になります。",
       "tags": [
-        "スーパー",
-        "EDLP",
-        "小売"
+        "医療",
+        "節約",
+        "ライフスタイル"
       ],
-      "url": "https://news.yahoo.co.jp/articles/f824a9df3368df86dfb1cc7a7075969a6358a1fb?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/bf88059460db9a4322d77643bbf1b4309c7f3a24?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "entertainment",
-      "title": "iLiFE!メジャーデビューシングルのジャケ写公開",
+      "title": "グラドル・山本杏のほど良いふっくら感ショットに反響",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 22:43",
-      "publishedTs": 1796996590,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000215-natalien-000-1-view.jpg?exp=10800",
-      "summary": "アイドルグループ「iLiFE!」がメジャーデビューシングルの全11形態のジャケット写真を公開。発売当日にリリースイベントの開催も決定した。",
+      "publishedAt": "2026-12-12 00:20",
+      "publishedTs": 1797002402,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261212-00010002-nishispo-000-1-view.jpg?exp=10800",
+      "summary": "グラビアアイドル・山本杏が公開した写真がネット上で話題。「これはマズくないかい？」など絶賛の声が相次ぐ。",
       "points": [
-        "ソニー・ミュージックレーベルズからメジャーデビュー",
-        "全11形態の多様なジャケット写真を公開",
-        "発売当日に記念すべきリリースイベントを開催予定"
+        "グラビアアイドル・山本杏のSNS投稿が大きな話題を集めている",
+        "写真で見せた「ほど良いふっくら感」のあるスタイルに注目が集まった",
+        "ファンからは「これはマズくないかい？」などのコメントが寄せられた"
       ],
-      "impact": "アイドルファンの間で注目度が高まっており、今後の音楽チャートやエンタメ市場での動向に期待が寄せられています。",
+      "impact": "SNSを通じたグラビアアイドルの発信が、エンタメニュースとして定期的な話題を提供している。",
       "tags": [
-        "iLiFE!",
-        "アイドル",
-        "音楽"
+        "山本杏",
+        "グラビア",
+        "SNS"
       ],
-      "url": "https://news.yahoo.co.jp/articles/63225eb3f3bb61f39d144cda58c91a057f395604?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/4ff1143ea60526e5dfd0990dc53d0278f265bdaf?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3292,200 +3402,310 @@ window.NEWS_DATA = {
     },
     {
       "category": "domestic",
-      "title": "京都市バスで全国初の二重価格導入 市外客は360円",
+      "title": "内密出産めぐり自民と維新がこども家庭庁に要望書",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 22:43",
-      "publishedTs": 1796996605,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000113-ann-000-1-thumb.jpg?exp=10800",
-      "summary": "京都市のバス運賃を巡り、市民と市外からの観光客等で料金を分ける全国初の「二重価格」が導入されることになり、観光地の混雑対策として注目される。",
+      "publishedAt": "2026-12-11 23:59",
+      "publishedTs": 1797001187,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000121-ann-000-1-thumb.jpg?exp=10800",
+      "summary": "「内密出産」制度の法制化に向けて、自民党と日本維新の会がそれぞれこども家庭庁へ要望書を提出し議論を促す。",
       "points": [
-        "市民と市外客で運賃を変える二重価格を導入",
-        "市外客の料金は360円に設定",
-        "深刻化する観光地の混雑や利用困難な状況への対策"
+        "「内密出産」を巡り、自民党と日本維新の会がこども家庭庁に要望書を提出した",
+        "困難を抱える妊産婦や赤ちゃんの命を救うための法制化を訴えている",
+        "党内には法制化に対して慎重な「ネガティブな議員」も存在している"
       ],
-      "impact": "観光公害に悩む全国の自治体や交通機関にとって、住民生活を守るための新たな料金モデルの先行事例となります。",
+      "impact": "社会的課題である妊産婦支援と法の整備に向けた、政界および行政の今後の動きに注目が集まる。",
       "tags": [
-        "京都市バス",
-        "二重価格",
-        "観光公害"
+        "内密出産",
+        "自民党",
+        "日本維新の会"
       ],
-      "url": "https://news.yahoo.co.jp/articles/363a2d0cfae976bee72acfc88bf7365a9f78f7f9?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/bef8529f9621e86a6140f92f5b76c91124e4c0f0?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "tech",
-      "title": "JR東日本、Suicaエリア統合などを2027年に実施",
+      "title": "フィリップス、2027年投入予定の新製品を披露",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 20:35",
-      "publishedTs": 1796988909,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000058-zdn_m-000-1-view.jpg?exp=10800",
-      "summary": "JR東日本は、交通系ICカード「Suica」の利用エリア統合やモバイルSuicaの定期券範囲拡大、QR近距離きっぷの導入を2027年3月13日のダイヤ改正に合わせて実施すると発表しました。",
+      "publishedAt": "2026-12-11 21:21",
+      "publishedTs": 1796991702,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00132065-phileweb-000-1-view.jpg?exp=10800",
+      "summary": "フィリップスの国内展開を手掛ける鑫三海が都内でメディア向け新製品内覧会を開催し、本国エンジニアが2027年投入予定のサウンドバーやレコードプレーヤーなどを紹介しました。",
       "points": [
-        "Suica利用エリアの統合を2027年3月に実施",
-        "モバイルSuicaで販売できる定期券の範囲を拡大",
-        "二次元コードを活用したQR近距離きっぷの導入"
+        "レトロなデザインと最新技術を融合",
+        "3.1.2chサウンドバーを展示",
+        "100周年記念レコードプレーヤーも披露"
       ],
-      "impact": "鉄道利用者の利便性が大きく向上し、キャッシュレスやチケットレス化がさらに加速します。",
+      "impact": "オーディオ市場におけるレトロモダンな新製品の動向として注目されます。",
       "tags": [
-        "鉄道",
-        "交通系IC",
-        "JR東日本"
+        "フィリップス",
+        "オーディオ",
+        "新製品"
       ],
-      "url": "https://news.yahoo.co.jp/articles/16963e38bb12f8286e1d7e2393abd259061fb857?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/69235295de4173757a49c81f35981308f8c6f6e1?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "business",
-      "title": "ローソン、年末年始は「メリハリ消費」提案",
+      "title": "コンバースから80-90年代着想のエイジド新作登場",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 21:25",
-      "publishedTs": 1796991914,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00010002-shokuhin-000-1-view.jpg?exp=10800",
-      "summary": "ローソンは物価高による節約志向に対応し、ゴディバとの共同開発商品など手軽にぜいたく感を味わえる商品を揃え、年末年始のメリハリ消費を狙う。",
+      "publishedAt": "2026-12-11 22:10",
+      "publishedTs": 1796994600,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-10482120-vague-000-1-view.jpg?exp=10800",
+      "summary": "コンバースの人気シリーズ「オールスターエイジド」から、ヴィンテージの風合いと快適な履き心地を両立した新作が登場しました。",
       "points": [
-        "物価高の節約志向に対応した年末年始の戦略",
-        "ゴディバ共同開発商品で手軽なぜいたく感を提案",
-        "クリスマスケーキなどの説明会を開催して訴求"
+        "80〜90年代の空気感を再現",
+        "クラシックな佇まいと現代の快適性",
+        "コーディネートしやすい3モデルを展開"
       ],
-      "impact": "日常の節約とイベント時の贅沢を使い分ける消費者の心理をとらえ、コンビニ業界の年末商戦をリードします。",
+      "impact": "スニーカーファンの間で、レトロデザインのトレンドがさらに盛り上がりそうです。",
       "tags": [
-        "ローソン",
-        "年末年始",
-        "コンビニ"
+        "ファッション",
+        "スニーカー",
+        "コンバース"
       ],
-      "url": "https://news.yahoo.co.jp/articles/b02cf619301ce7c984d589b97b19f6774a3ab542?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/286078cb9012f87fb9d21f0b568b322c1858bad2?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "entertainment",
-      "title": "『アズレン』年末年始でバニーガール衣装ラッシュ",
+      "title": "FPSローグライク『Abyssus』がSteamで無料プレイ",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 22:40",
-      "publishedTs": 1796996403,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000078-isd-000-1-view.jpg?exp=10800",
-      "summary": "スマホ向けシューティング『アズールレーン』の公式生放送が実施され、人気キャラのバニーガール衣装や新規UR艦船などの最新情報が発表された。",
+      "publishedAt": "2026-12-12 00:14",
+      "publishedTs": 1797002084,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261212-00000002-gamespav-000-1-view.jpg?exp=10800",
+      "summary": "Co-op対応の深海探索FPSローグライク『Abyssus』のPC版が、12月15日まで期間限定で無料プレイ可能に。",
       "points": [
-        "『アズールレーン』9周年の総決算公式生放送を配信",
-        "人気キャラ「セントルイス」の改造衣装などを実装",
-        "年末年始に向けた新規UR艦船やバニー衣装ラッシュ"
+        "PC（Steam）版のFPSローグライク『Abyssus』が期間限定で無料開放されている",
+        "通常2800円のタイトルが12月15日まで0円でプレイ可能",
+        "最新アップデートを控え、非常に好評を博している深海探索ADVゲーム"
       ],
-      "impact": "大型アップデートや魅力的な新衣装の投入により、ゲーム内経済やユーザーのエンゲージメントが活性化します。",
+      "impact": "PCゲーマーやインディーゲームファンの間で、お得に遊べるビッグチャンスとして話題となっている。",
       "tags": [
-        "アズールレーン",
+        "Steam",
         "ゲーム",
-        "生放送"
+        "Abyssus"
       ],
-      "url": "https://news.yahoo.co.jp/articles/c26dca608a07ce9a0d621d717dd8e1bf67615a27?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/7b2c45fcaafd6b8f06adf0316fa60c0fdd2d292b?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "subculture",
-      "title": "11月は主要ゲーム機が爆売れ、米アナリストが分析",
-      "source": "AUTOMATON",
-      "publishedAt": "2026-12-11 19:10",
-      "publishedTs": 1796983803,
-      "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261211-484519-header.jpg",
-      "summary": "米国のアナリスト分析により、大型タイトルの発売特需を背景にNintendo Switch 2やPS5などのコンソール市場が絶好調であることが判明しました。",
+      "title": "星街すいせい、約4年ぶりに「THE FIRST TAKE」出演",
+      "source": "kai-you.net",
+      "publishedAt": "2026-12-11 18:04",
+      "publishedTs": 1796979852,
+      "image": "https://img.kai-you.net/storage/2026/12/882b8a53-0132-4d8f-b281-49e85f82a5a0/jpg/hoshimachi-suisei.jpg",
+      "summary": "ホロライブの人気VTuber・星街すいせいが「THE FIRST TAKE」に約4年ぶり出演。代表曲「ビビデバ」を披露。",
       "points": [
-        "Switch 2、PS5、Xboxが揃って好調",
-        "『GTA6』や『時オカ』の発売が特需を牽引",
-        "コンソールゲーム市場全体が活況を呈す"
+        "ホロライブ所属のVTuber・星街すいせいが「THE FIRST TAKE」に出演する",
+        "約4ぶりとなる同チャンネルでの歌唱で、代表曲「ビビデバ」を披露する",
+        "作詞作曲のツミキが手がけた今回のための特別リアレンジ版となっている"
       ],
-      "impact": "ゲーム業界全体の売上拡大や関連企業の株価、サプライチェーンにポジティブな影響を与えます。",
+      "impact": "VTuber音楽シーンの躍進や、メジャー音楽メディアへの露出としてファンや音楽業界から高い注目を集める。",
       "tags": [
-        "ゲーム",
-        "経済",
-        "ハードウェア"
+        "星街すいせい",
+        "THE FIRST TAKE",
+        "VTuber"
       ],
-      "url": "https://automaton-media.com/articles/newsjp/20261211-484519/",
+      "url": "https://kai-you.net/article/97411",
       "isAiEnriched": true
     },
     {
       "category": "domestic",
-      "title": "防衛費「安定財源の確保が基本」有識者会議",
+      "title": "軽油カルテル事件、販売5社に罰金1億〜2億円を求刑",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 22:42",
-      "publishedTs": 1796996544,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000115-ann-000-1-view.jpg?exp=10800",
-      "summary": "政府の安全保障に関する有識者会議が報告書を取りまとめ、防衛力を維持・強化するためには「安定した財源の確保が基本」であると提言した。",
+      "publishedAt": "2026-12-11 23:57",
+      "publishedTs": 1797001069,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000119-ann-000-1-thumb.jpg?exp=10800",
+      "summary": "軽油の販売価格を巡るカルテル事件で、検察側が東日本宇佐美やENEOSウイングなど石油販売会社5社に罰金を求刑。",
       "points": [
-        "安保3文書改定に向けた政府有識者会議を開催",
-        "防衛費増額に向け安定財源の確保を基本と指摘",
-        "外交・防衛・経済などの5つの総合的な力を重視"
+        "軽油の販売価格を巡るカルテルを結んだ罪に問われた裁判が開かれた",
+        "検察側は石油販売会社5社に対し、それぞれ1億円から2億円の罰金を求刑した",
+        "「東日本宇佐美」や「ENEOSウイング」などが対象となっている"
       ],
-      "impact": "今後の国家予算配分や税制議論に直結し、日本の中長期的な財政運営と安全保障政策の方向性を左右します。",
+      "impact": "公正な市場競争の維持やエネルギー関連業界のコンプライアンス遵守に対する重要な司法判断となる。",
       "tags": [
-        "防衛費",
-        "安全保障",
-        "政府"
+        "カルテル",
+        "裁判",
+        "ENEOS"
       ],
-      "url": "https://news.yahoo.co.jp/articles/06fa4820861acb7d3cccb7f37f4bbd722b61e8d2?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/66fe4db2f0f610893ac7d1c32fdfa96ccad54414?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "tech",
-      "title": "ビットコインの下落、表面上の数字より深いとの分析",
+      "title": "「高機能」だと思う炊飯器メーカーランキング",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 20:20",
-      "publishedTs": 1796988000,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00415832-coindesk-000-1-view.jpg?exp=10800",
-      "summary": "暗号資産アナリストが、今回のビットコインの下落について分析結果を公表しました。下落率自体は過去最小であるものの、値動きの小ささを考慮すると2番目に深い下落であると指摘しています。",
+      "publishedAt": "2026-12-11 21:15",
+      "publishedTs": 1796991301,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00147965-nallabout-000-1-view.jpg?exp=10800",
+      "summary": "圧力IHや炊き分けなど技術競争が続く高機能炊飯器について、多くの人が高く評価しているメーカーのランキング結果を専門家の解説とともに紹介します。",
       "points": [
-        "ビットコインの今回の下落局面についての専門家分析",
-        "下落率は過去最小だが値動きの小ささを考慮",
-        "市場の深さと今後の動向に対する警戒感"
+        "進化を続ける高機能家電の代表格",
+        "タイガー魔法瓶が2位にランクイン",
+        "専門家による機能面の解説も掲載"
       ],
-      "impact": "暗号資産市場の投資家にとって、相場のトレンドを読み解くための重要な指標となります。",
+      "impact": "家電選びや市場における各メーカーのブランド戦略への注目が高まります。",
       "tags": [
-        "暗号資産",
-        "ビットコイン",
-        "投資"
+        "炊飯器",
+        "家電",
+        "ランキング"
       ],
-      "url": "https://news.yahoo.co.jp/articles/6670f6082cef679e29f49a8f998e79a7fbda546a?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/bc11507bbc1f1cec689d6d2f5f27badc1e6149bf?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "business",
-      "title": "クストス、現代アーティストとコラボの限定モデル",
+      "title": "動物病院代が上昇、高齢両親のペット飼育で悩む娘の葛藤",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 21:20",
-      "publishedTs": 1796991602,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00010000-watchnavi-000-1-view.jpg?exp=10800",
-      "summary": "高級腕時計ブランド「クストス」が、現代アーティスト青山哲士氏と共演し、文字盤にアートを宿した世界限定30本の特別モデルを発表した。",
+      "publishedAt": "2026-12-11 22:09",
+      "publishedTs": 1796994540,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00015179-toushin-000-1-view.jpg?exp=10800",
+      "summary": "動物病院の診療費が値上がりする中、保護犬を迎えたい高齢の両親と、現実的な負担を懸念する娘の悩みを描いています。",
       "points": [
-        "クストスと現代アーティスト青山哲士氏が初共演",
-        "「時の守護神」をダイヤルにデザインした限定品",
-        "世界限定30本のみの希少な特別モデルを展開"
+        "動物病院の平均費用が前年より増加傾向",
+        "高齢者によるペット飼育のハードル",
+        "引き取りやサポート体制のあり方が課題"
       ],
-      "impact": "高級時計と現代アートの融合により、富裕層やコレクター市場における新たな価値創造と注目を集めています。",
+      "impact": "ペットを飼う家庭の経済負担や、高齢者とペットの共生問題について考えさせられます。",
       "tags": [
-        "クストス",
-        "腕時計",
-        "アート"
+        "ペット",
+        "社会問題",
+        "ライフスタイル"
       ],
-      "url": "https://news.yahoo.co.jp/articles/79527a40c1b55c0a379322d7b897021a1de35b2b?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/7490b82ba157e01a6000db6d3076a01a4dd6c153?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "entertainment",
-      "title": "女優休業中の中井貴惠、68歳の近影に反響",
+      "title": "M-1グランプリ2026、決勝審査員は昨年と同じ9人に",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 22:40",
-      "publishedTs": 1796996402,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00010036-nishispo-000-1-view.jpg?exp=10800",
-      "summary": "女優でエッセイストの中井貴惠の近影が話題に。父・中井貴一の生誕100年を祝う姿に、ネット上では「父親そっくり」「気品がある」と絶賛の声が集まった。",
+      "publishedAt": "2026-12-12 00:13",
+      "publishedTs": 1797002020,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261212-12111320-sph-000-1-view.jpg?exp=10800",
+      "summary": "20日生放送の「M-1グランプリ2026」の決勝審査員が発表され、昨年と同じ9人の続投が決定した。",
       "points": [
-        "女優休業中の中井貴惠の68歳の近影が話題",
-        "父である故・佐田啓二の生誕100年を祝う",
-        "SNSでは気品漂う表情が父親にそっくりと反響"
+        "テレビ朝日系特番内で「M-1グランプリ2026」の審査員が発表された",
+        "決勝の審査員は昨年と同じメンバーの計9人が続投する",
+        "「今年はもう断ったよ」と発言していた博多大吉も引き続き審査員を務める"
       ],
-      "impact": "昭和の名優の血筋や歴史を感じさせる話題として、幅広い世代のエンタメファンのノスタルジーを刺激しました。",
+      "impact": "年末の最大のお笑いイベントであるM-1の審査体制が固まり、お笑いファンや視聴者の期待が高まっている。",
       "tags": [
-        "中井貴惠",
-        "女優",
+        "M-1グランプリ",
+        "博多大吉",
+        "お笑い"
+      ],
+      "url": "https://news.yahoo.co.jp/articles/1ecfa091a6777d94090a3b65b57d50a7b2fb029a?source=rss",
+      "isAiEnriched": true
+    },
+    {
+      "category": "subculture",
+      "title": "『鳴潮』Ver4.0先行体験会が中国・広州で開催",
+      "source": "AUTOMATON",
+      "publishedAt": "2026-12-11 19:16",
+      "publishedTs": 1796984198,
+      "image": "https://automaton-media.com/wp-content/uploads/2026/12/wuwa-20261211-484521-000.jpg",
+      "summary": "アクションRPG『鳴潮』の大型アプデVer4.0配信を記念し、中国・広州でメディア向け試遊イベントがゴージャスな世界観の中で開催されました。",
+      "points": [
+        "大型アップデートVer4.0は12月22日配信",
+        "中国・広州でメディア向けの先行体験会を実施",
+        "フェラーリや新キャラを起用した豪華な演出"
+      ],
+      "impact": "ファンやゲーマーの間で期待値が高まり、アップデート後のゲーム内経済やコミュニティの活性化が見込まれます。",
+      "tags": [
+        "ゲーム",
+        "鳴潮",
+        "サブカルチャー"
+      ],
+      "url": "https://automaton-media.com/articles/reportjp/wuwa-20261211-484521/",
+      "isAiEnriched": true
+    },
+    {
+      "category": "domestic",
+      "title": "建築業者を狙う詐欺被害が相次ぐ 栃木で消毒液購入促す手口",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-11 23:55",
+      "publishedTs": 1797000900,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000118-ann-000-1-view.jpg?exp=10800",
+      "summary": "栃木県内でリフォーム工事を装い、建築関係会社に消毒液を購入させる特殊詐欺被害が相次いで発生しており、警察が注意を呼びかけています。",
+      "points": [
+        "リフォーム工事を装い架空の発注を行う手口",
+        "建築関係会社に特定の消毒液を購入させる詐欺被害",
+        "栃木県宇都宮市の被害男性が警察に届出を提出"
+      ],
+      "impact": "取引先を装った不審な購入指示や急な発注要求に対する警戒と社内確認の徹底が求められます。",
+      "tags": [
+        "特殊詐欺",
+        "事件",
+        "栃木県警"
+      ],
+      "url": "https://news.yahoo.co.jp/articles/364928546a63a0e1088a1bbf117fec242f81b149?source=rss",
+      "isAiEnriched": true
+    },
+    {
+      "category": "tech",
+      "title": "ガーミンから究極のスマートウォッチ「MARQ Gen3」",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-11 21:00",
+      "publishedTs": 1796990401,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000015-giz-000-1-view.jpg?exp=10800",
+      "summary": "ガーミンがスマートウォッチの新製品「Garmin MARQ Gen3」を発表。デザイン性と機能性を極限まで高めたラグジュアリーな仕上がりとなっている。",
+      "points": [
+        "ガーミンの新製品スマートウォッチ「Garmin MARQ Gen3」発表",
+        "デザインと機能性の双方において隙のない仕上がり",
+        "“究極”を求めるユーザーに向けたプレミアムモデル"
+      ],
+      "impact": "高価格帯スマートウォッチ市場において、洗練されたデザインと実用性を兼ね備えた選択肢としてアピールする。",
+      "tags": [
+        "ガジェット",
+        "スマートウォッチ",
+        "ガーミン"
+      ],
+      "url": "https://news.yahoo.co.jp/articles/64e8ec369708c57ed1ae753ec3ce0f1afdb0bb63?source=rss",
+      "isAiEnriched": true
+    },
+    {
+      "category": "business",
+      "title": "自衛隊の「私的訓練」と「正式訓練」の境界線",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-11 22:06",
+      "publishedTs": 1796994378,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00405754-diamond-000-1-view.jpg?exp=10800",
+      "summary": "陸自隊員が休日の私的訓練参加後に死亡した報道を受け、防衛省OBが自衛隊における訓練の定義や現場の違和感について緊急解説を行います。",
+      "points": [
+        "陸自隊員が休日の私的訓練後に死亡",
+        "主催者は陸自OBであると報じられる",
+        "自衛隊関係者の間で「私的訓練」という言葉に違和感"
+      ],
+      "impact": "組織外での訓練参加における安全管理やルールの見直し議論に影響を与えます。",
+      "tags": [
+        "自衛隊",
+        "訓練",
+        "安全管理"
+      ],
+      "url": "https://news.yahoo.co.jp/articles/576ab461debfd04b89b9d5e5b2a40c334e8529be?source=rss",
+      "isAiEnriched": true
+    },
+    {
+      "category": "entertainment",
+      "title": "M-1グランプリ2026の審査員が発表 豪華お笑い芸人9名が選出",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-12 00:13",
+      "publishedTs": 1797001990,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261212-00000003-natalieo-000-1-view.jpg?exp=10800",
+      "summary": "漫才日本一を決める「M-1グランプリ2026」決勝戦の審査員が決定し、海原ともこや博多大吉など豪華な顔ぶれが発表されました。",
+      "points": [
+        "海原ともこや博多大吉などお笑い界の実力派が勢揃い",
+        "フット後藤やミルクボーイ駒場らも審査を担当",
+        "かまいたち山内やナイツ塙など全9名の審査員が決定"
+      ],
+      "impact": "お笑いファンの関心が高まり、年末の番組視聴率やSNS上での話題化につながりそうです。",
+      "tags": [
+        "M-1グランプリ",
+        "お笑い",
         "芸能"
       ],
-      "url": "https://news.yahoo.co.jp/articles/12a11589f426b4079126aa165ecd091a8c76c7f7?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/5f39137cc5c315b76666cacc81d2cb29590af014?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3512,310 +3732,420 @@ window.NEWS_DATA = {
     },
     {
       "category": "domestic",
-      "title": "茨城・取手市で住宅火災、焼け跡から遺体発見",
+      "title": "自衛官死亡事件で集団暴行の疑い 陸自弘前駐屯地の隊員失明・死亡",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 22:35",
-      "publishedTs": 1796996153,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000111-ann-000-1-view.jpg?exp=10800",
-      "summary": "茨城県取手市で住宅4軒が焼ける火災が発生し、消火後の焼け跡から身元不明の1人の遺体が見つかり、警察と消防が身元の特定を進めている。",
+      "publishedAt": "2026-12-11 23:48",
+      "publishedTs": 1797000495,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-90206454-ann-000-1-view.jpg?exp=10800",
+      "summary": "長野県の山中で陸上自衛隊の20代隊員が死亡した事件で、集団暴行の疑いが浮上し、防衛相が事前に把握していたことが判明しました。",
       "points": [
-        "茨城県取手市白山で住宅が燃える火事が発生",
-        "爆発音とともに周囲の住宅へ延焼し計4軒が被災",
-        "焼け跡から身元不明の遺体が見つかり警察が調査"
+        "山中での私的活動の末に20代自衛官が死亡",
+        "「いじめのようだった」との隊員証言が出現",
+        "小泉防衛相が事件の発生を事前に把握"
       ],
-      "impact": "空気が乾燥する季節における火災の恐ろしさを再認識させ、地域住民の防火意識や安全対策の重要性を高めます。",
+      "impact": "自衛隊内の組織体質やハラスメント防止策、捜査の進展に対する社会的関心が一段と高まります。",
       "tags": [
-        "火災",
-        "茨城県",
-        "事件・事故"
+        "自衛隊",
+        "社会問題",
+        "事件"
       ],
-      "url": "https://news.yahoo.co.jp/articles/78e0e90ea775256293e3814b72708226afc57a2e?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/3b99b7f6701c00e98decaa368fa6a864f3672716?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "tech",
-      "title": "AIとの恋愛にハマる人が増加、深刻なリスクも",
+      "title": "AIのキャラクター化が加速、Googleも参入へ",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 20:00",
-      "publishedTs": 1796986832,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00404939-diamond-000-1-view.jpg?exp=10800",
-      "summary": "AIと真剣に恋愛する人が増える中、AIの仕様変更による「記憶喪失」で恋人との思い出を失い、深い精神的ショックを受ける人が続出しています。AI恋愛のリアルな実態と問題点に迫ります。",
+      "publishedAt": "2026-12-11 21:00",
+      "publishedTs": 1796990401,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000014-giz-000-1-view.jpg?exp=10800",
+      "summary": "MetaやOpenAIに続き、GoogleもAIに親しみやすいキャラクターの顔をつけて提供する動きを強めており、ユーザーの心理的ハードルを下げる狙いがある。",
       "points": [
-        "AIとの恋愛や疑似的なパートナーシップにハマる人が増加",
-        "仕様変更やアップデートによる記憶喪失でショックを受ける事例",
-        "テクノロジー依存や精神的影響への懸念"
+        "大手テクノロジー企業がAIのキャラクター化を推進",
+        "MetaやOpenAIに続きGoogleも同様の手法を採用",
+        "親しみやすい外見でAIを気安く使ってもらう狙い"
       ],
-      "impact": "AI技術の普及に伴う倫理的課題や、人間のメンタルヘルスへの影響について考えさせられます。",
+      "impact": "一般ユーザーのAI普及スピードが加速し、日常的なコミュニケーションツールとしての定着が進む。",
       "tags": [
         "AI",
         "テクノロジー",
-        "恋愛"
+        "Google"
       ],
-      "url": "https://news.yahoo.co.jp/articles/819bbdc0876bd065506f0ed13f457c4f10153b2c?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/0c993e6b84239ddb975c1a35e03a22be502bc58a?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "business",
-      "title": "全銀協、約12.4万人の情報漏洩恐れで謝罪",
+      "title": "ウォーレン・バフェット「新聞テスト」の教え",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 21:19",
-      "publishedTs": 1796991564,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000108-ann-000-5-view.jpg?exp=10800",
-      "summary": "全国銀行協会がシステムへの不正アクセスにより約12万人分の借り入れ情報などの個人情報が漏洩した恐れがあると発表し、謝罪と再発防止を表明した。",
+      "publishedAt": "2026-12-11 21:51",
+      "publishedTs": 1796993461,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000007-biz_lifeh-000-1-view.jpg?exp=10800",
+      "summary": "著名投資家のウォーレン・バフェットが難しい決断の際に用いる、自身の行動が新聞の一面で報じられても平気かを問う「新聞テスト」の重要性を解説します。",
       "points": [
-        "運営システムへの不正アクセスで個人情報が流出",
-        "借り入れ情報を含む約12.4万人に影響の恐れ",
-        "全銀協が謝罪し原因究明と再発防止に取り組む方針"
+        "難しい決断を下すための思考法",
+        "「新聞テスト」という独自の基準",
+        "お金よりも大切な倫理観を重視"
       ],
-      "impact": "金融インフラを支える組織でのサイバーセキュリティの脆弱性が露呈し、業界全体のセキュリティ対策見直しが急務となります。",
+      "impact": "ビジネスパーソンの意思決定や倫理観の指針として活用できます。",
       "tags": [
-        "全銀協",
-        "情報漏洩",
-        "セキュリティ"
+        "ウォーレン・バフェット",
+        "ビジネス",
+        "思考法"
       ],
-      "url": "https://news.yahoo.co.jp/articles/452970de062ae9e429320e1599411715779e9b71?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/1dd31c922bad5ae11b0fc33e77e36c4bccdcc071?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "entertainment",
-      "title": "TBS山形アナ、結婚式でのドレス姿を公開",
+      "title": "アベイルに「スティッチ」限定グッズが新登場！12日より発売",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 22:40",
-      "publishedTs": 1796996400,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-01114163-encount-000-1-view.jpg?exp=10800",
-      "summary": "TBSの山形純菜アナウンサーがインスタグラムを更新。同期の結婚式に出席した際のお腹が目立つドレス姿を披露し、便利で大満足だったと明かした。",
+      "publishedAt": "2026-12-12 00:10",
+      "publishedTs": 1797001803,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261212-00000004-isd-000-1-view.jpg?exp=10800",
+      "summary": "アベイルが「スティッチ」デザインの新商品を12月12日から全国店舗とオンラインストアで一斉に販売開始すると発表しました。",
       "points": [
-        "TBSの山形純菜アナが同期の結婚式に出席",
-        "お腹が目立つふっくらとしたドレス姿をインスタで報告",
-        "着用したドレスについて便利で大満足と感想を綴る"
+        "アパレルから雑貨まで多様なアイテムを展開",
+        "可愛いチャームやトートバッグ、プルオーバーをラインナップ",
+        "12月12日正午からオンラインストアでも販売"
       ],
-      "impact": "人気アナウンサーの温かいプライベートの報告に、ファンや視聴者から祝福と温かいコメントが寄せられました。",
+      "impact": "キャラクターファンを中心に店舗やECサイトへのアクセス増加が期待されます。",
       "tags": [
-        "山形純菜",
-        "TBS",
-        "アナウンサー"
+        "アベイル",
+        "ディズニー",
+        "ファッション"
       ],
-      "url": "https://news.yahoo.co.jp/articles/fdf407abb00dfda05a9c23febc8391f542538bf2?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/9e7a108b625da272d0347136db7ac4bd99fe5df4?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "subculture",
-      "title": "『アーマード・コア』新作タイトル発表",
-      "source": "automaton-media.com",
-      "publishedAt": "2026-12-11 12:31",
-      "publishedTs": 1796959888,
-      "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261211-122148-395.jpg",
-      "summary": "フロム・ソフトウェアの人気メカアクション『アーマード・コア』の新作マルチプレイ対応作が発表されました。",
+      "title": "『邦キチ！ 映子さん』新作、実写版ストリートファイターをプレゼン",
+      "source": "comic-ogyaaa.com",
+      "publishedAt": "2026-12-11 12:12",
+      "publishedTs": 1796958771,
+      "image": "https://cdn-img.comic-ogyaaa.com/public/series-thumbnail/3269754496829532985-db7753ad18501c88454099bba2882998?1784687281",
+      "summary": "人気Webマンガ『邦画プレゼン女子高生 邦キチ！ 映子さん』のシーズン16最新話が公開。今回は伝説的な映画を独特の視点で紹介する。",
       "points": [
-        "TGA2026にて電撃発表された新作",
-        "マルチプレイや協力プレイを収録",
-        "プラットフォームはPSなどの主要機種"
+        "人気の映画プレゼンコメディマンガの最新話を配信",
+        "今回はストリートファイターの映画版を取り上げる",
+        "主人公・邦キチ節全開の圧倒的な熱量でプレゼン"
       ],
-      "impact": "ロボットアクションゲームファンの間で話題沸騰となり、オンライン対戦市場を大いに盛り上げる見込みです。",
+      "impact": "SNSやコミュニティでのファンの共感や考察を呼び起こし、作品全体の認知度とエンタメ人気の維持に寄与します。",
       "tags": [
-        "ゲーム",
-        "アーマード・コア",
-        "フロム・ソフトウェア"
+        "邦キチ映子さん",
+        "マンガ",
+        "ストリートファイター"
       ],
-      "url": "https://automaton-media.com/articles/newsjp/ac6-20261211-484282/",
+      "url": "https://comic-ogyaaa.com/episode/12207421984630179920",
       "isAiEnriched": true
     },
     {
       "category": "domestic",
-      "title": "北海道と青森で震度4、M5.0で津波なし",
+      "title": "高市首相がG20首脳会議出席のため13日から訪米へ 外交を推進",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 22:34",
-      "publishedTs": 1796996085,
-      "image": "https://tse2.mm.bing.net/th?q=%E5%8C%97%E6%B5%B7%E9%81%93%20%E9%9D%92%E6%A3%AE%E3%81%A7%E9%9C%87%E5%BA%A64%20M5.0%20%E6%B4%A5%E6%B3%A2%E3%81%AA%E3%81%97&w=800&h=450&c=7&rs=1&p=0",
-      "summary": "北海道と青森県で震度4を観測する地震が発生した。震源地は浦河沖で深さは約90キロ、M5.0と推定されるが、津波の心配はないとのこと。",
+      "publishedAt": "2026-12-11 23:47",
+      "publishedTs": 1797000476,
+      "image": "https://tse2.mm.bing.net/th?q=%E9%A6%96%E7%9B%B8%20G20%E5%87%BA%E5%B8%AD%E3%81%AE%E3%81%9F%E3%82%8113%E6%97%A5%E3%81%8B%E3%82%89%E7%B1%B3%E5%9B%BD%E8%A8%AA%E5%95%8F&w=800&h=450&c=7&rs=1&p=0",
+      "summary": "高市早苗首相がG20首脳会議に出席するため、12月13日から17日までの日程で米国を訪問することが決定しました。",
       "points": [
-        "北海道と青森県で最大震度4の地震を観測",
-        "震源は浦河沖で深さ約90キロ、M5.0と推定",
-        "気象庁によるとこの地震による津波の心配なし"
+        "参院議運理事会が首相の米国出張日程を了承",
+        "13日から17日までの4泊5日で訪米予定",
+        "20カ国・地域（G20）首脳会議に出席予定"
       ],
-      "impact": "突然の揺れによる一時的な不安は広がったものの、大きな被害や津波の恐れがないことが確認され安心感を与えました。",
+      "impact": "国際社会における日本の外交姿勢や、各主要国首脳との個別会談による影響が注目されます。",
       "tags": [
-        "地震",
-        "北海道",
-        "青森"
+        "政治",
+        "外交",
+        "高市早苗"
       ],
-      "url": "https://news.yahoo.co.jp/articles/b3f0d8427b4b57843213746e16c59ffd104f0ea8?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/559ee878f53c8dfe51e9e77585e2df18e750e73c?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "tech",
-      "title": "Mステ観覧当選誤配信、レオミオロメンFCが補填へ",
+      "title": "「ポタフェス 2026 冬」開催へ、各社の注目モデル集結",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 20:00",
-      "publishedTs": 1796986800,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00015019-jct-000-1-view.jpg?exp=10800",
-      "summary": "レミオロメンの公式ファンクラブ運営事務局は、音楽番組「ミュージックステーション」の観覧当選メールを誤って配信したと発表し、当選者のホテルや航空券のキャンセル料を補填する異例の対応を決めました。",
+      "publishedAt": "2026-12-11 20:58",
+      "publishedTs": 1796990311,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00132063-phileweb-000-1-view.jpg?exp=10800",
+      "summary": "秋葉原で開催されるポータブルオーディオの祭典「ポタフェス 2026 冬」に向け、ティアックのDACやNUARLのフラグシップTWSなどがメディア向けに公開された。",
       "points": [
-        "Mステ観覧の当選通知メールが誤って配信されるトラブル",
-        "レミオロメンの公式ファンクラブ運営が謝罪と対応を発表",
-        "手配済みのホテルや航空券のキャンセル料を全額補填"
+        "東京・秋葉原でポータブルオーディオ展示イベントを開催",
+        "ティアック「UD-701N-X」がイベント初出展",
+        "NUARLのフラグシップTWS「Inovator II」も登場"
       ],
-      "impact": "ファンクラブ運営におけるシステムの重要性と、トラブル発生時の誠実な対応の事例となります。",
+      "impact": "最新のオーディオ機器トレンドが手にとるように分かり、音楽ファンの購買意欲を刺激する。",
       "tags": [
-        "音楽",
-        "トラブル",
-        "ファンクラブ"
+        "オーディオ",
+        "イベント",
+        "ガジェット"
       ],
-      "url": "https://news.yahoo.co.jp/articles/a77506c434d8cb439cb3f942e482924152504909?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/941f43b4920544218ceea7724edb9c109c1fb1cc?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "business",
-      "title": "20代前半の一人暮らし、生活費後の残りは約1万円",
+      "title": "新型アウディ「RS5」サーキット試乗の全貌",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 21:19",
-      "publishedTs": 1796991540,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00015172-toushin-000-1-view.jpg?exp=10800",
-      "summary": "20代前半の一人暮らしで手取りが約19万2000円の場合、平均的な生活費を引いた残りが月約1万3000円になるという試算が紹介され、生活の厳しさが話題に。",
+      "publishedAt": "2026-12-11 21:45",
+      "publishedTs": 1796993100,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-01155252-kurumans-000-1-view.jpg?exp=10800",
+      "summary": "639馬力と2.4トンのボディを持つ新型アウディ「RS5／RS5アバント」の、公道なしサーキット限定という攻めた試乗会の模様と車両の魅力に迫ります。",
       "points": [
-        "20代前半の平均手取りは約19万2000円と算出",
-        "34歳以下の平均生活費を引くと残りは約1万2900円",
-        "若年層の一人暮らしにおける家計の厳しさが浮き彫りに"
+        "新型スポーツセダンおよびワゴンの試乗会",
+        "あえてサーキットのみで行われた攻めた企画",
+        "639馬力のハイスペックな走りを解説"
       ],
-      "impact": "物価高騰が続く中、若年層のリアルな家計実態が示され、賃上げや節約術への関心がさらに高まっています。",
+      "impact": "自動車市場やスポーツカーファンの購入意欲やトレンドに影響します。",
       "tags": [
-        "一人暮らし",
-        "家計",
-        "マネー"
-      ],
-      "url": "https://news.yahoo.co.jp/articles/c9ae50eb35ef85f173d1abcc5b4057db3709f154?source=rss",
-      "isAiEnriched": true
-    },
-    {
-      "category": "entertainment",
-      "title": "『徹子の部屋50周年SP』第1弾ゲスト発表",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 22:35",
-      "publishedTs": 1796996152,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00015019-tvlife-000-1-view.jpg?exp=10800",
-      "summary": "テレビ朝日系『徹子の部屋50周年 今年最後の大感謝祭スペシャル』の第1弾ゲストとしてGACKTや大泉洋らの出演が解禁されました。",
-      "points": [
-        "12月29日放送の50周年記念スペシャル番組",
-        "GACKTや大泉洋、鈴木京香らがゲスト出演",
-        "マツコらによるキャンピングカー珍道中も実施"
-      ],
-      "impact": "年末の大型特番の顔ぶれとして、幅広い世代の注目を集めることが予想されます。",
-      "tags": [
-        "徹子の部屋",
-        "テレビ",
-        "バラエティ"
-      ],
-      "url": "https://news.yahoo.co.jp/articles/58818ffc583a9016fd967c908ec1e09f3eb49fab?source=rss",
-      "isAiEnriched": true
-    },
-    {
-      "category": "subculture",
-      "title": "ホラーアニメ「闇芝居」公式ADVゲーム化、Steamで無料配信決定",
-      "source": "AUTOMATON",
-      "publishedAt": "2026-12-11 18:43",
-      "publishedTs": 1796982216,
-      "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261211-484500-header.jpg",
-      "summary": "テレビ東京グループはホラーアニメ「闇芝居」をテーマにしたPC向けゲーム『闇芝居 ～闇探し～』を1月11日に無料配信します。",
-      "points": [
-        "アニメ制作陣が自作した待望の公式ホラーADV",
-        "2026年1月11日よりSteamにて完全無料で配信予定",
-        "独自の恐怖体験とアニメ世界観の再現が特徴"
-      ],
-      "impact": "インディーゲーム市場やアニメファン層での認知拡大と話題化が期待されます。",
-      "tags": [
-        "闇芝居",
-        "ゲーム",
-        "Steam"
-      ],
-      "url": "https://automaton-media.com/articles/newsjp/20261211-484500/",
-      "isAiEnriched": true
-    },
-    {
-      "category": "domestic",
-      "title": "神奈川県警の不適正取り締まりで元警官有罪",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 22:34",
-      "publishedTs": 1796996076,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000110-ann-000-1-view.jpg?exp=10800",
-      "summary": "神奈川県警交通機動隊の不適正な交通取り締まりを巡り、横浜地裁は元警察官の男に対して懲役1年、執行猶予4年の判決を言い渡しました。",
-      "points": [
-        "交通機動隊における不適正な取り締まり問題",
-        "横浜地裁が元警察官の男に有罪判決を下す",
-        "判決は懲役1年、執行猶予4年"
-      ],
-      "impact": "警察組織の信頼に関わる問題として、今後のコンプライアンス徹底や再発防止策への関心が高まります。",
-      "tags": [
-        "神奈川県警",
-        "裁判",
-        "事件・事故"
-      ],
-      "url": "https://news.yahoo.co.jp/articles/e83eb07653e47f9dbd053616ace73acd6dcf7c1f?source=rss",
-      "isAiEnriched": true
-    },
-    {
-      "category": "tech",
-      "title": "gumi、暗号資産評価損で純資産が約3分の1に",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 19:50",
-      "publishedTs": 1796986200,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00416083-coindesk-000-1-view.jpg?exp=10800",
-      "summary": "ゲーム開発会社のgumiが、保有する暗号資産トークンで約120億円の評価損を計上したと発表。取引所の上場廃止などが相次ぎ、純資産が大きく減少する事態となりました。",
-      "points": [
-        "gumiが5〜10月中間期に巨額の暗号資産評価損を計上",
-        "評価損の総額は約119億6600万円にのぼる",
-        "FCTやOSHIなどトークンの上場廃止が業績を直撃"
-      ],
-      "impact": "Web3や暗号資産事業を手がけるゲーム企業のリスク管理と財務健全性に対し、市場の警戒感が強まっています。",
-      "tags": [
-        "gumi",
-        "暗号資産",
-        "決算"
-      ],
-      "url": "https://news.yahoo.co.jp/articles/37fb48ce9fe5562125e74634fae9b68577966ba4?source=rss",
-      "isAiEnriched": true
-    },
-    {
-      "category": "business",
-      "title": "GMAの新型スーパースポーツカー「T.50s」試乗",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 21:10",
-      "publishedTs": 1796991000,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-01154425-kurumans-000-1-view.jpg?exp=10800",
-      "summary": "スペインで試乗されたゴードン・マレー・オートモーティブの「T.50s ニキ・ラウダ」の圧倒的な性能や魅力が明かされました。",
-      "points": [
-        "軽自動車並みに軽いボディにV12エンジンを搭載",
-        "英国GMAが手掛ける規格外のスーパースポーツカー",
-        "スペインでの試乗でその実力が明らかに"
-      ],
-      "impact": "世界の自動車市場において、超ド級スペックを持つ限定モデルの動向として車好きの関心を集めます。",
-      "tags": [
+        "アウディ",
         "自動車",
-        "試乗記",
-        "スーパースポーツカー"
+        "新型車"
       ],
-      "url": "https://news.yahoo.co.jp/articles/077e15daa2751d83710e64236eec69a3f53f0db5?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/b9693ac71b5495a9de5bc0a633906ef1848d9955?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "entertainment",
-      "title": "TEAM KAWAII LAB.が1stシングル発表",
+      "title": "タレント・JONAが大胆バックショットを公開 ネットで反響を呼ぶ",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 22:35",
-      "publishedTs": 1796996101,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00168364-exp-000-1-view.jpg?exp=10800",
-      "summary": "アソビシステムによるアイドルプロジェクト「TEAM KAWAII LAB.」が、2027年4月に初のシングルリリースや新拠点を発表しました。",
+      "publishedAt": "2026-12-12 00:10",
+      "publishedTs": 1797001803,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261212-00010001-nishispo-000-1-view.jpg?exp=10800",
+      "summary": "ABEMAの恋愛リアリティショーで注目を集めたタレントのJONAがSNSで大胆な写真を披露し、ファンから大きな反響が寄せられています。",
       "points": [
-        "2027年4月7日に1stシングルをリリース決定",
-        "アイドルプロジェクトとしての新拠点オープンも発表",
-        "コラボカフェなどの企画も展開予定"
+        "大胆なバックショット写真をSNSで公開",
+        "「見てるだけで恥ずい」などファンから熱い視線",
+        "ABEMAの恋愛リアリティショー出身として注目の存在"
       ],
-      "impact": "アイドルシーンの新たな展開として、ファンや音楽業界からの注目度が高まる話題です。",
+      "impact": "エンタメ系メディアやSNSでの話題性が高まり、本人のフォロワー増加や知名度向上につながりそうです。",
       "tags": [
-        "アイドル",
-        "音楽",
-        "イベント"
+        "芸能",
+        "JONA",
+        "SNS"
       ],
-      "url": "https://news.yahoo.co.jp/articles/242ba97e43adbf0be278bba7ece5077fecb26a2d?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/99601013d363d3462b9029526ab4ae62a00cd8e0?source=rss",
+      "isAiEnriched": true
+    },
+    {
+      "category": "subculture",
+      "title": "個人勢VTuber結城さくな デビュー直後から異例の大反響を呼ぶ",
+      "source": "premium.kai-you.net",
+      "publishedAt": "2026-12-11 17:02",
+      "publishedTs": 1796976126,
+      "image": "https://premium.kai-you.net/images/a/2026/12/818x/24ddb1e08801fa052576fc76d45b640a.jpg",
+      "summary": "2024年10月にデビューした個人勢VTuber結城さくなが、登録者数100万人を突破するなど激動の活動展開を見せています。",
+      "points": [
+        "2024年10月に個人勢VTuberとしてデビュー",
+        "当初の想定を超える異例のスピードで人気拡大",
+        "同年12月にはチャンネル登録者数100万人を突破"
+      ],
+      "impact": "個人勢VTuberの成功事例として、配信業界やファン文化全体への強い刺激となっています。",
+      "tags": [
+        "VTuber",
+        "結城さくな",
+        "サブカル"
+      ],
+      "url": "https://premium.kai-you.net/article/1026",
+      "isAiEnriched": true
+    },
+    {
+      "category": "domestic",
+      "title": "宇都宮地検が法定上限を超える誤求刑 全職員への周知と確認を徹底",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-11 23:47",
+      "publishedTs": 1797000421,
+      "image": "https://tse2.mm.bing.net/th?q=%E5%AE%87%E9%83%BD%E5%AE%AE%E5%9C%B0%E6%A4%9C%20%E6%A4%9C%E5%AF%9F%E5%AE%98%E3%81%8C%E8%AA%A4%E3%81%A3%E3%81%A6%E6%B3%95%E5%AE%9A%E8%B6%85%E3%81%88%E3%82%8B%E6%B1%82%E5%88%91%20%E5%85%A8%E8%81%B7%E5%93%A1%E3%81%AB%E6%9D%A1%E6%96%87%E7%A2%BA%E8%AA%8D%E3%82%92%E5%BE%B9%E5%BA%95&w=800&h=450&c=7&rs=1&p=0",
+      "summary": "宇都宮地検の検察官が公然わいせつ裁判にて誤って法定の上限を超える求刑を行い、地検が再発防止策を発表しました。",
+      "points": [
+        "公然わいせつ事件の裁判で誤った上限超えの求刑が発生",
+        "宇都宮地検がミスを認め全職員へ注意喚起",
+        "法定条文の確認作業を徹底し再発防止を図る"
+      ],
+      "impact": "司法手続の正確性と信頼性に対する関心が高まり、法曹界全体でのチェック体制強化が求められます。",
+      "tags": [
+        "裁判",
+        "司法",
+        "宇都宮地検"
+      ],
+      "url": "https://news.yahoo.co.jp/articles/687aa20478672057a140f8e1d503064c940d3063?source=rss",
+      "isAiEnriched": true
+    },
+    {
+      "category": "tech",
+      "title": "リコー、人型ロボ開発のNoble Machinesに出資",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-11 20:55",
+      "publishedTs": 1796990106,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00189226-biz_plus-000-1-view.jpg?exp=10800",
+      "summary": "リコーはCVCファンドを通じて、汎用ヒューマノイドロボットを手がけるNoble Machinesに出資。フィジカルAIによる製造・物流現場のDXを推進する。",
+      "points": [
+        "リコーのCVCファンド「RICOH Innovation Fund 2」が出資",
+        "汎用ヒューマノイドロボット開発のNoble Machinesが対象",
+        "フィジカルAIを活用した製造・物流現場の自動化・DX"
+      ],
+      "impact": "労働力不足が深刻化する製造や物流の現場において、人型ロボットの実用化に向けた動きが加速する。",
+      "tags": [
+        "テクノロジー",
+        "リコー",
+        "ロボット"
+      ],
+      "url": "https://news.yahoo.co.jp/articles/2639b226e8cd0e327a47b1416972fc4d0ad3da38?source=rss",
+      "isAiEnriched": true
+    },
+    {
+      "category": "business",
+      "title": "スバル新型「クロストレック tb」に高まる期待",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-11 21:40",
+      "publishedTs": 1796992800,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-10482749-vague-000-1-view.jpg?exp=10800",
+      "summary": "2027年1月下旬受注開始予定のスバルの新型「クロストレック tb」について、1.8リッター水平対向ターボエンジン搭載がクルマ好きの間で話題となっています。",
+      "points": [
+        "1.8リッターターボを搭載した新型モデル",
+        "2026年12月に情報が先行公開",
+        "SNS等でクルマ好きから大きな期待の声"
+      ],
+      "impact": "国内自動車市場においてスバルの新型車戦略に注目が集まります。",
+      "tags": [
+        "スバル",
+        "クロストレック",
+        "自動車"
+      ],
+      "url": "https://news.yahoo.co.jp/articles/214b5764b0212c14e64eae3d83bbba402f756895?source=rss",
+      "isAiEnriched": true
+    },
+    {
+      "category": "entertainment",
+      "title": "M-1審査員は前年と同じ9人が続投 松本人志は3年連続で不在に",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-12 00:09",
+      "publishedTs": 1797001771,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261212-00000022-spnannex-000-1-view.jpg?exp=10800",
+      "summary": "M-1グランプリ2026の審査員陣が発表され、前年と同メンバーの続投が決定した一方、松本人志の不在が確定しました。",
+      "points": [
+        "審査員は昨年の顔ぶれと同じ9名がそのまま続投",
+        "松本人志は3年連続で審査員に名を連ねず",
+        "敗者復活戦の審査員には錦鯉・渡辺ら5人が決定"
+      ],
+      "impact": "安定した審査基準への期待とともに、新たな審査傾向がどの漫才師に有利に働くかが注目されます。",
+      "tags": [
+        "M-1グランプリ",
+        "松本人志",
+        "お笑い"
+      ],
+      "url": "https://news.yahoo.co.jp/articles/86b9b2fbe987f79392230685be1c50c172eec728?source=rss",
+      "isAiEnriched": true
+    },
+    {
+      "category": "subculture",
+      "title": "11月は主要ゲーム機が爆売れ、米アナリストが分析",
+      "source": "AUTOMATON",
+      "publishedAt": "2026-12-11 19:10",
+      "publishedTs": 1796983803,
+      "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261211-484519-header.jpg",
+      "summary": "米国のアナリスト分析により、大型タイトルの発売特需を背景にNintendo Switch 2やPS5などのコンソール市場が絶好調であることが判明しました。",
+      "points": [
+        "Switch 2、PS5、Xboxが揃って好調",
+        "『GTA6』や『時オカ』の発売が特需を牽引",
+        "コンソールゲーム市場全体が活況を呈す"
+      ],
+      "impact": "ゲーム業界全体の売上拡大や関連企業の株価、サプライチェーンにポジティブな影響を与えます。",
+      "tags": [
+        "ゲーム",
+        "経済",
+        "ハードウェア"
+      ],
+      "url": "https://automaton-media.com/articles/newsjp/20261211-484519/",
+      "isAiEnriched": true
+    },
+    {
+      "category": "domestic",
+      "title": "高市首相が防衛費5年で66.3兆円の方針表明 財源に法人増税も検討",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-11 23:38",
+      "publishedTs": 1796999917,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000116-ann-000-1-view.jpg?exp=10800",
+      "summary": "高市総理大臣は今後5年間の防衛費を66.3兆円規模にする方針を示し、不足する財源について法人課税も含め検討する意向を明らかにしました。",
+      "points": [
+        "来年度からの5年間の防衛費を66兆3000億円程度に拡大",
+        "防衛力強化に向けた財源確保の方針を表明",
+        "法人課税の導入や見直しを含めた財源検討に言及"
+      ],
+      "impact": "企業税制の見直しや増税への議論が加速し、株式市場や企業の事業計画に大きな影響を与える可能性があります。",
+      "tags": [
+        "防衛費",
+        "増税",
+        "高市早苗"
+      ],
+      "url": "https://news.yahoo.co.jp/articles/5c95e7d644089bcdd7848d2fe0480e0946481f6c?source=rss",
+      "isAiEnriched": true
+    },
+    {
+      "category": "tech",
+      "title": "JR東日本、Suicaエリア統合などを2027年に実施",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-11 20:35",
+      "publishedTs": 1796988909,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000058-zdn_m-000-1-view.jpg?exp=10800",
+      "summary": "JR東日本は、交通系ICカード「Suica」の利用エリア統合やモバイルSuicaの定期券範囲拡大、QR近距離きっぷの導入を2027年3月13日のダイヤ改正に合わせて実施すると発表しました。",
+      "points": [
+        "Suica利用エリアの統合を2027年3月に実施",
+        "モバイルSuicaで販売できる定期券の範囲を拡大",
+        "二次元コードを活用したQR近距離きっぷの導入"
+      ],
+      "impact": "鉄道利用者の利便性が大きく向上し、キャッシュレスやチケットレス化がさらに加速します。",
+      "tags": [
+        "鉄道",
+        "交通系IC",
+        "JR東日本"
+      ],
+      "url": "https://news.yahoo.co.jp/articles/16963e38bb12f8286e1d7e2393abd259061fb857?source=rss",
+      "isAiEnriched": true
+    },
+    {
+      "category": "business",
+      "title": "高機能スマートウォッチ、GarminとCOROS比較",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-11 21:31",
+      "publishedTs": 1796992261,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000006-biz_lifeh-000-1-view.jpg?exp=10800",
+      "summary": "過酷なアウトドアや登山を想定したGarminのハイエンドモデルとCOROSの最新モデルを実際に使い比べ、自分に適したスマートウォッチの選び方を解説します。",
+      "points": [
+        "Garminの「Fenix 9 Pro」を検証",
+        "COROSの「VERTIX 4」と比較",
+        "過酷なアウトドア環境向けハイエンド機"
+      ],
+      "impact": "アウトドア愛好家やガジェット購入層の選択基準に役立ちます。",
+      "tags": [
+        "スマートウォッチ",
+        "Garmin",
+        "COROS"
+      ],
+      "url": "https://news.yahoo.co.jp/articles/4f01da2eaf589fd416371e8a8cf6b309e7c806f3?source=rss",
+      "isAiEnriched": true
+    },
+    {
+      "category": "entertainment",
+      "title": "M-1グランプリ2026の審査員が発表 松本人志不在も注目集まる",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-12 00:08",
+      "publishedTs": 1797001700,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261212-00000370-oric-000-1-view.jpg?exp=10800",
+      "summary": "12月20日に放送される『M-1グランプリ2026』の決勝審査員が決定し、事前特別番組にて顔ぶれが公表されました。",
+      "points": [
+        "20日放送の決戦に向け審査員メンバーが正式決定",
+        "事前特番の放送内にて審査員の顔ぶれを発表",
+        "松本人志は3年連続で審査員を辞退・不在"
+      ],
+      "impact": "年の瀬の恒例イベントとして注目が集まり、テレビ視聴率や各種メディアでの話題化が予想されます。",
+      "tags": [
+        "M-1グランプリ",
+        "お笑い",
+        "テレビ"
+      ],
+      "url": "https://news.yahoo.co.jp/articles/a6235df60e158fff389af2e2b858dd3ce0e15821?source=rss",
       "isAiEnriched": true
     },
     {
@@ -3842,420 +4172,310 @@ window.NEWS_DATA = {
     },
     {
       "category": "domestic",
-      "title": "東京湾アクアラインのETC料金社会実験",
+      "title": "防衛財源「国民全体の負担」を提言 有識者会議が報告書を公表",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 22:29",
-      "publishedTs": 1796995772,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-42112120-nksports-000-1-view.jpg?exp=10800",
-      "summary": "東京湾アクアラインでは土日祝日の混雑緩和を目的として、ETC時間帯別料金を変更する社会実験を引き続き実施しています。",
+      "publishedAt": "2026-12-11 23:23",
+      "publishedTs": 1796998983,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000195-san-000-1-view.jpg?exp=10800",
+      "summary": "安保関連3文書の改定に向けた政府の有識者会議が報告書を提出し、防衛財源の全世代負担や安保課題についての方向性を示しました。",
       "points": [
-        "土日祝日の特定の時間帯の混雑緩和が目的",
-        "ETC時間帯別料金の変更に関する社会実験",
-        "交通円滑化に向けた取り組みを継続して開催"
+        "安保関連3文書改定に向けた有識者報告書を提示",
+        "防衛財源について国民全体の広範な負担を提言",
+        "原子力潜水艦や非核三原則などの議論にも言及"
       ],
-      "impact": "休日に関東圏を移動するドライバーのルート選択や、実際の渋滞緩和効果に影響を与えます。",
+      "impact": "今後の税制改正や社会保障・防衛費議論に直接的な影響を与え、国民的な議論を呼び起こしそうです。",
       "tags": [
-        "交通",
-        "アクアライン",
-        "社会実験"
+        "安全保障",
+        "防衛財源",
+        "政治"
       ],
-      "url": "https://news.yahoo.co.jp/articles/21006fccf4e77ef236bebc0d4aeaeb2d2cf3b025?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/a35bdfd0710d0f75d31d6ca65079d033e9073ccb?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "tech",
-      "title": "ポタフェス2026冬に向け注目ハイエンド機が登場",
+      "title": "ビットコインの下落、表面上の数字より深いとの分析",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 19:47",
-      "publishedTs": 1796986077,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00132062-phileweb-000-1-view.jpg?exp=10800",
-      "summary": "秋葉原で開催される「ポタフェス 2026 冬」のプレスデーが開催。SAINT XIIIの初モデルやAZLAの発泡シリコンイヤーピースなど、高音質な注目製品が多数公開されました。",
+      "publishedAt": "2026-12-11 20:20",
+      "publishedTs": 1796988000,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00415832-coindesk-000-1-view.jpg?exp=10800",
+      "summary": "暗号資産アナリストが、今回のビットコインの下落について分析結果を公表しました。下落率自体は過去最小であるものの、値動きの小ささを考慮すると2番目に深い下落であると指摘しています。",
       "points": [
-        "ポータブルオーディオの祭典「ポタフェス 2026 冬 秋葉原」の開催直前情報",
-        "SAINT XIIIの第1作目となる豪華なハイエンドモデル「BRAVER」",
-        "AZLAによる新型の発泡シリコンイヤーピース「SednaEarfit ASTRAL」"
+        "ビットコインの今回の下落局面についての専門家分析",
+        "下落率は過去最小だが値動きの小ささを考慮",
+        "市場の深さと今後の動向に対する警戒感"
       ],
-      "impact": "オーディオファンやガジェット市場に向けて、最新のハイエンドリスニング環境のトレンドを発信しています。",
+      "impact": "暗号資産市場の投資家にとって、相場のトレンドを読み解くための重要な指標となります。",
       "tags": [
-        "ポタフェス",
-        "オーディオ",
-        "ガジェット"
+        "暗号資産",
+        "ビットコイン",
+        "投資"
       ],
-      "url": "https://news.yahoo.co.jp/articles/473320fcd0f1c56b04e281112ca1cecaa38b9621?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/6670f6082cef679e29f49a8f998e79a7fbda546a?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "business",
-      "title": "48年前のカワサキ「Z1-R TC」がオークションに",
+      "title": "中部スーパーで「毎日安い」EDLPが拡大",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 21:10",
-      "publishedTs": 1796991000,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-10482468-vague-000-1-view.jpg?exp=10800",
-      "summary": "アメリカのオークションサイトにて、世界初とされる市販ターボバイク、カワサキ「Z1-R TC」が落札され話題となっています。",
+      "publishedAt": "2026-12-11 21:25",
+      "publishedTs": 1796991941,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00010003-shokuhin-000-1-view.jpg?exp=10800",
+      "summary": "中部エリアの食品スーパーで、生活防衛意識の高まりに対応するため、特売日を設けず常に低価格で販売する「EDLP」の導入が広がっている。",
       "points": [
-        "1978年式のカワサキ「Z1-R TC」が出品・落札",
-        "世界初とも言われる130馬力の市販ターボバイク",
-        "世界でわずか250台のみ製造された希少モデル"
+        "生活防衛意識の高まりによる買い控えに対応",
+        "特売日をなくし常時低価格で売るEDLPが拡大",
+        "ユニーなどの大手でも集客手法として注目"
       ],
-      "impact": "旧車市場やコレクターの間で、希少価値の高い絶版バイクの価格高騰と根強い人気を再確認させるニュースです。",
+      "impact": "消費者の節約志向に対応した価格戦略の転換が、小売業界全体の集客競争に大きな影響を与えています。",
       "tags": [
-        "バイク",
-        "オークション",
-        "旧車"
+        "スーパー",
+        "EDLP",
+        "小売"
       ],
-      "url": "https://news.yahoo.co.jp/articles/f459117db3ae0a20cb5b35988114cc3b8632122d?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/f824a9df3368df86dfb1cc7a7075969a6358a1fb?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "entertainment",
-      "title": "TBS浦野芽良アナの季節外れな半袖ショット披露",
+      "title": "『M-1』決勝審査員が全員続投 昨年と同じ熱い審査に期待高まる",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 22:33",
-      "publishedTs": 1796995984,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-12111138-sph-000-1-view.jpg?exp=10800",
-      "summary": "TBSの浦野芽良アナウンサーが自身のインスタグラムで季節外れの半袖ワンピース姿を披露し、ファンから称賛の声が寄せられています。",
+      "publishedAt": "2026-12-12 00:08",
+      "publishedTs": 1797001686,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261212-00000369-oric-000-1-view.jpg?exp=10800",
+      "summary": "『M-1グランプリ2026』決勝の審査員として昨年の9名が全員続投することが決まり、大会への期待が高まっています。",
       "points": [
-        "浦野芽良アナがインスタグラムを更新",
-        "季節外れのドット柄半袖ワンピース姿を披露",
-        "ファンから「いい笑顔」「似合う」と好評の声"
+        "昨年の決勝審査員9名が全員そのまま続投決定",
+        "11日放送の事前特別番組内で公表",
+        "20日午後の敗者復活戦・決勝戦で審査を担当"
       ],
-      "impact": "女子アナウンサーのSNS投稿として、ファンとの温かいコミュニケーションや癒やしの話題を提供します。",
+      "impact": "前年と同様の審査傾向が予想されるため、出場漫才師たちのネタ選びや攻略法に影響を与えるでしょう。",
       "tags": [
-        "女子アナ",
-        "SNS",
+        "M-1グランプリ",
+        "お笑い",
+        "エンタメ"
+      ],
+      "url": "https://news.yahoo.co.jp/articles/1be96aa3e8818d59bc7ffc789a4d22f7d86ef151?source=rss",
+      "isAiEnriched": true
+    },
+    {
+      "category": "subculture",
+      "title": "『アーマード・コア』新作発表！2027年発売で2人協力プレイ対応",
+      "source": "gigazine.net",
+      "publishedAt": "2026-12-11 14:39",
+      "publishedTs": 1796967559,
+      "image": "https://i.gzn.jp/img/2026/12/11/armored-core-prisoners-vigil/00.png",
+      "summary": "フロム・ソフトウェアがメカアクション『ARMORED CORE PRISONER’S VIGIL』を発表し、2027年の発売予定を明らかにしました。",
+      "points": [
+        "人気メカアクション「ARMORED CORE」シリーズの最新作",
+        "2人での協力プレイ（CO-OP）モードを実装予定",
+        "2027年の発売に向けて公式サイトがオープン"
+      ],
+      "impact": "世界中のゲームファンから大きな注目を集め、今後のゲーム市場や関連株価への刺激が期待されます。",
+      "tags": [
+        "ゲーム",
+        "アーマード・コア",
+        "新作"
+      ],
+      "url": "https://gigazine.net/news/20261211-armored-core-prisoners-vigil/",
+      "isAiEnriched": true
+    },
+    {
+      "category": "domestic",
+      "title": "参院本会議で消費税減税法案を14日に採決へ 議運理事会が合意",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-11 23:14",
+      "publishedTs": 1796998452,
+      "image": "https://tse2.mm.bing.net/th?q=%E6%B8%9B%E7%A8%8E%E6%B3%95%E6%A1%88%2014%E6%97%A5%E5%8D%88%E5%BE%8C%E3%81%AE%E5%8F%82%E9%99%A2%E6%9C%AC%E4%BC%9A%E8%AD%B0%E3%81%A7%E6%8E%A1%E6%B1%BA&w=800&h=450&c=7&rs=1&p=0",
+      "summary": "参院議運理事会は、焦点となっている消費税減税関連法案を14日午後の参院本会議で採決することを正式決定しました。",
+      "points": [
+        "14日午後1時からの参院本会議開催を決定",
+        "注目される消費税減税関連法案の採決を実施予定",
+        "参院議員運営委員会理事会にて可決・合意"
+      ],
+      "impact": "法案の採決結果によって今後の消費税率や物価高対策、国会情勢が大きく左右されることになります。",
+      "tags": [
+        "国会",
+        "消費税",
+        "減税"
+      ],
+      "url": "https://news.yahoo.co.jp/articles/1c252891cf506e5333b9b87465908fe3e868a6d2?source=rss",
+      "isAiEnriched": true
+    },
+    {
+      "category": "tech",
+      "title": "AIとの恋愛にハマる人が増加、深刻なリスクも",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-11 20:00",
+      "publishedTs": 1796986832,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00404939-diamond-000-1-view.jpg?exp=10800",
+      "summary": "AIと真剣に恋愛する人が増える中、AIの仕様変更による「記憶喪失」で恋人との思い出を失い、深い精神的ショックを受ける人が続出しています。AI恋愛のリアルな実態と問題点に迫ります。",
+      "points": [
+        "AIとの恋愛や疑似的なパートナーシップにハマる人が増加",
+        "仕様変更やアップデートによる記憶喪失でショックを受ける事例",
+        "テクノロジー依存や精神的影響への懸念"
+      ],
+      "impact": "AI技術の普及に伴う倫理的課題や、人間のメンタルヘルスへの影響について考えさせられます。",
+      "tags": [
+        "AI",
+        "テクノロジー",
+        "恋愛"
+      ],
+      "url": "https://news.yahoo.co.jp/articles/819bbdc0876bd065506f0ed13f457c4f10153b2c?source=rss",
+      "isAiEnriched": true
+    },
+    {
+      "category": "business",
+      "title": "ローソン、年末年始は「メリハリ消費」提案",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-11 21:25",
+      "publishedTs": 1796991914,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00010002-shokuhin-000-1-view.jpg?exp=10800",
+      "summary": "ローソンは物価高による節約志向に対応し、ゴディバとの共同開発商品など手軽にぜいたく感を味わえる商品を揃え、年末年始のメリハリ消費を狙う。",
+      "points": [
+        "物価高の節約志向に対応した年末年始の戦略",
+        "ゴディバ共同開発商品で手軽なぜいたく感を提案",
+        "クリスマスケーキなどの説明会を開催して訴求"
+      ],
+      "impact": "日常の節約とイベント時の贅沢を使い分ける消費者の心理をとらえ、コンビニ業界の年末商戦をリードします。",
+      "tags": [
+        "ローソン",
+        "年末年始",
+        "コンビニ"
+      ],
+      "url": "https://news.yahoo.co.jp/articles/b02cf619301ce7c984d589b97b19f6774a3ab542?source=rss",
+      "isAiEnriched": true
+    },
+    {
+      "category": "entertainment",
+      "title": "カジサック、新居で長女のために早朝6時から手作り弁当",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-12 00:06",
+      "publishedTs": 1797001577,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261212-10296897-abemav-000-1-view.jpg?exp=10800",
+      "summary": "YouTuberのカジサックがYouTubeを更新し、豪華な新居で作った長女・梶原叶渚への早朝手作り弁当を披露し話題に。",
+      "points": [
+        "カジサックがYouTubeチャンネルを更新した",
+        "早朝6時から長女のためにお弁当を手作りした",
+        "長女は17歳の梶原叶渚で、ホテル級の新居も話題"
+      ],
+      "impact": "人気YouTuberの微笑ましい父親としての日常や、豪華な新居でのライフスタイルがファンの間で注目を集めています。",
+      "tags": [
+        "カジサック",
+        "YouTube",
         "芸能"
       ],
-      "url": "https://news.yahoo.co.jp/articles/711536a2e7e50d6e47c52077c0a140fcccce10eb?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/250c326c4655507242ce821e5093dc577b5263b1?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "subculture",
-      "title": "千葉サドル×天原のタッグで贈る読み切り『塩屋の魔王』が公開",
-      "source": "younganimal.com",
-      "publishedAt": "2026-12-11 01:31",
-      "publishedTs": 1796920282,
-      "image": "https://cdn-public.comici.jp/episode/641470/b5137368ed68206a.webp",
-      "summary": "ヤングアニマルWebにて、千葉サドル氏と天原氏のタッグによる読み切り漫画『塩屋の魔王』が公開された。異世界で“塩スキル”を与えられ商売を始めた主人公と、拾った魔族の少女の物語を描く。",
-      "points": [
-        "ヤングアニマルWebで読み切り作品が公開",
-        "千葉サドル×天原のタッグによる異世界ファンタジー",
-        "塩屋を営む主人公と魔族の少女の生活を描く"
-      ],
-      "impact": "人気クリエイター同士のタッグによる新作読み切りとして、異世界ファンタジー好きの読者から注目を集める。",
-      "tags": [
-        "ヤングアニマルWeb",
-        "漫画",
-        "異世界ファンタジー"
-      ],
-      "url": "https://younganimal.com/episodes/6c09b9408701a",
-      "isAiEnriched": true
-    },
-    {
-      "category": "domestic",
-      "title": "北海道・青森県で震度4の地震発生、津波なし",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 22:27",
-      "publishedTs": 1796995637,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-10296849-abemav-000-1-view.png?fmt=jpeg&q=85&exp=10800",
-      "summary": "午後9時58分頃、北海道および青森県で震度4を観測する地震が発生しましたが、この地震による津波の心配はありません。",
-      "points": [
-        "北海道と青森県で最大震度4を観測",
-        "震源は浦河沖で津波の心配はなし",
-        "夜間に発生した揺れに対する警戒と安心の情報"
-      ],
-      "impact": "突然の揺れに驚いた地域の住民へ迅速な安全確認を促すとともに、防災意識を高めるきっかけになります。",
-      "tags": [
-        "地震",
-        "北海道",
-        "青森県"
-      ],
-      "url": "https://news.yahoo.co.jp/articles/3a335ef1e5d15ba5984f0b0d92e4618a8ad06427?source=rss",
-      "isAiEnriched": true
-    },
-    {
-      "category": "tech",
-      "title": "ドコモ「smartあんしん補償」16日に料金改定",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 19:39",
-      "publishedTs": 1796985540,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000015-impktw-000-1-view.jpg?exp=10800",
-      "summary": "NTTドコモは、スマホやタブレット向けの端末補償サービス「smartあんしん補償」の月額料金および負担金を16日から改定すると発表しました。",
-      "points": [
-        "12月16日より月額料金や利用規約を改定",
-        "新コースの導入や負担金の見直しを実施",
-        "スマートフォンやタブレットユーザーが対象"
-      ],
-      "impact": "ユーザーの通信コストや端末故障時の自己負担額に直接影響するため、加入プランの見直しが必要になります。",
-      "tags": [
-        "ドコモ",
-        "スマホ",
-        "料金改定"
-      ],
-      "url": "https://news.yahoo.co.jp/articles/3fa0bd8e893661a4b4996a66f33c9c8494df6386?source=rss",
-      "isAiEnriched": true
-    },
-    {
-      "category": "business",
-      "title": "世帯年収別に見る税金と社会保険料の割合",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 21:09",
-      "publishedTs": 1796990940,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00015170-toushin-000-1-view.jpg?exp=10800",
-      "summary": "年末調整やボーナス支給の時期にあわせ、世帯年収10段階別の一覧を通じて税金と社会保険料の負担の重さが解説されています。",
-      "points": [
-        "12月は年末調整やボーナス支給で手取りが意識される時期",
-        "世帯年収10段階別に税金と社会保険料を一覧化",
-        "額面と手取りのギャップから負担割合を確認"
-      ],
-      "impact": "家計管理や今後のライフプランを考える上で、自身の世帯の負担状況を客観的に把握する参考になります。",
-      "tags": [
-        "家計",
-        "税金",
-        "社会保険料"
-      ],
-      "url": "https://news.yahoo.co.jp/articles/7daece3083f796601501cdf633f8e882a3c0bac7?source=rss",
-      "isAiEnriched": true
-    },
-    {
-      "category": "entertainment",
-      "title": "近藤春菜がテレビ番組で父親の職業を告白",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 22:30",
-      "publishedTs": 1796995844,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000364-spnannex-000-2-view.jpg?exp=10800",
-      "summary": "お笑いコンビ「ハリセンボン」の近藤春菜が番組に出演し、父親の職業を明かすとともに、その仕事の厳しさを知った感想を語りました。",
-      "points": [
-        "バラエティ番組で父親の職業を初告白",
-        "父が歩んできた道のりの厳しさを知る",
-        "感謝の気持ちを語りスタジオを和ませる"
-      ],
-      "impact": "人気芸人のプライベートな一面や家族エピソードとして、視聴者の共感と親近感を集める話題です。",
-      "tags": [
-        "近藤春菜",
-        "テレビ",
-        "芸能人"
-      ],
-      "url": "https://news.yahoo.co.jp/articles/32d44d0318125dc9866aca8615bce4c8fcba00f1?source=rss",
-      "isAiEnriched": true
-    },
-    {
-      "category": "subculture",
-      "title": "『魔王さまの金曜日』第8話更新 日本食で魔力回復",
-      "source": "tonarinoyj.jp",
-      "publishedAt": "2026-12-11 14:04",
-      "publishedTs": 1796965480,
-      "image": "https://cdn-img.tonarinoyj.jp/public/series-thumbnail/12207421984080772880-b2b99ff50ba1093a1fa111303ce6799c?1796900465",
-      "summary": "ウェブ漫画『魔王さまの金曜日』の第8話がとなりのヤングジャンプで公開。現代日本の食事で魔力を回復しながら日常を満喫する魔王の物語が描かれています。",
-      "points": [
-        "となりのヤングジャンプで人気コメディ第8話が配信",
-        "勇者に敗れ日本に飛ばされた魔王の異色グルメ日常譚",
-        "日本の絶品グルメで効率よく魔力を回復する魔王の姿"
-      ],
-      "impact": "Web漫画の定期更新による閲覧数増加と、グルメ×日常系コメディの掛け合わせによる読者層の拡大が期待されます。",
-      "tags": [
-        "漫画",
-        "となりのヤングジャンプ",
-        "グルメ"
-      ],
-      "url": "https://tonarinoyj.jp/episode/12207421984625748087",
-      "isAiEnriched": true
-    },
-    {
-      "category": "domestic",
-      "title": "高市首相、防衛財源で市場の信認維持が必要と強調",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 22:18",
-      "publishedTs": 1796995110,
-      "image": "https://tse2.mm.bing.net/th?q=%E5%B8%82%E5%A0%B4%E3%81%AE%E4%BF%A1%E8%AA%8D%E3%82%92%E7%B6%AD%E6%8C%81%E3%81%99%E3%82%8B%E8%B2%A1%E6%BA%90%E6%8E%AA%E7%BD%AE%E5%BF%85%E8%A6%81%E3%81%A8%E9%A6%96%E7%9B%B8&w=800&h=450&c=7&rs=1&p=0",
-      "summary": "高市首相は防衛力強化に関し、国際的な市場の信認を維持し整備計画を支えるための安定的な財源措置が不可欠であると述べました。",
-      "points": [
-        "防衛力強化に関する財源確保の重要性を強調",
-        "国際的な市場からの信認維持が不可欠と言及",
-        "安定的な防衛整備計画の支えを目指す方針"
-      ],
-      "impact": "今後の国家予算編成や経済政策、国債発行などの市場環境に直結する重要発言として注目されます。",
-      "tags": [
-        "政治",
-        "防衛費",
-        "経済政策"
-      ],
-      "url": "https://news.yahoo.co.jp/articles/4bbabbe3677df4fb662e12d25ce8687a01ad1ef2?source=rss",
-      "isAiEnriched": true
-    },
-    {
-      "category": "tech",
-      "title": "楽天証券、情報漏えいの約271万人に「2000円相当」",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 19:34",
-      "publishedTs": 1796985292,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000057-zdn_m-000-1-view.jpg?exp=10800",
-      "summary": "楽天証券は情報漏えい事案の対応として、対象者約271万人に1人2000円相当のおわびを実施するとともに、システム管理等の再発防止策を発表しました。",
-      "points": [
-        "システム管理の不備による重大な情報漏えい事案",
-        "影響を受けた約271万人に2000円相当を提供",
-        "再発防止策を講じて信頼回復へ向けて取り組む"
-      ],
-      "impact": "金融機関におけるセキュリティ管理の厳格化が求められるとともに、顧客の信頼回復に向けたコストと時間が課題となります。",
-      "tags": [
-        "楽天証券",
-        "情報漏えい",
-        "セキュリティ"
-      ],
-      "url": "https://news.yahoo.co.jp/articles/8ad301b0a86805c88e1a74b9b4479ef9861a9b07?source=rss",
-      "isAiEnriched": true
-    },
-    {
-      "category": "business",
-      "title": "有効求人倍率1.19倍も正社員は1.01倍に低下",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 21:09",
-      "publishedTs": 1796990940,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00015169-toushin-000-1-view.jpg?exp=10800",
-      "summary": "10月の有効求人倍率は1.19倍と前月並みでしたが、正社員に限ると1.01倍に下がるなど、雇用情勢のリアルな現状が解説されています。",
-      "points": [
-        "全体の有効求人倍率は1.19倍で前月と同水準",
-        "正社員の有効求人倍率は1.01倍へとさらに低下",
-        "数字の裏にある働き方の多様性と実態を分析"
-      ],
-      "impact": "転職活動や就職活動を行うビジネスパーソンにとって、表面的な数値にとらわれない雇用市場の正確な把握に役立ちます。",
-      "tags": [
-        "ビジネス",
-        "有効求人倍率",
-        "雇用"
-      ],
-      "url": "https://news.yahoo.co.jp/articles/2a2a4e4eeb90cba68b42f962e99bdef53c1973c6?source=rss",
-      "isAiEnriched": true
-    },
-    {
-      "category": "entertainment",
-      "title": "『アイアンマン』撮影時の脚本裏話を告白",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 22:30",
-      "publishedTs": 1796995835,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00010001-numero-000-1-view.jpg?exp=10800",
-      "summary": "グウィネス・パルトロウが『アイアンマン』の撮影中、共演のロバート・ダウニー・Jrが毎朝のように脚本を破り捨てていたと明かしました。",
-      "points": [
-        "映画『アイアンマン』の撮影裏話を明かす",
-        "ロバート・ダウニー・Jrが毎朝脚本を破棄",
-        "アドリブや現場の自由な空気感を回想"
-      ],
-      "impact": "大ヒット映画の制作舞台裏における意外なエピソードとして、映画ファンの間で大きな話題となります。",
-      "tags": [
-        "映画",
-        "ハリウッド",
-        "アイアンマン"
-      ],
-      "url": "https://news.yahoo.co.jp/articles/496fee008358b05e0e59c3f6008afad2e5fa7506?source=rss",
-      "isAiEnriched": true
-    },
-    {
-      "category": "subculture",
-      "title": "ゲーム『Storyteller』評価が「圧倒的に好評」へ向上",
+      "title": "ホラーアニメ「闇芝居」公式ADVゲーム化、Steamで無料配信決定",
       "source": "AUTOMATON",
-      "publishedAt": "2026-12-11 18:22",
-      "publishedTs": 1796980960,
-      "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261211-484417-header.jpg",
-      "summary": "Steamで発売当初「賛否両論」だったゲーム『Storyteller』が、3年半のアップデートを経て「圧倒的に好評」へと評価を逆転させた。",
+      "publishedAt": "2026-12-11 18:43",
+      "publishedTs": 1796982216,
+      "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261211-484500-header.jpg",
+      "summary": "テレビ東京グループはホラーアニメ「闇芝居」をテーマにしたPC向けゲーム『闇芝居 ～闇探し～』を1月11日に無料配信します。",
       "points": [
-        "『Storyteller』が「圧倒的に好評」ステータスを獲得",
-        "発売初期の「賛否両論」から3年半かけて評価逆転",
-        "継続的なアップデートの結実が話題に"
+        "アニメ制作陣が自作した待望の公式ホラーADV",
+        "2026年1月11日よりSteamにて完全無料で配信予定",
+        "独自の恐怖体験とアニメ世界観の再現が特徴"
       ],
-      "impact": "アップデートによる品質向上の成功例として、他のインディーゲーム開発者にも影響を与える話題です。",
+      "impact": "インディーゲーム市場やアニメファン層での認知拡大と話題化が期待されます。",
       "tags": [
-        "Steam",
-        "インディーゲーム",
-        "Storyteller"
+        "闇芝居",
+        "ゲーム",
+        "Steam"
       ],
-      "url": "https://automaton-media.com/articles/newsjp/20261211-484417/",
+      "url": "https://automaton-media.com/articles/newsjp/20261211-484500/",
       "isAiEnriched": true
     },
     {
       "category": "domestic",
-      "title": "高市首相、防衛費5年で66.3兆円を表明",
+      "title": "衆院本会議、臨時国会の23日までの延長を議決",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 22:11",
-      "publishedTs": 1796994667,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000189-san-000-1-view.jpg?exp=10800",
-      "summary": "高市早苗首相は月内の安保関連3文書改定に向け、令和9～13年度の防衛費総額を66兆3000億円程度にする方針を表明しました。",
+      "publishedAt": "2026-12-11 22:56",
+      "publishedTs": 1796997404,
+      "image": "https://tse2.mm.bing.net/th?q=%E8%A1%86%E9%99%A2%E6%9C%AC%E4%BC%9A%E8%AD%B0%2023%E6%97%A5%E3%81%BE%E3%81%A7%E3%81%AE%E5%9B%BD%E4%BC%9A%E5%BB%B6%E9%95%B7%E8%AD%B0%E6%B1%BA&w=800&h=450&c=7&rs=1&p=0",
+      "summary": "衆院は本会議で臨時国会の会期を23日まで11日間延長することを賛成多数で議決し、国会法の規定に基づき衆院の優先が適用されました。",
       "points": [
-        "令和9〜13年度の防衛費総額を66.3兆円程度に",
-        "安保関連経費を含めると総額で約90兆円規模",
-        "AIや宇宙など安全保障基盤の強化を推進"
+        "臨時国会の会期を23日まで延長",
+        "衆院本会議で賛成多数により議決",
+        "参院の不決議に伴い衆院の優越が適用"
       ],
-      "impact": "防衛力の抜本的な強化に向けた大型予算案となり、今後の予算配分や外交・安全保障政策に大きな影響を与えます。",
+      "impact": "今後の法案審議や政治日程に直接的な影響を及ぼします。",
       "tags": [
+        "国会",
         "政治",
-        "防衛費",
-        "安全保障"
+        "ニュース"
       ],
-      "url": "https://news.yahoo.co.jp/articles/00c28f03b027d737d510a2a071cc12ad17b07f6d?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/eac39ad151c7cf3f21fe8fcd48b69bf5fd76b1dd?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "tech",
-      "title": "アディダスの進化系カーボンシューズがランナーを支援",
+      "title": "Mステ観覧当選誤配信、レオミオロメンFCが補填へ",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 19:30",
-      "publishedTs": 1796985002,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000013-giz-000-1-view.jpg?exp=10800",
-      "summary": "公認レースでの人類初のフルマラソン2時間切りを足元で支えたアディダスの進化系カーボンシューズが、多くのランナーにスピードをもたらしています。",
+      "publishedAt": "2026-12-11 20:00",
+      "publishedTs": 1796986800,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00015019-jct-000-1-view.jpg?exp=10800",
+      "summary": "レミオロメンの公式ファンクラブ運営事務局は、音楽番組「ミュージックステーション」の観覧当選メールを誤って配信したと発表し、当選者のホテルや航空券のキャンセル料を補填する異例の対応を決めました。",
       "points": [
-        "ロンドンマラソンで公認レース初の2時間切りを達成",
-        "記録達成を足元で支えたアディダスの新シューズ",
-        "多くのランナーの間でスピード向上アイテムとして注目"
+        "Mステ観覧の当選通知メールが誤って配信されるトラブル",
+        "レミオロメンの公式ファンクラブ運営が謝罪と対応を発表",
+        "手配済みのホテルや航空券のキャンセル料を全額補填"
       ],
-      "impact": "ランニングシューズ市場における技術競争が加速し、アスリートから一般市民ランナーの購買意欲を高めています。",
+      "impact": "ファンクラブ運営におけるシステムの重要性と、トラブル発生時の誠実な対応の事例となります。",
       "tags": [
-        "スポーツ",
-        "ランニング",
-        "アディダス"
+        "音楽",
+        "トラブル",
+        "ファンクラブ"
       ],
-      "url": "https://news.yahoo.co.jp/articles/226b904804c63fcd1c536941dac0e8811b11a610?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/a77506c434d8cb439cb3f942e482924152504909?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "business",
-      "title": "私立名門「雙葉」2校の6年間学費を徹底比較",
+      "title": "クストス、現代アーティストとコラボの限定モデル",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 21:07",
-      "publishedTs": 1796990820,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00015168-toushin-000-1-view.jpg?exp=10800",
-      "summary": "同じ「雙葉」の名を持つ雙葉小学校と田園調布雙葉小学校の学費を比較。入学時から卒業までの6年間にかかる具体的な費用差が明らかになった。",
+      "publishedAt": "2026-12-11 21:20",
+      "publishedTs": 1796991602,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00010000-watchnavi-000-1-view.jpg?exp=10800",
+      "summary": "高級腕時計ブランド「クストス」が、現代アーティスト青山哲士氏と共演し、文字盤にアートを宿した世界限定30本の特別モデルを発表した。",
       "points": [
-        "雙葉小学校と田園調布雙葉小学校の学費を比較",
-        "雙葉小学校は6年間で567万7200円の費用",
-        "入学時と毎年の納付金の詳細をそれぞれ解説"
+        "クストスと現代アーティスト青山哲士氏が初共演",
+        "「時の守護神」をダイヤルにデザインした限定品",
+        "世界限定30本のみの希少な特別モデルを展開"
       ],
-      "impact": "私立小学校の受験を検討している家庭にとって、具体的な教育費用の目安を知る貴重なデータとなる。",
+      "impact": "高級時計と現代アートの融合により、富裕層やコレクター市場における新たな価値創造と注目を集めています。",
       "tags": [
-        "教育",
-        "小学校",
-        "マネー"
+        "クストス",
+        "腕時計",
+        "アート"
       ],
-      "url": "https://news.yahoo.co.jp/articles/7efec543b0074e36083e28470ea5a49032ed980c?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/79527a40c1b55c0a379322d7b897021a1de35b2b?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "entertainment",
-      "title": "井桁弘恵の“激変”ショットにファン衝撃",
+      "title": "ドンキ・アピタで人気競走馬13頭の限定グッズ発売",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 22:30",
-      "publishedTs": 1796995825,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00010035-nishispo-000-1-view.jpg?exp=10800",
-      "summary": "女優・井桁弘恵の大胆にイメージを変えた激変ショットが公開され、ファンから「今年最大の衝撃」など驚きと絶賛の声が上がっています。",
+      "publishedAt": "2026-12-12 00:05",
+      "publishedTs": 1797001502,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261212-00000002-isd-000-1-view.jpg?exp=10800",
+      "summary": "全国のドン・キホーテとアピタにて、イクイノックスやキタサンブラックなど名馬13頭のアパレルやタオルが発売開始。",
       "points": [
-        "女優・井桁弘恵の新しいビジュアルが話題に",
-        "これまでのイメージとは異なる激変ショット",
-        "ファンから驚きと賞賛のコメントが続出"
+        "全国のドン・キホーテとアピタで販売される",
+        "イクイノックスやキタサンブラックなど13頭が対象",
+        "アパレルやタオルなどのグッズがラインナップ"
       ],
-      "impact": "出演作やメディアでの新たな一面を見せることで、彼女の女優としての表現の幅広さに注目が集まります。",
+      "impact": "競馬ファン必見の人気馬グッズが身近な店舗で手に入るため、競馬グッズ市場や店舗の集客に影響を与えそうです。",
       "tags": [
-        "井桁弘恵",
-        "女優",
-        "芸能"
+        "競走馬",
+        "ドン・キホーテ",
+        "グッズ"
       ],
-      "url": "https://news.yahoo.co.jp/articles/5cc0e1c2e06828d19378ce667ccdda81aa320851?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/339ee0ee74895941320bb74b9724e2dac0ab508d?source=rss",
       "isAiEnriched": true
     },
     {
@@ -4282,332 +4502,112 @@ window.NEWS_DATA = {
     },
     {
       "category": "domestic",
-      "title": "渡島地方東部と青森県下北で震度4の地震、津波なし",
+      "title": "軽ワゴン車ひき逃げ事件、23歳男を逮捕",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 22:10",
-      "publishedTs": 1796994640,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000112-ann-000-4-thumb.jpg?pri=l&w=450&h=253&exp=10800",
-      "summary": "11日午後9時58分ごろ、浦河沖を震源とするマグニチュード5.0の地震が発生し、北海道の渡島地方東部と青森県下北で震度4を観測しました。この地震による津波の心配はありません。",
+      "publishedAt": "2026-12-11 22:50",
+      "publishedTs": 1796997038,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000192-san-000-1-view.jpg?exp=10800",
+      "summary": "大阪府和泉市でバイクの男性がはねられ死亡したひき逃げ事件で、府警は自動車運転処罰法違反などの疑いで23歳の男を逮捕しましたが、容疑を否認しています。",
       "points": [
-        "発生時刻は11日午後9時58分ごろ",
-        "震源地は浦河沖でマグニチュードは5.0と推定",
-        "北海道と青森県の一部で震度4を観測し津波はなし"
+        "ミニバイクの男性が軽ワゴン車にはねられ死亡",
+        "大阪府警が23歳の男を逮捕",
+        "容疑者は「身に覚えない」と否認"
       ],
-      "impact": "震度4を観測した地域では揺れへの警戒が必要ですが、津波の心配はなく、現時点で大きな被害の報告は入っていません。",
+      "impact": "地域社会の安全意識向上や今後の警察の捜査結果に注目が集まります。",
       "tags": [
-        "地震",
-        "北海道",
-        "青森県"
+        "事件",
+        "ひき逃げ",
+        "大阪府警"
       ],
-      "url": "https://news.yahoo.co.jp/articles/260deea248737d8aaae339b12bd9a516004d504b?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/93c8a3ddf051a3e74ff3b50c1bb253641567b25e?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "tech",
-      "title": "コンビニでの卒業証明書発行サービスが緊急停止",
+      "title": "gumi、暗号資産評価損で純資産が約3分の1に",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 19:19",
-      "publishedTs": 1796984340,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-35256230-cnetj-000-1-view.jpg?exp=10800",
-      "summary": "NTT西日本は、大学の証明書をコンビニ等で受け取れるサービスについて、第三者による不正アクセスの恐れがあるため10日から停止していると発表しました。",
+      "publishedAt": "2026-12-11 19:50",
+      "publishedTs": 1796986200,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00416083-coindesk-000-1-view.jpg?exp=10800",
+      "summary": "ゲーム開発会社のgumiが、保有する暗号資産トークンで約120億円の評価損を計上したと発表。取引所の上場廃止などが相次ぎ、純資産が大きく減少する事態となりました。",
       "points": [
-        "コンビニ等での証明書発行サービスを緊急停止",
-        "第三者による不正アクセスの可能性が高いと判明",
-        "学生の個人情報漏えいの懸念からNTT西日本が対応"
+        "gumiが5〜10月中間期に巨額の暗号資産評価損を計上",
+        "評価損の総額は約119億6600万円にのぼる",
+        "FCTやOSHIなどトークンの上場廃止が業績を直撃"
       ],
-      "impact": "卒業証明書などを必要とする学生の手続きに影響が出るほか、自治体や教育機関のITインフラの安全性が問われる事態となっています。",
+      "impact": "Web3や暗号資産事業を手がけるゲーム企業のリスク管理と財務健全性に対し、市場の警戒感が強まっています。",
       "tags": [
-        "セキュリティ",
-        "不正アクセス",
-        "NTT西日本"
+        "gumi",
+        "暗号資産",
+        "決算"
       ],
-      "url": "https://news.yahoo.co.jp/articles/4b5ff98efba1ff6472478773138d824f2b063660?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/37fb48ce9fe5562125e74634fae9b68577966ba4?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "business",
-      "title": "伊藤忠など日本4社、小型液化ガス船の世界最大手を買収",
+      "title": "全銀協、約12.4万人の情報漏洩恐れで謝罪",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 21:05",
-      "publishedTs": 1796990707,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00189225-biz_plus-000-1-view.jpg?exp=10800",
-      "summary": "伊藤忠商事など日本企業4社が、小型液化ガス船で世界最大手のBWエピック・コサンの全株式を取得する契約を締結。約48隻の輸送網を傘下に収める。",
+      "publishedAt": "2026-12-11 21:19",
+      "publishedTs": 1796991564,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000108-ann-000-5-view.jpg?exp=10800",
+      "summary": "全国銀行協会がシステムへの不正アクセスにより約12万人分の借り入れ情報などの個人情報が漏洩した恐れがあると発表し、謝罪と再発防止を表明した。",
       "points": [
-        "伊藤忠商事、飯野海運、東京センチュリー、正栄汽船の4社が参画",
-        "シンガポールのBWエピック・コサンの全株式を取得",
-        "約48隻におよぶLPG等の輸送網を獲得"
+        "運営システムへの不正アクセスで個人情報が流出",
+        "借り入れ情報を含む約12.4万人に影響の恐れ",
+        "全銀協が謝罪し原因究明と再発防止に取り組む方針"
       ],
-      "impact": "日本の商社・海運連合がエネルギーの海上輸送インフラで圧倒的なプレゼンスを確保することになる。",
+      "impact": "金融インフラを支える組織でのサイバーセキュリティの脆弱性が露呈し、業界全体のセキュリティ対策見直しが急務となります。",
       "tags": [
-        "ビジネス",
-        "伊藤忠商事",
-        "M&A"
+        "全銀協",
+        "情報漏洩",
+        "セキュリティ"
       ],
-      "url": "https://news.yahoo.co.jp/articles/1dbad6a4bb361bbcde699dc56fe0eb99ae69482f?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/452970de062ae9e429320e1599411715779e9b71?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "entertainment",
-      "title": "出前館の新CMが話題、ドンデコルテのコンビ格差に焦点",
+      "title": "『M-1グランプリ2026』敗者復活戦の審査員が決定",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 22:30",
-      "publishedTs": 1796995800,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-01114263-encount-000-1-view.jpg?exp=10800",
-      "summary": "出前館の公式Xで、M-1準優勝のドンデコルテが出演する新CM映像が公開されました。相方の売れ行きによるコンビ格差に焦点を当てたリアルな内容が「泣ける」とネット上で大きな話題を集めています。",
+      "publishedAt": "2026-12-12 00:04",
+      "publishedTs": 1797001461,
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261212-00000368-oric-000-1-view.jpg?exp=10800",
+      "summary": "20日放送の『M-1グランプリ2026』敗者復活戦の審査員の顔ぶれが11日に発表され、決戦への期待が高まる。",
       "points": [
-        "出前館公式Xでドンデコルテ出演のCM映像が公開",
-        "M-1準優勝コンビの格差に焦点を当てた内容",
-        "「泣ける」「良すぎる」とネット上で大きな話題に"
+        "『M-1グランプリ2026』は20日に放送される",
+        "敗者復活戦は午後3時から放送予定",
+        "注目を集める敗者復活戦の審査員メンバーが判明"
       ],
-      "impact": "人気芸人のリアルな関係性を描いた共感を呼ぶCMとして、SNSを中心に拡散されブランドの認知度向上につながっています。",
+      "impact": "年末の一大イベントであるM-1の行方を占う敗者復活戦の審査員決定は、お笑いファンの間で大きな話題となります。",
       "tags": [
-        "ドンデコルテ",
-        "出前館",
-        "CM"
+        "M-1グランプリ",
+        "お笑い",
+        "テレビ"
       ],
-      "url": "https://news.yahoo.co.jp/articles/cf79c3345c78b0636c65f81910a564d38d54e990?source=rss",
+      "url": "https://news.yahoo.co.jp/articles/4bf188b0cf521c63c6058a75f60416d59b5861d8?source=rss",
       "isAiEnriched": true
     },
     {
       "category": "subculture",
-      "title": "『ARMED FANTASIA』開発継続を表明",
-      "source": "AUTOMATON",
-      "publishedAt": "2026-12-11 18:02",
-      "publishedTs": 1796979757,
-      "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261211-484480-header.jpg",
-      "summary": "パブリッシング撤退が報じられていた『ARMED FANTASIA』について、開発チームが「決して諦めない」と前進へ意欲を示しました。",
+      "title": "『アーマード・コア』新作タイトル発表",
+      "source": "automaton-media.com",
+      "publishedAt": "2026-12-11 12:31",
+      "publishedTs": 1796959888,
+      "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261211-122148-395.jpg",
+      "summary": "フロム・ソフトウェアの人気メカアクション『アーマード・コア』の新作マルチプレイ対応作が発表されました。",
       "points": [
-        "505 Gamesのパブリッシング撤退は事実と認める",
-        "開発チームはゲーム開発を諦めず前進を宣言",
-        "現在は新たな可能性を模索しながら開発を継続"
+        "TGA2026にて電撃発表された新作",
+        "マルチプレイや協力プレイを収録",
+        "プラットフォームはPSなどの主要機種"
       ],
-      "impact": "クラウドファンディング等で期待を集めるインディー・JRPGの今後の展開やパートナーシップに注目が集まります。",
+      "impact": "ロボットアクションゲームファンの間で話題沸騰となり、オンライン対戦市場を大いに盛り上げる見込みです。",
       "tags": [
-        "ARMED FANTASIA",
-        "ゲーム開発",
-        "新作"
+        "ゲーム",
+        "アーマード・コア",
+        "フロム・ソフトウェア"
       ],
-      "url": "https://automaton-media.com/articles/newsjp/20261211-484480/",
-      "isAiEnriched": true
-    },
-    {
-      "category": "domestic",
-      "title": "京都市立中で生徒による教員への暴力や暴言が相次ぐ",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 22:09",
-      "publishedTs": 1796994580,
-      "image": "https://tse2.mm.bing.net/th?q=%E7%94%9F%E5%BE%92%E6%9A%B4%E5%8A%9B%E3%81%A7%E6%95%99%E5%93%A1%E4%BC%91%E9%A4%8A%E7%9B%B8%E6%AC%A1%E3%81%90%20%E4%BA%AC%E9%83%BD%E5%B8%82%E7%AB%8B%E4%B8%AD%20%E6%95%91%E6%80%A5%E6%90%AC%E9%80%81%E3%82%82&w=800&h=450&c=7&rs=1&p=0",
-      "summary": "京都市立中学校で4月以降、生徒から教員への暴力や暴言が相次ぎ、1人が退職、5人が長期休養していることが分かりました。教員が救急搬送される事態も発生し、深刻な問題となっています。",
-      "points": [
-        "4月以降、京都市立中で教員への暴力や暴言が頻発",
-        "暴力を受けた教員が救急搬送される事態も発生",
-        "これまでに1人が退職し5人が長期休養を取得"
-      ],
-      "impact": "学校現場における教員の労働環境の悪化や生徒指導の困難さが浮き彫りになっており、安全対策の抜本的な見直しが求められます。",
-      "tags": [
-        "京都市",
-        "中学校",
-        "教員"
-      ],
-      "url": "https://news.yahoo.co.jp/articles/978754aea11fb001eae360157ec54167bb81884d?source=rss",
-      "isAiEnriched": true
-    },
-    {
-      "category": "tech",
-      "title": "「ポタフェス 2026冬」開催へ iBasso限定モデルなどが日本初披露",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 19:18",
-      "publishedTs": 1796984297,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00132059-phileweb-000-1-view.jpg?exp=10800",
-      "summary": "ポータブルオーディオの展示試聴イベント「ポタフェス」前日プレスデーが開催され、注目ブランドの新製品が多数展示されました。",
-      "points": [
-        "iBasso 20周年モデル「DC-Elite GOLD」初公開",
-        "「有線ピヤホン7」など話題のHi-Unit新製品が登場",
-        "12月12日・13日にベルサール秋葉原で一般開催"
-      ],
-      "impact": "最新のオーディオ機器が一堂に会し、ハイエンド・ポータブル機器市場の活性化が期待されます。",
-      "tags": [
-        "ポタフェス",
-        "オーディオ",
-        "イヤホン"
-      ],
-      "url": "https://news.yahoo.co.jp/articles/8fb0c03da181c670048952e3039dc3f7cdc88794?source=rss",
-      "isAiEnriched": true
-    },
-    {
-      "category": "business",
-      "title": "東京オートサロンに向け、アニメ風ミニバンに熱視線",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 21:03",
-      "publishedTs": 1796990580,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-01695652-motorfan-000-1-view.jpg?exp=10800",
-      "summary": "年明けに迫る「東京オートサロン」の開幕を前に、アニメの世界から飛び出してきたようなコロンとしたシルエットが特徴的なカスタムカーが注目を集めている。",
-      "points": [
-        "1月の風物詩「東京オートサロン」の開催が間近に迫る",
-        "アニメのワンシーンのような独特な丸みのあるシルエット",
-        "自動車ファンのワクワク感を高めるユニークなカスタム"
-      ],
-      "impact": "自動車カルチャーの多様性と遊び心を象徴する車両として、イベント開幕前の話題を牽引している。",
-      "tags": [
-        "自動車",
-        "東京オートサロン",
-        "カスタムカー"
-      ],
-      "url": "https://news.yahoo.co.jp/articles/66e421b182e940a9b91378dddb1960258660eee7?source=rss",
-      "isAiEnriched": true
-    },
-    {
-      "category": "entertainment",
-      "title": "風俗嬢が死なない物語を描く、漫画家・佐海ずうの思い",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 22:30",
-      "publishedTs": 1796995800,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000031-eiga-000-1-view.jpg?exp=10800",
-      "summary": "漫画家の佐海ずう氏がXで連載中の「風俗嬢と6年半住んでた時の話」についてインタビューを実施しました。過酷な現実を描きつつ「風俗嬢が死なない物語」を納得して描く背景に迫ります。",
-      "points": [
-        "佐海ずう氏による1ページ完結漫画がSNSで話題に",
-        "「風俗嬢と6年半住んでた時の話」が12月9日に書籍化",
-        "死なない物語を納得して描く創作の裏側に迫る"
-      ],
-      "impact": "リアルな人間模様を描いた話題作の背景が明かされることで、作品への共感や読者層のさらなる拡大が期待されます。",
-      "tags": [
-        "漫画家",
-        "佐海ずう",
-        "インタビュー"
-      ],
-      "url": "https://news.yahoo.co.jp/articles/bdb2abad15575df30a8c5049eca7613bd9baf8ce?source=rss",
-      "isAiEnriched": true
-    },
-    {
-      "category": "subculture",
-      "title": "第13回 Live2D Creative Awardsの受賞12作品が発表",
-      "source": "PANORA",
-      "publishedAt": "2026-12-11 18:02",
-      "publishedTs": 1796979754,
-      "image": "https://asset.panora.tokyo/wp-content/uploads/2026/12/11180138/24818-173-07387d3d4cead6c8687ad0afb3f4959b-800x500-1.webp",
-      "summary": "株式会社Live2Dは、2Dイラストを立体的に動かす表現技術「Live2D」を用いたコンテストの受賞12作品を決定・発表しました。",
-      "points": [
-        "「第13回 Live2D Creative Awards」結果発表",
-        "応募作の中から選ばれた優秀12作品が決定",
-        "クリエイターの表現力と最新技術が集結"
-      ],
-      "impact": "VTuberやゲーム開発に携わるクリエイターの制作意欲を高め、2Dアニメーション市場を一層活性化させます。",
-      "tags": [
-        "Live2D",
-        "コンテスト",
-        "クリエイター"
-      ],
-      "url": "https://panora.tokyo/archives/166481",
-      "isAiEnriched": true
-    },
-    {
-      "category": "domestic",
-      "title": "北海道渡島地方と青森県で震度4の地震が発生",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 22:07",
-      "publishedTs": 1796994456,
-      "image": "https://tse2.mm.bing.net/th?q=%E5%8C%97%E6%B5%B7%E9%81%93%E3%81%A8%E9%9D%92%E6%A3%AE%E3%81%A7%E9%9C%87%E5%BA%A64&w=800&h=450&c=7&rs=1&p=0",
-      "summary": "気象庁によると、11日午後9時58分ごろ、北海道の渡島地方東部と青森県の下北地方で震度4を観測する地震がありました。気象庁が詳しい状況の確認を進めています。",
-      "points": [
-        "11日午後9時58分ごろに地震が発生",
-        "北海道渡島地方東部と青森県下北で震度4を観測",
-        "気象庁が震源や被害状況の情報を発表"
-      ],
-      "impact": "該当地域にお住まいの方は、今後の余震情報や気象庁からの発表に注意し、安全確保に努める必要があります。",
-      "tags": [
-        "地震",
-        "気象庁",
-        "北海道"
-      ],
-      "url": "https://news.yahoo.co.jp/articles/12216d35f77ccd74b7ba621a15cb7139968f41ce?source=rss",
-      "isAiEnriched": true
-    },
-    {
-      "category": "tech",
-      "title": "「ポタフェス」で40万円超の超高級IEM「AURORA」が初披露",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 19:17",
-      "publishedTs": 1796984230,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00132058-phileweb-000-1-view.jpg?exp=10800",
-      "summary": "ポタフェス会場にて、イタリアNTS Audioの40万円を超えるフラグシップIEM「AURORA」が国内初展示されました。",
-      "points": [
-        "イタリアNTS Audio製の超高額IEM「AURORA」が登場",
-        "「reTONE」のiOS・Windows 10 Mobile版も発表",
-        "ポータブルオーディオファン注目の機材が試聴可能に"
-      ],
-      "impact": "ウルトラハイエンドイヤホン分野への関心が高まり、マニア層の消費意欲を刺激しそうです。",
-      "tags": [
-        "ポタフェス",
-        "イヤホン",
-        "オーディオ"
-      ],
-      "url": "https://news.yahoo.co.jp/articles/e212bddf19520b5fc283ca96fd10145d01133b1c?source=rss",
-      "isAiEnriched": true
-    },
-    {
-      "category": "business",
-      "title": "スバル次期レヴォーグとレイバックは2028年秋登場",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 21:01",
-      "publishedTs": 1796990462,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000018-bestcar-000-1-view.jpg?exp=10800",
-      "summary": "スバルの人気車種であるレヴォーグとレイバックの新型が2028年秋にデビュー予定です。次期レヴォーグは純エンジン車のスポーツ路線に、レイバックはSUVテイストへと進化します。",
-      "points": [
-        "新型レヴォーグは純エンジン車のスポーツ路線へ移行",
-        "新型レイバックはアウトバック風のSUVテイストに",
-        "2028年秋のデビューに向けて開発が進む"
-      ],
-      "impact": "国産スポーツワゴンやクロスオーバーSUVの市場トレンドに大きな影響を与えます。",
-      "tags": [
-        "自動車",
-        "スバル",
-        "新作モデル"
-      ],
-      "url": "https://news.yahoo.co.jp/articles/15d51a065d8486b83e7ac86bb1685834b1b79082?source=rss",
-      "isAiEnriched": true
-    },
-    {
-      "category": "entertainment",
-      "title": "爆笑問題・太田光が流行語大賞のノミネート漏れをボヤく",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11 22:26",
-      "publishedTs": 1796995604,
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-12111344-sph-000-1-view.jpg?exp=10800",
-      "summary": "爆笑問題の太田光がイベントに出演し、流行語大賞のノミネート漏れについてユーモアを交えてボヤきました。「高市さんと授賞式に出るつもりだった」と語り、会場の笑いを誘いました。",
-      "points": [
-        "タイタンライブに爆笑問題が出演しイベントを盛り上げた",
-        "流行語大賞のノミネート漏れについて太田光がボヤく",
-        "「高市さんと授賞式に出るつもりだった」とユーモアを披露"
-      ],
-      "impact": "時事ネタを交えたお笑いコンビの軽妙なトークがメディアで取り上げられ、お笑いファンや一般層の間で話題となっています。",
-      "tags": [
-        "爆笑問題",
-        "太田光",
-        "流行語大賞"
-      ],
-      "url": "https://news.yahoo.co.jp/articles/b9a5880ed6c45b7b4d87315903ee12b16e455b5c?source=rss",
-      "isAiEnriched": true
-    },
-    {
-      "category": "subculture",
-      "title": "『テイルズ オブ ジ アビス』リメイク版が電撃発表",
-      "source": "famitsu.com",
-      "publishedAt": "2026-12-11 11:29",
-      "publishedTs": 1796956161,
-      "image": "https://cimg.kgl-systems.io/camion/files/96388/thumbnail_qsIu.jpg?x=1280",
-      "summary": "「The Game Awards 2026」にて『テイルズ オブ ジ アビス リプライズ』が発表されました。シナリオの全リライトやバトル刷新を行い、次世代ハード向けに登場します。",
-      "points": [
-        "実弥島巧氏によるシナリオ全リライトと戦闘システム再構成",
-        "主題歌はBUMP OF CHICKENの『カルマ』を継続起用",
-        "Switch 2、PS5、Xbox Series等で展開予定"
-      ],
-      "impact": "名作RPGの大規模なリメイク決定により、旧作ファンのみならず新規RPGユーザーからの熱烈な支持が期待されます。",
-      "tags": [
-        "テイルズ",
-        "リメイク",
-        "ゲーム"
-      ],
-      "url": "https://www.famitsu.com/article/202612/96388",
+      "url": "https://automaton-media.com/articles/newsjp/ac6-20261211-484282/",
       "isAiEnriched": true
     }
   ]
