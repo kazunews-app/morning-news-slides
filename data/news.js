@@ -1,6 +1,6 @@
 window.NEWS_DATA = {
   "date": "2026年12月13日 (日)",
-  "updatedAt": "2026-12-13 02:15",
+  "updatedAt": "2026-12-13 03:18",
   "title": "TREND NEWS",
   "keywords": [
     "東京コミコン2026",
@@ -14,56 +14,56 @@ window.NEWS_DATA = {
       "name": "札幌",
       "region": "北海道",
       "temp": -5,
-      "code": 85,
-      "wind": 2,
+      "code": 2,
+      "wind": 1,
       "maxTemp": -1,
       "minTemp": -10,
       "pop": 32,
       "hourly": [
         {
-          "time": "02:00",
-          "code": 71,
+          "time": "03:00",
+          "code": 85,
           "temp": -5,
-          "pop": 7
+          "pop": 8
         },
         {
-          "time": "05:00",
+          "time": "06:00",
           "code": 0,
-          "temp": -7,
-          "pop": 6
+          "temp": -9,
+          "pop": 4
         },
         {
-          "time": "08:00",
-          "code": 1,
-          "temp": -8,
+          "time": "09:00",
+          "code": 2,
+          "temp": -6,
           "pop": 0
         },
         {
-          "time": "11:00",
+          "time": "12:00",
+          "code": 3,
+          "temp": -1,
+          "pop": 27
+        },
+        {
+          "time": "15:00",
           "code": 2,
           "temp": -2,
-          "pop": 19
+          "pop": 29
         },
         {
-          "time": "14:00",
-          "code": 2,
-          "temp": -1,
-          "pop": 32
-        },
-        {
-          "time": "17:00",
+          "time": "18:00",
           "code": 2,
           "temp": -4,
-          "pop": 9
+          "pop": 0
         },
         {
-          "time": "20:00",
+          "time": "21:00",
           "code": 1,
           "temp": -5,
           "pop": 0
         },
         {
-          "time": "23:00",
+          "time": "00:00",
           "code": 2,
           "temp": -6,
           "pop": 0
@@ -132,59 +132,59 @@ window.NEWS_DATA = {
       "name": "仙台",
       "region": "東北",
       "temp": 1,
-      "code": 0,
+      "code": 1,
       "wind": 4,
       "maxTemp": 8,
       "minTemp": 1,
       "pop": 2,
       "hourly": [
         {
-          "time": "02:00",
+          "time": "03:00",
+          "code": 1,
+          "temp": 1,
+          "pop": 0
+        },
+        {
+          "time": "06:00",
+          "code": 1,
+          "temp": 1,
+          "pop": 0
+        },
+        {
+          "time": "09:00",
+          "code": 1,
+          "temp": 3,
+          "pop": 0
+        },
+        {
+          "time": "12:00",
           "code": 0,
-          "temp": 1,
+          "temp": 8,
           "pop": 0
         },
         {
-          "time": "05:00",
-          "code": 1,
-          "temp": 1,
-          "pop": 0
-        },
-        {
-          "time": "08:00",
-          "code": 1,
-          "temp": 2,
-          "pop": 0
-        },
-        {
-          "time": "11:00",
-          "code": 1,
-          "temp": 7,
-          "pop": 0
-        },
-        {
-          "time": "14:00",
+          "time": "15:00",
           "code": 1,
           "temp": 8,
           "pop": 0
         },
         {
-          "time": "17:00",
-          "code": 1,
+          "time": "18:00",
+          "code": 2,
           "temp": 6,
           "pop": 0
         },
         {
-          "time": "20:00",
+          "time": "21:00",
           "code": 2,
           "temp": 5,
           "pop": 0
         },
         {
-          "time": "23:00",
+          "time": "00:00",
           "code": 3,
           "temp": 4,
-          "pop": 2
+          "pop": 8
         }
       ],
       "daily": [
@@ -251,58 +251,58 @@ window.NEWS_DATA = {
       "region": "北陸",
       "temp": 6,
       "code": 2,
-      "wind": 8,
+      "wind": 7,
       "maxTemp": 9,
       "minTemp": 6,
       "pop": 39,
       "hourly": [
         {
-          "time": "02:00",
-          "code": 2,
-          "temp": 6,
-          "pop": 10
-        },
-        {
-          "time": "05:00",
+          "time": "03:00",
           "code": 2,
           "temp": 6,
           "pop": 0
         },
         {
-          "time": "08:00",
+          "time": "06:00",
           "code": 2,
           "temp": 6,
           "pop": 0
         },
         {
-          "time": "11:00",
-          "code": 1,
-          "temp": 8,
+          "time": "09:00",
+          "code": 2,
+          "temp": 6,
           "pop": 0
         },
         {
-          "time": "14:00",
+          "time": "12:00",
           "code": 1,
           "temp": 9,
           "pop": 0
         },
         {
-          "time": "17:00",
-          "code": 2,
+          "time": "15:00",
+          "code": 1,
           "temp": 9,
           "pop": 0
         },
         {
-          "time": "20:00",
+          "time": "18:00",
           "code": 2,
           "temp": 8,
           "pop": 0
         },
         {
-          "time": "23:00",
-          "code": 3,
+          "time": "21:00",
+          "code": 2,
           "temp": 7,
-          "pop": 11
+          "pop": 0
+        },
+        {
+          "time": "00:00",
+          "code": 3,
+          "temp": 6,
+          "pop": 22
         }
       ],
       "daily": [
@@ -367,60 +367,60 @@ window.NEWS_DATA = {
     {
       "name": "金沢",
       "region": "北陸",
-      "temp": 7,
+      "temp": 6,
       "code": 1,
-      "wind": 5,
+      "wind": 4,
       "maxTemp": 11,
       "minTemp": 6,
       "pop": 71,
       "hourly": [
         {
-          "time": "02:00",
+          "time": "03:00",
           "code": 1,
           "temp": 7,
-          "pop": 3
+          "pop": 4
         },
         {
-          "time": "05:00",
+          "time": "06:00",
           "code": 2,
-          "temp": 7,
-          "pop": 1
-        },
-        {
-          "time": "08:00",
-          "code": 1,
           "temp": 7,
           "pop": 0
         },
         {
-          "time": "11:00",
+          "time": "09:00",
           "code": 2,
-          "temp": 10,
-          "pop": 1
+          "temp": 8,
+          "pop": 0
         },
         {
-          "time": "14:00",
+          "time": "12:00",
           "code": 2,
           "temp": 10,
           "pop": 2
         },
         {
-          "time": "17:00",
+          "time": "15:00",
           "code": 2,
           "temp": 10,
-          "pop": 1
+          "pop": 2
         },
         {
-          "time": "20:00",
+          "time": "18:00",
           "code": 3,
           "temp": 10,
-          "pop": 22
+          "pop": 4
         },
         {
-          "time": "23:00",
+          "time": "21:00",
+          "code": 3,
+          "temp": 10,
+          "pop": 35
+        },
+        {
+          "time": "00:00",
           "code": 51,
-          "temp": 9,
-          "pop": 71
+          "temp": 8,
+          "pop": 86
         }
       ],
       "daily": [
@@ -485,7 +485,7 @@ window.NEWS_DATA = {
     {
       "name": "東京",
       "region": "関東",
-      "temp": 8,
+      "temp": 7,
       "code": 0,
       "wind": 4,
       "maxTemp": 10,
@@ -493,52 +493,52 @@ window.NEWS_DATA = {
       "pop": 74,
       "hourly": [
         {
-          "time": "02:00",
+          "time": "03:00",
           "code": 0,
           "temp": 8,
           "pop": 0
         },
         {
-          "time": "05:00",
-          "code": 0,
-          "temp": 7,
-          "pop": 0
-        },
-        {
-          "time": "08:00",
+          "time": "06:00",
           "code": 1,
           "temp": 7,
           "pop": 0
         },
         {
-          "time": "11:00",
+          "time": "09:00",
           "code": 1,
+          "temp": 8,
+          "pop": 0
+        },
+        {
+          "time": "12:00",
+          "code": 2,
           "temp": 10,
           "pop": 0
         },
         {
-          "time": "14:00",
+          "time": "15:00",
           "code": 2,
           "temp": 10,
-          "pop": 4
+          "pop": 10
         },
         {
-          "time": "17:00",
-          "code": 2,
-          "temp": 10,
-          "pop": 41
-        },
-        {
-          "time": "20:00",
+          "time": "18:00",
           "code": 2,
           "temp": 9,
-          "pop": 52
+          "pop": 53
         },
         {
-          "time": "23:00",
-          "code": 61,
+          "time": "21:00",
+          "code": 3,
+          "temp": 9,
+          "pop": 53
+        },
+        {
+          "time": "00:00",
+          "code": 55,
           "temp": 7,
-          "pop": 74
+          "pop": 84
         }
       ],
       "daily": [
@@ -611,52 +611,52 @@ window.NEWS_DATA = {
       "pop": 50,
       "hourly": [
         {
-          "time": "02:00",
+          "time": "03:00",
           "code": 1,
           "temp": 6,
           "pop": 0
         },
         {
-          "time": "05:00",
+          "time": "06:00",
           "code": 1,
           "temp": 6,
           "pop": 0
         },
         {
-          "time": "08:00",
+          "time": "09:00",
           "code": 1,
-          "temp": 6,
+          "temp": 7,
           "pop": 0
         },
         {
-          "time": "11:00",
+          "time": "12:00",
           "code": 2,
-          "temp": 9,
+          "temp": 10,
           "pop": 0
         },
         {
-          "time": "14:00",
-          "code": 2,
+          "time": "15:00",
+          "code": 1,
           "temp": 11,
           "pop": 0
         },
         {
-          "time": "17:00",
+          "time": "18:00",
           "code": 2,
           "temp": 10,
-          "pop": 1
+          "pop": 2
         },
         {
-          "time": "20:00",
+          "time": "21:00",
           "code": 3,
           "temp": 9,
-          "pop": 0
+          "pop": 6
         },
         {
-          "time": "23:00",
+          "time": "00:00",
           "code": 51,
           "temp": 8,
-          "pop": 50
+          "pop": 71
         }
       ],
       "daily": [
@@ -721,60 +721,60 @@ window.NEWS_DATA = {
     {
       "name": "大阪",
       "region": "近畿",
-      "temp": 8,
+      "temp": 7,
       "code": 0,
-      "wind": 2,
+      "wind": 4,
       "maxTemp": 12,
       "minTemp": 6,
       "pop": 84,
       "hourly": [
         {
-          "time": "02:00",
+          "time": "03:00",
           "code": 0,
+          "temp": 7,
+          "pop": 0
+        },
+        {
+          "time": "06:00",
+          "code": 1,
+          "temp": 7,
+          "pop": 0
+        },
+        {
+          "time": "09:00",
+          "code": 2,
           "temp": 8,
           "pop": 0
         },
         {
-          "time": "05:00",
+          "time": "12:00",
           "code": 1,
-          "temp": 7,
+          "temp": 11,
           "pop": 0
         },
         {
-          "time": "08:00",
+          "time": "15:00",
           "code": 2,
-          "temp": 7,
-          "pop": 0
-        },
-        {
-          "time": "11:00",
-          "code": 1,
-          "temp": 10,
-          "pop": 0
-        },
-        {
-          "time": "14:00",
-          "code": 3,
           "temp": 12,
           "pop": 0
         },
         {
-          "time": "17:00",
-          "code": 2,
+          "time": "18:00",
+          "code": 3,
           "temp": 11,
-          "pop": 7
+          "pop": 14
         },
         {
-          "time": "20:00",
-          "code": 53,
+          "time": "21:00",
+          "code": 51,
           "temp": 10,
-          "pop": 37
+          "pop": 51
         },
         {
-          "time": "23:00",
-          "code": 53,
+          "time": "00:00",
+          "code": 61,
           "temp": 10,
-          "pop": 84
+          "pop": 96
         }
       ],
       "daily": [
@@ -847,50 +847,50 @@ window.NEWS_DATA = {
       "pop": 100,
       "hourly": [
         {
-          "time": "02:00",
+          "time": "03:00",
+          "code": 0,
+          "temp": 7,
+          "pop": 0
+        },
+        {
+          "time": "06:00",
           "code": 1,
           "temp": 7,
           "pop": 0
         },
         {
-          "time": "05:00",
+          "time": "09:00",
           "code": 1,
-          "temp": 7,
+          "temp": 8,
           "pop": 0
         },
         {
-          "time": "08:00",
-          "code": 2,
-          "temp": 7,
-          "pop": 0
-        },
-        {
-          "time": "11:00",
-          "code": 1,
-          "temp": 11,
-          "pop": 0
-        },
-        {
-          "time": "14:00",
+          "time": "12:00",
           "code": 2,
           "temp": 12,
-          "pop": 39
+          "pop": 2
         },
         {
-          "time": "17:00",
+          "time": "15:00",
+          "code": 2,
+          "temp": 13,
+          "pop": 57
+        },
+        {
+          "time": "18:00",
           "code": 51,
           "temp": 11,
-          "pop": 75
+          "pop": 82
         },
         {
-          "time": "20:00",
-          "code": 55,
+          "time": "21:00",
+          "code": 53,
           "temp": 10,
-          "pop": 96
+          "pop": 100
         },
         {
-          "time": "23:00",
-          "code": 61,
+          "time": "00:00",
+          "code": 63,
           "temp": 10,
           "pop": 100
         }
@@ -958,57 +958,57 @@ window.NEWS_DATA = {
       "name": "高知",
       "region": "四国",
       "temp": 10,
-      "code": 0,
-      "wind": 6,
+      "code": 1,
+      "wind": 5,
       "maxTemp": 15,
       "minTemp": 10,
       "pop": 100,
       "hourly": [
         {
-          "time": "02:00",
-          "code": 0,
-          "temp": 11,
-          "pop": 0
-        },
-        {
-          "time": "05:00",
+          "time": "03:00",
           "code": 1,
           "temp": 10,
           "pop": 0
         },
         {
-          "time": "08:00",
+          "time": "06:00",
           "code": 1,
           "temp": 10,
-          "pop": 4
+          "pop": 0
         },
         {
-          "time": "11:00",
-          "code": 1,
-          "temp": 14,
-          "pop": 27
+          "time": "09:00",
+          "code": 2,
+          "temp": 12,
+          "pop": 8
         },
         {
-          "time": "14:00",
+          "time": "12:00",
+          "code": 2,
+          "temp": 15,
+          "pop": 35
+        },
+        {
+          "time": "15:00",
           "code": 51,
           "temp": 14,
-          "pop": 32
+          "pop": 33
         },
         {
-          "time": "17:00",
+          "time": "18:00",
           "code": 61,
           "temp": 12,
-          "pop": 58
+          "pop": 71
         },
         {
-          "time": "20:00",
+          "time": "21:00",
           "code": 63,
           "temp": 13,
-          "pop": 93
+          "pop": 100
         },
         {
-          "time": "23:00",
-          "code": 61,
+          "time": "00:00",
+          "code": 55,
           "temp": 13,
           "pop": 100
         }
@@ -1077,57 +1077,57 @@ window.NEWS_DATA = {
       "region": "九州",
       "temp": 9,
       "code": 1,
-      "wind": 8,
+      "wind": 9,
       "maxTemp": 14,
       "minTemp": 9,
       "pop": 100,
       "hourly": [
         {
-          "time": "02:00",
+          "time": "03:00",
           "code": 1,
           "temp": 9,
           "pop": 0
         },
         {
-          "time": "05:00",
+          "time": "06:00",
           "code": 2,
-          "temp": 9,
+          "temp": 10,
           "pop": 0
         },
         {
-          "time": "08:00",
+          "time": "09:00",
           "code": 2,
-          "temp": 11,
+          "temp": 12,
           "pop": 0
         },
         {
-          "time": "11:00",
-          "code": 2,
-          "temp": 13,
-          "pop": 0
-        },
-        {
-          "time": "14:00",
+          "time": "12:00",
           "code": 2,
           "temp": 14,
-          "pop": 17
+          "pop": 0
         },
         {
-          "time": "17:00",
+          "time": "15:00",
+          "code": 51,
+          "temp": 14,
+          "pop": 31
+        },
+        {
+          "time": "18:00",
           "code": 61,
           "temp": 13,
-          "pop": 79
+          "pop": 98
         },
         {
-          "time": "20:00",
-          "code": 55,
-          "temp": 13,
+          "time": "21:00",
+          "code": 53,
+          "temp": 14,
           "pop": 100
         },
         {
-          "time": "23:00",
+          "time": "00:00",
           "code": 61,
-          "temp": 14,
+          "temp": 13,
           "pop": 100
         }
       ],
@@ -1194,59 +1194,59 @@ window.NEWS_DATA = {
       "name": "那覇",
       "region": "沖縄",
       "temp": 23,
-      "code": 3,
+      "code": 1,
       "wind": 20,
       "maxTemp": 25,
       "minTemp": 22,
       "pop": 94,
       "hourly": [
         {
-          "time": "02:00",
-          "code": 51,
+          "time": "03:00",
+          "code": 1,
           "temp": 23,
-          "pop": 20
+          "pop": 22
         },
         {
-          "time": "05:00",
+          "time": "06:00",
+          "code": 3,
+          "temp": 23,
+          "pop": 47
+        },
+        {
+          "time": "09:00",
+          "code": 55,
+          "temp": 23,
+          "pop": 61
+        },
+        {
+          "time": "12:00",
+          "code": 3,
+          "temp": 25,
+          "pop": 92
+        },
+        {
+          "time": "15:00",
           "code": 2,
-          "temp": 23,
-          "pop": 39
-        },
-        {
-          "time": "08:00",
-          "code": 53,
-          "temp": 23,
-          "pop": 55
-        },
-        {
-          "time": "11:00",
-          "code": 51,
           "temp": 25,
           "pop": 84
         },
         {
-          "time": "14:00",
-          "code": 3,
-          "temp": 25,
-          "pop": 91
+          "time": "18:00",
+          "code": 1,
+          "temp": 24,
+          "pop": 39
         },
         {
-          "time": "17:00",
-          "code": 51,
-          "temp": 25,
-          "pop": 54
+          "time": "21:00",
+          "code": 1,
+          "temp": 24,
+          "pop": 10
         },
         {
-          "time": "20:00",
+          "time": "00:00",
           "code": 51,
           "temp": 24,
-          "pop": 18
-        },
-        {
-          "time": "23:00",
-          "code": 51,
-          "temp": 24,
-          "pop": 3
+          "pop": 2
         }
       ],
       "daily": [
